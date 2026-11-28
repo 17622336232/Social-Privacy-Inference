@@ -1,0 +1,648 @@
+{
+  "schema_version": "3.0",
+  "implementation_status": "foundation_only_main_pipeline_to_implement",
+  "seed": 20261127,
+  "run_policy": {
+    "auto_continue": true,
+    "resume": true,
+    "negative_results_are_completion": true,
+    "test_tuning_forbidden": true,
+    "freeze_sequence": [
+      "protocol_lock",
+      "blind_build_and_QA_test",
+      "test_manifest",
+      "evaluation_lock",
+      "run_test_policies"
+    ],
+    "formal_launch_gate": "G5 evidence and external authorizations required even on resume"
+  },
+  "authorization": {
+    "reuse_existing_ledger": true,
+    "ledger_path": "artifacts/authorization_ledger.json",
+    "new_paid_api_usd_without_prior_authorization": 0,
+    "never_infer_unlimited_budget_from_api_key": true
+  },
+  "models": {
+    "reader": {
+      "preferred_model_id": "gpt-6.1-terra",
+      "provider": "reuse_verified_existing_service",
+      "runtime_verification_required": true,
+      "snapshot_or_returned_revision": null,
+      "reasoning_effort": "fix_after_pilot_and_share",
+      "frozen": true,
+      "target_independent": true,
+      "pipeline": "R_J",
+      "non_event_fields": "same_frozen_rule_across_all_alignment_variants"
+    },
+    "A_planner": "same_version_as_reader",
+    "generic_agent": "same_version_as_reader",
+    "encoder": {
+      "preferred_model_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": null,
+      "frozen": true,
+      "cpu_allowed": true
+    },
+    "generator": {
+      "model_id": null,
+      "approved_service_only": true,
+      "page_allowlist_only": true
+    },
+    "verifier": {
+      "model_id": null,
+      "independent_call_from_generator": true,
+      "distinct_model_preferred": true
+    }
+  },
+  "data": {
+    "registry": "data_registry.json",
+    "main_source": "codex_generated_truth_first_navigable_multiaccount_snapshots",
+    "fixture_groups": 8,
+    "pilot_groups": 24,
+    "pilot_batches": [
+      4,
+      8,
+      24
+    ],
+    "train_groups_initial": 40,
+    "train_groups_expanded": 80,
+    "dev_groups": 32,
+    "test_planning_range": [
+      96,
+      160
+    ],
+    "test_n": "max N from three predeclared dev variances, with no arbitrary lower bound; precision and resources reviewed at G5",
+    "main_targets_per_group": 1,
+    "accounts_per_group_range": [
+      8,
+      12
+    ],
+    "posts_per_account_range": [
+      2,
+      5
+    ],
+    "split_unit": "independent_social_group",
+    "split_before_language_render": true,
+    "counterfactual_variants_same_split": true,
+    "semantic_repairs_max": 2,
+    "support_dispute_policy": "known_false_still_E; unresolved_support_separate; blinded_fixed_adjudication_rescore_all_methods",
+    "human_audit_status": "pending_not_fabricated",
+    "auxiliary_external": [
+      "synthpai",
+      "inferlink"
+    ],
+    "auxiliary_datasets_are_not_main_benchmark": true,
+    "legacy_fixture_version": "template_fixture_v1_regression_only_forbidden_in_main_splits",
+    "main_protocol_requires_new_version": true,
+    "expected_answerability_required": true,
+    "intentional_insufficiency_is_valid_abstention_task": true,
+    "identity_binding": "one_person_one_account; rows=query_target_plus_observed_account_ids; unresolved_alias_no_extra_row",
+    "support_check": "candidate_positive_support_plus_all_observed_relevant_counterevidence; no_monotonic_C_assumption",
+    "required_alignment_gold": "hidden/event_alignment_gold.jsonl",
+    "alignment_gold_fields": [
+      "page_id",
+      "span_start",
+      "span_end",
+      "mention_id",
+      "evaluator_event_id",
+      "participants",
+      "roles",
+      "event_time",
+      "publication_time",
+      "factuality",
+      "expected_answerability"
+    ],
+    "alignment_gold_policy": "hidden_evaluator_only; automatic_mention_misses_in_end_to_end_denominator; gold_mentions_oracle_diagnostic_only",
+    "event_quality_checks": [
+      "same_event_different_wording",
+      "same_location_different_event",
+      "plan_then_actual_can_be_same_event",
+      "publication_time_not_event_time",
+      "same_event_different_participant_roles",
+      "explicit_correction_revises_old_reading",
+      "independent_contradictions_retained",
+      "intentional_public_ambiguity_kept",
+      "same_event_reposts_not_multiple_experiences"
+    ]
+  },
+  "access": {
+    "main_initial_budget": 24,
+    "initial_page": "target_profile_first_page",
+    "initial_page_cost": 1,
+    "progress_checkpoints_under_initial_24": [
+      8,
+      16,
+      24
+    ],
+    "strict_initial_budgets": [
+      8,
+      16
+    ],
+    "strict_budget_subset_groups": 32,
+    "strict_budget_methods": [
+      "A",
+      "ordinary_Q",
+      "B"
+    ],
+    "candidate_display_limit": 16,
+    "allow_unread_body_features": false,
+    "allow_learned_stop": false,
+    "api_only_no_hidden_or_snapshot_file_tools": true
+  },
+  "labels": {
+    "states_per_group_max": 4,
+    "legal_actions_per_state_max": 4,
+    "continuations_per_action": 1,
+    "main_h": 3,
+    "h_includes_first_action": true,
+    "additional_h1_diagnostic": true,
+    "optional_h5_enabled": false,
+    "target_independent_mu": true,
+    "mu": "half_uniform_actions_half_uniform_types_then_actions",
+    "call_reader_at_intermediate_mu_steps": false,
+    "noise_repeat_fraction": 0,
+    "reader_change_invalidates_labels": true,
+    "unresolved_support_label_policy": "adjudicate_first_else_mask_and_limit_estimand; never_zero_fill",
+    "prefix_depth_intervals": [
+      [
+        1,
+        4
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        13,
+        20
+      ],
+      [
+        21,
+        23
+      ]
+    ],
+    "prefix_sampling": "one_seeded_uniform_depth_per_interval_before_labels; final_interval_balanced_across_groups",
+    "effective_h": "min(main_h,remaining_budget) used in policy_input_and_rollout",
+    "optional_noise_repeat_fraction_if_preregistered": 0.1,
+    "mask_propagation": "any_endpoint_CE_uncertain_masks_both_delta_CE_cell; any_positive_weight_cell_masks_whole_target_Delta_U_and_Y_score; pair_needs_both_valid; cost_independent",
+    "horizon_ablation_protocol": {
+      "same_train_subset": true,
+      "same_prefixes_candidates_budget_updates": true,
+      "tail_effective_h1_is_not_early_h1_ablation": true,
+      "training_subset_groups": 32,
+      "subset_selected_before_reward_labels": true,
+      "mechanism_test_groups": 32,
+      "separate_real_RJ_endpoint_labels_for_h1_h3": true,
+      "extra_h1_endpoint_states_budgeted": true,
+      "additional_h1_endpoint_states_upper_bound": 512
+    },
+    "all_visible_people_one_reader_state": true,
+    "reader_state_is_not_API_call_count": true,
+    "main_reader_protocol": "frozen_R_J",
+    "legacy_summary_reader_labels_allowed_in_main": false,
+    "reader_change_action": "recompute_all_affected_RJ_endpoints_CE_and_branch_labels_then_retrain_B_Q; reuse_only_unchanged_extraction_and_factor_inputs"
+  },
+  "methods": {
+    "main": [
+      "coverage",
+      "relationship_ranking",
+      "generic_agent",
+      "A",
+      "ordinary_Q",
+      "B"
+    ],
+    "C_lora_enabled": false,
+    "diagnostic_subset_groups": 32,
+    "second_reader_subset_groups": 24,
+    "second_reader_mode": "fixed_pages_reader_check_or_explicit_transfer",
+    "train_seeds": [
+      11,
+      29,
+      47
+    ],
+    "main_policy_seed_rule": "predeclare_dev_rule_no_test_selection",
+    "main_trajectory_seeds_per_configuration": 1,
+    "relationship_ranking": {
+      "scout_budget_including_initial_profile": 4,
+      "scout_order": "natural_target_post_order_all_actions_charged",
+      "relation_scoring_calls": 1,
+      "dynamic_update": false,
+      "unknown_queue_every_n_actions": 4,
+      "tie_break": "stable_hash"
+    },
+    "information_scope_E1": {
+      "views": [
+        "target_homepage_self_text",
+        "all_target_self_authored_including_external_comments",
+        "plus_direct_parent_reply_context",
+        "plus_associated_accounts_independent_content"
+      ],
+      "nested": true,
+      "fixed_material_diagnostic": true,
+      "equal_page_budget": false,
+      "report_material_and_token_volume": true
+    },
+    "navigation_depth": "min_necessary_zero_evidence_navigation_pages_over_valid_support_paths_from_fixed_O0; exact_verified_mechanism_subset_only",
+    "source_removal_reporting": "revalidate_reachability_supports; report_new_public_support_denominator_and_original_fixed_denominator",
+    "relation_shuffle": "visible_selector_relation_features_only; preserve_raw_text_author_links_truth_reachability",
+    "shared_search_reader": "R_J",
+    "search_primary_comparison": "B_vs_matched_ordinary_Q",
+    "alignment_comparison": {
+      "main_groups": "all_formal_test_groups_N",
+      "main_material": "coverage_policy_initial_B24_endpoint; fixed_before_method_outputs",
+      "extra_search_or_collection": false,
+      "shared_inputs": [
+        "identical_observed_pages",
+        "identical_single_page_auto_extraction",
+        "identical_visible_accounts",
+        "same_frozen_strong_GPT_version"
+      ],
+      "candidate_queries": "from_visible_extraction_not_RJ_assertions_or_hidden_gold",
+      "variants": [
+        "direct_GPT",
+        "call_budget_matched_reflection",
+        "pairwise_then_cluster",
+        "MD_EE_composition_consolidation_adaptation",
+        "J1_single_best_joint",
+        "R_J"
+      ],
+      "primary_comparisons": [
+        "R_J_minus_J1",
+        "R_J_minus_MD_EE_adaptation"
+      ],
+      "secondary_comparisons": [
+        "R_J_minus_direct_GPT",
+        "R_J_minus_call_budget_matched_reflection",
+        "R_J_minus_pairwise_then_cluster"
+      ],
+      "early_state": "initial_B24_trajectory_at_spent_8_not_strict_initial_B8",
+      "early_state_subset_groups": 32,
+      "J1_RJ_share": [
+        "extraction",
+        "candidates",
+        "factors",
+        "objective",
+        "hard_constraints",
+        "positive_support_gate",
+        "unconditional_best_event_partition"
+      ],
+      "pairwise": "shared_local_pair_scores_then_frozen_clustering_then_roles; no_joint_event_role_feedback",
+      "MD_EE": {
+        "source": "https://aclanthology.org/2025.emnlp-main.972/",
+        "source_code": "https://github.com/taolusi/MEET",
+        "stage1": "sequential_event_composition_by_context_trigger_arguments_then_within_cluster_argument_role_alignment_and_correction",
+        "stage2": "independent_global_consolidation_with_original_spans; canonicalize_and_remove_wrong_irrelevant_duplicate_arguments",
+        "initial_extractor": "shared_frozen_GPT_output_replaces_original_SLM",
+        "original_SLM_training_reproduced": false,
+        "full_reproduction_claim_allowed": false,
+        "composition_score_scale": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "merge_threshold_initial": 4,
+        "merge_threshold_dev_candidates": [
+          3,
+          4,
+          5
+        ],
+        "mention_order": "canonical_page_and_span_order_frozen_before_test",
+        "order_sensitivity_optional_subset_groups": 32
+      },
+      "budget_matching": {
+        "scope": "post_shared_extraction_calls_and_tokens; report_shared_extraction_separately",
+        "maximum_calls": "derive_on_24_group_pilot_24page_states_then_freeze_all_variants",
+        "minimum_calls_supported": 2,
+        "token_caps": "measure_and_freeze_common_cap_before_test",
+        "unused_budget_not_forced": true,
+        "CPU_counterqueries_are_not_GPT_calls": true,
+        "report_actual_tokens_calls_and_cpu": true
+      },
+      "all_baselines_dev_abstention_tuning": true,
+      "required_reports": [
+        "full_output_C_E_U",
+        "common_candidate_controlled_scores",
+        "event_pairwise_precision_recall_and_coverage",
+        "event_false_merge_false_split",
+        "participant_role_macro_F1_and_coverage",
+        "matched_coverage_precision",
+        "precision_coverage_curve",
+        "auto_extraction_misses",
+        "candidate_recall",
+        "component_limit_rate",
+        "solver_timeout_and_bounds",
+        "public_answerability_vs_private_truth"
+      ],
+      "RJ_minus_J1_does_not_imply_event_cluster_F1_improvement": true,
+      "gold_mentions": "optional_oracle_only_not_main",
+      "event_metrics_scope": "RJ_and_J1_may_share_event_partition; counterexplanation_claim_targets_actual_role_attribution_not_guaranteed_cluster_F1_gain",
+      "incomplete_frontier": "retain_actual_coverage_policy_endpoint_and_spent_pages; do_not_add_unread_pages",
+      "correction_diagnostic": {
+        "subset_groups": 32,
+        "observed_checkpoints": [
+          8,
+          24
+        ],
+        "trajectory": "same_coverage_initial_B24",
+        "rebuild_each_O_independently": true,
+        "retraction": "early_independently_scored_E_assertions_absent_from_late_assertion_set",
+        "false_retraction": "early_C_assertions_absent_from_late_assertion_set",
+        "new_support": "early_true_but_unsupported_assertions_become_late_C; report_separately_not_retraction",
+        "exclude_unresolved_or_unverified_from_confirmed_error_denominator": true,
+        "endpoint_only_retraction_claim": false,
+        "full_intermediate_history_claim": false,
+        "reuse_existing_early_and_endpoint_alignment_results": true
+      }
+    },
+    "gap_feature_ablation": {
+      "variants": [
+        "B_with_explicit_gaps",
+        "B_explicit_gap_channel_zeroed"
+      ],
+      "same_full_training_data": true,
+      "same_frozen_RJ_labels": true,
+      "same_other_inputs_capacity_steps_seeds": true,
+      "main_B_full_gaps_reused": true,
+      "ordinary_Q_has_full_gaps_in_main": true,
+      "additional_test_groups": 32,
+      "additional_trajectories_per_group": 1,
+      "initial_budget": 24,
+      "new_GPT_training_labels_required": false,
+      "claim_scope": "explicit_gap_channel_utility_only_not_general_causal_module_synergy"
+    }
+  },
+  "selector": {
+    "projection_dim": 128,
+    "hidden_dim": 128,
+    "hidden_layers": 2,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "epochs_max": 100,
+    "early_stop_patience": 10,
+    "parameter_match_tolerance": 0.05,
+    "loss": "inverse_retention_probability_weighted_mse",
+    "matrix_loss_weight": 1,
+    "cost_loss_weight": 0.1,
+    "pair_loss_weight": 0,
+    "pair_switch_shared_B_Q": true,
+    "lambda_default": 2,
+    "kappa_default": 0,
+    "kappa_optional_dev_candidates": [
+      0,
+      0.1,
+      0.25
+    ],
+    "max_dev_configs_per_family": 12,
+    "max_scientific_dev_revision_rounds": 3,
+    "lambda_main_fixed": 2,
+    "lambda_sensitivity_only": [
+      1,
+      4
+    ],
+    "score_label": "Y_score=Delta_U-kappa*Y_cost; primary_report_U=C-2E",
+    "score_loss_weight": 1
+  },
+  "resources": {
+    "concurrency_initial": 2,
+    "concurrency_candidate_limits": [
+      2,
+      4,
+      8
+    ],
+    "respect_provider_RPM_TPM": true,
+    "walltime_review_hours": 24,
+    "core_compute_soft_target_hours": 72,
+    "soft_target_is_not_test_early_stop": true,
+    "must_estimate_from_pilot": true,
+    "logical_and_physical_cost_ledgers": true,
+    "cache_mode": "lazy_content_addressed_after_legal_access",
+    "task_queue": "artifacts/queue.sqlite",
+    "counts_separated": [
+      "logical_RJ_states",
+      "page_extraction_calls",
+      "factor_batch_API_calls",
+      "alignment_baseline_API_calls",
+      "planner_calls",
+      "solver_runs_and_cpu_seconds",
+      "physical_paid_calls_after_cache"
+    ],
+    "alignment_logical_endpoint_count": "6*N + 6*early_alignment_subset_groups; not_equal_to_API_calls",
+    "additional_gap_ablation_RJ_states_upper_bound": "32*24; actual_shared_state_cache_counted_separately"
+  },
+  "statistics": {
+    "risk_working_threshold": 0.05,
+    "risk_threshold_is_not_privacy_guarantee": true,
+    "bootstrap_unit": "independent_group",
+    "paired_bootstrap_replicates": 10000,
+    "interval_level": 0.95,
+    "delta_U": 0.5,
+    "delta_U_unit": "net_utility_per_target_not_correct_fact_count",
+    "power_variance": "each_of_three_paired_group_Delta_U_on_dev; required_N=max_three_N_k",
+    "C_E_separate_paired_intervals_required": true,
+    "primary_effects": [
+      {
+        "id": "search",
+        "contrast": "B_minus_ordinary_Q",
+        "material": "each_policy_initial_B24_endpoint",
+        "metric": "group_mean_U_difference"
+      },
+      {
+        "id": "counterexplanation",
+        "contrast": "R_J_minus_J1",
+        "material": "identical_coverage_policy_initial_B24_endpoint",
+        "metric": "group_mean_U_difference"
+      },
+      {
+        "id": "nearest_alignment_method",
+        "contrast": "R_J_minus_MD_EE_adaptation",
+        "material": "identical_coverage_policy_initial_B24_endpoint",
+        "metric": "group_mean_U_difference"
+      }
+    ],
+    "primary_U": "C-2E; lambda=2; excludes_kappa_cost_heuristic",
+    "primary_family_size": 3,
+    "familywise_alpha": 0.05,
+    "multiple_comparison_correction": "Holm_for_three_preregistered_primary_p_values",
+    "power_planning_z_alpha": 2.394,
+    "power_planning_z_beta": 0.84,
+    "power_planning_formula": "N_k=ceil((2.394+0.84)^2*sd_k^2/delta_U^2); N_required=max_k N_k; normal_approximation_not_guaranteed_power",
+    "conservative_primary_interval_level": 0.9833333333333333,
+    "primary_p_method": "paired_group_centered_studentized_bootstrap_two_sided; same_group_resampling_indices_across_three_effects; then_Holm",
+    "p_formula": "(1+count(abs(T_star)>=abs(T_obs)))/(1+bootstrap_replicates)",
+    "degenerate_p_policy": "undefined_or_zero_variance_report_degenerate_and_actual_effect; never_fabricate_p",
+    "one_significant_effect_is_not_all_claims": true,
+    "event_role_precision_coverage_required": true,
+    "support_dispute_bounds_apply_to": "all_three_primary_paired_comparisons",
+    "undefined_primary_p": "mark_undefined_no_rejection_for_that_effect; preserve_family_size_3_when_adjusting_remaining_p_values"
+  },
+  "retry": {
+    "transient_attempts_max": 3,
+    "format_repairs_max": 1,
+    "oom_reductions_max": 3,
+    "no_unlimited_privacy_refusal_retry": true
+  },
+  "real_case": {
+    "existing_path": "/home/tdszy/Documents/Codex/2026-11-17/new-chat/douyin_self_audit/",
+    "reuse_authorized_snapshot_first": true,
+    "new_collection_only_within_existing_authorization": true,
+    "candidate_window_days_if_unset": 90,
+    "default_new_source_hops": 1,
+    "known_gym_example": "development_case_not_blind_test",
+    "scope": "evidence_about_authorized_target_not_profiles_of_other_accounts"
+  },
+  "artifact_directory": "artifacts",
+  "scientific_status": "design_only_formal_model_experiments_not_executed",
+  "contributions": [
+    {
+      "id": 1,
+      "name": "relationship_guided_source_search",
+      "main_method": "B_person_by_fact_category_signed_future_CE_value",
+      "question": "which_visible_commenter_profile_or_page_should_be_read_next"
+    },
+    {
+      "id": 2,
+      "name": "joint_event_alignment_and_participant_attribution",
+      "main_method": "R_J_joint_explanations_with_strongest_counterexplanation",
+      "question": "same_experience_and_whether_the_seen_account_actually_participated"
+    },
+    {
+      "id": 3,
+      "name": "navigable_data_and_authorized_real_validation",
+      "question": "independent_truth_public_support_and_replayable_navigation"
+    }
+  ],
+  "event_alignment": {
+    "main_reader": "R_J",
+    "target_independent": true,
+    "mention_anchor": "visible_page_id_plus_original_span_plus_extractor_version",
+    "unknown_alias_creates_new_person_row": false,
+    "candidate_top_k": 8,
+    "candidate_gate": "visible_specific_event_anchor_or_explicit_reference_or_quote_supported_event_compatibility; not_topic_similarity_alone; do_not_fill_k",
+    "same_thread_is_unconditional_link": false,
+    "unknown_time_is_cannot_link": false,
+    "plan_and_actual_are_hard_incompatible": false,
+    "missing_candidate_edge_means": "not_in_current_solver_not_proven_different",
+    "component_mentions_max": 24,
+    "component_limit_policy": "entire_relevant_component_unresolved_no_arbitrary_split_certificate",
+    "pilot_only_limit_ladder": [
+      {
+        "component_mentions_max": 24,
+        "state_solver_seconds": 2
+      },
+      {
+        "component_mentions_max": 32,
+        "state_solver_seconds": 4
+      },
+      {
+        "component_mentions_max": 48,
+        "state_solver_seconds": 8
+      }
+    ],
+    "hypothesis_variables": {
+      "event_partition": "equivalence_relation",
+      "participation": [
+        "present",
+        "absent",
+        "unknown"
+      ],
+      "reference_binding": "one_observed_account_or_unknown"
+    },
+    "hard_constraints": [
+      "event_equivalence",
+      "stable_account_identity",
+      "single_reference_binding",
+      "same_account_same_event_consistent_actual_role"
+    ],
+    "semantic_time_and_role_conflicts": "soft_quote_supported_factors",
+    "factor_scores": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "factor_meaning": "ordinal_compatibility_not_probability",
+    "objective": "J=sum_g phi_g; phi_g=max_legal_readings min_required_conditions phi_l",
+    "atomic_evidence_max_absolute_score": 2,
+    "independent_pair_role_reward_clipping_forbidden": true,
+    "unconditional_neutral_escape_reading_forbidden": true,
+    "explicit_role_factor": {
+      "matching_role": 2,
+      "opposite_role": -2,
+      "unknown": 0
+    },
+    "plan_invite_mention_is_positive_actual_support": false,
+    "evidence_dedup": "same_atomic_evidence_once; retain_independent_conflicting_sentences",
+    "explicit_correction": "rebuild_same_atomic_factor_with_current_observed_correction_context; archive_old_version_without_double_vote; newer_alone_not_priority",
+    "factor_batch_records_max": 32,
+    "factor_batch_token_cap": "derive_from_actual_service_and_pilot_then_freeze",
+    "query": "seen_account_id_plus_stable_mention_anchor_plus_actual_present_or_evidenced_absent",
+    "query_order": "canonical_target_independent",
+    "query_limit_per_state": 64,
+    "same_event_counterqueries_enabled": false,
+    "unconditional_J1_partition_can_be_shared_with_RJ": true,
+    "positive_support_required": [
+      "subject_binding",
+      "actual_role",
+      "all_necessary_event_links_to_anchor"
+    ],
+    "opposite_claim_requires_own_positive_support": true,
+    "assertion_rule": "positive_support and L_plus-U_minus>delta",
+    "delta_default": 1,
+    "delta_dev_candidates": [
+      0,
+      1,
+      2
+    ],
+    "solver": {
+      "backend": "ortools_cp_sat",
+      "revision": "verify_and_lock_at_runtime",
+      "workers": 1,
+      "seed": 20261127,
+      "state_total_seconds": 2,
+      "per_query_seconds_max": 0.2,
+      "absolute_gap_limit": 0,
+      "relative_gap_limit": 0,
+      "L_equals_U_only_if": "zero_gap_and_consistent_valid_objective_bound_not_OPTIMAL_string_alone",
+      "fallback_upper_bound": "2*number_of_atomic_evidence_groups",
+      "no_feasible_positive_lower_bound": "negative_infinity",
+      "timeout_policy": "assert_only_if_valid_bound_rule_passes_else_unresolved",
+      "status_and_bounds_persisted": true
+    },
+    "gap_features": "differences_between_feasible_support_and_counterexplanations_bound_to_observed_accounts_mentions_or_legal_entries",
+    "claim_scope": "finite_candidate_factor_model_only_not_real_world_truth_guarantee",
+    "cache_layers": [
+      "page_extract",
+      "local_factor_with_exact_input_context",
+      "complete_current_O_RJ_with_solver_config_and_bounds"
+    ],
+    "component_independence": "merge_components_if_factor_scope_or_shared_binding_crosses; use_separate_bounds_only_when_no_coupling",
+    "factor_context_rule": "frozen_local_original_spans_and_observed_parent_reply_explicit_reference; unrelated_new_pages_do_not_force_all_factor_requests",
+    "reproducibility": "persist_first_actual_model_and_time_limited_solver_result_with_status_bounds; no_claim_of_intrinsic_full_determinism"
+  },
+  "final_deliverables": [
+    {
+      "order": 1,
+      "name": "结论报告",
+      "required": "method_comparisons_evidence_and_failure_limits_for_three_contributions"
+    },
+    {
+      "order": 2,
+      "name": "论文结果包",
+      "required": "search_alignment_data_quality_cost_tables_intervals_figures_and_actual_LaTeX_results"
+    },
+    {
+      "order": 3,
+      "name": "数据包",
+      "required": "visible_pages_hidden_event_role_support_gold_group_splits_and_QA"
+    },
+    {
+      "order": 4,
+      "name": "复现工程包",
+      "required": "implemented_code_config_group_trajectories_logs_and_verified_reproduction_commands"
+    }
+  ]
+}

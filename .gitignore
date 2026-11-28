@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+artifacts/data/synthpai/
+artifacts/data/inferlink/
+artifacts/local/
+artifacts/legacy/
+artifacts/session/
+artifacts/real_private/

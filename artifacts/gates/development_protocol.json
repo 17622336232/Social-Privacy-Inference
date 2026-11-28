@@ -1,0 +1,16 @@
+{
+  "version":"0A-dev-1",
+  "scope":"development only; register before running new data",
+  "start_revision":"1a880c69115cc9f4763017cd098912f2ae488ba1",
+  "splits":{"fixture":8,"pilot_stages":[4,8,24],"train_initial_after_G3":[8,12],"formal_groups":null},
+  "seed":20261128,
+  "pilot_mechanism_quota_at_24":{"reachable_new_other_author":12,"necessary_cross_account_event_or_role":8,"decidable_negative":8,"unidentifiable_or_no_increment":6},
+  "distributions":["balanced_mechanism","natural_or_authorized_separate"],
+  "page_budgets":[8,16,24],
+  "accepted_error_rate":0.05,"max_coverage_loss_absolute":0.05,"development_target_pages_reduction":0.20,"minimum_utility_effect":0.5,"utility_wrong_weight":2,
+  "end_to_end":{"primary":"group paired U and pages at >=50% attainable external coverage and <=5% false attribution","report_unreached":true,"secondary":["C","E","group coverage","tokens","elapsed","role_macro_F1","event_pair_F1"],"material_match":"same raw interface, strong model, reasoning budget"},
+  "reader_gate":{"structured_rate":0.95,"terminal_failure_max":0.10,"clear_recall_min":0.80,"precision_min":0.90,"positive_negative_unknown_reported_separately":true},
+  "graph_validation":"support-span views, witnessed legal replay, node counts after budget. Exact only when lower and witness upper bound coincide; unreachable only after exhaustive graph or no support.",
+  "batch":{"max_requests":200,"max_seconds":7200,"max_initial_development_hours":8,"paid_limit_usd":0},
+  "controls":{"method_repair_limit":3,"test_needs_review":true,"never_promote_fixture_or_development":true}
+}

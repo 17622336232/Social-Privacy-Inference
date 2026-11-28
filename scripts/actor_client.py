@@ -40,7 +40,8 @@ def show(ticket,op,value=None):
             record(folder,{'op':op,'input_sha':digest(raw),'chars':len(raw)})
             return raw
         if op not in ('read','visit'):raise ValueError('action')
-        visible=Visible(meta['snapshot']);env=Replay(visible.path,meta['budget'])
+        from src.study_tasks import snapshot_path
+        visible=Visible(snapshot_path(meta['snapshot']));env=Replay(visible.path,meta['budget'])
         for pg in state['visited'][1:]:env.step(pg)
         if op=='visit':
             action=json.loads(value);key=action['page']
@@ -50,6 +51,9 @@ def show(ticket,op,value=None):
             page=list(env.seen.values())[-1]
         reply={'objective':meta['instructions'],'target':{'id':env.entry['target'],'name':visible.people[env.entry['target']]},
                'page':visible.page(page),'spent':len(env.seen),'budget':env.budget,'frontier':env.actions()}
+        if meta['key'].startswith('d2-nav-priority-'):
+            from src.visible_priority import prioritize
+            reply['frontier']=prioritize(env)
         if meta['key'].startswith(('focus','plan')) and '-structured-' in meta['key']:
             from src.source_agenda import agenda
             reply['observed_sources']=agenda(env,visible.people)

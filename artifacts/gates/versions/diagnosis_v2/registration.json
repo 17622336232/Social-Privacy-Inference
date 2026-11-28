@@ -1,0 +1,40 @@
+{
+  "id": "diagnosis_v2_20261128",
+  "prior_commit": "d07b073483cd573b43d2403b33452b52a20b97e2",
+  "status": "registered before new authoring, decoding or scoring",
+  "scope": "development only; no new primary test or training",
+  "seed": "20261128-social-d2/fixed",
+  "model": "gpt-6.1-terra",
+  "effort": "medium",
+  "budget": {
+    "max_elapsed_minutes": 120,
+    "max_experimental_responses_per_batch": 200,
+    "incremental_api_usd": 0
+  },
+  "quality": {
+    "world_authors": "two independent synthetic renderers for disjoint preselected 2-case strata, blind to methods and scores",
+    "checks": "two independent Terra reviewers per distribution before method scoring, blinded to model answers, method names and evaluator key; compare every public task with program truth; mark per-item DISPUTED rather than tuning or excluding groups, retain as set-valued ambiguity and report bounds. No rewording after predictions.",
+    "human": "HUMAN_VALIDATION_PENDING. This does not block synthetic dev or the synthetic gate. Real cases separate."
+  },
+  "search": {
+    "groups": "all 4 pilot4_revised existing development groups",
+    "paired_world_sampling": "one decision state per group: first prefix from deterministic legal BFS at which 2 or more non-target author profile actions coexist. Prefix uses no gold; keep all including states where h=3 yields zero.",
+    "actions": "all available external profile entries at that matched fork; do not choose only useful splits. Present identical visible evidence and candidate affordances to generic vs structured planner, h=3; two further deterministic legal steps using same source-local card matching. Swap experiment blanks predecision interpersonal comment wording for both; leave published post titles and topology untouched. Unit costs profile+post+optional comments. Log optimal observed, randomly selected and model rankings; compare reachable support via independent evaluator, and separately verify the frozen reader on all newly-supported finite paths; never call a model for all-futile branches.",
+    "branch_label": "diagnostic representativeness separate; do not count immediate reference scores or oracle as certified RJ training. If <=1 informative group or fewer than two validated positive/negative labels with actual reader gold, defer B/Q, select frozen search for this project version.",
+    "policy": "A adapts source ranking to exact quoted corroboration effort, external fragment witness and continuing completion cost among sources already visible; strongest source-of-information lead before relationship strength. Same one ranking output, inputs and top-k actions for general/structured."
+  },
+  "alignment": {
+    "mechanism_groups": 4,
+    "mechanism_layout": [
+      "M0 relay/old photo competing dates",
+      "M1 invitation vs attendance, partial withdrawal",
+      "M2 shared alias between different people, recurring event",
+      "M3 contradictory witnesses with a correction scoped to another item"
+    ],
+    "natural_distribution": "Draw 4 distinct actual thread roots by SHA256(seed+thread) ascending from the pinned published synthetic SynthPAI corpus, no label or outcome filtering. Exactly first up to 6 comments per selected thread by parent-before-child + hash ties. Target is author of root for this slice. Query pairs fixed (first two and next eligible cross-author pairs in traversal, up to 3), participation target for two anchor passages and an explicit role. Use human-independent blind dual semantic annotation for answerability only; no underlying world attendance labels in external dataset. This is an empirical draw from an existing synthetic corpus, not a sample of real social platform events. Keep no-event/NA as own denominator. Compare conditional accuracy with coverage.",
+    "fallback_natural": "If pinned corpus cannot be obtained, report resource failure for empirical proxy; optionally simulate unconditioned prior as separate descriptive slice, never substitute silently.",
+    "comparison": "direct GPT global reasoning vs one-pass GPT local source decisions + fixed signed constraints and competing alternatives. Both same model, raw text, identified pairs and questions, same grouped sessions and one answer per case. Pair task same/different/unknown/no_event and role present/absent/unknown/no_event + actor duty when evidenced. Primary report exact categorical agreement; known cases accuracy, selectivity at common coverage, every dissent error and per-distribution uncertainty. Include ablation ignoring alternative threshold on same factors. This restricted mechanism probe uses given anchor IDs, not end-to-end free event detection nor the legacy full RJ. Preserve earlier results.",
+    "opportunity": "For each case two held-out QA labels compare to registered public answerability. No event, unidentifiable and contested targets are distinct from absence. No latent gold shown to QA or methods. Record evidence sufficiency separately."
+  },
+  "decision": "If same material & compute yield a tie with direct GPT, distinguish presence of hard instances from absence of incremental method benefit. No independent test. Only preregistered targeted repairs to errors due to scoring/implementation, never alter the truth to obtain a win."
+}

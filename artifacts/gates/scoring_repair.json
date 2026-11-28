@@ -1,0 +1,20 @@
+{
+  "bound": "same deterministic fixed cases; record after; no LLM or formal tests",
+  "cases": [
+    {
+      "after": "D_support_review",
+      "before": "E_unsupported",
+      "expected": "D_support_review",
+      "label": "valid shortened education quotation, needs time context or semantic adjudication"
+    },
+    {
+      "after": "E_unsupported",
+      "before": "D_support_review",
+      "expected": "E_unsupported",
+      "label": "ordinary unrelated evidence for education"
+    }
+  ],
+  "change": "known irrelevant fixture background cannot be used to obtain a support-dispute label; a potentially sufficient excerpt from the correct registered source should be sent to blinded review, not automatically scored as wrong",
+  "paired_pass": true,
+  "stage": "G2 fixed scoring before any independent reader output"
+}

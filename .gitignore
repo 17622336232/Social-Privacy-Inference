@@ -10,3 +10,8 @@ artifacts/session/
 artifacts/real_private/
 artifacts/generated/
 artifacts/data/fetch_report.json
+
+artifacts/gates/*opportunity_audit.jsonl
+artifacts/gates/versions/*/opportunity_audit.jsonl
+
+deliverables/*.zip

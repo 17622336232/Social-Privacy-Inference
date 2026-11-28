@@ -27,6 +27,12 @@ def cache_key(paths):
     return digest([(p.relative_to(ROOT).as_posix(),file_sha(p)) for p in sorted(paths)])
 
 
+def publish_split(manifest,config):
+    save(ART/"worlds/split_manifest.json",{"base":manifest["base"],"split":"fixture","groups":manifest["specs"],
+          "formal_test_groups":[],"pilot_group_ids":[design("pilot",i,config["seed"])["group"] for i in range(4)],
+          "counterfactual_split":"same as parent, never separate test group"})
+
+
 def fixture_stage(resume):
     config=load(PROTOCOL)
     files=[*list((ROOT/"src").glob("*.py")),Path(__file__),ROOT/"scripts/solver_checks.py",PROTOCOL]
@@ -36,10 +42,11 @@ def fixture_stage(resume):
     if resume and summary.exists():
         manifest=load(summary)
         inputs={str(p.relative_to(base)):file_sha(p) for p in base.rglob("*") if p.is_file() and p.name!="fixture_manifest.json"}
-        if inputs==manifest["inventory"]:
+        if manifest.get("source_fingerprint")==key and inputs==manifest["inventory"]:
             for name in ["new_protocol_smoke_report.json","opportunity_audit.jsonl","solver_fixed_cases.json"]:
                 target=ART/name if name.startswith("new_") else ART/"gates"/name
                 put(target,(base/name).read_text())
+            publish_split(manifest,config)
             return manifest
     records=[]; audits=[]; groups=[]
     for i in range(config["splits"]["fixture"]):
@@ -71,8 +78,7 @@ def fixture_stage(resume):
     inventory={str(p.relative_to(base)):file_sha(p) for p in base.rglob("*") if p.is_file() and p.name!="fixture_manifest.json"}
     manifest={"source_fingerprint":key,"base":str(base.relative_to(ROOT)),"split":"fixture","specs":records,"inventory":inventory}
     save(summary,manifest)
-    save(ART/"worlds/split_manifest.json",{"base":manifest["base"],"split":"fixture","groups":records,"formal_test_groups":[],"pilot_group_ids":[design("pilot",i,config["seed"])["group"] for i in range(4)],
-          "counterfactual_split":"same as parent, never separate test group"})
+    publish_split(manifest,config)
     return manifest
 
 
@@ -100,8 +106,9 @@ def review():
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--config",type=Path,default=ROOT/"example_config.yaml")
-    p.add_argument("--phase",choices=["all","prepare","pilot","verify","test"],default="all")
+    p.add_argument("--phase",choices=["all","prepare","pilot","verify","reader","test"],default="all")
     p.add_argument("--resume",action="store_true")
+    p.add_argument("--offline",action="store_true",help="run local diagnostics only, even with an included subscription")
     args=p.parse_args()
     config=load(args.config)
     if config["data"]["fixture_groups"]!=load(PROTOCOL)["splits"]["fixture"]:
@@ -112,7 +119,7 @@ def main():
         return 3 if not r["launch_allowed"] else 4  # formal dispatch is a later development phase
     manifest=fixture_stage(args.resume)
     pilot_inputs()
-    if args.phase in ("all","pilot","verify"):
+    if args.phase in ("all","pilot","verify","reader"):
         from scripts.coverage_probe import run as coverage_probe
         from scripts.prepare_pilot4 import prepare as prepare_pilot4
         from scripts.title_audit import audit as title_audit
@@ -123,8 +130,14 @@ def main():
         save(ART/"gates/title_audit.json",title_audit(public_manifest))
         reader_packets(public_manifest["groups"],base,"fixture_probe")
         prepare_pilot4()
-    print(json.dumps({"fixture_groups":len(manifest["specs"]),"input_hash":manifest["source_fingerprint"],"formal_launch":review()["launch_allowed"],"next":"4 independent pilot groups only"},ensure_ascii=False))
-    return 0
+    reader_status=None
+    if not args.offline and args.phase in ("all","reader"):
+        from scripts.subscription_reader import run as run_reader
+        reader_status=run_reader()["status"]
+    print(json.dumps({"fixture_groups":len(manifest["specs"]),"input_hash":manifest["source_fingerprint"],
+                      "formal_launch":review()["launch_allowed"],"included_subscription_probe":reader_status,
+                      "scope":"four development groups only"},ensure_ascii=False))
+    return 2 if reader_status in ("RESOURCE_BLOCKED","PARTIAL") else 0
 
 
 if __name__=="__main__":

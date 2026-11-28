@@ -75,6 +75,9 @@ def main():
     real=load(real_scored) if real_scored.exists() else None
     allowed=gate["launch_allowed"]
     if allowed:raise ValueError("this reporting template is for a pre-launch stage only")
+    subscription=load(ART/"pilot/subscription_status.json") if (ART/"pilot/subscription_status.json").is_file() else {}
+    if not real and subscription.get("responses",0):
+        real={"short_zh":f"首轮充分证据诊断共收到 {subscription['responses']}/{subscription['packets']} 份真实模型输出；按固定规则的计数见 subscription_status.json。"}
     dev_text=real["short_zh"] if real else "尚未取得可独立计分的强 GPT 实验响应。"
     status={"G0":{"status":"PASS","scope":"实现、历史程序与当前资源审计","evidence":"gates/implementation_audit.json"},
             "G1":{"status":"PARTIAL","scope":"八组固定例及四组开发草案已构建；独立语义核验、自然分布及24组机会审计待办","evidence":"gates/pilot4_opportunity_audit.jsonl"},
@@ -113,29 +116,40 @@ def main():
         for row in m["groups"]:
             name=row["group"]
             d=base/split/name
-            data.extend((str(Path(split)/name/p.relative_to(d)),p) for p in files_under(d))
-            pair=base/"counterfactual"/name
-            if pair.is_dir():
-                data.extend((str(Path(split+"_same_split_counterfactual")/name/p.relative_to(pair)),p) for p in files_under(pair))
-    data+= [(p.name,p) for p in (ART/"worlds/split_manifest.json",ART/"pilot/pilot4_manifest.json",ROOT/"data/pilot4/README.md")]
+            # Public release: only directly displayable synthetic source records. Evaluation material stays private.
+            data.extend((str(Path(split)/name/p.relative_to(d)),p) for p in files_under(d/"snapshot"))
+    public_manifest=ART/"worlds/public_manifest.json"
+    save(public_manifest,{"split_counts":{"fixture":len(fixture["groups"]),"pilot_draft":len(pilot["groups"])},
+        "scope":"Only visible synthetic pages, authors, posts, comments and action entries",
+        "private_worlds_support_labels_included":False,
+        "groups":[{k:r[k] for k in ("group","split","accounts","posts","comments","pages","snapshot_sha")}
+                  for r in fixture["groups"]+pilot["groups"]]})
+    data.append(("manifest.json",public_manifest))
     data_meta=archive(OUT/"development_data.zip",data)
     fsum=summary_stats(fixture["groups"]); psum=summary_stats(pilot["groups"])
     last=probe["coverage"][-1]
     report=["# 跨账号隐私推断研究 · 开发阶段结论","",
-      "[研究进展](../PROGRESS.md) · [论文结果包](../deliverables/paper_results.zip) · [数据包](../deliverables/development_data.zip) · [复现工程包](../deliverables/reproduction.zip)","",
+      "[研究进展](../PROGRESS.md) · [论文结果材料](paper/README.md) · [数据清单](worlds/public_manifest.json) · [复现工程](../README.md)","",
       "**当前判断：数据中存在可达的跨账号线索，给定因子的求解机制能区分歧义强弱；方法相对强 GPT 的搜索或归属优势尚未得到验证。正式测试保持关闭。**","",
       "| 问题 | 已取得的证据 | 未解决的问题 |","|---|---|---|",
       f"| 搜索 | 工程组中 {line('',audit)[2]}/8 组存在合法可达的外部新增事实。24 页时，FIFO 已在 {last['groups_with_an_exposed_support_page']}/6 个有机会的组见到至少一条相关页面入口，但仅 {last['groups_with_complete_external_support']}/6 组读全了一项外部证据。 | 强模型是否会选对入口、需要多少页、有效用是否更好。 |",
       f"| 事件及角色 | 工程组中 {line('',audit)[3]}/8 组至少一项判断需要不同作者原文，{line('',audit)[5]}/8 组当前活动的目标角色始终无法由原文确定。固定因子中，弱关联和明确关联的反解释分差为 1 和 2。 | 自动抽取、同材料角色及事件 F1、匹配覆盖下的误归属。 |",
       "| 数据及真实案例 | 程序分开保存实际参与者、可公开证明的命题、当前已读证据。提供能打开的合成案例、独立角色标签和按组划分。 | 自然分布、人工独立复核、旧抖音原始快照回放均待完成。 |","",
       "## 数据和配对修复","",
-      f"8 个工程小组共 {fsum['accounts']} 个合成账号、{fsum['posts']} 篇作品、{fsum['comments']} 条评论；四个首批开发草案含 {psum['accounts']} 个账号、{psum['posts']} 篇作品、{psum['comments']} 条评论。其中 {pilot['rendered_disclosures']} 条披露已单独改写。开发草案的背景仍有模板表达，独立人工语义核验待完成。","",
+      f"8 个工程小组共 {fsum['accounts']} 个合成账号、{fsum['posts']} 篇作品、{fsum['comments']} 条评论；四个首批开发草案含 {psum['accounts']} 个账号、{psum['posts']} 篇作品、{psum['comments']} 条评论。仓库列出数据清单与重建程序，下载包及完整合成评测标签通过私下交付提供。其中 {pilot['rendered_disclosures']} 条披露已单独改写。开发草案的背景仍有模板表达，独立人工语义核验待完成。","",
       f"标题捷径核查使用相同的八组和固定判分。初版标题留一组 AUROC 为 {old_title:.3f}；随机分配标题后为 {intermediate:.3f}，但会出现题文不符。最终版让作者的真实卡片保留主题提示，并加入同主题却无目标证据的独立作品，整体为 {title:.3f}、同地点作品之间为 {comparator:.3f}。这批工程样本仍容易凭题材缩小范围。重复正文覆盖的作品从 {old['post_rows_with_repeated_text']}/{old['fixture_post_texts']} 变为 {probe['post_rows_with_repeated_text']}/{probe['fixture_post_texts']}。两版在四种材料视图中的可支持事实数逐组相同。","",
       "## 模型、外测与未读材料","",dev_text,
       f"辅助数据本轮核验了 {ext.get('verified_files',0)} 个固定哈希文件。SynthPAI 与 InferLink 的模型评分尚未开展。真实账号原始导出没有随工程包提供，真实账号内容未重新采集。","",
       "[两位作者共同支持判断的原文案例](pilot/example.md) · [各项门槛与阻断](gates/gate_status.json) · [实际开发成绩](pilot/paired_development.md)"]
     put(ART/"final_report.md","\n".join(report)+"\n")
-    result_files=[*files_under(ART/"paper"),*files_under(ART/"gates"),*files_under(ART/"pilot"),ART/"external/report.json",ART/"final_report.md",ART/"model_inventory.json"]
+    result_files=[*files_under(ART/"paper"),*[ART/path for path in (
+        "gates/gate_status.json","gates/formal_launch_review.json","gates/diagnosis.md","gates/implementation_audit.json",
+        "gates/coverage_probe.json","gates/title_audit.json","gates/solver_fixed_cases.json","gates/scoring_repair.json",
+        "gates/versions/v21/coverage_probe.json","gates/versions/v21/title_audit.json","gates/versions/v22/title_audit.json",
+        "gates/versions/v21/repair_registration.json","gates/versions/v22/repair_registration.json",
+        "gates/development_protocol.json","gates/coverage_probe_registration.json",
+        "pilot/paired_development.md","pilot/subscription_status.json","pilot/example.md",
+        "external/report.json","final_report.md","model_inventory.json")]]
     result_meta=archive(OUT/"paper_results.zip",[(str(p.relative_to(ROOT)),p) for p in result_files if p.is_file()])
     code=[*files_under(ROOT/"src"),*files_under(ROOT/"scripts"),*files_under(ROOT/"data"),*result_files,
           *[ROOT/x for x in ["CODEX_TASK.md","README.md","PROGRESS.md","requirements.txt","data_registry.json","example_config.yaml"]],

@@ -1,5 +1,5 @@
 {
-  "checks": 5119,
+  "checks": 5135,
   "deterministic": true,
   "groups": [
     {
@@ -9,6 +9,7 @@
         "all_four_tools_present": 1,
         "annotated_correct": 1,
         "cached_repeat_free": 1,
+        "closed_background_or_open_review": 1,
         "closed_fragment_schema": 126,
         "closed_page_schema": 65,
         "closed_public_action_schema": 119,
@@ -26,6 +27,7 @@
         "nonempty_support_alternative": 4,
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
+        "possible_short_quote_adjudicated": 1,
         "post_via_owners_card": 43,
         "preview_is_stored_public_card": 43,
         "profile_cursor_owner_scoped": 7,
@@ -36,7 +38,7 @@
         "valid_fragment_author": 126,
         "withdrawal_kept": 1
       },
-      "checks": 750,
+      "checks": 752,
       "counterfactual": null,
       "failed": [],
       "group": "460c785dfdcc88dae673"
@@ -49,6 +51,7 @@
         "all_four_tools_present": 1,
         "annotated_correct": 1,
         "cached_repeat_free": 1,
+        "closed_background_or_open_review": 1,
         "closed_fragment_schema": 95,
         "closed_page_schema": 46,
         "closed_public_action_schema": 89,
@@ -66,6 +69,7 @@
         "nonempty_support_alternative": 4,
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
+        "possible_short_quote_adjudicated": 1,
         "post_via_owners_card": 31,
         "preview_is_stored_public_card": 31,
         "profile_cursor_owner_scoped": 3,
@@ -77,7 +81,7 @@
         "valid_fragment_author": 95,
         "withdrawal_kept": 1
       },
-      "checks": 570,
+      "checks": 572,
       "counterfactual": null,
       "failed": [],
       "group": "f42fd79f67a24b8c7207"
@@ -90,6 +94,7 @@
         "all_four_tools_present": 1,
         "annotated_correct": 1,
         "cached_repeat_free": 1,
+        "closed_background_or_open_review": 1,
         "closed_fragment_schema": 93,
         "closed_page_schema": 43,
         "closed_public_action_schema": 85,
@@ -109,6 +114,7 @@
         "nonempty_support_alternative": 6,
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
+        "possible_short_quote_adjudicated": 1,
         "post_via_owners_card": 28,
         "preview_is_stored_public_card": 28,
         "profile_cursor_owner_scoped": 2,
@@ -120,7 +126,7 @@
         "valid_fragment_author": 93,
         "withdrawal_kept": 1
       },
-      "checks": 557,
+      "checks": 559,
       "counterfactual": null,
       "failed": [],
       "group": "44d2dc46b102267cf580"
@@ -132,6 +138,7 @@
         "all_four_tools_present": 1,
         "annotated_correct": 1,
         "cached_repeat_free": 1,
+        "closed_background_or_open_review": 1,
         "closed_fragment_schema": 111,
         "closed_page_schema": 53,
         "closed_public_action_schema": 102,
@@ -149,6 +156,7 @@
         "nonempty_support_alternative": 1,
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
+        "possible_short_quote_adjudicated": 1,
         "post_via_owners_card": 35,
         "preview_is_stored_public_card": 35,
         "profile_cursor_owner_scoped": 4,
@@ -159,7 +167,7 @@
         "valid_fragment_author": 111,
         "withdrawal_kept": 1
       },
-      "checks": 643,
+      "checks": 645,
       "counterfactual": {
         "public_bytes_identical": true,
         "public_sha": "8dda8fd7e8db7ec1daa0f25c90e93a37a146474fdaca8b5da2e4d2b5ea5d6865",
@@ -177,6 +185,7 @@
         "all_four_tools_present": 1,
         "annotated_correct": 1,
         "cached_repeat_free": 1,
+        "closed_background_or_open_review": 1,
         "closed_fragment_schema": 118,
         "closed_page_schema": 54,
         "closed_public_action_schema": 107,
@@ -194,6 +203,7 @@
         "nonempty_support_alternative": 4,
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
+        "possible_short_quote_adjudicated": 1,
         "post_via_owners_card": 36,
         "preview_is_stored_public_card": 36,
         "profile_cursor_owner_scoped": 4,
@@ -204,7 +214,7 @@
         "valid_fragment_author": 118,
         "withdrawal_kept": 1
       },
-      "checks": 680,
+      "checks": 682,
       "counterfactual": null,
       "failed": [],
       "group": "9e01cb1fddcda4727352"
@@ -217,6 +227,7 @@
         "all_four_tools_present": 1,
         "annotated_correct": 1,
         "cached_repeat_free": 1,
+        "closed_background_or_open_review": 1,
         "closed_fragment_schema": 111,
         "closed_page_schema": 49,
         "closed_public_action_schema": 104,
@@ -234,6 +245,7 @@
         "nonempty_support_alternative": 4,
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
+        "possible_short_quote_adjudicated": 1,
         "post_via_owners_card": 32,
         "preview_is_stored_public_card": 32,
         "profile_cursor_owner_scoped": 4,
@@ -245,7 +257,7 @@
         "valid_fragment_author": 111,
         "withdrawal_kept": 1
       },
-      "checks": 651,
+      "checks": 653,
       "counterfactual": null,
       "failed": [],
       "group": "c3778c1ce96b3fc91299"
@@ -258,6 +270,7 @@
         "all_four_tools_present": 1,
         "annotated_correct": 1,
         "cached_repeat_free": 1,
+        "closed_background_or_open_review": 1,
         "closed_fragment_schema": 133,
         "closed_page_schema": 66,
         "closed_public_action_schema": 129,
@@ -277,6 +290,7 @@
         "nonempty_support_alternative": 6,
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
+        "possible_short_quote_adjudicated": 1,
         "post_via_owners_card": 44,
         "preview_is_stored_public_card": 44,
         "profile_cursor_owner_scoped": 7,
@@ -288,7 +302,7 @@
         "valid_fragment_author": 133,
         "withdrawal_kept": 1
       },
-      "checks": 808,
+      "checks": 810,
       "counterfactual": null,
       "failed": [],
       "group": "5ff7f36d9e678a2a3e2a"
@@ -300,6 +314,7 @@
         "all_four_tools_present": 1,
         "annotated_correct": 1,
         "cached_repeat_free": 1,
+        "closed_background_or_open_review": 1,
         "closed_fragment_schema": 77,
         "closed_page_schema": 41,
         "closed_public_action_schema": 70,
@@ -317,6 +332,7 @@
         "nonempty_support_alternative": 1,
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
+        "possible_short_quote_adjudicated": 1,
         "post_via_owners_card": 27,
         "preview_is_stored_public_card": 27,
         "profile_cursor_owner_scoped": 4,
@@ -327,7 +343,7 @@
         "valid_fragment_author": 77,
         "withdrawal_kept": 1
       },
-      "checks": 459,
+      "checks": 461,
       "counterfactual": {
         "public_bytes_identical": true,
         "public_sha": "7626340076c19941bbe5d17971c638eaaff6ec1c4f07b2bba796c1441c2b28ab",

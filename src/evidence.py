@@ -17,6 +17,7 @@ class Evidence:
         self.facts = {r["id"]:r for r in rows(self.folder/"hidden/facts.jsonl")}
         self.support = {r["fact"]:r for r in rows(self.folder/"hidden/supports.jsonl")}
         self.alignment = rows(self.folder/"hidden/event_alignment_gold.jsonl")
+        self.disclosed = {d["fragment"] for d in rows(self.folder/"private/disclosure.jsonl")}
         self.where = {f["id"]:p["id"] for p in self.pages.values() for f in p["fragments"]}
         self.fragments = {f["id"]:f for p in self.pages.values() for f in p["fragments"]}
 
@@ -78,12 +79,22 @@ class Evidence:
             return "E_citation"
         if self.sufficient(fact_id,seen,citations):
             return "C"
-        # A novel but individually valid citation needs independent adjudication.
-        known={c["fragment"] for group in self.support[fact_id]["sets"] for c in group}
-        if (any(c["fragment"] not in known for c in citations)
-                and not any(c["fragment"] in seen for c in self.support[fact_id]["invalidators"])):
+        record=self.support[fact_id]
+        if any(c["fragment"] in seen for c in record["invalidators"]):
+            return "E_unsupported"
+        cited={c["fragment"] for c in citations}
+        known={c["fragment"] for group in record["sets"] for c in group}
+        # A shorter exact quote can still express the necessary semantics. Send it to adjudication
+        # if all registered sources are present but the full annotated spans were not quoted.
+        if any(group and {c["fragment"] for c in group}<=cited for group in record["sets"]):
+            return "D_support_review"
+        novel=cited-known
+        # Authored natural material stays eligible for independent review. Only closed, generated
+        # fixture background explicitly excluded from the target disclosures is ruled out here.
+        if novel and (self.folder.parent.name != "fixture" or novel & self.disclosed):
             return "D_support_review"
         return "E_unsupported"
+
 
     def witness(self, fact_id, budget=24):
         """Bounds for obtaining *sufficient* healthy sources; never claim a relaxed optimum."""

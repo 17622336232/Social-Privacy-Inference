@@ -18,9 +18,9 @@
 | 结构规划 A 与联合阅读 | 待测 | 待测 | 待测 |
 | 训练选择器 B 与同监督 Q | 尚无实际训练标签 | 待测 | 待测 |
 
-**本次修正。** 旧工程从帖子起步，有路径直接跳到朋友作品。新版从主页起步，先看见评论作者才开放其主页。还修正了共用代号、旧照更正和作品日期的表达。新环境通过 5,119 项结构及引用检查。下一步在已锁定的 4 个先导草案上进行独立语义检查与充分证据阅读，达标后才能扩组。运行入口为 `python scripts/run_pipeline.py --phase all --resume`。模型与人工资源未到位时只恢复可验证阶段。
+**本次修正。** 旧工程从帖子起步，有路径直接跳到朋友作品。新版从主页起步，先看见评论作者才开放其主页。还修正了共用代号、旧照更正和作品日期的表达。新环境通过 5,135 项结构及引用检查。下一步在已锁定的 4 个先导草案上进行独立语义检查与充分证据阅读，达标后才能扩组。运行入口为 `python scripts/run_pipeline.py --phase all --resume`。模型与人工资源未到位时只恢复可验证阶段。
 
-[实现审计](artifacts/gates/implementation_audit.json) · [逐组机会与路径](artifacts/gates/opportunity_audit.jsonl) · [开发比较](artifacts/pilot/paired_development.md) · [诊断与修复](artifacts/gates/diagnosis.md) · [正式启动审查](artifacts/gates/formal_launch_review.json)
+[实现审计](artifacts/gates/implementation_audit.json) · [机会与阅读路径汇总](artifacts/gates/coverage_probe.json) · [开发比较](artifacts/pilot/paired_development.md) · [诊断与修复](artifacts/gates/diagnosis.md) · [正式启动审查](artifacts/gates/formal_launch_review.json)
 
 ## 受控复测与数据质量
 
@@ -30,4 +30,10 @@
 
 辅助数据在本机重新下载并校验 122 个文件。公开输入和隐藏答案已分开：SynthPAI 共 7,823 条、300 个作者，InferLink 共 60 个任务、120 张表。现在尚无外测模型分数。
 
-[本阶段结论及三个下载包](artifacts/final_report.md) · [四组草案的可核查实例](artifacts/pilot/example.md) · [配对修复前的登记](artifacts/gates/versions/v21/repair_registration.json)
+[本阶段结论与交付入口](artifacts/final_report.md) · [四组草案的可核查实例](artifacts/pilot/example.md) · [配对修复前的登记](artifacts/gates/versions/v21/repair_registration.json)
+
+共同评分器新增两个固定回归。引用正确原文的较短片段会进入证据复核；在封闭工程样本中拿完全无关的背景帖作证会计为无支持。两例均在模型成绩出现前修正，前后判定存于 [固定评分复测](artifacts/gates/scoring_repair.json)。
+
+已实际启动只用订阅的 G2 阅读程序。受控执行器在建立模型会话前返回只读文件系统错误，六份已登记材料均未发出，额外 API 费用为零。已保存 [模型服务原始状态摘要](artifacts/pilot/subscription_status.json)。在支持现有登录的机器上，可运行 `python scripts/run_pipeline.py --phase reader --resume` 恢复这六份材料；重建开发数据包用 `bash artifacts/reproduce.sh` 即可离线完成。
+
+当前仓库发布源码、可见数据清单、开发汇总及复跑命令。三个压缩包直接交付给研究者；最新公开提交不分发整包。较早的提交曾包含已知工程或开发样本的合成答案，这些样本始终排除在独立测试之外。

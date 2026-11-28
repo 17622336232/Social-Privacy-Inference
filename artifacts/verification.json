@@ -13,6 +13,7 @@
     "deliverables/reproduction.zip_safe_paths": true,
     "deliverables/reproduction.zip_sha256": true,
     "no_test_results_created": true,
+    "public_data_exact_allowlist": true,
     "stale_launch_flag_refused_on_resume": true
   },
   "pass": true,

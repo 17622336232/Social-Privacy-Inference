@@ -19,6 +19,10 @@ def main():
         with ZipFile(path) as z:
             checks[m["file"]+"_crc"]=z.testzip() is None
             checks[m["file"]+"_safe_paths"]=all(not Path(n).is_absolute() and ".." not in Path(n).parts for n in z.namelist())
+    with ZipFile(ROOT/"deliverables/development_data.zip") as data:
+        checks["public_data_exact_allowlist"]=all(n=="manifest.json" or
+            (len(Path(n).parts)==4 and Path(n).parts[2]=="snapshot" and Path(n).name in
+             {"entry.json","accounts.jsonl","pages.jsonl","posts.jsonl","comments.jsonl"}) for n in data.namelist())
     with tempfile.TemporaryDirectory() as tmp:
         base=Path(tmp)
         with ZipFile(ROOT/"deliverables/reproduction.zip") as z:z.extractall(base)

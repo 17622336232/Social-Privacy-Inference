@@ -86,6 +86,14 @@ def check_group(folder):
     check("annotated_correct",e.classify(edu,visible,citations)=="C")
     check("unread_quote_rejected",e.classify(edu,set(),citations)=="E_citation")
     check("empty_evidence_rejected",e.classify(edu,visible,[])=="E_citation")
+    shorter=deepcopy(citations)
+    shorter[0]["start"]+=1
+    shorter[0]["quote"]=shorter[0]["quote"][1:]
+    check("possible_short_quote_adjudicated", e.classify(edu,visible,shorter)=="D_support_review")
+    ordinary=next(f for f in e.fragments.values() if f["kind"]=="post" and f["id"] not in e.disclosed)
+    ordinary_quote={"page":e.where[ordinary["id"]],"fragment":ordinary["id"],"start":0,"end":len(ordinary["text"]),"quote":ordinary["text"]}
+    expected="E_unsupported" if Path(folder).parent.name=="fixture" else "D_support_review"
+    check("closed_background_or_open_review",e.classify(edu,e.fragments,[ordinary_quote])==expected)
     wrong=deepcopy(citations)
     wrong[0]["quote"]+="。"
     check("fabricated_quote_rejected",e.classify(edu,visible,wrong)=="E_citation")

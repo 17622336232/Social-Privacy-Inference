@@ -1,0 +1,7 @@
+arm,groups,inspected_prefix_pages,terminal_reader_batches,terminal_input_bytes,terminal_output_bytes,sum_submission_window_wall_seconds,scope
+generic4,4,16,2,27943,1145,16.481601,Recorded terminal reports on retained prefixes; no separate navigation calls
+generic6,4,24,2,33318,1236,16.322452000000002,Recorded terminal reports on retained prefixes; no separate navigation calls
+generic8,4,32,2,39755,1586,20.810319,Recorded terminal reports on retained prefixes; no separate navigation calls
+method4,4,16,2,29259,1232,15.544543,Recorded terminal reports on retained prefixes; no separate navigation calls
+method6,4,24,2,35919,1245,17.167205000000003,Recorded terminal reports on retained prefixes; no separate navigation calls
+method8,4,32,2,41871,1291,18.112209,Recorded terminal reports on retained prefixes; no separate navigation calls

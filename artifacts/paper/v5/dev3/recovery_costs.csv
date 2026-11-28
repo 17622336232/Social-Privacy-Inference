@@ -1,0 +1,13 @@
+split,arm,batch,two_group_blocks,reader_contexts,pause_boundaries,answer_turns,replayed_transcript_bytes,whole_observed_wall_s,continuous_stage_wall_s,omitted_pause_spanning_stage_wall_s,timing_scope
+dev3,generic,0,1,1,0,8,0,37.370806,37.370806,0,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,generic,1,1,1,0,8,0,40.03514,40.03514,0,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,generic,2,1,2,1,8,34460,1477.0048530000001,33.877001,1443.127852,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,generic,3,1,1,0,8,0,40.2548,40.2548,0,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,autoprofiler,0,1,1,0,8,0,40.672396,40.672396,0,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,autoprofiler,1,1,2,1,8,42179,1438.053759,34.140819,1403.91294,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,autoprofiler,2,1,1,0,8,0,39.124499,39.124499,0,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,autoprofiler,3,1,1,0,8,0,39.748681,39.748681,0,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,method,0,1,1,0,8,0,435.83156199999996,435.83156199999996,0,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,method,1,1,2,1,8,26393,1498.30378,86.78021,1411.52357,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,method,2,1,1,0,8,0,104.222387,104.222387,0,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.
+dev3,method,3,1,1,0,8,0,102.362089,102.362089,0,Continuous first-read/reply receipt intervals; a recovery boundary excludes both the idle pause and an unmeasured part of work.

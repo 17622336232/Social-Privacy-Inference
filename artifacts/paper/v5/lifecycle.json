@@ -1,28 +1,19 @@
 {
-  "active": false,
-  "development3_registered": 24,
-  "development3_reports": 8,
-  "fixed_event_reports": 112,
-  "github_commit": "895a69c9fca9ecd0ff7b11df9761f43a92d35ee1",
   "groups": {
     "dev": 4,
     "dev2": 4,
     "dev3": 8,
     "test": 28
   },
-  "main_formal_reports": 336,
-  "native_agents_running": 0,
-  "native_jobs": 18,
-  "next_action": "仅在用户要求继续时恢复。先续跑 dev3 已登记会话和前缀盲评，从已封存步骤继续，保留全部回执。",
+  "native_jobs": 0,
+  "next_action": "Assess the new candidate against the registered comparators and resource budget; record decision2.",
   "offline": false,
   "pending_scientific_actions": [
-    "Run dev3 blind readers and grade independent development evidence."
+    "Assess the new candidate against the registered comparators and resource budget; record decision2."
   ],
-  "prefix_reports": 24,
-  "prefix_scoring_complete": false,
   "project_complete": false,
-  "reason": "Fresh candidate trials active.",
+  "reason": "Development review needed.",
   "resume": "python scripts/run_pipeline.py --phase all --resume",
-  "status": "USER_PAUSED",
+  "status": "BATCH_COMPLETE",
   "synthetic_finished": false
 }

@@ -1,0 +1,4 @@
+split,arm,reports,policy_visits,group_mean_visits,additional_opens,additional_native_sessions,sealed_answer_turns,input_bytes,output_bytes,summed_wall_s,standalone_answer_turns,standalone_input_bytes,standalone_output_bytes,standalone_stage_wall_s,semantics,backend_tokens,backend_only_latency,incremental_usd
+dev3,generic,8,64,8.0,64,4,32,250812,7897,1594.6695009999999,32,250812,7897,1594.6655990000002,own transactions,,,0
+dev3,autoprofiler,8,64,8.0,64,4,32,256961,8258,1557.603292,32,256961,8258,1557.5993349999999,own transactions,,,0
+dev3,method,8,64,8.0,64,4,32,401419,46275,2140.724757,32,401419,46275,2140.719818,own transactions,,,0

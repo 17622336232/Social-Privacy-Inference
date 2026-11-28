@@ -1,0 +1,29 @@
+{
+  "disposition": "retain all results and retire unfunded V5 test2 with this candidate",
+  "evidence": {
+    "audited_core": 51,
+    "candidate_minus_generic": -0.008396464646464638,
+    "core_facts": {
+      "autoprofiler": 19,
+      "generic": 20,
+      "method": 20
+    },
+    "group_95_ci": [
+      -0.07745726495726496,
+      0.060664335664335683
+    ],
+    "group_macro_f1": {
+      "autoprofiler": 0.5804924242424242,
+      "generic": 0.6033119658119658,
+      "method": 0.5949155011655012
+    },
+    "groups": 8,
+    "median_page_budget": 8,
+    "reports": 24
+  },
+  "rationale": "Equal core fact counts and budget with strong direct agent. The global legal menu contained better hindsight options omitted from the three-item shortlist in 36 of 56 opportunities. The new experiment targets full-menu coverage, and source reasoning remains independently unaddressed.",
+  "replacement": "V6 see artifacts/gates/versions/v6/development_protocol.md",
+  "scope": "V5 two-step source-selection candidate",
+  "status": "CANDIDATE_FAILED",
+  "summary_sha256": "dc77b794f399927ecaa1d896589f49c87e4497bf6e78c68bc735a3581a579d3b"
+}

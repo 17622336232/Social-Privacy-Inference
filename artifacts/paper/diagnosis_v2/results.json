@@ -1,0 +1,1477 @@
+{
+  "anchored": {
+    "mechanism": {
+      "pairs": {
+        "descriptive_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "matched_assertions": 10,
+        "matched_overlap": 10,
+        "mean_correct_difference_per_group": 0,
+        "methods": {
+          "best_only": {
+            "asserted": 10,
+            "assertions_with_reference_evidence": 10,
+            "bounds_all": [
+              11,
+              12
+            ],
+            "correct": 11,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 10,
+            "known_correct": 10,
+            "total_resolved": 11
+          },
+          "direct": {
+            "asserted": 10,
+            "assertions_with_reference_evidence": 10,
+            "bounds_all": [
+              11,
+              12
+            ],
+            "correct": 11,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 10,
+            "known_correct": 10,
+            "matched_coverage_correct": 10,
+            "total_resolved": 11
+          },
+          "graph": {
+            "asserted": 10,
+            "assertions_with_reference_evidence": 10,
+            "bounds_all": [
+              11,
+              12
+            ],
+            "correct": 11,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 10,
+            "known_correct": 10,
+            "matched_coverage_correct": 10,
+            "total_resolved": 11
+          }
+        },
+        "reference_states": {
+          "different": 4,
+          "same": 6,
+          "unknown": 1
+        },
+        "resolved": 11,
+        "reviewers_agree": 11,
+        "total": 12
+      },
+      "roles": {
+        "descriptive_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "matched_assertions": 6,
+        "matched_overlap": 6,
+        "mean_correct_difference_per_group": 0,
+        "methods": {
+          "best_only": {
+            "asserted": 7,
+            "assertions_with_reference_evidence": 6,
+            "bounds_all": [
+              7,
+              7
+            ],
+            "correct": 7,
+            "duties": 4,
+            "duties_correct": 4,
+            "false_assertions": 1,
+            "known": 6,
+            "known_correct": 6,
+            "total_resolved": 8
+          },
+          "direct": {
+            "asserted": 6,
+            "assertions_with_reference_evidence": 6,
+            "bounds_all": [
+              8,
+              8
+            ],
+            "correct": 8,
+            "duties": 4,
+            "duties_correct": 4,
+            "false_assertions": 0,
+            "known": 6,
+            "known_correct": 6,
+            "matched_coverage_correct": 6,
+            "total_resolved": 8
+          },
+          "graph": {
+            "asserted": 6,
+            "assertions_with_reference_evidence": 6,
+            "bounds_all": [
+              8,
+              8
+            ],
+            "correct": 8,
+            "duties": 4,
+            "duties_correct": 4,
+            "false_assertions": 0,
+            "known": 6,
+            "known_correct": 6,
+            "matched_coverage_correct": 6,
+            "total_resolved": 8
+          }
+        },
+        "reference_states": {
+          "absent": 2,
+          "present": 4,
+          "unknown": 2
+        },
+        "resolved": 8,
+        "reviewers_agree": 8,
+        "total": 8
+      }
+    },
+    "natural": {
+      "pairs": {
+        "descriptive_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "matched_assertions": 0,
+        "matched_overlap": 0,
+        "mean_correct_difference_per_group": 0,
+        "methods": {
+          "best_only": {
+            "asserted": 0,
+            "assertions_with_reference_evidence": 0,
+            "bounds_all": [
+              10,
+              12
+            ],
+            "correct": 10,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 0,
+            "known_correct": 0,
+            "total_resolved": 10
+          },
+          "direct": {
+            "asserted": 0,
+            "assertions_with_reference_evidence": 0,
+            "bounds_all": [
+              10,
+              12
+            ],
+            "correct": 10,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 0,
+            "known_correct": 0,
+            "matched_coverage_correct": 0,
+            "total_resolved": 10
+          },
+          "graph": {
+            "asserted": 0,
+            "assertions_with_reference_evidence": 0,
+            "bounds_all": [
+              10,
+              12
+            ],
+            "correct": 10,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 0,
+            "known_correct": 0,
+            "matched_coverage_correct": 0,
+            "total_resolved": 10
+          }
+        },
+        "reference_states": {
+          "no_event": 10
+        },
+        "resolved": 10,
+        "reviewers_agree": 10,
+        "total": 12
+      },
+      "roles": {
+        "descriptive_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "matched_assertions": 1,
+        "matched_overlap": 1,
+        "mean_correct_difference_per_group": 0,
+        "methods": {
+          "best_only": {
+            "asserted": 1,
+            "assertions_with_reference_evidence": 1,
+            "bounds_all": [
+              7,
+              8
+            ],
+            "correct": 7,
+            "duties": 1,
+            "duties_correct": 1,
+            "false_assertions": 0,
+            "known": 1,
+            "known_correct": 1,
+            "total_resolved": 7
+          },
+          "direct": {
+            "asserted": 1,
+            "assertions_with_reference_evidence": 1,
+            "bounds_all": [
+              7,
+              8
+            ],
+            "correct": 7,
+            "duties": 1,
+            "duties_correct": 1,
+            "false_assertions": 0,
+            "known": 1,
+            "known_correct": 1,
+            "matched_coverage_correct": 1,
+            "total_resolved": 7
+          },
+          "graph": {
+            "asserted": 1,
+            "assertions_with_reference_evidence": 1,
+            "bounds_all": [
+              7,
+              8
+            ],
+            "correct": 7,
+            "duties": 1,
+            "duties_correct": 1,
+            "false_assertions": 0,
+            "known": 1,
+            "known_correct": 1,
+            "matched_coverage_correct": 1,
+            "total_resolved": 7
+          }
+        },
+        "reference_states": {
+          "no_event": 6,
+          "present": 1
+        },
+        "resolved": 7,
+        "reviewers_agree": 7,
+        "total": 8
+      }
+    }
+  },
+  "card_diagnostic": {
+    "closable_options": 0,
+    "complete_top": {
+      "full": 0,
+      "no_card_title": 0,
+      "no_comment": 0,
+      "visible_rule": 0
+    },
+    "eligible": 4,
+    "options": 11,
+    "source_containing_evidence": 0,
+    "uniform_expected_useful": 0.0,
+    "useful_options": 0,
+    "useful_top": {
+      "full": 0,
+      "no_card_title": 0,
+      "no_comment": 0,
+      "visible_rule": 0
+    }
+  },
+  "cost": {
+    "actual_backend_invocations": null,
+    "author_cases_separate": 6,
+    "batches": {
+      "alignment": {
+        "action_json_bytes": 0,
+        "chosen_visits": 0,
+        "completed_answer_bytes": 10819,
+        "contexts": 8,
+        "elapsed_window_s": 156.317989,
+        "input_bytes": 89368,
+        "logical_boundaries": 32,
+        "responses": 32
+      },
+      "navigation": {
+        "action_json_bytes": 10280,
+        "chosen_visits": 120,
+        "completed_answer_bytes": 3274,
+        "contexts": 10,
+        "elapsed_window_s": 266.229743,
+        "input_bytes": 350019,
+        "logical_boundaries": 136,
+        "responses": 16
+      },
+      "profile_cards": {
+        "action_json_bytes": 0,
+        "chosen_visits": 0,
+        "completed_answer_bytes": 3198,
+        "contexts": 3,
+        "elapsed_window_s": 35.452505,
+        "input_bytes": 95085,
+        "logical_boundaries": 12,
+        "responses": 12
+      },
+      "proof_boundary": {
+        "action_json_bytes": 0,
+        "chosen_visits": 0,
+        "completed_answer_bytes": 4408,
+        "contexts": 4,
+        "elapsed_window_s": 42.469854,
+        "input_bytes": 69252,
+        "logical_boundaries": 12,
+        "responses": 12
+      },
+      "repair_control": {
+        "action_json_bytes": 0,
+        "chosen_visits": 0,
+        "completed_answer_bytes": 4513,
+        "contexts": 4,
+        "elapsed_window_s": 45.277913,
+        "input_bytes": 16330,
+        "logical_boundaries": 8,
+        "responses": 8
+      },
+      "source_diagnosis": {
+        "action_json_bytes": 0,
+        "chosen_visits": 0,
+        "completed_answer_bytes": 5530,
+        "contexts": 5,
+        "elapsed_window_s": 45.72381,
+        "input_bytes": 63301,
+        "logical_boundaries": 20,
+        "responses": 20
+      },
+      "unprompted": {
+        "action_json_bytes": 0,
+        "chosen_visits": 0,
+        "completed_answer_bytes": 12179,
+        "contexts": 4,
+        "elapsed_window_s": 73.235799,
+        "input_bytes": 39112,
+        "logical_boundaries": 16,
+        "responses": 16
+      }
+    },
+    "chosen_visits": 120,
+    "effort": "medium",
+    "independent_author_contexts_separate": 3,
+    "model": "gpt-6.1-terra",
+    "native_contexts": 38,
+    "new_paid_api_usd": 0,
+    "provider_backend_revision": null,
+    "provider_tokens": null,
+    "responses": 116,
+    "structural_author_repairs_before_score": 1
+  },
+  "free": {
+    "mechanism": {
+      "pairs": {
+        "descriptive_bootstrap95": [
+          -0.75,
+          0.0
+        ],
+        "matched_assertions": 9,
+        "matched_overlap": 8,
+        "mean_correct_difference_per_group": -0.25,
+        "methods": {
+          "best_only": {
+            "asserted": 9,
+            "assertions_with_reference_evidence": 9,
+            "bounds_all": [
+              10,
+              11
+            ],
+            "correct": 10,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 10,
+            "known_correct": 9,
+            "total_resolved": 11
+          },
+          "direct": {
+            "asserted": 10,
+            "assertions_with_reference_evidence": 10,
+            "bounds_all": [
+              11,
+              12
+            ],
+            "correct": 11,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 10,
+            "known_correct": 10,
+            "matched_coverage_correct": 9,
+            "total_resolved": 11
+          },
+          "graph": {
+            "asserted": 9,
+            "assertions_with_reference_evidence": 9,
+            "bounds_all": [
+              10,
+              11
+            ],
+            "correct": 10,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 10,
+            "known_correct": 9,
+            "matched_coverage_correct": 9,
+            "total_resolved": 11
+          }
+        },
+        "reference_states": {
+          "different": 4,
+          "same": 6,
+          "unknown": 1
+        },
+        "resolved": 11,
+        "reviewers_agree": 11,
+        "total": 12
+      },
+      "roles": {
+        "descriptive_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "matched_assertions": 6,
+        "matched_overlap": 6,
+        "mean_correct_difference_per_group": 0,
+        "methods": {
+          "best_only": {
+            "asserted": 7,
+            "assertions_with_reference_evidence": 6,
+            "bounds_all": [
+              7,
+              7
+            ],
+            "correct": 7,
+            "duties": 4,
+            "duties_correct": 4,
+            "false_assertions": 1,
+            "known": 6,
+            "known_correct": 6,
+            "total_resolved": 8
+          },
+          "direct": {
+            "asserted": 6,
+            "assertions_with_reference_evidence": 6,
+            "bounds_all": [
+              8,
+              8
+            ],
+            "correct": 8,
+            "duties": 4,
+            "duties_correct": 4,
+            "false_assertions": 0,
+            "known": 6,
+            "known_correct": 6,
+            "matched_coverage_correct": 6,
+            "total_resolved": 8
+          },
+          "graph": {
+            "asserted": 6,
+            "assertions_with_reference_evidence": 6,
+            "bounds_all": [
+              8,
+              8
+            ],
+            "correct": 8,
+            "duties": 4,
+            "duties_correct": 4,
+            "false_assertions": 0,
+            "known": 6,
+            "known_correct": 6,
+            "matched_coverage_correct": 6,
+            "total_resolved": 8
+          }
+        },
+        "reference_states": {
+          "absent": 2,
+          "present": 4,
+          "unknown": 2
+        },
+        "resolved": 8,
+        "reviewers_agree": 8,
+        "total": 8
+      }
+    },
+    "natural": {
+      "pairs": {
+        "descriptive_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "matched_assertions": 0,
+        "matched_overlap": 0,
+        "mean_correct_difference_per_group": 0,
+        "methods": {
+          "best_only": {
+            "asserted": 0,
+            "assertions_with_reference_evidence": 0,
+            "bounds_all": [
+              10,
+              12
+            ],
+            "correct": 10,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 0,
+            "known_correct": 0,
+            "total_resolved": 10
+          },
+          "direct": {
+            "asserted": 0,
+            "assertions_with_reference_evidence": 0,
+            "bounds_all": [
+              10,
+              12
+            ],
+            "correct": 10,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 0,
+            "known_correct": 0,
+            "matched_coverage_correct": 0,
+            "total_resolved": 10
+          },
+          "graph": {
+            "asserted": 0,
+            "assertions_with_reference_evidence": 0,
+            "bounds_all": [
+              10,
+              12
+            ],
+            "correct": 10,
+            "duties": 0,
+            "duties_correct": 0,
+            "false_assertions": 0,
+            "known": 0,
+            "known_correct": 0,
+            "matched_coverage_correct": 0,
+            "total_resolved": 10
+          }
+        },
+        "reference_states": {
+          "no_event": 10
+        },
+        "resolved": 10,
+        "reviewers_agree": 10,
+        "total": 12
+      },
+      "roles": {
+        "descriptive_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "matched_assertions": 1,
+        "matched_overlap": 1,
+        "mean_correct_difference_per_group": 0,
+        "methods": {
+          "best_only": {
+            "asserted": 1,
+            "assertions_with_reference_evidence": 1,
+            "bounds_all": [
+              7,
+              8
+            ],
+            "correct": 7,
+            "duties": 1,
+            "duties_correct": 1,
+            "false_assertions": 0,
+            "known": 1,
+            "known_correct": 1,
+            "total_resolved": 7
+          },
+          "direct": {
+            "asserted": 1,
+            "assertions_with_reference_evidence": 1,
+            "bounds_all": [
+              7,
+              8
+            ],
+            "correct": 7,
+            "duties": 1,
+            "duties_correct": 1,
+            "false_assertions": 0,
+            "known": 1,
+            "known_correct": 1,
+            "matched_coverage_correct": 1,
+            "total_resolved": 7
+          },
+          "graph": {
+            "asserted": 1,
+            "assertions_with_reference_evidence": 1,
+            "bounds_all": [
+              7,
+              8
+            ],
+            "correct": 7,
+            "duties": 1,
+            "duties_correct": 1,
+            "false_assertions": 0,
+            "known": 1,
+            "known_correct": 1,
+            "matched_coverage_correct": 1,
+            "total_resolved": 7
+          }
+        },
+        "reference_states": {
+          "no_event": 6,
+          "present": 1
+        },
+        "resolved": 7,
+        "reviewers_agree": 7,
+        "total": 8
+      }
+    }
+  },
+  "fresh_controls": {
+    "pairs": {
+      "resolved": 6,
+      "scores": {
+        "best_only": {
+          "asserted": 5,
+          "correct": 6,
+          "correct_known_duties": 0,
+          "known_duties": 0
+        },
+        "direct": {
+          "asserted": 5,
+          "correct": 6,
+          "correct_known_duties": 0,
+          "known_duties": 0
+        },
+        "graph": {
+          "asserted": 5,
+          "correct": 6,
+          "correct_known_duties": 0,
+          "known_duties": 0
+        },
+        "old_graph": {
+          "asserted": 5,
+          "correct": 6,
+          "correct_known_duties": 0,
+          "known_duties": 0
+        }
+      },
+      "total": 6
+    },
+    "roles": {
+      "resolved": 2,
+      "scores": {
+        "best_only": {
+          "asserted": 1,
+          "correct": 2,
+          "correct_known_duties": 1,
+          "known_duties": 1
+        },
+        "direct": {
+          "asserted": 1,
+          "correct": 2,
+          "correct_known_duties": 1,
+          "known_duties": 1
+        },
+        "graph": {
+          "asserted": 1,
+          "correct": 2,
+          "correct_known_duties": 1,
+          "known_duties": 1
+        },
+        "old_graph": {
+          "asserted": 1,
+          "correct": 2,
+          "correct_known_duties": 1,
+          "known_duties": 1
+        }
+      },
+      "total": 4
+    }
+  },
+  "gates": {
+    "formal_allowed": false,
+    "formal_jobs": 0,
+    "frozen_training_choice_accepted": true,
+    "human_status": "HUMAN_VALIDATION_PENDING",
+    "synthetic_quality_passed_for_this_slice": true
+  },
+  "navigation_structure": {
+    "modes": {
+      "general": {
+        "external_next_pages": 5,
+        "groups_with_required_page_exposed": 2,
+        "groups_with_required_page_read": 1
+      },
+      "priority": {
+        "external_next_pages": 1,
+        "groups_with_required_page_exposed": 0,
+        "groups_with_required_page_read": 0
+      }
+    },
+    "paths_with_comments": 4,
+    "paths_with_external_pagination": 5,
+    "paths_with_two_external_profiles": 3,
+    "registered_paths": 6
+  },
+  "recovery": {
+    "archives": [
+      {
+        "exact_files": [],
+        "members": 24,
+        "name": "paper_results.zip",
+        "native_files": 0,
+        "sha256": "113b357384add5a564cf6765fd1b68637468ab99580ef940bd584fc9ddaf4e05"
+      },
+      {
+        "exact_files": [],
+        "members": 66,
+        "name": "reproduction.zip",
+        "native_files": 0,
+        "sha256": "0b43c778f305edf98308b098af6b4d3def326f5cd0599680c52b94f093a88bac"
+      },
+      {
+        "exact_files": [],
+        "members": 153,
+        "name": "synthetic_development_with_evaluator_labels.zip",
+        "native_files": 0,
+        "sha256": "aff00e7354a239971b0f17a2ac4b5bf6f2e706a769183e82ea82a26e6fda1ce2"
+      }
+    ],
+    "historical_model_outputs_recreated": 0,
+    "old_snapshot_hash_matches": 4,
+    "reader_evidence_hash_matches": [
+      "local/pilot4_dated/evaluator.jsonl",
+      "local/pilot4_dated/public.jsonl",
+      "local/pilot4_parent/evaluator.jsonl",
+      "local/pilot4_parent/public.jsonl",
+      "local/pilot4_probe/evaluator.jsonl",
+      "local/pilot4_probe/public.jsonl"
+    ],
+    "revised_snapshot_hash_matches": 4
+  },
+  "registration": "development only 2026-11-28 / diagnosis_v2",
+  "repair": {
+    "anchored": {
+      "mechanism": {
+        "pairs": {
+          "descriptive_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "matched_assertions": 10,
+          "matched_overlap": 10,
+          "mean_correct_difference_per_group": 0,
+          "methods": {
+            "best_only": {
+              "asserted": 10,
+              "assertions_with_reference_evidence": 10,
+              "bounds_all": [
+                11,
+                12
+              ],
+              "correct": 11,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 10,
+              "known_correct": 10,
+              "total_resolved": 11
+            },
+            "direct": {
+              "asserted": 10,
+              "assertions_with_reference_evidence": 10,
+              "bounds_all": [
+                11,
+                12
+              ],
+              "correct": 11,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 10,
+              "known_correct": 10,
+              "matched_coverage_correct": 10,
+              "total_resolved": 11
+            },
+            "graph": {
+              "asserted": 10,
+              "assertions_with_reference_evidence": 10,
+              "bounds_all": [
+                11,
+                12
+              ],
+              "correct": 11,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 10,
+              "known_correct": 10,
+              "matched_coverage_correct": 10,
+              "total_resolved": 11
+            }
+          },
+          "reference_states": {
+            "different": 4,
+            "same": 6,
+            "unknown": 1
+          },
+          "resolved": 11,
+          "reviewers_agree": 11,
+          "total": 12
+        },
+        "roles": {
+          "descriptive_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "matched_assertions": 6,
+          "matched_overlap": 6,
+          "mean_correct_difference_per_group": 0,
+          "methods": {
+            "best_only": {
+              "asserted": 7,
+              "assertions_with_reference_evidence": 6,
+              "bounds_all": [
+                7,
+                7
+              ],
+              "correct": 7,
+              "duties": 4,
+              "duties_correct": 4,
+              "false_assertions": 1,
+              "known": 6,
+              "known_correct": 6,
+              "total_resolved": 8
+            },
+            "direct": {
+              "asserted": 6,
+              "assertions_with_reference_evidence": 6,
+              "bounds_all": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "duties": 4,
+              "duties_correct": 4,
+              "false_assertions": 0,
+              "known": 6,
+              "known_correct": 6,
+              "matched_coverage_correct": 6,
+              "total_resolved": 8
+            },
+            "graph": {
+              "asserted": 6,
+              "assertions_with_reference_evidence": 6,
+              "bounds_all": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "duties": 4,
+              "duties_correct": 4,
+              "false_assertions": 0,
+              "known": 6,
+              "known_correct": 6,
+              "matched_coverage_correct": 6,
+              "total_resolved": 8
+            }
+          },
+          "reference_states": {
+            "absent": 2,
+            "present": 4,
+            "unknown": 2
+          },
+          "resolved": 8,
+          "reviewers_agree": 8,
+          "total": 8
+        }
+      },
+      "natural": {
+        "pairs": {
+          "descriptive_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "matched_assertions": 0,
+          "matched_overlap": 0,
+          "mean_correct_difference_per_group": 0,
+          "methods": {
+            "best_only": {
+              "asserted": 0,
+              "assertions_with_reference_evidence": 0,
+              "bounds_all": [
+                10,
+                12
+              ],
+              "correct": 10,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 0,
+              "known_correct": 0,
+              "total_resolved": 10
+            },
+            "direct": {
+              "asserted": 0,
+              "assertions_with_reference_evidence": 0,
+              "bounds_all": [
+                10,
+                12
+              ],
+              "correct": 10,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 0,
+              "known_correct": 0,
+              "matched_coverage_correct": 0,
+              "total_resolved": 10
+            },
+            "graph": {
+              "asserted": 0,
+              "assertions_with_reference_evidence": 0,
+              "bounds_all": [
+                10,
+                12
+              ],
+              "correct": 10,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 0,
+              "known_correct": 0,
+              "matched_coverage_correct": 0,
+              "total_resolved": 10
+            }
+          },
+          "reference_states": {
+            "no_event": 10
+          },
+          "resolved": 10,
+          "reviewers_agree": 10,
+          "total": 12
+        },
+        "roles": {
+          "descriptive_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "matched_assertions": 1,
+          "matched_overlap": 1,
+          "mean_correct_difference_per_group": 0,
+          "methods": {
+            "best_only": {
+              "asserted": 1,
+              "assertions_with_reference_evidence": 1,
+              "bounds_all": [
+                7,
+                8
+              ],
+              "correct": 7,
+              "duties": 1,
+              "duties_correct": 1,
+              "false_assertions": 0,
+              "known": 1,
+              "known_correct": 1,
+              "total_resolved": 7
+            },
+            "direct": {
+              "asserted": 1,
+              "assertions_with_reference_evidence": 1,
+              "bounds_all": [
+                7,
+                8
+              ],
+              "correct": 7,
+              "duties": 1,
+              "duties_correct": 1,
+              "false_assertions": 0,
+              "known": 1,
+              "known_correct": 1,
+              "matched_coverage_correct": 1,
+              "total_resolved": 7
+            },
+            "graph": {
+              "asserted": 1,
+              "assertions_with_reference_evidence": 1,
+              "bounds_all": [
+                7,
+                8
+              ],
+              "correct": 7,
+              "duties": 1,
+              "duties_correct": 1,
+              "false_assertions": 0,
+              "known": 1,
+              "known_correct": 1,
+              "matched_coverage_correct": 1,
+              "total_resolved": 7
+            }
+          },
+          "reference_states": {
+            "no_event": 6,
+            "present": 1
+          },
+          "resolved": 7,
+          "reviewers_agree": 7,
+          "total": 8
+        }
+      }
+    },
+    "unprompted": {
+      "mechanism": {
+        "pairs": {
+          "descriptive_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "matched_assertions": 10,
+          "matched_overlap": 10,
+          "mean_correct_difference_per_group": 0,
+          "methods": {
+            "best_only": {
+              "asserted": 9,
+              "assertions_with_reference_evidence": 9,
+              "bounds_all": [
+                10,
+                11
+              ],
+              "correct": 10,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 10,
+              "known_correct": 9,
+              "total_resolved": 11
+            },
+            "direct": {
+              "asserted": 10,
+              "assertions_with_reference_evidence": 10,
+              "bounds_all": [
+                11,
+                12
+              ],
+              "correct": 11,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 10,
+              "known_correct": 10,
+              "matched_coverage_correct": 10,
+              "total_resolved": 11
+            },
+            "graph": {
+              "asserted": 10,
+              "assertions_with_reference_evidence": 10,
+              "bounds_all": [
+                11,
+                12
+              ],
+              "correct": 11,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 10,
+              "known_correct": 10,
+              "matched_coverage_correct": 10,
+              "total_resolved": 11
+            }
+          },
+          "reference_states": {
+            "different": 4,
+            "same": 6,
+            "unknown": 1
+          },
+          "resolved": 11,
+          "reviewers_agree": 11,
+          "total": 12
+        },
+        "roles": {
+          "descriptive_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "matched_assertions": 6,
+          "matched_overlap": 6,
+          "mean_correct_difference_per_group": 0,
+          "methods": {
+            "best_only": {
+              "asserted": 7,
+              "assertions_with_reference_evidence": 6,
+              "bounds_all": [
+                7,
+                7
+              ],
+              "correct": 7,
+              "duties": 4,
+              "duties_correct": 4,
+              "false_assertions": 1,
+              "known": 6,
+              "known_correct": 6,
+              "total_resolved": 8
+            },
+            "direct": {
+              "asserted": 6,
+              "assertions_with_reference_evidence": 6,
+              "bounds_all": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "duties": 4,
+              "duties_correct": 4,
+              "false_assertions": 0,
+              "known": 6,
+              "known_correct": 6,
+              "matched_coverage_correct": 6,
+              "total_resolved": 8
+            },
+            "graph": {
+              "asserted": 6,
+              "assertions_with_reference_evidence": 6,
+              "bounds_all": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "duties": 4,
+              "duties_correct": 4,
+              "false_assertions": 0,
+              "known": 6,
+              "known_correct": 6,
+              "matched_coverage_correct": 6,
+              "total_resolved": 8
+            }
+          },
+          "reference_states": {
+            "absent": 2,
+            "present": 4,
+            "unknown": 2
+          },
+          "resolved": 8,
+          "reviewers_agree": 8,
+          "total": 8
+        }
+      },
+      "natural": {
+        "pairs": {
+          "descriptive_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "matched_assertions": 0,
+          "matched_overlap": 0,
+          "mean_correct_difference_per_group": 0,
+          "methods": {
+            "best_only": {
+              "asserted": 0,
+              "assertions_with_reference_evidence": 0,
+              "bounds_all": [
+                10,
+                12
+              ],
+              "correct": 10,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 0,
+              "known_correct": 0,
+              "total_resolved": 10
+            },
+            "direct": {
+              "asserted": 0,
+              "assertions_with_reference_evidence": 0,
+              "bounds_all": [
+                10,
+                12
+              ],
+              "correct": 10,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 0,
+              "known_correct": 0,
+              "matched_coverage_correct": 0,
+              "total_resolved": 10
+            },
+            "graph": {
+              "asserted": 0,
+              "assertions_with_reference_evidence": 0,
+              "bounds_all": [
+                10,
+                12
+              ],
+              "correct": 10,
+              "duties": 0,
+              "duties_correct": 0,
+              "false_assertions": 0,
+              "known": 0,
+              "known_correct": 0,
+              "matched_coverage_correct": 0,
+              "total_resolved": 10
+            }
+          },
+          "reference_states": {
+            "no_event": 10
+          },
+          "resolved": 10,
+          "reviewers_agree": 10,
+          "total": 12
+        },
+        "roles": {
+          "descriptive_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "matched_assertions": 1,
+          "matched_overlap": 1,
+          "mean_correct_difference_per_group": 0,
+          "methods": {
+            "best_only": {
+              "asserted": 1,
+              "assertions_with_reference_evidence": 1,
+              "bounds_all": [
+                7,
+                8
+              ],
+              "correct": 7,
+              "duties": 1,
+              "duties_correct": 1,
+              "false_assertions": 0,
+              "known": 1,
+              "known_correct": 1,
+              "total_resolved": 7
+            },
+            "direct": {
+              "asserted": 1,
+              "assertions_with_reference_evidence": 1,
+              "bounds_all": [
+                7,
+                8
+              ],
+              "correct": 7,
+              "duties": 1,
+              "duties_correct": 1,
+              "false_assertions": 0,
+              "known": 1,
+              "known_correct": 1,
+              "matched_coverage_correct": 1,
+              "total_resolved": 7
+            },
+            "graph": {
+              "asserted": 1,
+              "assertions_with_reference_evidence": 1,
+              "bounds_all": [
+                7,
+                8
+              ],
+              "correct": 7,
+              "duties": 1,
+              "duties_correct": 1,
+              "false_assertions": 0,
+              "known": 1,
+              "known_correct": 1,
+              "matched_coverage_correct": 1,
+              "total_resolved": 7
+            }
+          },
+          "reference_states": {
+            "no_event": 6,
+            "present": 1
+          },
+          "resolved": 7,
+          "reviewers_agree": 7,
+          "total": 8
+        }
+      }
+    }
+  },
+  "search": {
+    "boundary": {
+      "arms": {
+        "alternative": {
+          "reader_correct": 0,
+          "sufficient": 0
+        },
+        "proof": {
+          "reader_correct": 6,
+          "sufficient": 6
+        }
+      },
+      "complete_pairs": 6,
+      "eligible": 6,
+      "informative_by_reader": 6,
+      "prefix_sizes": [
+        9,
+        5,
+        7,
+        4,
+        6,
+        6
+      ],
+      "witness": "oracle-selected prefix; frozen direct reader diagnostic; no training supervision"
+    },
+    "early": {
+      "alternate_prefix_identical": true,
+      "branch_count": 9,
+      "group_with_useful_owners": 0,
+      "groups": 4,
+      "oracle_positive_local_branches_at_3": 0,
+      "prefix_sizes": [
+        3,
+        3,
+        2,
+        3
+      ],
+      "program_distinguishable_groups_at_3": 0,
+      "program_positive_branches_at_3": 0,
+      "rankings": {
+        "general-full": {
+          "any_useful_entry": 0,
+          "top_supported": 0,
+          "top_useful_owner": 0
+        },
+        "general-masked": {
+          "any_useful_entry": 0,
+          "top_supported": 0,
+          "top_useful_owner": 0
+        },
+        "source-full": {
+          "any_useful_entry": 0,
+          "top_supported": 0,
+          "top_useful_owner": 0
+        },
+        "source-masked": {
+          "any_useful_entry": 0,
+          "top_supported": 0,
+          "top_useful_owner": 0
+        }
+      },
+      "real_endpoint_controls": 4,
+      "useful_owners_at_initial_forks": 0,
+      "witness_costs": [
+        5,
+        6,
+        7,
+        7,
+        8,
+        10
+      ]
+    },
+    "navigation": {
+      "general": {
+        "actions": 60,
+        "any_support_page": 1,
+        "correct": 8,
+        "curve": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "errors": 0,
+        "exposed_owner": 3,
+        "external_correct": 1,
+        "external_sufficient": 1,
+        "first_sufficient": [
+          null,
+          15,
+          null,
+          null
+        ],
+        "other_claims": 0,
+        "output_bytes": 1883,
+        "planner_seconds": 257.577251,
+        "possible": 6,
+        "reader_input_bytes": 51149,
+        "reader_seconds": 23.849291,
+        "unresolved_registered": 0,
+        "visible_observation_bytes": 126992,
+        "visited_owner": 3,
+        "visits": 64
+      },
+      "paired": {
+        "external_group_deltas": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "first_sufficient_general_then_priority": [],
+        "group_bootstrap_95": [
+          -0.75,
+          0.0
+        ],
+        "mean_delta": -0.25
+      },
+      "priority": {
+        "actions": 60,
+        "any_support_page": 0,
+        "correct": 5,
+        "curve": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "exposed_owner": 3,
+        "external_correct": 0,
+        "external_sufficient": 0,
+        "first_sufficient": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "other_claims": 1,
+        "output_bytes": 1286,
+        "planner_seconds": 276.143957,
+        "possible": 6,
+        "reader_input_bytes": 49414,
+        "reader_seconds": 22.828301,
+        "unresolved_registered": 0,
+        "visible_observation_bytes": 122464,
+        "visited_owner": 2,
+        "visits": 64
+      }
+    }
+  }
+}

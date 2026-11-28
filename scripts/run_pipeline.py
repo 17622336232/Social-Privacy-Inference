@@ -113,10 +113,13 @@ def main():
     config=load(args.config)
     if config["data"]["fixture_groups"]!=load(PROTOCOL)["splits"]["fixture"]:
         p.error("config and development registration disagree")
-    if args.phase=="test":
-        r=review()
-        print(json.dumps(r,ensure_ascii=False))
-        return 3 if not r["launch_allowed"] else 4  # formal dispatch is a later development phase
+    if args.phase in ("test","verify","all"):
+        from scripts.diagnosis_pipeline import execute,formal,verify_public
+        if args.phase=="verify":code,result=0,verify_public()
+        elif args.phase=="test":code,result=formal(args.offline)
+        else:code,result=execute(args.offline)
+        print(json.dumps(result,ensure_ascii=False))
+        return code
     manifest=fixture_stage(args.resume)
     pilot_inputs()
     if args.phase in ("all","pilot","verify","reader"):

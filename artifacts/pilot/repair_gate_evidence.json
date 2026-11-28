@@ -1,0 +1,10 @@
+{
+  "all_dev_versions_retained": true,
+  "documented_effect_or_tradeoff": true,
+  "raw_evidence": {
+    "local/diagnosis_v2/boundary_scores.json": "5b640fa3163680586d4cf19fd434e686a5fc19cbff2d0f4fed791f5877da207d",
+    "local/diagnosis_v2/controls_scored.json": "5062813259c047dad871fd22b7830402e85ea5a26d67487e80305acc3f91b4e3",
+    "local/diagnosis_v2/free_rows.json": "169cb3ec9ed95fda051686101e426bf55059383b02d687aa626e684bd22de1d3"
+  },
+  "scientific_decision": "do_not_confirm"
+}

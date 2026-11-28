@@ -20,6 +20,9 @@ def synthetic_quality(art, quality):
         return False
     if not evidence_file_matches(art,quality.get("program_record")):
         return False
+    required=quality.get("required_input_hashes",[])
+    if not required or len(set(required))!=len(required) or sorted(required)!=sorted(p.get("input_sha","") for p in packets):
+        return False
     for packet in packets:
         reviews=packet.get("reviewers",[])
         if len(reviews)<2 or any(not isinstance(r.get("session_id"),str) or not r["session_id"] for r in reviews):

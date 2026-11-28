@@ -56,6 +56,8 @@ def diagnostic(fixture,pilot):
     put(ART/"pilot/example.md","\n".join(doc)+"\n")
 
 def main():
+    if (ART/"paper/diagnosis_v2/results.json").exists():
+        raise SystemExit("Historical exporter is read-only for current studies. Use scripts/package_diagnosis.py for the current development release.")
     OUT.mkdir(exist_ok=True)
     fixture=load(ART/"worlds/split_manifest.json")
     pilot=load(ART/"pilot/pilot4_manifest.json")

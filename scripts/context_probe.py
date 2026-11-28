@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from src.study_io import load,rows,save,lines,digest
 
-def prepare():
+def prepare(inputs_only=False):
     art=ROOT/'artifacts'
     old=art/'local/pilot4_probe'
     out=art/'local/pilot4_parent'
@@ -32,7 +32,8 @@ def prepare():
         q['fragments']=fixed
         labels[q['id']]['input_sha']=digest(q)
     lines(out/'public.jsonl',qs); lines(out/'evaluator.jsonl',labels.values())
-    lines(out/'cache.jsonl',[r for r in rows(old/'native_raw.jsonl') if r['id'] not in different])
+    if not inputs_only:
+        lines(out/'cache.jsonl',[r for r in rows(old/'native_raw.jsonl') if r['id'] not in different])
     save(out/'changed.json',different)
     return different
 if __name__=='__main__': print(prepare())

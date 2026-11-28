@@ -15,11 +15,11 @@
       "sha256": "4ee9cb89123b1edfcadd56676b47e53c05c639f6b9d1a0af3766d43c48768bac"
     },
     {
-      "evidence": null,
+      "evidence": "pilot/mechanism_gate_evidence.json",
       "gate": "G1",
       "requirement": "分层机会、独立核验、4组闭环及24组机制审计",
       "result": "FAIL",
-      "sha256": null
+      "sha256": "5040a0002d44a2393a8e8d536329a2f654a3fd59037139664fe5bd0fcd0a58d0"
     },
     {
       "evidence": "gates/solver_fixed_cases.json",
@@ -36,18 +36,18 @@
       "sha256": "af7df5602df0406140ea2a9fcde993739f40b86cd7c15925a1e9beb5832ca4ee"
     },
     {
-      "evidence": null,
+      "evidence": "pilot/comparison_gate_evidence.json",
       "gate": "G3",
       "requirement": "来源搜索、同材料对齐及完整强 GPT 配对",
       "result": "FAIL",
-      "sha256": null
+      "sha256": "5dc5524ff640e9b6a4c0dfbc9ceb2ada669c191fabd50a1846f7a556d0618065"
     },
     {
-      "evidence": null,
+      "evidence": "pilot/repair_gate_evidence.json",
       "gate": "G4",
       "requirement": "预登记开发修复及确认价值",
       "result": "FAIL",
-      "sha256": null
+      "sha256": "1c1a440e979a50986c368c71f776b2a63a48b1a53cb42a20541395d569d84661"
     },
     {
       "evidence": null,
@@ -64,6 +64,8 @@
       "sha256": null
     }
   ],
+  "human_check_required_for_synthetic": false,
+  "human_review_status": "HUMAN_VALIDATION_PENDING",
   "launch_allowed": false,
   "reason": "Required development and freeze evidence checked at invocation",
   "test_jobs_dispatched_by_review": 0

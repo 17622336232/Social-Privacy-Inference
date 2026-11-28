@@ -1,0 +1,9 @@
+field,method,total,resolved,correct,asserted,known_duties,correct_known_duties
+pairs,direct,6,6,6,5,0,0
+pairs,old_graph,6,6,6,5,0,0
+pairs,graph,6,6,6,5,0,0
+pairs,best_only,6,6,6,5,0,0
+roles,direct,4,2,2,1,1,1
+roles,old_graph,4,2,2,1,1,1
+roles,graph,4,2,2,1,1,1
+roles,best_only,4,2,2,1,1,1

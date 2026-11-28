@@ -5,28 +5,28 @@
     "status": "PASS"
   },
   "G1": {
-    "evidence": "pilot/pilot4_revised.json",
-    "scope": "四组合成开发数据已比较，人工语义抽查、自然分布与扩组验证待完成。",
+    "evidence": "paper/diagnosis_v2/quality.csv",
+    "scope": "程序真值检查与双会话盲核已执行。正式双分布导航样本量未达到。",
     "status": "PARTIAL"
   },
   "G2": {
-    "evidence": "pilot/reader_gate_evidence.json",
-    "scope": "最终清晰组 4/4 引证充分，未决对照 4/4。该结论限于登记的公共阅读诊断。",
+    "evidence": "paper/diagnosis_v2/branches.csv",
+    "scope": "公共读者在关键页与合法替代页的成对控制上有原文支持。",
     "status": "PASS"
   },
   "G3": {
-    "evidence": "pilot/system_comparison.json",
-    "scope": "四组同预算强 GPT 比较和同材料事件比较已执行。实际全成本和进一步训练收益未得到证实。",
+    "evidence": "paper/diagnosis_v2/systems.csv",
+    "scope": "强 GPT 同页、同档模型比较已执行。冻结方案已登记，实际后端 token 未回传。",
     "status": "PARTIAL"
   },
   "G4": {
-    "evidence": "pilot/development_checkpoint.json",
-    "scope": "开发修正后，节省 20% 访问与优于直接 GPT 的事件对齐均缺少证据。",
+    "evidence": "paper/diagnosis_v2/results.json",
+    "scope": "配对复测和独立机制控制均未验证优于强 GPT 的完整主张。",
     "status": "SCIENTIFIC_NO_SIGNAL"
   },
   "G5": {
     "evidence": "gates/formal_launch_review.json",
-    "scope": "独立测试保持关闭。",
+    "scope": "缺少正式规模的机制覆盖与有竞争力的开发证据。",
     "status": "PARTIAL"
   }
 }

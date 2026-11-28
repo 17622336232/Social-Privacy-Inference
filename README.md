@@ -1,13 +1,22 @@
 # Social Privacy Inference
 
-[研究进展](PROGRESS.md) · [本阶段结论与交付](artifacts/final_report.md) · [执行协议](CODEX_TASK.md)
+从评论中选择值得访问的来源，并核对不同账号说的是哪一次活动、目标是否在场。本仓库记录有授权的合成开发实验。
 
-工程研究从评论发现独立来源、把跨账号原文对应到同一次经历并核对目标的参与角色。当前发布面向合成开发材料，不包含现实用户的原文、登录状态或正式测试集。
+[中文结论](artifacts/final_report.md) · [研究进度](PROGRESS.md) · [数据与阶段协议](CODEX_TASK.md) · [配对结果](artifacts/paper/diagnosis_v2/results.json)
 
-## 复现本阶段
+## 当前可以复现什么
 
-在 Python 3.12 环境安装 `requirements.txt` 的固定依赖，运行 `bash artifacts/reproduce.sh`。可通过 `python scripts/run_pipeline.py --phase all --resume` 单独恢复。代码生成已登记的 8 个工程样本与 4 个先导草案，运行访问、引用、反证、恢复、标题捷径和固定因子检查，再写出正式启动审查。完整合成数据通过独立交付提供；仓库保留可复算的清单和生成器。当前实现覆盖的阶段和实阻断见进度页。
+四组可导航合成社交图用于对比真实 GPT 的选页轨迹。独立编写的机制材料、从 SynthPAI 固定版本抽取的普通讨论，以及额外编写的修复对照用于检验事件对应和人物归属。公开仓库提供源码、实验登记、脱敏表格、证据摘要和成本。完整输入、评价端真值、模型原始回答、访问轨迹和争议记录由私有复现包交付。
 
-辅助合成基准可通过 `python scripts/fetch_data.py --only synthpai inferlink` 按哈希下载，再执行 `python scripts/prepare_external.py`。公开字段和隐藏标签分别保存，下载记录和真实模型评分分别报告。原文阅读的恢复入口为 `python scripts/run_pipeline.py --phase reader --resume`。它会先核对既有登录、模型和可用额度；在空环境且不加载项目文件的模型会话中逐份读取六个已登记公开材料，保存响应后独立评分。环境拒绝连接时保留状态，只有本地结构复现时用 `--offline`。额度/型号的只读探测为 `python scripts/check_login.py`。
+在公开检出中运行 `python scripts/run_pipeline.py --phase verify --resume --offline`，可核对已发布结果的哈希。完整私有复现包包含该次实验的逐例材料。Python 3.12 下安装 `requirements.txt` 后执行：
 
-传给阅读器的是单次合法返回，或为充分证据诊断明确登记的公开片段。每组的 hidden 和 private 是评测端文件。研究进度中引用的工程样本结果不能用于估计自然平台上的发生率。
+```bash
+python scripts/run_pipeline.py --phase all --resume --offline
+python scripts/run_pipeline.py --phase verify --resume --offline
+```
+
+第一条命令从本次封存回答重新做证据、事件、参与者和访问成本计分，生成 CSV、LaTeX、图表与中文报告。已封存的离线复算无需模型账号或网络。正式入口为 `python scripts/run_pipeline.py --phase test --resume --offline`，当前科研门槛关闭，预期退出码为 3。恢复时若只具有公开汇总，完整复算入口会明确列出缺少的私有输入。
+
+运行 `python scripts/package_diagnosis.py --output <私有目录>` 可重建数据包、论文结果包、复现包和报告 PDF。生成中文 PDF 另需 Pandoc 以及系统字体 Noto Sans CJK SC。合成数据的自动质量检查使用程序真值、相互独立且隔离的强 GPT 会话。真人抽查状态单列。原始案例、隐藏答案和订阅配置应保留在各自授权的位置。
+
+[数据来源与版本](data_registry.json) · [本轮实验登记](artifacts/gates/versions/diagnosis_v2/registration.json)

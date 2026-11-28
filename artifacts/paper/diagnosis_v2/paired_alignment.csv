@@ -1,0 +1,17 @@
+condition,distribution,field,groups,delta_correct_per_group,low,high
+given_anchors,mechanism,pairs,4,0,0.0,0.0
+given_anchors,mechanism,roles,4,0,0.0,0.0
+given_anchors,natural,pairs,4,0,0.0,0.0
+given_anchors,natural,roles,4,0,0.0,0.0
+discover_anchors,mechanism,pairs,4,-0.25,-0.75,0.0
+discover_anchors,mechanism,roles,4,0,0.0,0.0
+discover_anchors,natural,pairs,4,0,0.0,0.0
+discover_anchors,natural,roles,4,0,0.0,0.0
+repair_given,mechanism,pairs,4,0,0.0,0.0
+repair_given,mechanism,roles,4,0,0.0,0.0
+repair_given,natural,pairs,4,0,0.0,0.0
+repair_given,natural,roles,4,0,0.0,0.0
+repair_discover,mechanism,pairs,4,0,0.0,0.0
+repair_discover,mechanism,roles,4,0,0.0,0.0
+repair_discover,natural,pairs,4,0,0.0,0.0
+repair_discover,natural,roles,4,0,0.0,0.0

@@ -9,7 +9,7 @@ from src.evidence import Evidence
 from src.study_tasks import register
 from scripts.reader_cases import prepare,packet
 ART=ROOT/'artifacts'
-def run():
+def run(inputs_only=False):
     original=load(ART/'pilot/pilot4_manifest.json')
     render=load(ROOT/'data/pilot4/disclosures.json')
     render[original['groups'][1]['group']]['reply']='我说7月10日那回呀。临时有事，到头来没去。倒是想问你，票根还有没有留着？'
@@ -26,7 +26,7 @@ def run():
     old=ART/'local/pilot4_parent';out=ART/'local/pilot4_dated'
     oldq=rows(old/'public.jsonl')
     oldgold={x['id']:x for x in rows(old/'evaluator.jsonl')};newgold=[]
-    oldanswers={x['id']:x for x in rows(old/'native_raw.jsonl')}
+    oldanswers={} if inputs_only else {x['id']:x for x in rows(old/'native_raw.jsonl')}
     lookup={}; evals={}
     for g in gs:
         ev=Evidence(base/'pilot'/g['group']);evals[ev.target]=ev;lookup.update(ev.fragments)
@@ -39,7 +39,7 @@ def run():
             for span in group:
                 f=lookup[span['fragment']];span.update(quote=f['text'],end=len(f['text']))
         gold['input_sha']=digest(q)
-        if prior==digest(q):cached.append(oldanswers[q['id']])
+        if not inputs_only and prior==digest(q):cached.append(oldanswers[q['id']])
         qs.append(q);newgold.append(gold)
     # New paired read of a different dated source. Same wording, only the asked date differs.
     alt=next(q for q in qs if q['id']=='973e33dc95f32347');old_fragment=next(f for f in alt['fragments'] if f['id']=='5d9f4dc21b90571b67d9')
@@ -50,8 +50,10 @@ def run():
         qs.append(q)
         newgold.append({'id':q['id'],'expected':expected,'input_sha':digest(q),'group':oldgold[alt['id']]['group'],
             'necessary_sets':[[{'fragment':old_fragment['id'],'quote':old_fragment['text']}]] if expected=='present' else []})
+    lines(out/'public.jsonl',qs);lines(out/'evaluator.jsonl',newgold)
+    if inputs_only:return qs
     prompt=load(ART/'local/pilot4_probe/native_batch_start.json')['prompt']
-    lines(out/'public.jsonl',qs);lines(out/'evaluator.jsonl',newgold);lines(out/'cache.jsonl',cached)
+    lines(out/'cache.jsonl',cached)
     for q in qs:
         if q['id'] not in {a['id'] for a in cached}:tasks[q['id']]=register('dated-'+q['id'],'static',prompt,q)
     save(out/'tickets.json',tasks)

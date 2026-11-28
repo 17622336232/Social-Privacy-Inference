@@ -1,0 +1,17 @@
+{
+  "end_to_end_paired": true,
+  "equal_budget_strong_direct_agent": true,
+  "fixed_material_alignment": true,
+  "frozen_decision_record": {
+    "path": "local/diagnosis_v2/learning_decision.json",
+    "sha256": "48cbc1b01fd71aa27d97c96dafd86c2e6f572a85c0464190df3c7d25fbbddc8d"
+  },
+  "logical_and_physical_costs": false,
+  "no_test_used_for_selection": true,
+  "raw_evidence": {
+    "local/diagnosis_v2/nav_scores.json": "f2514584613d3e3e404621c08ea8424c8230d996da4162626606f09fcee7e1db",
+    "local/diagnosis_v2/new_receipts.jsonl": "59ceb8d310b9d9103bf2fc82ec7705cab208588a9f87a7a2fb61cec06d8b272f"
+  },
+  "real_BQ_labels": false,
+  "selected_search": "frozen_A"
+}

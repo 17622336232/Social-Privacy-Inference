@@ -1,0 +1,8 @@
+batch,responses,contexts,chosen_visits,logical_boundaries,elapsed_window_s,input_bytes,completed_answer_bytes,action_json_bytes
+alignment,32,8,0,32,156.317989,89368,10819,0
+navigation,16,10,120,136,266.229743,350019,3274,10280
+profile_cards,12,3,0,12,35.452505,95085,3198,0
+proof_boundary,12,4,0,12,42.469854,69252,4408,0
+repair_control,8,4,0,8,45.277913,16330,4513,0
+source_diagnosis,20,5,0,20,45.72381,63301,5530,0
+unprompted,16,4,0,16,73.235799,39112,12179,0

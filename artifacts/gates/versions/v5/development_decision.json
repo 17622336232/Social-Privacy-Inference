@@ -1,0 +1,13 @@
+{
+  "binding_variant": "bind_project",
+  "inspected": [
+    "artifacts/local/v5/dev/evaluation/summary.json",
+    "artifacts/local/v5/dev2/evaluation/summary.json",
+    "artifacts/paper/v5/dev/fixed_events.csv",
+    "artifacts/paper/v5/source/dev2_source_rollouts.csv",
+    "artifacts/paper/v5/source/observable_feature_ties.json"
+  ],
+  "rationale": "Freeze the configuration that actually produced the complete independent dev2 reports. Four dev2 groups: method 8 of 18 core facts vs generic 7 of 18, paired macro F1 +0.02885, no measurable difference with binding off. Same-material structured and unrestricted direct readers each recovered 18 of 18. Earlier unchanged development yielded 8/21 vs 7/21, interval crossed zero. The revised source program acquired fewer constructor witnesses than the original cover policy on dev2, and the latter remains a registered module control. We retain the candidate as a falsifiable end-to-end system, with no assurance it outperforms other methods. No extra billing or learned policy used in primary. Independent paired design, true sample size n is calculated from the two cohorts.",
+  "resource": "18 native model contexts in development excluding blind evaluators and mechanism checks. Eight-page maximum inc root and two groups/session fixed. All 44 dev reports, 116 distinct audited atoms, 2×4 independent references available. Fourteen sessions per formal arm if 28 groups required. Preregistered resource reviews continue every 200 application submissions or 2h.",
+  "search_variant": "bridge"
+}

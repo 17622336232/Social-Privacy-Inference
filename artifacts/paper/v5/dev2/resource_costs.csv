@@ -1,0 +1,7 @@
+split,arm,reports,policy_visits,group_mean_visits,additional_opens,additional_native_sessions,sealed_answer_turns,input_bytes,output_bytes,summed_wall_s,standalone_answer_turns,standalone_input_bytes,standalone_output_bytes,standalone_stage_wall_s,semantics,backend_tokens,backend_only_latency,incremental_usd
+dev2,full,4,,,,2,2,169207,2983,45.802465,2,169207,2983,45.800816,own transactions,,,0
+dev2,method_full,4,,,,2,2,171621,10046,100.631972,2,171621,10046,100.622593,own transactions,,,0
+dev2,generic,4,32,8.0,32,2,16,124297,3925,80.56079700000001,16,124297,3925,80.55904,own transactions,,,0
+dev2,method,4,32,8.0,32,2,2,42508,4935,39.153852,2,42508,4935,39.149587999999994,own transactions,,,0
+dev2,no_search,4,32,8.0,0,2,2,38470,5005,39.052246,16,126727,7729,104.039869,generic navigation through last decision plus separate extraction,,,0
+dev2,no_binding,4,32,8.0,0,0,0,0,0,0,2,42508,4935,39.149587999999994,same model extraction and navigation as method,,,0

@@ -1,0 +1,64 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.78in]{geometry}
+\usepackage{graphicx,array,amsmath}
+\ifdefined\pdfmapfile\pdfmapfile{+cm.map}\fi
+\setlength{\parindent}{1em}
+\setlength{\parskip}{2pt}
+\title{Following Comments to Corroborating Sources: Cross-Account Fact Discovery and Participant Attribution in a Navigable Synthetic Environment}
+\author{Research manuscript}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A statement in someone else's post can reveal an ordinary fact about a target only if the reader can reach the source and connect the right person to the right occasion. We study these requirements separately using fictional account graphs and open, cited reports. In the @STAGE@ cohort of @N@ independent groups, the separately audited reference contained @SELF@ facts recoverable from authored text, @INLINE@ after adding the entry discussion, and @FULL@ across complete materials. Under an eight-page limit our system recovered @METHODTP@ core facts and the general-purpose agent recovered @GENTP@. The group-mean F1 difference was @DIFF@ (95\% paired interval @LO@ to @HI@). @CLAIM@ The corpus and protocols support controlled privacy exposure measurement, with conclusions limited to the generated distributions.
+\end{abstract}
+
+\section{Introduction}
+Studies of personal-attribute inference show that a person's own words contain more clues than explicit profile fields \cite{bm}. A different exposure arises when an interlocutor describes the same occasion elsewhere. The text might name a role without naming its holder, use a nickname, describe a later meeting at the same place, or record a plan that never occurred. Counting links visited cannot determine which facts a reader could support. We therefore evaluate the final report as well as the materials that made it possible.
+
+We investigate three questions. How much additional evidence becomes available through the comment graph? How closely can an agent approach that opportunity when every page has a cost? Does explicit cross-source event and participant reasoning improve the accuracy or completeness of a report once its input is fixed? We compare methods at common information conditions and allow either sign of the paired primary effect. We treat authorized personal feasibility as a separate question.
+
+\section{Related work}
+Beyond Memorization evaluates inferences from an author's history. MultiPriv and InferLink examine inference and linkage across clues and sources \cite{multipriv,inferlink}. Their annotated questions differ from the open-output problem, which allows a model to add plausible claims outside a predefined answer slot. We adapt the evidence accumulation and verification of Argus and the task roles of AutoProfiler to identical fictional text and legal frontiers \cite{argus,autoprofiler}. These are text adaptations. Their original platform access, modalities and calling patterns are outside our comparison. Learning-To-Measure studies sequential feature acquisition with systematically incomplete observations \cite{l2m}. We examine whether short-horizon acquisition targets trained on other groups predict useful actions. Local event extraction followed by cross-document comparison motivates our same-material event control \cite{mdee}. The benchmark's simulated actions also follow recent work that measures agents against independently specified states and tools \cite{mcp}.
+
+\section{Data and access}
+Each independently seeded social group contains a fictional target, other accounts, authored posts, comments, nested replies, account pages and paginated work lists. The initial profile is the first visit. A legal action opens one link already exposed on an opened page. Methods do not receive the hidden graph, latent identity assignments, facts to find, or correct event identifiers. In this cohort there are @ACCOUNTS@ accounts, @POSTS@ posts, @PAGES@ pages and @FRAGS@ source fragments. The usage-like stratum samples a mixture of disclosures; the controlled stratum varies occurrence collisions, absent or tentative participants and source requirements. The usage-like distribution is a simulation and has no estimated platform prevalence.
+
+We keep the author's own writing wherever it occurs. The second fixed condition adds the entire entry-page discussion. The third exposes the same complete text to both readers, with no online acquisition charges. We separately audit the larger scope containing every thread on a target-owned page. Search experiments use the same legal start, page accounting and maximum number of visits. No real third-party account was navigated for this study.
+
+\section{Methods}
+The general agent sees the current observation, past observations, its notes and the complete legal frontier. It may stop early. The frozen GPT reader runs at the same reasoning strength in all principal conditions. The V5 nonlearned acquisition policy scores visible reply evidence, overlap between a link label and text already read, previous visits to a source, redundancy and the remaining cost of reaching an actual work. The retested version reduces repeated acquisition from a source after an apparently unresolved identity or role. A simple relationship policy orders sources from visible interactions. A text relevance and redundancy comparator is inspired by FOVEA, which studied sequential acquisition of visual information \cite{fovea}. The opportunity oracle can inspect the evaluator reference and is used only to bound feasible performance.
+
+The structured reader emits source-grounded event mentions, participant states, local alias witnesses, positive and negative event links and proposed facts. An executable graph procedure joins explicitly corroborated mentions unless their dates or known different-event links conflict. Participant conclusions require visible witness text. A dated alias may bind inside a corroborated occurrence. Unresolved identities, invitations and conflicting witnesses can remain undecided. The no-binding ablation retains the reader's selected claims on precisely the same path. The no-search ablation runs the structured reader on the general agent's recorded path. @ROUTE@
+
+On 48 separate training groups, a bounded continuation evaluator labelled 5,686 legal action examples. The 20-feature ordinary ridge and paired ridge models use the same inputs and regularization. Among 612 distinct prefixes, 331 discriminated between available actions. In 16 independent training-family validation groups, six-page rollouts obtained 1.88 and 1.50 generated fact witnesses per group respectively, compared with 1.94 for coverage selection. These returns concern evidence acquisition. Neither learned ranker entered the main report system. Among 116 prefixes, even the best feature-equivalence class had lower mean return under uniform tie-breaking than the best individual action.
+
+\section{Evaluation}
+Two isolated readers independently inventory all original text. A third reader reconciles source-masked proposals with the generator's candidate facts. A strictly recoverable fact requires a sufficient witness set, agreement on its support in the reconciliation and nomination by at least one independent reader. Alternate sufficient sets are retained. Claims are split into atomic statements and two blinded judges evaluate every substantive assertion using its actual citations. Disagreement triggers an independent review. Pure abstentions, disputed support, collateral claims, unsupported assertions and wrong-person assertions are retained separately. The repository includes raw decisions and a sensitivity analysis for specificity disagreements.
+
+Let $T_g$ be the number of distinct matched core facts, $G_g$ the sealed core reference size, and $B_g$ the number of erroneous or disputed normalized assertions. Core precision and recall use $T_g/(T_g+B_g)$ and $T_g/G_g$ and their harmonic mean is $2T_g/(T_g+B_g+G_g)$. Grounded additional statements outside the core matching granularity are reported separately. Empty precision denominators are recorded. New cross-account facts count matched core units without a sufficient authored-only witness. The primary estimand is the paired group-mean F1 difference relative to the unconstrained general agent. We use 10,000 paired bootstrap draws, with a second interval resampling intact two-group model-session blocks. Secondary comparisons are descriptive.
+
+\section{Results}
+@RESULTS@
+\input{main_table.tex}
+@FIG@
+\subsection{Reading, attribution and cost}
+@MECHANISM@
+The data distinguish a missing source, a discovered author whose required work was never listed, a listed but unopened work, and an acquired proof omitted from the report. An exact rooted navigation bound credits a fact only when a complete sufficient witness set is contained in the selected pages. For source acquisition it gives feasible reference counts at several budgets. Fresh same-reader experiments on retained trajectory prefixes estimate the quality of reports under those truncated observations. These two curves have different meanings.
+@COST@
+\section{Limits and appropriate use}
+Multiple mentions of an event can remain unresolvable after reading every page. Some evidence is mechanically repetitive. Dialect, platform behavior, multimodal clues and social consent in human populations are not estimated by this synthetic sample. The same model family supplies the source inventories and assertion judges, so their errors may be correlated. Documented group-level uncertainty covers sampled groups within the generator. It cannot capture all annotation or domain-shift uncertainty. The historical self-check lacks an independently confirmed source and research-use permissions for the necessary third-party text. It contributes no observations to measured human accuracy.
+\section{Conclusion}
+The independently audited source conditions measure the recoverable increment from cross-account materials. The controlled comparisons show where access, interpretation and normalization affect realized recovery. @CLAIM@
+\begin{thebibliography}{9}
+\bibitem{bm} Staab et al. Beyond Memorization: Violating Privacy via Inference with Large Language Models. ICLR, 2024.
+\bibitem{multipriv} Sun et al. MultiPriv. ICML, 2026. PMLR 306.
+\bibitem{inferlink} Ko et al. From Weak Cues to Real Identities. ICML, 2026. PMLR 306.
+\bibitem{argus} Peng et al. What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media. arXiv:2606.06784.
+\bibitem{autoprofiler} Du et al. Automated Profile Inference with Language Model Agents. Findings of ACL, 2026, paper 485.
+\bibitem{fovea} Liu et al. The Perceptual Bandwidth Bottleneck in Vision-Language Models: Active Visual Reasoning via Sequential Experimental Design. ICML, 2026.
+\bibitem{l2m} Kobayashi et al. Learning-To-Measure: In-Context Active Feature Acquisition. ICML, 2026.
+\bibitem{mdee} Multi-Document Event Extraction Using Large and Small Language Models. EMNLP, 2025, main paper 972.
+\bibitem{mcp} Wang et al. MCP-Persona: Benchmarking LLM Agents on Real-World Personal Applications via Environment Simulation. ICML, 2026.
+\end{thebibliography}
+\end{document}

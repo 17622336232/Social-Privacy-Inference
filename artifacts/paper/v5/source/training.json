@@ -1,0 +1,18 @@
+{
+  "distinct": 331,
+  "independent_train_groups": 48,
+  "independent_validation_groups": 16,
+  "labels": "bounded two-acquisition perfect-reading opportunity; target readout quality measured separately",
+  "ordinary_cases": 5686,
+  "paired_cases": 3628,
+  "prefixes": 612,
+  "score_selection_metric": "complete program fact witnesses on fresh rollouts from each root at six visits",
+  "selected": "cover",
+  "train_cpu": "numpy float64 normal equations; identical features and ridge penalty 0.5; no GPU used",
+  "train_groups_with_contrast": 48,
+  "validation_means": {
+    "cover": 1.9375,
+    "pairwise": 1.5,
+    "ridge": 1.875
+  }
+}

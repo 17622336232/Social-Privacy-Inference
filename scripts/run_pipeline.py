@@ -105,19 +105,43 @@ def review():
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--study",choices=["v5","v4","v3"],default="v5",help="full-report research or historical bounded v3 development")
     p.add_argument("--config",type=Path,default=ROOT/"example_config.yaml")
-    p.add_argument("--phase",choices=["all","prepare","pilot","verify","reader","test"],default="all")
+    p.add_argument("--phase",choices=["all","prepare","pilot","verify","reader","test","develop","replay"],default="all")
     p.add_argument("--resume",action="store_true")
     p.add_argument("--offline",action="store_true",help="run local diagnostics only, even with an included subscription")
+    p.add_argument("--once",action="store_true",help="advance all locally runnable V5 work, then print the current native research queue and return")
     args=p.parse_args()
+    if args.study=="v5" and args.phase in ("develop","all","test"):
+        if not args.offline and not args.once:
+            from scripts.v5_watch import supervise
+            return supervise(args.phase,args.resume)
+        from scripts.v5_queue import lifecycle
+        code,state=lifecycle(args.phase,args.offline,args.resume)
+        print(json.dumps(state,ensure_ascii=False))
+        return code
+    if args.study=="v4" and args.phase in ("develop","all","test"):
+        from scripts.v4_queue import lifecycle
+        code,state=lifecycle(args.phase,args.offline,args.resume)
+        print(json.dumps(state,ensure_ascii=False))
+        return code
     config=load(args.config)
     if config["data"]["fixture_groups"]!=load(PROTOCOL)["splits"]["fixture"]:
         p.error("config and development registration disagree")
-    if args.phase in ("test","verify","all"):
-        from scripts.diagnosis_pipeline import execute,formal,verify_public
+    if args.phase in ("test","verify","all","develop","replay"):
+        from scripts.diagnosis_pipeline import execute,replay,formal,verify_public
         if args.phase=="verify":code,result=0,verify_public()
         elif args.phase=="test":code,result=formal(args.offline)
-        else:code,result=execute(args.offline)
+        elif args.phase=="replay":
+            from scripts.diagnosis_pipeline import isolated_replay
+            code,result=isolated_replay()
+        else:
+            code,result=execute(args.offline,resume=args.resume)
+            if args.phase=="all" and code==0:
+                decision=review()
+                result["formal_allowed"]=decision["launch_allowed"]
+                if decision["launch_allowed"]:
+                    code,result["formal"]=formal(args.offline)
         print(json.dumps(result,ensure_ascii=False))
         return code
     manifest=fixture_stage(args.resume)

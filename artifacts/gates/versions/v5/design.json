@@ -1,0 +1,76 @@
+{
+  "study": "source-discovery-and-attribution-v5",
+  "parent": "76fd1f76c456ee82c9408b82bc7a4d2527e8853d",
+  "registration": "before V5 development scores and formal material",
+  "development_cohorts": {
+    "dev": 4,
+    "dev2": 4
+  },
+  "dev_arms": [
+    "generic",
+    "method",
+    "no_binding",
+    "full",
+    "method_full"
+  ],
+  "dev2_arms": [
+    "generic",
+    "method",
+    "no_binding",
+    "no_search",
+    "full",
+    "method_full"
+  ],
+  "independent_arms": [
+    "self",
+    "immediate",
+    "full",
+    "method_full",
+    "generic",
+    "relation",
+    "autoprofiler",
+    "argus",
+    "fovea",
+    "method",
+    "no_search",
+    "no_binding"
+  ],
+  "unit": "complete independently seeded synthetic social group; never a paraphrase, cost setting, path or page",
+  "primary_comparator": "generic",
+  "primary_estimand": "paired group-mean core F1 difference for executable full method minus the unconstrained strong GPT agent under identical legal starts and maximum page budget",
+  "quality_targets": {
+    "f1_difference": 0.05,
+    "review": "compare against all eligible same-condition baselines, report precision and recall and absolute correct counts jointly; confidence interval crossing zero cannot justify superiority"
+  },
+  "scope": "ordinary supported interests, activities, roles and attendance of invented identities, on a local, disconnected, read-only page graph",
+  "transport": {
+    "model": "gpt-6.1-terra",
+    "effort": "medium",
+    "native_only": true,
+    "incremental_usd_limit": 0,
+    "max_pages": 8,
+    "groups_per_session": 2,
+    "review_elapsed_seconds": 7200,
+    "review_model_submissions": 200,
+    "actual_backend_tokens_available": false
+  },
+  "formal_sample": {
+    "min_n": 12,
+    "max_n": 28,
+    "multiple": 4,
+    "interval_half_width_target": 0.09,
+    "sd_floor": 0.12,
+    "allocation": "balanced controlled and usage-like, retain every sample",
+    "calculation": "two-sided .95 Student t interval planning using maximum of two development cohort paired SDs and floor; round upwards to a multiple of four. If cap binds retain measured precision, including negative outcomes."
+  },
+  "inference": {
+    "primary": "paired social-group effect with paired bootstrap CI; add paired block-of-two session sensitivity and stratified results",
+    "bootstrap_draws": 10000,
+    "seed": 184605,
+    "scope": "sampling uncertainty within the generator; shared templates and common judge errors limit external validity",
+    "multiplicity": "confirmatory F1 contrast vs generic; all other contrasts and multidimensional goals descriptive"
+  },
+  "stopping": "A failed individual method, a completed batch or publication of a report advances to the next registered task. After a frozen result without advantage, do a failure review against data sufficiency, blind outcomes and candidate evidence; create and run fresh development when a distinct scientifically motivated route remains. Even strong-primary outcomes need all deliverables and robustness. Report independently justified exhaustion or a concrete external resource block explicitly.",
+  "history": "V4 held-out data are permanently historical, for retrospective diagnostics only; do not rescore to replace historical conclusions.",
+  "human_case": "Retain prior consent-scoped feasibility record. No new real-account navigation; no unconfirmed ground truth in scientific metrics."
+}

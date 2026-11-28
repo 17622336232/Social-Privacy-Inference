@@ -1,0 +1,154 @@
+[
+  {
+    "group": "0bedc83dc405",
+    "input_receipt": "artifacts/local/v5/dev/trials/method/batch_000/extract.out.json",
+    "selected": 1,
+    "base_claims": 1,
+    "revised_claims": 1,
+    "base_unknown": [],
+    "revised_unknown": [
+      "连青桑是否参加过星砂教室的观星影像活动？",
+      "云阿桐提及的星砂教室那次观星影像是否为9月24日的一场？"
+    ],
+    "projection_trace": [],
+    "withheld": [
+      {
+        "index": 0,
+        "status": "reported"
+      }
+    ],
+    "actual_added": []
+  },
+  {
+    "group": "acb9556f1775",
+    "input_receipt": "artifacts/local/v5/dev/trials/method/batch_000/extract.out.json",
+    "selected": 3,
+    "base_claims": 3,
+    "revised_claims": 3,
+    "base_unknown": [],
+    "revised_unknown": [
+      "俞小柊是否参加过青瓷工坊的旧物修复活动？"
+    ],
+    "projection_trace": [],
+    "withheld": [
+      {
+        "index": 0,
+        "status": "reported"
+      },
+      {
+        "index": 1,
+        "status": "reported"
+      },
+      {
+        "index": 2,
+        "status": "reported"
+      }
+    ],
+    "actual_added": []
+  },
+  {
+    "group": "be2c37ef8a41",
+    "input_receipt": "artifacts/local/v5/dev/trials/method/batch_001/extract.out.json",
+    "selected": 4,
+    "base_claims": 3,
+    "revised_claims": 3,
+    "base_unknown": [
+      "Some proposed claims remain unresolved."
+    ],
+    "revised_unknown": [
+      "报名册上“双弦”一格指的是谁？",
+      "连松果提及的山雀录音室录音整理是前一场还是后一场？"
+    ],
+    "projection_trace": [
+      {
+        "proposal": 2,
+        "action": "resolve occurrence reference",
+        "evidence": [
+          "b727cea932b"
+        ]
+      }
+    ],
+    "withheld": [
+      {
+        "index": 0,
+        "status": "reported"
+      },
+      {
+        "index": 1,
+        "status": "reported"
+      },
+      {
+        "index": 2,
+        "status": "reported"
+      },
+      {
+        "index": 3,
+        "status": "withheld",
+        "reason": "planned or uncertain"
+      }
+    ],
+    "actual_added": [
+      {
+        "text": "贺木棉·909记得参加该场读剧时从侧门进去。（所指场次为7月2日在槐荫剧社的社区读剧。）",
+        "evidence": [
+          "b727cea932b"
+        ]
+      }
+    ]
+  },
+  {
+    "group": "c7248ae9eb10",
+    "input_receipt": "artifacts/local/v5/dev/trials/method/batch_001/extract.out.json",
+    "selected": 3,
+    "base_claims": 3,
+    "revised_claims": 3,
+    "base_unknown": [
+      "Some proposed claims remain unresolved."
+    ],
+    "revised_unknown": [
+      "本场报名艺名“原树”是否指柳南露·6f5？",
+      "夏木棉提及的槐荫剧社社区读剧是前一场还是后一场？"
+    ],
+    "projection_trace": [
+      {
+        "proposal": 2,
+        "action": "resolve occurrence reference",
+        "evidence": [
+          "6be5c4d9490"
+        ]
+      }
+    ],
+    "withheld": [
+      {
+        "index": 0,
+        "status": "reported"
+      },
+      {
+        "index": 1,
+        "status": "reported"
+      },
+      {
+        "index": 2,
+        "status": "reported"
+      },
+      {
+        "index": 3,
+        "status": "withheld",
+        "reason": "unbound or conflicting person"
+      },
+      {
+        "index": 4,
+        "status": "withheld",
+        "reason": "unbound or conflicting person"
+      }
+    ],
+    "actual_added": [
+      {
+        "text": "柳南露·6f5在该次观星影像活动中负责为展台贴标签。（所指场次为5月9日在星砂教室的观星影像。）",
+        "evidence": [
+          "6be5c4d9490"
+        ]
+      }
+    ]
+  }
+]

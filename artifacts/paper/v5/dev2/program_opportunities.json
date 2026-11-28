@@ -1,0 +1,62 @@
+[
+  {
+    "distribution": "usage",
+    "group": "118003b3fdc8",
+    "mcse_external_8": 0.0,
+    "mean_uniform_all_8": 1.201171875,
+    "mean_uniform_external_8": 0,
+    "n_terminal_pages": 4,
+    "oracle_all_12": 5,
+    "oracle_all_4": 2,
+    "oracle_all_8": 3,
+    "oracle_external_12": 2,
+    "oracle_external_4": 0,
+    "oracle_external_8": 2,
+    "uniform_n": 512
+  },
+  {
+    "distribution": "usage",
+    "group": "32a8bb62b0ed",
+    "mcse_external_8": 0.0,
+    "mean_uniform_all_8": 1.19140625,
+    "mean_uniform_external_8": 0,
+    "n_terminal_pages": 1,
+    "oracle_all_12": 2,
+    "oracle_all_4": 2,
+    "oracle_all_8": 2,
+    "oracle_external_12": 0,
+    "oracle_external_4": 0,
+    "oracle_external_8": 0,
+    "uniform_n": 512
+  },
+  {
+    "distribution": "mechanism",
+    "group": "387c391989bc",
+    "mcse_external_8": 0.03364360569684331,
+    "mean_uniform_all_8": 3.865234375,
+    "mean_uniform_external_8": 0.3515625,
+    "n_terminal_pages": 5,
+    "oracle_all_12": 8,
+    "oracle_all_4": 6,
+    "oracle_all_8": 7,
+    "oracle_external_12": 4,
+    "oracle_external_4": 2,
+    "oracle_external_8": 4,
+    "uniform_n": 512
+  },
+  {
+    "distribution": "mechanism",
+    "group": "a3bb40b96558",
+    "mcse_external_8": 0.0,
+    "mean_uniform_all_8": 1.46484375,
+    "mean_uniform_external_8": 0,
+    "n_terminal_pages": 1,
+    "oracle_all_12": 2,
+    "oracle_all_4": 2,
+    "oracle_all_8": 2,
+    "oracle_external_12": 0,
+    "oracle_external_4": 0,
+    "oracle_external_8": 0,
+    "uniform_n": 512
+  }
+]

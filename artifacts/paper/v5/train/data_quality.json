@@ -1,0 +1,17 @@
+{
+  "accounts": 649,
+  "branch_depth_longest": 10,
+  "fraction_external_post_without_constructor_proof": 0.9233449477351916,
+  "fragments": 6659,
+  "groups": 64,
+  "limitations": "Pronoun ambiguity, real distributional frequencies, and catalog truth require independent reading. Shared grammar and generic texts limit transfer.",
+  "mean_oracle_external_at_eight": 1.96875,
+  "mean_uniform_external_at_eight": 0.120361328125,
+  "opportunity_nonzero_groups": 46,
+  "oracle_curve_attribution": "exact directed Steiner minimum; counts benchmark candidate facts. Uniform estimate uses 512 independent random legal trajectories at budget 8 per group.",
+  "pages": 3365,
+  "posts": 2240,
+  "split": "train",
+  "surface_unique_fragments": 1091,
+  "zero_external": 18
+}

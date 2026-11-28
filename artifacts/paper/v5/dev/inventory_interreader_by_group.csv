@@ -1,0 +1,5 @@
+group,distribution,qa1_supported_units,qa2_supported_units,both,either,jaccard,common_unit_f1
+0bedc83dc405,usage,4,4,4,4,1.0,1.0
+acb9556f1775,usage,6,6,6,6,1.0,1.0
+be2c37ef8a41,mechanism,2,2,2,2,1.0,1.0
+c7248ae9eb10,mechanism,9,9,9,9,1.0,1.0

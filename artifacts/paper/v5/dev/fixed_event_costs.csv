@@ -1,0 +1,5 @@
+split,arm,batch,groups,group_count,shared_material_downloads,sealed_native_submissions,input_bytes,output_bytes,first_read_utc,accepted_utc,elapsed_wall_s,backend_tokens,backend_only_latency,size_scope
+dev,direct,0,0bedc83dc405 acb9556f1775 be2c37ef8a41 c7248ae9eb10,4,0,1,140187,3693,,,,,,aggregate distinct assigned fixture files; native session byte count unavailable
+dev,local,0,0bedc83dc405 acb9556f1775 be2c37ef8a41 c7248ae9eb10,4,0,1,141167,3838,,,,,,aggregate distinct assigned fixture files; native session byte count unavailable
+dev,structured,0,0bedc83dc405 acb9556f1775 be2c37ef8a41 c7248ae9eb10,4,0,1,142955,13347,,,,,,aggregate distinct assigned fixture files; native session byte count unavailable
+dev,reference,0,0bedc83dc405 acb9556f1775 be2c37ef8a41 c7248ae9eb10,4,0,1,140187,3437,,,,,,aggregate distinct assigned fixture files; native session byte count unavailable

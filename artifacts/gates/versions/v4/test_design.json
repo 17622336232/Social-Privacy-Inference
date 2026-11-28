@@ -1,0 +1,17 @@
+{
+  "protocol": "full-fact-report-v4",
+  "parent": "fe79895175a13b9f7db61eae4559c14dc2fd92ea",
+  "registration": "before observing v4 development method results and before independent graph generation",
+  "research_questions": [
+    "How many more substantiated target facts, including independently authored third-party additions, can be recovered with cross-account material than with all target-authored material?",
+    "What is the paired difference in full-report group F1 between the candidate and the unrestricted strong generic navigation agent under identical legal access and reader-model budgets?"
+  ],
+  "unit": "independent generated social group, with repeated policies, checkpoints and cost conditions paired inside the group",
+  "strata": ["synthetic mechanism", "prospectively sampled synthetic usage-like"],
+  "pilot": {"dev_start": 8, "revised_methods_use_independent_development_material": true},
+  "sample_rule": {"criterion": "two-sided 95 percent paired t interval planning half-width on group F1 difference", "half_width": 0.10, "pilot_sd_floor": 0.12, "minimum": 12, "maximum": 36, "step": 2, "strata_balanced": true, "if_capped": "run predeclared capped sample, report lower precision and achieved intervals, no powered superiority statement"},
+  "secondary": ["correct supported fact count", "precision", "recall", "F1", "cross-author addition relative to target-only", "wrong-person attribution", "unsupported assertions", "unresolved or disputed assertions", "observed page, model and wall cost"],
+  "independent_test": {"model": "gpt-6.1-terra", "effort": "medium", "paid_increment_usd_max": 0, "navigation_max_unique_pages_including_root": 4, "candidate_winning_is_a_launch_condition": false, "retain_all_test_worlds": true, "include_null_and_negative_effects": true, "freeze_before_generation": true},
+  "real_case": "only consented target-owned export or individually consented materials; absence affects H alone",
+  "history": "earlier formal_launch_review.json and v2/v3 gates remain unchanged"
+}

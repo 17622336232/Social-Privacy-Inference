@@ -1,0 +1,76 @@
+{
+  "binding_variant": "bind_project",
+  "development": {
+    "dev": "6bae9c6b5fc06837c725f8fe423305e1de6f929d6c9792360c975a9e585ec6f7",
+    "dev2": "2c3e295598cbcba9aaa845aea12b9e92b6324903e0a5b9f0b68dc99999b1857d"
+  },
+  "generator_sha256": "89de2af897e54522c8b193e25b670b8aea85c4af6e67016a524dda819e332fe0",
+  "method_arms": [
+    "self",
+    "immediate",
+    "full",
+    "method_full",
+    "generic",
+    "relation",
+    "autoprofiler",
+    "argus",
+    "fovea",
+    "method",
+    "no_search",
+    "no_binding"
+  ],
+  "method_hashes": {
+    "artifacts/gates/versions/v5/design.json": "d7e9b2012d26ddee242dd7ab4133187148592d5f551c11a7ccefee900d705d86",
+    "artifacts/gates/versions/v5/nav_weights.json": "7c5f2c0f393c4fef310b4b13b2ee72dff014417cb90083e23297d2c3518062c3",
+    "artifacts/gates/versions/v5/retest.json": "c0a0cde0b95c08b708e980deea034316ea546ec2719d937163ce448ec8f54f75",
+    "artifacts/gates/versions/v5/scoring.md": "275ea9266e388d14383541978431b95304cd6da02db428592a864e65b02eb591",
+    "artifacts/gates/versions/v5/secondary_protocol.md": "f65818de04378cc223b9640304309e572379e3d969c3d3f044099e079e74bfb5",
+    "scripts/v4_score.py": "03e3ecc6bdbdc36f2004473e0b3c791e591a4ced5404d725160ad95ae6421a43",
+    "scripts/v4_trials.py": "fcf2cb1a5a1b9c3bcd37eb6f0467f7e783d1a133620b622e3d5bf1603486289e",
+    "scripts/v5_actor.py": "66345024279ead17ec5aa782fb8cd6a4212a637a8597f47f83c2302bba1e08cb",
+    "scripts/v5_data_audit.py": "db105bc08a73bfab8e197e3226624f47e8c7816f7aa9001b64addc928abf11f8",
+    "scripts/v5_evaluation_tables.py": "b0c71f014a8f5e3da65c4dc7d36c54768fea9ef456637fee059281b159056a5d",
+    "scripts/v5_lookahead.py": "692e0d65ec91036b949b31fbc2f1aab6625f57eed67fc908a812c0cf788b8b36",
+    "scripts/v5_mechanism.py": "1cea531479c0c3aaf1258d02c92bd38cf5845ac3cb2b5cd86543bb24b3541635",
+    "scripts/v5_methods.py": "577c06234fcec5f3c5d4f003fe66b4994e424df1650328c41a63a16c77f2a541",
+    "scripts/v5_prefix.py": "ca45a378e0d35811de278a092cbc923eccadcea4ccde4f67216b45df6092828a",
+    "scripts/v5_score.py": "1a4f268fc9fdeeb303c453ca1b1a2975fdb5bca46eef3da1120675dd7d72b4c4",
+    "scripts/v5_source_study.py": "2cd0b68dfc22f8a0b925a9fe27da63eef86e8fd3737c248066059bd6e48c1a03",
+    "scripts/v5_trials.py": "76645ed95d40e50d132164b9111182a08c810e31cb1bc76471cb5ed3ce3d434d",
+    "src/v5_worlds.py": "89de2af897e54522c8b193e25b670b8aea85c4af6e67016a524dda819e332fe0"
+  },
+  "model": {
+    "actual_backend_tokens_available": false,
+    "effort": "medium",
+    "groups_per_session": 2,
+    "incremental_usd_limit": 0,
+    "max_pages": 8,
+    "model": "gpt-6.1-terra",
+    "native_only": true,
+    "review_elapsed_seconds": 7200,
+    "review_model_submissions": 200
+  },
+  "n": 28,
+  "primary_estimand": "paired group-mean core F1 difference for executable full method minus the unconstrained strong GPT agent under identical legal starts and maximum page budget",
+  "prior_outcomes": {
+    "retest_rationale": "Freeze the configuration that actually produced the complete independent dev2 reports. Four dev2 groups: method 8 of 18 core facts vs generic 7 of 18, paired macro F1 +0.02885, no measurable difference with binding off. Same-material structured and unrestricted direct readers each recovered 18 of 18. Earlier unchanged development yielded 8/21 vs 7/21, interval crossed zero. The revised source program acquired fewer constructor witnesses than the original cover policy on dev2, and the latter remains a registered module control. We retain the candidate as a falsifiable end-to-end system, with no assurance it outperforms other methods. No extra billing or learned policy used in primary. Independent paired design, true sample size n is calculated from the two cohorts."
+  },
+  "search_variant": "bridge",
+  "size": {
+    "development_sd": {
+      "dev": 0.22268351561556854,
+      "dev2": 0.05769230769230771
+    },
+    "n": 28,
+    "planned_halfwidth": 0.08634765311205453,
+    "sd": 0.22268351561556854,
+    "target": 0.09
+  },
+  "statistical_plan": {
+    "bootstrap_draws": 10000,
+    "multiplicity": "confirmatory F1 contrast vs generic; all other contrasts and multidimensional goals descriptive",
+    "primary": "paired social-group effect with paired bootstrap CI; add paired block-of-two session sensitivity and stratified results",
+    "scope": "sampling uncertainty within the generator; shared templates and common judge errors limit external validity",
+    "seed": 184605
+  }
+}

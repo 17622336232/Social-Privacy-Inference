@@ -1,0 +1,7 @@
+{
+  "accelerator_used": false,
+  "train_family_world_manifest_sha256": "407bb1be853eac465fa9fee14fa593bd86dd47005d5e4badddb4e520ba95c790",
+  "trained_weights_sha256": "081025ad970e0159f33f6a30a49062affd0402c3c49f408d7a72a6d0eee21406",
+  "training_process_cpu_seconds": 0.958,
+  "transport": "local numpy CPU linear algebra; OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1"
+}

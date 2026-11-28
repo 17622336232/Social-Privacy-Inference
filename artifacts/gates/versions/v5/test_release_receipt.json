@@ -1,0 +1,14 @@
+{
+  "catalog_sha256": "083a302b4dd7e08a5d0f8c73e44444f8bb07a5ad63c1837f3704ae5ea15369f3",
+  "freeze_sha256": "e9145f7cecc2841d669ed8362cc90bfd974a763072de7994e2f6d6eae1f05959",
+  "monotone": true,
+  "note": "Retrospective local clock audit on original workspace, before packaging. Last stamp uses persisted native session first_read_utc. Times within this release refer to UTC.",
+  "order": {
+    "catalog_seal": "2026-11-28T16:17:12.077584+00:00",
+    "first_inventory_response": "2026-11-28T16:13:42.508509+00:00",
+    "first_trial_first_read": "2026-11-28T16:17:34.567744+00:00",
+    "first_world": "2026-11-28T16:12:26.436923+00:00",
+    "freeze_file": "2026-11-28T16:12:26.433599+00:00",
+    "last_world": "2026-11-28T16:12:26.556133+00:00"
+  }
+}

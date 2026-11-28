@@ -1,0 +1,3 @@
+metric,groups,group_mean,ci_low,ci_high,draws
+jaccard,4,1.0,1.0,1.0,10000
+common_unit_f1,4,1.0,1.0,1.0,10000

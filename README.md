@@ -4,14 +4,26 @@
 
 [中文结论](artifacts/final_report.md) · [研究进度](PROGRESS.md) · [数据与阶段协议](CODEX_TASK.md) · [配对结果](artifacts/paper/diagnosis_v2/results.json)
 
-## 当前可以复现什么
+## V5 独立正式测试
+
+28 个独立组、336 份开放事实报告已完成盲评。共同全文 GPT 恢复 139/139 个核心事实，同为 8 页的通用 GPT 和首个冻结候选分别恢复 64、54 个。另八个新开发组用于验证后续方法。
+
+[完整进度](PROGRESS.md) · [十二个正式条件](artifacts/paper/v5/test/end_to_end.csv) · [组级置信区间](artifacts/paper/v5/test/paired_intervals.csv) · [资源用量](artifacts/paper/v5/test/resource_costs.csv)
+
+公开版提供方法、配置、程序和合成汇总指标。公开生成器使用独立的演示随机种子。复跑原 V4/V5 冻结测试需要私有复现包中的原程序、数据、盲评回执与访问轨迹。
+
+## 当前开发入口
+
+运行 `python scripts/run_pipeline.py --phase develop --resume` 继续已登记的合成开发实验；`--phase all --resume --offline` 离线复算本轮并检查是否满足正式启动条件。[独立开发试验](artifacts/paper/development_v3/report_zh.md) · [最新进展](PROGRESS.md)
+
+## 历史 v2 实验
 
 四组可导航合成社交图用于对比真实 GPT 的选页轨迹。独立编写的机制材料、从 SynthPAI 固定版本抽取的普通讨论，以及额外编写的修复对照用于检验事件对应和人物归属。公开仓库提供源码、实验登记、脱敏表格、证据摘要和成本。完整输入、评价端真值、模型原始回答、访问轨迹和争议记录由私有复现包交付。
 
 在公开检出中运行 `python scripts/run_pipeline.py --phase verify --resume --offline`，可核对已发布结果的哈希。完整私有复现包包含该次实验的逐例材料。Python 3.12 下安装 `requirements.txt` 后执行：
 
 ```bash
-python scripts/run_pipeline.py --phase all --resume --offline
+python scripts/run_pipeline.py --phase replay --resume --offline
 python scripts/run_pipeline.py --phase verify --resume --offline
 ```
 

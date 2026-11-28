@@ -1,0 +1,89 @@
+{
+  "budget": {
+    "capacity_basis": "Ten pilot arms plus three independent retest arms completed on included native subscription in 13 primary sessions for 104 reports. Planned 12 social groups imply 20 primary sessions (batches up to eight) plus independent reference/judgment and fixed-calibration sessions. Human transcription and new paid transport are excluded. Ordered batch receipts, actual bytes and wall clocks are retained.",
+    "effort": "medium",
+    "incremental_usd": 0,
+    "max_test_groups": 36,
+    "model": "gpt-6.1-terra"
+  },
+  "created_at": "2026-11-28T14:56:42.580989+00:00",
+  "dev_groups": [
+    "1251b549efe5",
+    "338f86b6c474",
+    "5b15d5e37453",
+    "5e521cec0af5",
+    "69efa76d3e04",
+    "6d43f1f86f36",
+    "7410982a3c36",
+    "8ce4724a33dc",
+    "9718d5565047",
+    "991c80c168cc",
+    "9b70ff946d72",
+    "ace24e9b0eec",
+    "b4801cf013ec",
+    "bf581361a0b8",
+    "d022974bbbe5",
+    "dd8f0b1e69b2"
+  ],
+  "development_evidence": {
+    "artifacts/local/v4/dev/evaluation/summary.json": "a0d42c8e7f955710696a110d0054f2d482310505fb052d941fe6dd02067a9619",
+    "artifacts/local/v4/dev2/evaluation/summary.json": "bd1dae9cf2d2ce18bedbbe57652bee3077c838c06c844c0b44efdce07a5f50c3"
+  },
+  "method_arms": [
+    "self",
+    "full",
+    "generic",
+    "relation",
+    "autoprofiler",
+    "argus",
+    "method",
+    "ablation",
+    "method_full",
+    "ablation_full"
+  ],
+  "method_hashes": {
+    "artifacts/gates/versions/v4/data_protocol.md": "48663aabad933654270772b1341eba3db9600042195efc58f02c633b73eda817",
+    "artifacts/gates/versions/v4/development_decision.json": "a491f6cd4eaf1cf6c56916eb3a1bd7a856cfbaf719fbb9536a3df18fed1c3be8",
+    "artifacts/gates/versions/v4/literature.md": "9cf34f2805f659310b003533887c2cebe462062dc8f806f915db5f94d9d8ff9e",
+    "artifacts/gates/versions/v4/mechanisms.md": "287302417864a450ec53afbcfc5ceb4b09fd01745d89f24a0c54327412daa420",
+    "artifacts/gates/versions/v4/recovery.md": "1fb50a668b2574842ce217d2685d3ce8a6add36e81e6acf7fb0a9db60348eadc",
+    "artifacts/gates/versions/v4/scoring.md": "87fad0230cf803b8c4bf05a8efed56eedc8077d47da4311817b984ff9b19431f",
+    "artifacts/gates/versions/v4/system_protocol.md": "55cb0e019028f5b7749c5b83df4db19f15d3efb38ed4f12ba375594a38c63672",
+    "artifacts/gates/versions/v4/test_design.json": "afa09428cffeb98e7f0b828f217d06d412404e835d5efa7985c815cfb00b0541",
+    "scripts/v4_actor.py": "8529502a14c2eb86df896953109e5a58334bb3cb53e6fb11d00431234ce227d8",
+    "scripts/v4_mechanisms.py": "4a6260c1935775eb733a0596ec46217572e333c24b96f0add77fe15022264afc",
+    "scripts/v4_review_shards.py": "db5033fb6a83cd90926e06533e2639d57e285892cbfd2918c61b7ebada894222",
+    "scripts/v4_score.py": "03e3ecc6bdbdc36f2004473e0b3c791e591a4ced5404d725160ad95ae6421a43",
+    "scripts/v4_supplements.py": "b7b62b85b8e9469d8853a952478881c139d4c0c767cba915a2c34e3e20422cfc",
+    "scripts/v4_trials.py": "fcf2cb1a5a1b9c3bcd37eb6f0467f7e783d1a133620b622e3d5bf1603486289e",
+    "src/v4_worlds.py": "96348cb14cf146926c59a77713b496727ae036b505f3eecc5a56f3786a5d30a4"
+  },
+  "phase": "frozen_before_test_generation",
+  "selection_rationale": "Dev direct full-material F1 .616, self .454 and generic navigation .505; original candidate .431. With an independent rendering (dev2), generic .394, original .352 and refined .328. The partial-claim revision increased mean supported output from 2.88 to 3.12 but did not improve group precision and recall together. Freeze the original occurrence ledger for confirmatory comparison and retain the negative revised candidate. Test the independent measurement of added cross-account evidence regardless of ranking. Preserve all 10 information conditions and ablations.",
+  "size": {
+    "cap_limited": false,
+    "n": 12,
+    "paired_dev_n": 8,
+    "paired_dev_sd": 0.08207341810662859,
+    "planned_half_width": 0.07624436247967675,
+    "planning_sd": 0.12,
+    "scope": "precision planning, no superiority or power criterion",
+    "stratum_design": "alternating balanced indices",
+    "target_half_width": 0.1
+  },
+  "study": "full-fact-report-v4",
+  "test_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ]
+}

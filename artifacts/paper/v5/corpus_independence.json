@@ -1,0 +1,13 @@
+{
+  "author_strings_spanning_multiple_groups": 0,
+  "comment": "Public display-string overlap is a dataset check; account identity is namespaced by group. Occurrence, template and real-world validity are different questions. Both naturalistic and controlled synthetic data use the same authored generation grammar.",
+  "distinct_public_author_strings": 1085,
+  "groups": 108,
+  "split_counts": {
+    "dev": 4,
+    "dev2": 4,
+    "dev3": 8,
+    "test": 28,
+    "train": 64
+  }
+}

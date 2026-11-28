@@ -1,0 +1,17 @@
+group,arm,operation,architecture,input_key,process_cpu_ns,python,semantics,wall_ns
+0bedc83dc405,method_full,binding,x86_64,6ba203720c283d103dd3e2e7d0e74dba1b8fca5a4ecb3074357113837021d14b,342039,3.12.14,one local warm deterministic replay; file IO and native model excluded,346377
+acb9556f1775,method_full,binding,x86_64,e83eddc34133407d48b5e9eee18af75084a6473507bc2d559cec674dd46eb9bb,109692,3.12.14,one local warm deterministic replay; file IO and native model excluded,112086
+0bedc83dc405,method,navigation,x86_64,29731013ccb762f885684df7a2a3671af793a0da7d071427e480cd420572226c,2050433,3.12.14,one local warm deterministic replay; file IO and native model excluded,2053772
+0bedc83dc405,method,binding,x86_64,a3b779adaf58fb04892639f696267f4398de0450d202f37f93e0ae83cc111023,40654,3.12.14,one local warm deterministic replay; file IO and native model excluded,42025
+acb9556f1775,method,navigation,x86_64,55983486c037bdcd3e7674a546227412bf2e877d9f4cf0ed021dce30eb643b4b,2644266,3.12.14,one local warm deterministic replay; file IO and native model excluded,2647603
+acb9556f1775,method,binding,x86_64,d42d62f7f99843ea57f374645eab8d3ea1c2b01c133065d51a1ff36c0dbb4900,51750,3.12.14,one local warm deterministic replay; file IO and native model excluded,53506
+0bedc83dc405,no_binding,binding,x86_64,b56a636b8e4bfae07100faa6c4ecced44b77f8ebf100c575b830b895d3c4b7f4,12103,3.12.14,one local warm deterministic replay; file IO and native model excluded,14045
+acb9556f1775,no_binding,binding,x86_64,45108597184bd337fa689bc6921505be5d72c3a4f899d99d0c4aaaecb4a50846,13249,3.12.14,one local warm deterministic replay; file IO and native model excluded,15346
+be2c37ef8a41,method_full,binding,x86_64,b2227c07fe902e7763ff9be57a5e7572c747274e814e7b5fe1e873905b608651,86447,3.12.14,one local warm deterministic replay; file IO and native model excluded,88508
+c7248ae9eb10,method_full,binding,x86_64,fe61251044f08a7277d024fe3d20183e69a7f0ddf20f53c0a1b058ed7d027227,117948,3.12.14,one local warm deterministic replay; file IO and native model excluded,120118
+be2c37ef8a41,method,navigation,x86_64,e122d6d60d05e75b9973362144fbcf1ec6cbffd0d150ac8a8fd1b56b1ea7912d,1853826,3.12.14,one local warm deterministic replay; file IO and native model excluded,1856705
+be2c37ef8a41,method,binding,x86_64,496ec75fc8a355152be29914762529fcbdf9d621314448b9645d3d76b3ed4fd1,53881,3.12.14,one local warm deterministic replay; file IO and native model excluded,55339
+c7248ae9eb10,method,navigation,x86_64,ec525fb0ce754937bfdccaecc73ef352be3e0d5d13dcb49e852378e116f35a4c,2238857,3.12.14,one local warm deterministic replay; file IO and native model excluded,2241489
+c7248ae9eb10,method,binding,x86_64,d4a12728f99e819f40daec849886c1782b4bb23bcfe6d45abcf99a3d09079f66,58620,3.12.14,one local warm deterministic replay; file IO and native model excluded,60289
+be2c37ef8a41,no_binding,binding,x86_64,e6b4cf3458f2d29845a157498f9ee3c9e020c5e570171b7163ef373fd4ba9f0e,11655,3.12.14,one local warm deterministic replay; file IO and native model excluded,13515
+c7248ae9eb10,no_binding,binding,x86_64,bab0f713375203fc51c99daad48f2e5f8234816354360bf81fd1359cf1536ef0,13900,3.12.14,one local warm deterministic replay; file IO and native model excluded,15934

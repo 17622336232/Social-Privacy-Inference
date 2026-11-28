@@ -1,0 +1,11 @@
+{
+  "candidate":"method",
+  "candidate_revision":"original",
+  "primary_baseline":"generic",
+  "variance_cohort":"dev2",
+  "method_arms":["self","full","generic","relation","autoprofiler","argus","method","ablation","method_full","ablation_full"],
+  "training_choice":"retain_frozen",
+  "training_rationale":"Only 16 independently sampled development groups are available. The earlier ordinary-prefix endpoint audits did not support a stable learned target, and sampled artificial perfect-information acquisition scores are not the returns of real readers. The revised policy did not improve dev2 F1. No supervised module or model-specific training was selected.",
+  "selection_rationale":"Dev direct full-material F1 .616, self .454 and generic navigation .505; original candidate .431. With an independent rendering (dev2), generic .394, original .352 and refined .328. The partial-claim revision increased mean supported output from 2.88 to 3.12 but did not improve group precision and recall together. Freeze the original occurrence ledger for confirmatory comparison and retain the negative revised candidate. Test the independent measurement of added cross-account evidence regardless of ranking. Preserve all 10 information conditions and ablations.",
+  "budget":{"model":"gpt-6.1-terra","effort":"medium","incremental_usd":0,"max_test_groups":36,"capacity_basis":"Ten pilot arms plus three independent retest arms completed on included native subscription in 13 primary sessions for 104 reports. Planned 12 social groups imply 20 primary sessions (batches up to eight) plus independent reference/judgment and fixed-calibration sessions. Human transcription and new paid transport are excluded. Ordered batch receipts, actual bytes and wall clocks are retained."}
+}

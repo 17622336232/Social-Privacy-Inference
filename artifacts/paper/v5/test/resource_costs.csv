@@ -1,0 +1,13 @@
+split,arm,reports,policy_visits,group_mean_visits,additional_opens,additional_native_sessions,sealed_answer_turns,input_bytes,output_bytes,summed_wall_s,standalone_answer_turns,standalone_input_bytes,standalone_output_bytes,standalone_stage_wall_s,semantics,backend_tokens,backend_only_latency,incremental_usd
+test,self,28,,,,14,14,119306,10321,148.885833,14,119306,10321,148.869285,own transactions,,,0
+test,immediate,28,,,,14,14,179723,10394,169.681243,14,179723,10394,169.668244,own transactions,,,0
+test,full,28,,,,14,14,1210197,18578,438.75847699999997,14,1210197,18578,438.738246,own transactions,,,0
+test,method_full,28,,,,14,14,1227095,66049,735.928692,14,1227095,66049,735.866574,own transactions,,,0
+test,generic,28,224,8.0,224,14,112,905544,27952,761.7275930000001,112,905544,27952,761.7111,own transactions,,,0
+test,relation,28,224,8.0,224,14,14,278736,8454,142.991866,14,278736,8454,142.978139,own transactions,,,0
+test,autoprofiler,28,224,8.0,224,14,112,922830,29383,785.325222,112,922830,29383,785.311709,own transactions,,,0
+test,argus,28,224,8.0,224,14,112,924320,30186,764.629821,112,924320,30186,764.616716,own transactions,,,0
+test,fovea,28,224,8.0,224,14,14,288509,9327,151.365905,14,288509,9327,151.352257,own transactions,,,0
+test,method,28,224,8.0,224,14,14,310990,28349,272.456564,14,310990,28349,272.427607,own transactions,,,0
+test,no_search,28,224,8.0,0,14,14,295029,30985,291.321054,112,922554,47982,887.453254,generic navigation through last decision plus separate extraction,,,0
+test,no_binding,28,224,8.0,0,0,0,0,0,0,14,310990,28349,272.427607,same model extraction and navigation as method,,,0

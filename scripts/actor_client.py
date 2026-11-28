@@ -24,7 +24,10 @@ def show(ticket,op,value=None):
         meta=load(folder/'control.json'); state=load(folder/'state.json')
         if op=='submit':
             if (folder/'raw.txt').exists():
-                if (folder/'raw.txt').read_text()==value:return {'saved':True}
+                if (folder/'raw.txt').read_text()==value:
+                    # A process may have stopped between the raw and parsed writes.
+                    if not (folder/'answer.json').exists():save(folder/'answer.json',json.loads(value))
+                    return {'saved':True}
                 raise ValueError('already submitted')
             parsed=json.loads(value)
             if not isinstance(parsed,dict):raise ValueError('response must be JSON object')

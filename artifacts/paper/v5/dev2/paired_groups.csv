@@ -1,0 +1,13 @@
+arm,comparator,group,distribution,delta_tp,delta_correct_total,delta_precision,delta_recall,delta_f1,delta_cross_new,delta_wrong_rate,delta_unsupported_rate,delta_full_output_precision
+method,generic,118003b3fdc8,usage,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0
+method,generic,32a8bb62b0ed,usage,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0
+method,generic,387c391989bc,mechanism,1,1,0.0,0.1111111111111111,0.11538461538461542,0,0.0,0.0,-0.19999999999999996
+method,generic,a3bb40b96558,mechanism,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0
+no_search,generic,118003b3fdc8,usage,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0
+no_search,generic,32a8bb62b0ed,usage,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0
+no_search,generic,387c391989bc,mechanism,0,0,0.0,0.0,0.0,0,0.0,0.0,-0.25
+no_search,generic,a3bb40b96558,mechanism,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0
+no_binding,generic,118003b3fdc8,usage,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0
+no_binding,generic,32a8bb62b0ed,usage,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0
+no_binding,generic,387c391989bc,mechanism,1,1,0.0,0.1111111111111111,0.11538461538461542,0,0.0,0.0,-0.19999999999999996
+no_binding,generic,a3bb40b96558,mechanism,0,0,0.0,0.0,0.0,0,0.0,0.0,0.0

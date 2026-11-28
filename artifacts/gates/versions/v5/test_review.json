@@ -1,0 +1,7 @@
+{
+  "decision": "new_candidate",
+  "evidence": "28 held-out groups: method vs generic paired macro-F1 -0.07263, interval [-0.12873,-0.01418]. Method retrieved 54 and generic 64 of 139 core facts while both read all their acquired core. No-binding yields identical paired F1. AutoProfiler text adaptation has the highest online F1 (0.65044).",
+  "limitations": "Finite synthetic generator and narrow recoverable ordinary facts; no incidence or accuracy for real subjects. Binding and source costs remain separately reported. 29 noncore constructed propositions not placed in strict denominator.",
+  "next": "Evaluate pre-implemented grounded lookahead and a direct final reader against generic and the highest accessible online baseline on every group of a separate development cohort.",
+  "summary_sha": "5f1c77ca5f76c81b2261b53c6f59f6439cb747b8caf8b174a3bd16e5832fdbd4"
+}

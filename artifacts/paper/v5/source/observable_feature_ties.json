@@ -1,0 +1,10 @@
+{
+  "group_mean_feature_oracle": 0.9781063843563843,
+  "group_mean_oracle": 1.108270202020202,
+  "groups": 48,
+  "informative": 331,
+  "interpretation": "Oracle best feature-vector bucket with uniform tie breaking versus best legal action at that prefix. Uses actual train-family forced short continuations, not open-report F1. This diagnoses representation insufficiency; richer prose may remain informative.",
+  "irreducible_top_action_gap_for_this_feature_map": 116,
+  "mixed_feature_tie_prefixes": 149,
+  "prefixes": 612
+}

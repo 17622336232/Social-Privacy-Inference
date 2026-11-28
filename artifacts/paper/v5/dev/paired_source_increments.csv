@@ -1,0 +1,10 @@
+stratum,measure,larger_source,smaller_source,groups,total_difference,mean_difference,ci95_low,ci95_high,groups_with_gain,groups_with_loss,draws
+all,audited_witness,core_full,core_plus_immediate,4,9.0,2.25,0.75,3.5,3,0,10000
+mechanism,audited_witness,core_full,core_plus_immediate,2,4.0,2.0,0.0,4.0,1,0,10000
+usage,audited_witness,core_full,core_plus_immediate,2,5.0,2.5,2.0,3.0,2,0,10000
+all,audited_witness,core_full,core_self,4,11.0,2.75,0.75,5.0,3,0,10000
+mechanism,audited_witness,core_full,core_self,2,6.0,3.0,0.0,6.0,1,0,10000
+usage,audited_witness,core_full,core_self,2,5.0,2.5,2.0,3.0,2,0,10000
+all,audited_witness,core_plus_immediate,core_self,4,2.0,0.5,0.0,1.5,1,0,10000
+mechanism,audited_witness,core_plus_immediate,core_self,2,2.0,1.0,0.0,2.0,1,0,10000
+usage,audited_witness,core_plus_immediate,core_self,2,0.0,0.0,0.0,0.0,0,0,10000

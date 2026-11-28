@@ -27,7 +27,23 @@ def required_tickets():
     if not (WORK/'proof_boundaries.json').is_file():return None
     for case in load(WORK/'proof_boundaries.json'):refs.update(a['ticket'] for a in case['arms'].values())
     return refs
-def execute(offline=True):
+def execute(offline=False,resume=True):
+    from scripts.development_v3 import execute as develop
+    return develop(offline,resume=resume)
+
+def isolated_replay():
+    # The historical writer also emits PROGRESS and gate records. Run it inside
+    # a disposable project copy so an old study cannot roll back active science.
+    from tempfile import TemporaryDirectory
+    import shutil,subprocess
+    with TemporaryDirectory(prefix="historical-diagnosis-") as tmp:
+        dest=Path(tmp)/"project"
+        shutil.copytree(ROOT,dest,ignore=shutil.ignore_patterns(".git","__pycache__"))
+        cmd=[sys.executable,"-c","from scripts.diagnosis_pipeline import replay; import json; c,r=replay(True); print(json.dumps(r)); raise SystemExit(c)"]
+        proc=subprocess.run(cmd,cwd=dest,text=True,stdout=subprocess.PIPE)
+        return proc.returncode,json.loads(proc.stdout.splitlines()[-1])
+
+def replay(offline=True):
     refs=required_tickets()
     if refs is None:
         state={'status':'PRIVATE_REPLAY_INPUTS_REQUIRED','human_status':'HUMAN_VALIDATION_PENDING','details':'Use the complete development reproduction bundle or materialize the listed inputs and registered independent output receipts. Public integrity can be checked with --phase verify.'}
@@ -55,22 +71,7 @@ def execute(offline=True):
     cpu_analytic=time.process_time()-cpu
     s=output(n,sem,free,repair,c,card);write(s);save(PUBLIC/'SHA256SUMS',checksums())
     save(WORK/'cpu_replay.json',{'cpu_seconds_deterministic_scoring':cpu_analytic,'excludes_native_model':True})
-    gs=load(ART/'gates/gate_status.json')
-    for gate,status,scope,evid in [
-        ('G1','PARTIAL','程序真值检查与双会话盲核已执行。正式双分布导航样本量未达到。','paper/diagnosis_v2/quality.csv'),
-        ('G2','PASS','公共读者在关键页与合法替代页的成对控制上有原文支持。','paper/diagnosis_v2/branches.csv'),
-        ('G3','PARTIAL','强 GPT 同页、同档模型比较已执行。冻结方案已登记，实际后端 token 未回传。','paper/diagnosis_v2/systems.csv'),
-        ('G4','SCIENTIFIC_NO_SIGNAL','配对复测和独立机制控制均未验证优于强 GPT 的完整主张。','paper/diagnosis_v2/results.json'),
-        ('G5','PARTIAL','缺少正式规模的机制覆盖与有竞争力的开发证据。','gates/formal_launch_review.json')]:
-        gs[gate]={'status':status,'scope':scope,'evidence':evid}
-    save(ART/'gates/gate_status.json',gs)
-    st=load(ART/'status.json')
-    st.update(stages=gs,overall='BOUNDED_DEVELOPMENT_NEGATIVE',formal_test_runs=0,submission_ready=False,
-              checkpoint='paper/diagnosis_v2/results.json',resume='python scripts/run_pipeline.py --phase all --resume --offline',
-              public_recovery_command='python scripts/run_pipeline.py --phase verify --resume --offline',
-              human_review='HUMAN_VALIDATION_PENDING',human_blocks_synthetic=False,raw_replay_available_in_public_checkout=False,scientific_no_signal=True)
-    save(ART/'status.json',st)
-    return 0,{'status':st['overall'],'new_experimental_receipts':s['cost']['responses'],'formal_allowed':s['gates']['formal_allowed'],'formal_jobs':0,'human_blocks_synthetic':False}
+    return 0,{'status':'HISTORICAL_REPLAY_COMPLETE','archived_responses':s['cost']['responses'],'formal_jobs':0}
 def formal(offline=True):
     state=review(ART)
     if not state['launch_allowed']:return 3,{'status':'FORMAL_NOT_AUTHORIZED','checks':state['checks'],'dispatched':0}

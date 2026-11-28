@@ -1,0 +1,19 @@
+{
+  "binding_variant": "bind_project",
+  "budget_pages_including_root": 8,
+  "effort": "medium",
+  "hypothesis": "Grounding visible-source forecasts of immediate and one-step-follow-on marginal evidence will improve final core F1 under identical legal menus and cap. Use the unrestricted common final reader.",
+  "method_arms": [
+    "generic",
+    "autoprofiler",
+    "method"
+  ],
+  "model": "gpt-6.1-terra",
+  "n": 8,
+  "primary": "paired group macro F1 method minus generic; also compare AutoProfiler text adapter",
+  "scope": "Eight complete blind development groups; independently sized formal replication allowed to obtain an informative negative. Fixed-event module and prefix quality curves already run for the 28 group study. This follow-up changes source acquisition only and does not re-test the structured reader. Do not pool different models or cohorts.",
+  "search_variant": "lookahead",
+  "secondary": "acquired supported facts, raw all-assertion support, realised cost, new facts, acquired vs reported, alternative-action forecast calibration",
+  "split": "dev3",
+  "success": "Report paired group and two-group block intervals, 97.5% family sensitivity, all synthetic strata. Equal or worse quality and cost on independent cohorts rejects an advantage. No retuning after second freeze."
+}

@@ -38,8 +38,16 @@ def synthetic_quality(art, quality):
 
 
 def search_choice_supported(art, comparison):
-    if comparison.get("selected_search") != "frozen_A":
+    if comparison.get("selected_search") not in ("frozen_A", "registered_alternative"):
         return comparison.get("real_BQ_labels") is True
+    if comparison.get("selected_search")=="registered_alternative":
+        record=comparison.get("selection_record")
+        if not evidence_file_matches(art,record):return False
+        selected=load(Path(art)/record["path"])
+        return (selected.get("training")=="none" and selected.get("no_learning_advantage_claim") is True
+                and selected.get("all_dev_versions_retained") is True
+                and all(evidence_file_matches(art,selected.get(k)) for k in
+                        ("method_spec","development_comparison","cost_record","selection_rule")))
     ref=comparison.get("frozen_decision_record")
     if not evidence_file_matches(art,ref):
         return False
@@ -90,8 +98,13 @@ def review(art):
     evidence("G2","gates/solver_fixed_cases.json",lambda r:r["passed"],"局部固定因子与穷举最优/反解释相符")
     evidence("G2","pilot/reader_gate_evidence.json",reader,"同一真实强模型读充分材料，报告服务、误断言、引用及覆盖")
     evidence("G3","pilot/comparison_gate_evidence.json",compar,"来源搜索、同材料对齐及完整强 GPT 配对")
-    evidence("G4","pilot/repair_gate_evidence.json",lambda r:r["scientific_decision"]=="confirm" and
-             r["documented_effect_or_tradeoff"] and r["all_dev_versions_retained"],"预登记开发修复及确认价值")
+    def confirmation_value(r):
+        if not r["all_dev_versions_retained"]:return False
+        if r["scientific_decision"]=="confirm":return r["documented_effect_or_tradeoff"]
+        return (r["scientific_decision"]=="confirm_measurement" and
+                all(evidence_file_matches(art,r.get(k)) for k in
+                    ("registered_estimand","development_precision","source_sampling_protocol")))
+    evidence("G4","pilot/repair_gate_evidence.json",confirmation_value,"预登记开发修复及确认价值")
     evidence("G5","pilot/full_workload.json",lambda r:r["measured_rate"]>0 and r["estimated_hours"]<=r["authorized_hours"] and
              r["incremental_usd"]==0 and r["no_paid_credits"] and r["request_bound"]>0,"执行实测、零新增费用及工作量上限")
     evidence("G5","freeze_manifest.json",locked,"真实冻结记录、独立组名单与评分版本")

@@ -1,0 +1,6 @@
+split,arm,reports,policy_visits,group_mean_visits,additional_opens,additional_native_sessions,sealed_answer_turns,input_bytes,output_bytes,summed_wall_s,standalone_answer_turns,standalone_input_bytes,standalone_output_bytes,standalone_stage_wall_s,semantics,backend_tokens,backend_only_latency,incremental_usd
+dev,full,4,,,,2,2,158091,2367,44.332278,2,158091,2367,44.330384,own transactions,,,0
+dev,method_full,4,,,,2,2,160505,10307,108.158175,2,160505,10307,108.153202,own transactions,,,0
+dev,generic,4,32,8.0,32,2,16,132818,3907,79.789375,16,132818,3907,79.787493,own transactions,,,0
+dev,method,4,32,8.0,32,2,2,44627,5167,41.923505,2,44627,5167,41.92017,own transactions,,,0
+dev,no_binding,4,32,8.0,0,0,0,0,0,0,2,44627,5167,41.92017,same model extraction and navigation as method,,,0

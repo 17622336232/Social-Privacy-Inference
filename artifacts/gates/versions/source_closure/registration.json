@@ -1,0 +1,8 @@
+{
+  "issue": "Target role now correct, but 1/4 positive/negative assertions omits event anchor. Blind reader cites a reply stating '7月10日那回' without identifying the activity. Other dates/roles correct.",
+  "hypothesis": "A shared output contract requiring independently understandable citations will recover the missing event anchor without altering task or scoring.",
+  "intervention": "Append one generic sentence instructing each complete source set to establish event, date, identity and actual participation where applicable. Do not fill citations in postprocessing. Run every one of the eight fixed packets again in a fresh isolated session, including the four unknown controls.",
+  "pre_registered_n": 8,
+  "thresholds": "unchanged",
+  "actions_if_fails": "Retain all versions; no further tuning on these materials; distinguish role and citation failure; no large-scale study."
+}

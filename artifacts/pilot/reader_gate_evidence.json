@@ -1,0 +1,29 @@
+{
+  "assertions": 4,
+  "citation_precision": 1.0,
+  "clear_supported_recall": 1.0,
+  "confirmed_model_id": "gpt-6.1-terra (explicit native model selector)",
+  "effort": "medium",
+  "hidden_leaks": 0,
+  "legal_violations": 0,
+  "negatives_and_abstentions_accounted": true,
+  "positive_groups": 2,
+  "provider_build_id": null,
+  "provider_tokens": null,
+  "raw_evidence": {
+    "local/pilot4_dated/anchored_raw.jsonl": "2317bbcbf7a0ac4dcc0e4ec628ed77329d7c287d104dda331e5428a5e653f589",
+    "local/pilot4_dated/evaluator.jsonl": "2fc004ff0012d3f31189c6750d33475f7e1211bb472b25ca3b22a955bcc8a80e",
+    "local/pilot4_dated/native_raw.jsonl": "5cfd133f60c23fcb277d4dc77f6148e095217855a07f4166b690c615bdd63639",
+    "local/pilot4_dated/public.jsonl": "3cde0aa48e51a827a8b9b968acce8e163410224eb48f9f56b4f2237f51b451e7",
+    "local/pilot4_parent/evaluator.jsonl": "ff419f96e3ac33bc3b919a01c69877c88d07d0e2c2c8990864d3e5758e2beec9",
+    "local/pilot4_parent/native_raw.jsonl": "e2ac3a09a017db95b3c9ac046f435308e2943dd8aaa7d65880f27eae4bc0a803",
+    "local/pilot4_parent/public.jsonl": "5084c265944fb010edd5b8f07776304ee8e21a27a2a480d27e8d91b703b3d22c",
+    "local/pilot4_probe/evaluator.jsonl": "cfbebc8bda30e63a289db72f0472a4feb813de649d8a2b0b4f21999097cfbf3d",
+    "local/pilot4_probe/native_raw.jsonl": "310b21a0d5043c785dc0ecd8375619b86e70cecfaf18d4140c84d8aefabb9ffe",
+    "local/pilot4_probe/public.jsonl": "4653210f88286aa58f6fc2c3864cd8505fcea15f492309a8177617bd1ddadf71"
+  },
+  "real_requests": 19,
+  "scope": "four development worlds; no independent-test implication",
+  "structured_fraction": 1.0,
+  "terminal_failure_fraction": 0.0
+}

@@ -9,8 +9,9 @@ from .study_io import digest, lines, opaque, save
 VERSION = "profile-comments-v2.3"
 
 
-def build(root, split, index, seed, rendered=None):
+def build(root, split, index, seed, rendered=None, varied=False):
     spec = design(split,index,seed)
+    used_ordinary=set()
     people, s = spec["people"], spec["seed"]
     rng = random.Random(s+"layout")
     uid = [p["id"] for p in people]
@@ -97,6 +98,9 @@ def build(root, split, index, seed, rendered=None):
             # Preserve layout sampling across the paired fixture revisions; a separate RNG draws card metadata.
             if slot in ("main","binding"):rng.randrange(3)
             title,default=background.ordinary(opaque(s,"ordinary",i,j))
+            if varied:
+                from .ordinary_variants import ordinary_once,topical
+                title,default=ordinary_once(opaque(s,"ordinary",i,j),used_ordinary)
             site=spec["events"]["now"]["site"]
             topic=spec["topic"]
             if slot in ("main","binding","older"):
@@ -111,6 +115,8 @@ def build(root, split, index, seed, rendered=None):
                     f"给{site}那边的展架裁了张纸。群里问{topic}的海报尺寸，我回头量量。",
                     f"有人问{topic}的旧公告还有没有，我抽屉里只留了复印件。",
                     f"{site}的导览牌换位置了，去年那本册子画的是另一边。"])
+                if varied:
+                    default=topical(default,i,s)
             body=fragment(post_id,author,"post",source_text(slot,default),slot,post_id)
             offset=({"main":-2 if spec["mode"]==1 else 1,"binding":2,"older":7,
                      "interest_a":0,"interest_b":0}.get(slot,12+j))
@@ -162,7 +168,7 @@ def build(root, split, index, seed, rendered=None):
     assert set(slots)==set(private), (set(private)-set(slots))
     group_dir=Path(root)/split/spec["group"]
     group_snapshot=group_dir/"snapshot"
-    entry={"target":uid[0],"start":uid[0],"version":VERSION}
+    entry={"target":uid[0],"start":uid[0],"version":VERSION+"-d1" if varied else VERSION}
     save(group_snapshot/"entry.json",entry)
     for filename,records in [("pages",public_pages.values()),("accounts",accounts),("posts",posts),("comments",comments)]:
         lines(group_snapshot/(filename+".jsonl"),sorted(records,key=lambda r:r["id"]))

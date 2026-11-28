@@ -1,0 +1,58 @@
+{
+  "citations": {
+    "assertion_precision": 1.0,
+    "assertions": 4,
+    "clear_cases": 4,
+    "clear_supported_recall": 1.0,
+    "correct_positive_groups": 2,
+    "counts": {
+      "C": 4,
+      "appropriate_unknown": 4
+    },
+    "real_new_responses": 8,
+    "registered": 8,
+    "roles_correct": 8
+  },
+  "dated": {
+    "assertion_precision": 0.75,
+    "assertions": 4,
+    "clear_cases": 4,
+    "clear_supported_recall": 0.75,
+    "counts": {
+      "C": 3,
+      "E": 1,
+      "appropriate_unknown": 4
+    },
+    "real_new_responses": 3,
+    "registered": 8,
+    "roles_correct": 8
+  },
+  "flat": {
+    "assertion_precision": 1.0,
+    "assertions": 2,
+    "clear_cases": 3,
+    "clear_supported_recall": 0.6666666666666666,
+    "counts": {
+      "C": 2,
+      "appropriate_unknown": 3,
+      "missed_clear": 1
+    },
+    "real_new_responses": 6,
+    "registered": 6,
+    "roles_correct": 5
+  },
+  "parents": {
+    "assertion_precision": 1.0,
+    "assertions": 2,
+    "clear_cases": 3,
+    "clear_supported_recall": 0.6666666666666666,
+    "counts": {
+      "C": 2,
+      "appropriate_unknown": 3,
+      "missed_clear": 1
+    },
+    "real_new_responses": 2,
+    "registered": 6,
+    "roles_correct": 5
+  }
+}

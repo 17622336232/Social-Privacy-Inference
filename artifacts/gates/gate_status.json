@@ -10,9 +10,9 @@
     "status": "PARTIAL"
   },
   "G2": {
-    "evidence": "model_inventory.json",
-    "scope": "尚未取得可独立计分的强 GPT 实验响应。",
-    "status": "RESOURCE_BLOCKED"
+    "evidence": "pilot/reader_gate_evidence.json",
+    "scope": "明确材料阅读达标；待验证实际页面提取、事件对应和归属",
+    "status": "PARTIAL"
   },
   "G3": {
     "scope": "尚无完整强 GPT 访问策略配对与真实 B/Q 监督",

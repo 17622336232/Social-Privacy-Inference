@@ -1,0 +1,52 @@
+{
+  "ancestor": "artifacts/generated/pilot4-673fafadf4ef970e",
+  "base": "artifacts/generated/pilot4-revised-5134f4d6d34f0215",
+  "distribution": "balanced_mechanism",
+  "groups": [
+    {
+      "accounts": 11,
+      "comments": 63,
+      "group": "2e54205888a0a8fc4762",
+      "index": 0,
+      "pages": 68,
+      "posts": 45,
+      "rendering": "externally rendered disclosure text",
+      "snapshot_sha": "f56b93521a4aeafc9d1203d4863c40e3d8dc009dbb050df9d1b740dfddd57c19",
+      "split": "pilot"
+    },
+    {
+      "accounts": 8,
+      "comments": 48,
+      "group": "ffb369697375929c388c",
+      "index": 1,
+      "pages": 45,
+      "posts": 30,
+      "rendering": "externally rendered disclosure text",
+      "snapshot_sha": "4dfba64f3be4811ff95d7949b44c92f0a2f2a5541ee07fec1d8457f16e0a0c3d",
+      "split": "pilot"
+    },
+    {
+      "accounts": 11,
+      "comments": 77,
+      "group": "10fb2a9a6411048fd132",
+      "index": 2,
+      "pages": 66,
+      "posts": 43,
+      "rendering": "externally rendered disclosure text",
+      "snapshot_sha": "3b1a68dc0279f29d3224979f088394e26663c36f749f52a67d4469e5a105a090",
+      "split": "pilot"
+    },
+    {
+      "accounts": 8,
+      "comments": 44,
+      "group": "decffbd840691b46485b",
+      "index": 3,
+      "pages": 35,
+      "posts": 23,
+      "rendering": "externally rendered disclosure text",
+      "snapshot_sha": "06e257c1985aa66e9d3bf09ada24742947eba30877893e7cf730fe92a176e25e",
+      "split": "pilot"
+    }
+  ],
+  "independent_test": false
+}

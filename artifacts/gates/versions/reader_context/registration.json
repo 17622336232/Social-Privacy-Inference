@@ -1,0 +1,9 @@
+{
+  "experiment": "pilot4_probe_with_parent_v1",
+  "registered_before_follow_up": true,
+  "original_recall": "2/3",
+  "mechanism": "A flattened packet emitted a reply but not its parent text. The parent in the actual snapshot asks which occasion. This may or may not disambiguate; the effect could be zero.",
+  "change": "For each packet retain all chosen originals and add their actual immediate parent, with stable IDs and original thread metadata. No redrafting. Same question, rubric, score, model and effort. Reuse exactly unchanged inputs. Score all six.",
+  "limit_new_requests": 2,
+  "next_if_fails": "Seek independent semantic judgement of ambiguous wording; no retrospective relabel. Use a new registered unequivocal positive and negative control to test generic reading. Retain old scores."
+}

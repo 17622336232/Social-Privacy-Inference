@@ -116,7 +116,7 @@ if __name__=="__main__":
     if args.score:
         b=ART/"local"/args.bundle
         result=score(rows(b/"public.jsonl"),rows(b/"evaluator.jsonl"),rows(args.score))
-        save(ART/"pilot"/(args.bundle+"_scored.json"),result)
+        save(b/"scored.json",result)
     else:
         manifest=load(ART/"worlds/split_manifest.json")
         q,g=prepare(manifest["groups"],ROOT/manifest["base"],args.bundle)

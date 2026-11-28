@@ -113,11 +113,16 @@ def paired(split, rows):
                 sums = np.array([sum(vals) for vals in block_vals])
                 block_low, block_high = np.quantile(sums[indices].sum(axis=1) / sizes[indices].sum(axis=1),
                                                   [.025, .975])
-                output.append(dict(arm=candidate, comparator=comparator, distribution=stratum, metric=metric,
-                                   groups=len(data), recorded_session_blocks=len(block_vals),
-                                   difference=float(np.mean(data)), group_ci_low=float(low),
-                                   group_ci_high=float(high), session_block_ci_low=float(block_low),
-                                   session_block_ci_high=float(block_high), draws=draws))
+                record = dict(arm=candidate, comparator=comparator, distribution=stratum, metric=metric,
+                              groups=len(data), recorded_session_blocks=len(block_vals),
+                              difference=float(np.mean(data)), group_ci_low=float(low),
+                              group_ci_high=float(high), session_block_ci_low=float(block_low),
+                              session_block_ci_high=float(block_high), draws=draws)
+                if split == 'dev3' and stratum == 'all' and metric == 'f1':
+                    # Two primary baseline contrasts get a Bonferroni 97.5% marginal sensitivity.
+                    family_low, family_high = np.quantile(simulated, [.0125, .9875])
+                    record.update(group_ci_97_5_low=float(family_low), group_ci_97_5_high=float(family_high))
+                output.append(record)
     return output
 
 

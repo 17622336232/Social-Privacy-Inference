@@ -154,6 +154,12 @@ def lifecycle(phase,offline=False,resume=True):
                 if not dc.exists():return need('Implement the distinct route in the evidence-linked review and register dev3.json.','New candidate selected.')
                 c=load(dc);work('dev3',c['n'])
                 if not scoring.summary_current('dev3'):return need('Run dev3 blind readers and grade independent development evidence.','Fresh candidate trials active.')
+                disposition=REG/'dev3_review.json'
+                if disposition.exists() and load(disposition).get('status')=='CANDIDATE_FAILED':
+                    if load(disposition).get('summary_sha256')!=sha(scoring.ev('dev3')/'summary.json'):
+                        raise ValueError('dev3 retirement does not match sealed results')
+                    return result('CANDIDATE_FAILED','Retired the V5 lookahead after independent development; V6 branches remain active.',
+                                  'python scripts/run_pipeline.py --study v6 --phase all --resume')
                 decision=REG/'development_decision2.json'
                 if not decision.exists():return need('Assess the new candidate against the registered comparators and resource budget; record decision2.', 'Development review needed.')
                 frozen=lock_study(['dev3'],load(decision),True);stage='test2';continue

@@ -1,0 +1,12 @@
+{
+  "accounts": 64,
+  "average_uniform_at_eight": 1.240478515625,
+  "average_upper_at_eight": 5.5,
+  "constructor_facts": 50,
+  "executed_source_model_trials_required": true,
+  "fragments": 440,
+  "independent_groups": 8,
+  "limits": "Eight development groups only. All have at least one constructor external fact. Formal generation must also include zero external-fact and insufficient-evidence groups. Independent evidence audit and blind judgments are reported separately from constructor labels.",
+  "pages": 264,
+  "works": 136
+}

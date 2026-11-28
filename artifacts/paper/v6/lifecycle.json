@@ -1,0 +1,16 @@
+{
+  "initial_alignment_batches_sealed": 16,
+  "model_agents_running": 0,
+  "next_action": "Explicitly authorized local resumption only. Read MIGRATION.md.",
+  "paused_utc": "2026-11-28T18:03:55.246876+00:00",
+  "project_complete": false,
+  "projection_native_batches_sealed": 0,
+  "queue_supervisors_running": 0,
+  "resume": "python scripts/run_pipeline.py --study v6 --phase all --resume",
+  "source_reports_registered": 40,
+  "source_reports_sealed": 24,
+  "status": "USER_PAUSED",
+  "temporal_retest_batches_registered": 16,
+  "temporal_retest_batches_sealed": 7,
+  "v5_previous_candidate": "CANDIDATE_FAILED"
+}

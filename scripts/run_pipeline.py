@@ -105,13 +105,27 @@ def review():
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--study",choices=["v5","v4","v3"],default="v5",help="full-report research or historical bounded v3 development")
+    p.add_argument("--study",choices=["v6","v5","v4","v3"],default="v5",help="full-report research or historical bounded v3 development")
     p.add_argument("--config",type=Path,default=ROOT/"example_config.yaml")
     p.add_argument("--phase",choices=["all","prepare","pilot","verify","reader","test","develop","replay"],default="all")
     p.add_argument("--resume",action="store_true")
     p.add_argument("--offline",action="store_true",help="run local diagnostics only, even with an included subscription")
     p.add_argument("--once",action="store_true",help="advance all locally runnable V5 work, then print the current native research queue and return")
     args=p.parse_args()
+    if args.study in ("v5", "v6") and args.phase in ("all", "develop", "test", "prepare"):
+        pause = ART / "local" / args.study / "user_pause.json"
+        if pause.is_file() and load(pause).get("status") == "USER_PAUSED":
+            print(json.dumps({"status": "USER_PAUSED", "study": args.study, "project_complete": False}))
+            return 0
+    if args.study=="v6" and args.phase in ("develop","prepare","all","test"):
+        if args.phase=="test":
+            print(json.dumps({"status":"FORMAL_NOT_READY","reason":"V6 candidates require independent development and a frozen test roster."}))
+            return 75
+        from scripts.v6_queue import stage, watch
+        if args.once or args.offline or args.phase=="prepare":
+            print(json.dumps(stage(),ensure_ascii=False))
+            return 0
+        return watch()
     if args.study=="v5" and args.phase in ("develop","all","test"):
         if not args.offline and not args.once:
             from scripts.v5_watch import supervise

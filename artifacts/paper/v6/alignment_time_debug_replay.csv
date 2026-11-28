@@ -1,0 +1,13 @@
+version,scope,reference,kind,n,correct,macro_f1,same_f1,false_merge,false_split,same_withheld,wrong_attribution,unsupported_attribution,unknown_correct,unknown_total
+frozen,same dev material and same original extraction; retrospective,construction,pairs,64,60,0.958041958041958,0.9090909090909091,0,4,0,0,0,8,8
+frozen,same dev material and same original extraction; retrospective,reference,pairs,64,52,0.8257575757575757,0.9090909090909091,0,4,0,0,0,8,8
+frozen,same dev material and same original extraction; retrospective,agreement,pairs,56,52,0.9494949494949495,0.9090909090909091,0,4,0,0,0,8,8
+partial_time,same dev material and same original extraction; retrospective,construction,pairs,64,58,0.8961038961038961,1.0,0,0,0,0,0,8,8
+partial_time,same dev material and same original extraction; retrospective,reference,pairs,64,50,0.7455436720142603,1.0,0,0,0,0,0,8,8
+partial_time,same dev material and same original extraction; retrospective,agreement,pairs,56,50,0.8741258741258742,1.0,0,0,0,0,0,8,8
+frozen,same dev material and same original extraction; retrospective,construction,roles,56,54,0.9763655462184874,,0,0,0,0,0,16,16
+frozen,same dev material and same original extraction; retrospective,reference,roles,56,46,0.8115842490842491,,0,0,0,0,0,8,8
+frozen,same dev material and same original extraction; retrospective,agreement,roles,48,46,0.9632936507936508,,0,0,0,0,0,8,8
+partial_time,same dev material and same original extraction; retrospective,construction,roles,56,56,1.0,,0,0,0,0,0,16,16
+partial_time,same dev material and same original extraction; retrospective,reference,roles,56,48,0.8333333333333333,,0,0,0,0,0,8,8
+partial_time,same dev material and same original extraction; retrospective,agreement,roles,48,48,1.0,,0,0,0,0,0,8,8

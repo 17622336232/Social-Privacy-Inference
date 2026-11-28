@@ -1,0 +1,71 @@
+{
+  "groups": [
+    {
+      "auroc": 0.6898148148148148,
+      "concordant": 74.5,
+      "group": "460c785dfdcc88dae673",
+      "negative": 36,
+      "pairs": 108,
+      "positive": 3
+    },
+    {
+      "auroc": 0.7866666666666666,
+      "concordant": 59.0,
+      "group": "f42fd79f67a24b8c7207",
+      "negative": 25,
+      "pairs": 75,
+      "positive": 3
+    },
+    {
+      "auroc": 0.9206349206349206,
+      "concordant": 58.0,
+      "group": "44d2dc46b102267cf580",
+      "negative": 21,
+      "pairs": 63,
+      "positive": 3
+    },
+    {
+      "auroc": null,
+      "concordant": 0,
+      "group": "187281a639fe6beedb5a",
+      "negative": 30,
+      "pairs": 0,
+      "positive": 0
+    },
+    {
+      "auroc": 0.7586206896551724,
+      "concordant": 66.0,
+      "group": "9e01cb1fddcda4727352",
+      "negative": 29,
+      "pairs": 87,
+      "positive": 3
+    },
+    {
+      "auroc": 0.84,
+      "concordant": 63.0,
+      "group": "c3778c1ce96b3fc91299",
+      "negative": 25,
+      "pairs": 75,
+      "positive": 3
+    },
+    {
+      "auroc": 0.6531531531531531,
+      "concordant": 72.5,
+      "group": "5ff7f36d9e678a2a3e2a",
+      "negative": 37,
+      "pairs": 111,
+      "positive": 3
+    },
+    {
+      "auroc": null,
+      "concordant": 0,
+      "group": "d66e006b7edf651d1b28",
+      "negative": 23,
+      "pairs": 0,
+      "positive": 0
+    }
+  ],
+  "macro_auroc": 0.7748150408207879,
+  "source": "card title only; leave-one-group-out; smoothed empirical title rate; synthetic fixture only",
+  "valid_group_count": 6
+}

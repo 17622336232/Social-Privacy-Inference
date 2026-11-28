@@ -3,41 +3,68 @@
     {
       "evidence": "gates/implementation_audit.json",
       "gate": "G0",
-      "requirement": "audit-completed record",
-      "result": "PASS"
+      "requirement": "实现与论文主张逐项审计",
+      "result": "PASS",
+      "sha256": "4c41827cbfd32c0b80398cbd4c8ecdb1fd73fb762b1d4580c1ea285e3c8d1412"
+    },
+    {
+      "evidence": "new_protocol_smoke_report.json",
+      "gate": "G1",
+      "requirement": "新版8组导航、引用与恢复",
+      "result": "PASS",
+      "sha256": "dc8169a7f92d5dbe2e87fb1f68f83bc906eaf1195966207097873e97bc4c607b"
     },
     {
       "evidence": null,
       "gate": "G1",
-      "requirement": "four-to-24 natural pilot opportunities and independent QA",
-      "result": "FAIL"
+      "requirement": "分层机会、独立核验、4组闭环及24组机制审计",
+      "result": "FAIL",
+      "sha256": null
+    },
+    {
+      "evidence": "gates/solver_fixed_cases.json",
+      "gate": "G2",
+      "requirement": "局部固定因子与穷举最优/反解释相符",
+      "result": "PASS",
+      "sha256": "889e853719fcbd04dbe24f16b22275c200e0f0e0e2db27e4543dde1777401333"
     },
     {
       "evidence": null,
       "gate": "G2",
-      "requirement": "real strong-reader raw validation with denominators and reliable shared system",
-      "result": "FAIL"
+      "requirement": "同一真实强模型读充分材料，报告服务、误断言、引用及覆盖",
+      "result": "FAIL",
+      "sha256": null
     },
     {
       "evidence": null,
       "gate": "G3",
-      "requirement": "fixed-material and equal-budget strong model comparisons",
-      "result": "FAIL"
+      "requirement": "来源搜索、同材料对齐及完整强 GPT 配对",
+      "result": "FAIL",
+      "sha256": null
     },
     {
       "evidence": null,
       "gate": "G4",
-      "requirement": "reviewed development tradeoffs plus registered repair history",
-      "result": "FAIL"
+      "requirement": "预登记开发修复及确认价值",
+      "result": "FAIL",
+      "sha256": null
     },
     {
       "evidence": null,
       "gate": "G5",
-      "requirement": "frozen data, real resource plan and versioned evaluation lock",
-      "result": "FAIL"
+      "requirement": "执行实测、零新增费用及工作量上限",
+      "result": "FAIL",
+      "sha256": null
+    },
+    {
+      "evidence": null,
+      "gate": "G5",
+      "requirement": "真实冻结记录、独立组名单与评分版本",
+      "result": "FAIL",
+      "sha256": null
     }
   ],
-  "formal_test_groups_generated": 0,
   "launch_allowed": false,
-  "reason": "No validated independent formal manifest, development comparison and authorized scaling plan. This development runner cannot launch a formal test."
+  "reason": "Required development and freeze evidence checked at invocation",
+  "test_jobs_dispatched_by_review": 0
 }

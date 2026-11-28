@@ -11,7 +11,7 @@
         "atoms": 3,
         "certified_optimum": true,
         "lower": 4,
-        "seconds": 0.001711,
+        "seconds": 0.002123,
         "solution": {
           "binding.pronoun": "p",
           "role.p.post": "unknown",
@@ -30,7 +30,7 @@
         "atoms": 3,
         "certified_optimum": true,
         "lower": 6,
-        "seconds": 0.001978,
+        "seconds": 0.00198,
         "solution": {
           "binding.pronoun": "p",
           "role.p.post": "present",
@@ -51,7 +51,7 @@
       "atoms": 3,
       "certified_optimum": true,
       "lower": 6,
-      "seconds": 0.002901,
+      "seconds": 0.002128,
       "solution": {
         "binding.pronoun": "p",
         "role.p.post": "present",
@@ -69,7 +69,7 @@
         "atoms": 3,
         "certified_optimum": true,
         "lower": 4,
-        "seconds": 0.002375,
+        "seconds": 0.003282,
         "solution": {
           "binding.pronoun": "p",
           "role.p.post": "present",
@@ -88,7 +88,7 @@
         "atoms": 3,
         "certified_optimum": true,
         "lower": 5,
-        "seconds": 0.003939,
+        "seconds": 0.00402,
         "solution": {
           "binding.pronoun": "p",
           "role.p.post": "present",
@@ -109,7 +109,7 @@
       "atoms": 3,
       "certified_optimum": true,
       "lower": 5,
-      "seconds": 0.002386,
+      "seconds": 0.002515,
       "solution": {
         "binding.pronoun": "p",
         "role.p.post": "present",

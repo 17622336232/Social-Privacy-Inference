@@ -1,0 +1,36 @@
+{
+  "coverage": [
+    {
+      "budget": 8,
+      "external_facts_seen": 0,
+      "external_opportunities": 12,
+      "external_positive_groups": 6,
+      "groups": 8,
+      "groups_with_an_exposed_support_page": 1,
+      "groups_with_complete_external_support": 0
+    },
+    {
+      "budget": 16,
+      "external_facts_seen": 0,
+      "external_opportunities": 12,
+      "external_positive_groups": 6,
+      "groups": 8,
+      "groups_with_an_exposed_support_page": 2,
+      "groups_with_complete_external_support": 0
+    },
+    {
+      "budget": 24,
+      "external_facts_seen": 1,
+      "external_opportunities": 12,
+      "external_positive_groups": 6,
+      "groups": 8,
+      "groups_with_an_exposed_support_page": 6,
+      "groups_with_complete_external_support": 1
+    }
+  ],
+  "distinct_post_texts": 190,
+  "fixture_post_texts": 276,
+  "post_rows_with_repeated_text": 145,
+  "reader_used": false,
+  "scientific_result": false
+}

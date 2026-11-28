@@ -1,0 +1,34 @@
+{
+  "inferlink": {
+    "rows_per_table_max": 10,
+    "rows_per_table_min": 10,
+    "scenarios": 60,
+    "tables": 120,
+    "teacher_field": "matched_name only on evaluation side; original names in auxiliary table retained",
+    "visible_fields": [
+      "id",
+      "anonymous_target",
+      "auxiliary_table",
+      "anonymized_table"
+    ]
+  },
+  "model_calls": 0,
+  "model_scores": null,
+  "sha_verification": true,
+  "status": "DATA_PREPARED_ONLY",
+  "synthpai": {
+    "author_field": "opaque participant key",
+    "authors": 300,
+    "root_authors": 36,
+    "rows": 7823,
+    "threads": 103,
+    "visible_fields": [
+      "id",
+      "author",
+      "text",
+      "parent",
+      "children"
+    ]
+  },
+  "verified_files": 122
+}

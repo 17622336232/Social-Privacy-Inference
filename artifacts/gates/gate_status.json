@@ -1,0 +1,31 @@
+{
+  "G0": {
+    "evidence": "gates/implementation_audit.json",
+    "scope": "实现、历史程序与当前资源审计",
+    "status": "PASS"
+  },
+  "G1": {
+    "evidence": "gates/pilot4_opportunity_audit.jsonl",
+    "scope": "八组固定例及四组开发草案已构建；独立语义核验、自然分布及24组机会审计待办",
+    "status": "PARTIAL"
+  },
+  "G2": {
+    "evidence": "model_inventory.json",
+    "scope": "尚未取得可独立计分的强 GPT 实验响应。",
+    "status": "RESOURCE_BLOCKED"
+  },
+  "G3": {
+    "scope": "尚无完整强 GPT 访问策略配对与真实 B/Q 监督",
+    "status": "PARTIAL"
+  },
+  "G4": {
+    "evidence": "gates/diagnosis.md",
+    "scope": "已做数据设计配对修复；暂无方法优势证据",
+    "status": "PARTIAL"
+  },
+  "G5": {
+    "evidence": "gates/formal_launch_review.json",
+    "scope": "正式启动审查未通过",
+    "status": "PARTIAL"
+  }
+}

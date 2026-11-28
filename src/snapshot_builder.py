@@ -3,9 +3,10 @@ import random
 from datetime import date, timedelta
 from pathlib import Path
 from .scenarios import BACKGROUND, design
+from . import background
 from .study_io import digest, lines, opaque, save
 
-VERSION = "profile-comments-v2.1"
+VERSION = "profile-comments-v2.2"
 
 
 def build(root, split, index, seed, rendered=None):
@@ -93,8 +94,10 @@ def build(root, split, index, seed, rendered=None):
             if i==1 and j==main_pos:slot="main"
             if i==2 and j==bind_pos:slot="binding"
             if i==4 and j==old_pos and "older" in private:slot="older"
-            if slot=="main":title=rng.choice(["记上一笔","存一份记录","这次的手记"])
-            if slot=="binding":title=rng.choice(["翻翻笔记","留一张","一页手记"])
+            # Preserve layout sampling across the paired fixture revisions; a separate RNG draws card metadata.
+            if slot in ("main","binding"):rng.randrange(3)
+            title=background.title(opaque(s,"card",i,j),[item[0] for item in BACKGROUND]+["一页手记","存一份记录","翻翻笔记"])
+            default=background.body(opaque(s,"ordinary",i,j))
             body=fragment(post_id,author,"post",source_text(slot,default),slot,post_id)
             offset=({"main":-2 if spec["mode"]==1 else 1,"binding":2,"older":7,
                      "interest_a":0,"interest_b":0}.get(slot,12+j))

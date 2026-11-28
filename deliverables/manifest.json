@@ -1,0 +1,23 @@
+{
+  "archives": [
+    {
+      "bytes": 241991,
+      "file": "deliverables/development_data.zip",
+      "files": 153,
+      "sha256": "7560861091957c95dcc0e646c53eb96cdc4283f98b9038f73e8369a5cde68f6e"
+    },
+    {
+      "bytes": 39433,
+      "file": "deliverables/paper_results.zip",
+      "files": 31,
+      "sha256": "3e92fccccdebe94a198d456d16474a75f7a16e1e50500484eef9d644912a9dc3"
+    },
+    {
+      "bytes": 203663,
+      "file": "deliverables/reproduction.zip",
+      "files": 71,
+      "sha256": "11cff5817f58bde4775934deb8f9dcbdee5697e8ee42e8a82dccd48e592b8c5e"
+    }
+  ],
+  "status": "development only"
+}

@@ -92,23 +92,9 @@ def pilot_inputs():
 
 
 def review():
-    checks_to_make=[
-        ("G0","audit-completed record","gates/implementation_audit.json"),
-        ("G1","four-to-24 natural pilot opportunities and independent QA","pilot/mechanism_gate_evidence.json"),
-        ("G2","real strong-reader raw validation with denominators and reliable shared system","pilot/reader_gate_evidence.json"),
-        ("G3","fixed-material and equal-budget strong model comparisons","pilot/comparison_gate_evidence.json"),
-        ("G4","reviewed development tradeoffs plus registered repair history","pilot/repair_gate_evidence.json"),
-        ("G5","frozen data, real resource plan and versioned evaluation lock","freeze_manifest.json")]
-    out=[]
-    for gate,explanation,path in checks_to_make:
-        full=ART/path
-        # Presence is necessary but never sufficient. A frozen-test dispatcher must validate the signed-off evidence.
-        state="PASS" if gate=="G0" and full.is_file() and load(full).get("implementation_inspected") else "FAIL"
-        out.append({"gate":gate,"requirement":explanation,"evidence":path if full.is_file() else None,"result":state})
-    data={"launch_allowed":False,"checks":out,"formal_test_groups_generated":0,
-          "reason":"No validated independent formal manifest, development comparison and authorized scaling plan. This development runner cannot launch a formal test."}
-    save(ART/"gates/formal_launch_review.json",data)
-    return data
+    from src.launch_review import review as evidence_review
+    return evidence_review(ART)
+
 
 
 def main():
@@ -123,9 +109,20 @@ def main():
     if args.phase=="test":
         r=review()
         print(json.dumps(r,ensure_ascii=False))
-        return 3
+        return 3 if not r["launch_allowed"] else 4  # formal dispatch is a later development phase
     manifest=fixture_stage(args.resume)
     pilot_inputs()
+    if args.phase in ("all","pilot","verify"):
+        from scripts.coverage_probe import run as coverage_probe
+        from scripts.prepare_pilot4 import prepare as prepare_pilot4
+        from scripts.title_audit import audit as title_audit
+        from scripts.reader_cases import prepare as reader_packets
+        public_manifest=load(ART/"worlds/split_manifest.json")
+        base=ROOT/public_manifest["base"]
+        coverage_probe(public_manifest["groups"],base)
+        save(ART/"gates/title_audit.json",title_audit(public_manifest))
+        reader_packets(public_manifest["groups"],base,"fixture_probe")
+        prepare_pilot4()
     print(json.dumps({"fixture_groups":len(manifest["specs"]),"input_hash":manifest["source_fingerprint"],"formal_launch":review()["launch_allowed"],"next":"4 independent pilot groups only"},ensure_ascii=False))
     return 0
 

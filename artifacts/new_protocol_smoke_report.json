@@ -158,7 +158,7 @@
       "checks": 608,
       "counterfactual": {
         "public_bytes_identical": true,
-        "public_sha": "cb3253c545b1664fca327379b6ced738f7ef1e6d206280b59d8a1025c8aada82",
+        "public_sha": "f6f3d9dabc32a278adcb7d29343d7083617991e06f8c253741ce3857a3295de7",
         "role_flipped": true,
         "support_identical": true,
         "supported_predictions_identical": true
@@ -322,7 +322,7 @@
       "checks": 432,
       "counterfactual": {
         "public_bytes_identical": true,
-        "public_sha": "e0c071e0aac4b74881511246080f2f2a6d35d0bcaa4ad29d5c32593256a6864a",
+        "public_sha": "6cc8ac86d9416cba65693789de7a5f6cb7a00e1bfe10a2fcde478955c0b8f692",
         "role_flipped": true,
         "support_identical": true,
         "supported_predictions_identical": true

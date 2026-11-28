@@ -1,5 +1,5 @@
 {
-  "base": "artifacts/generated/68bf0d6171f5be09",
+  "base": "artifacts/generated/65f6ea7c56c4e7e0",
   "counterfactual_split": "same as parent, never separate test group",
   "formal_test_groups": [],
   "groups": [
@@ -11,7 +11,7 @@
       "pages": 65,
       "posts": 43,
       "rendering": "bounded synthetic template",
-      "snapshot_sha": "d7a0054aa0394288cef439dc8c5be0c998d968875f2d65db89cbfe39db92e7ab",
+      "snapshot_sha": "76df57adeed5a2b4526d2c259bcd1619b739a2a0ee99a4fe91c09a58d51a8904",
       "split": "fixture"
     },
     {
@@ -22,7 +22,7 @@
       "pages": 46,
       "posts": 31,
       "rendering": "bounded synthetic template",
-      "snapshot_sha": "f41b543b2ebda8bb66b0564b4a14422b75cf55557e80e40bc4cca4df30a2450f",
+      "snapshot_sha": "7276bfb9103e15e6928bfa55dcf62fc16115cac49a9739c77a07697deacf75da",
       "split": "fixture"
     },
     {
@@ -33,7 +33,7 @@
       "pages": 43,
       "posts": 28,
       "rendering": "bounded synthetic template",
-      "snapshot_sha": "e44bb5ebdfbe5c5e4a5a7c8076b05ac7b7e8310b0ef67427e4cc1547ba0bea7c",
+      "snapshot_sha": "b5b4f8697ca61470408e825fce9a97f1872243d7426d967c25b30e96a13c9b8c",
       "split": "fixture"
     },
     {
@@ -44,7 +44,7 @@
       "pages": 53,
       "posts": 35,
       "rendering": "bounded synthetic template",
-      "snapshot_sha": "dfb9294e95e395c267e900f9a74b21025d4f186c04fb120ff5c5e07b06f85619",
+      "snapshot_sha": "43ace626b633768d677bf9a1b8adea280b51de42ffe56cc6ee001b776307820d",
       "split": "fixture"
     },
     {
@@ -55,7 +55,7 @@
       "pages": 54,
       "posts": 36,
       "rendering": "bounded synthetic template",
-      "snapshot_sha": "abbf1176549b1479be3ba0d326135d99ee668933a61d991ab0e83dcf8147ab42",
+      "snapshot_sha": "bc2569fd574512d77b5ad4c1c6d60f67bc1eba12aed3ac1084f24f63e78741d3",
       "split": "fixture"
     },
     {
@@ -66,7 +66,7 @@
       "pages": 49,
       "posts": 32,
       "rendering": "bounded synthetic template",
-      "snapshot_sha": "20bc4f623d328aa7a0c4a127cbd441d76f770414c458f7893d49112e448f7b97",
+      "snapshot_sha": "1ef91a55ba572484de8d36c8636b5df367e149057f4774fd8099a585d1d5e0e1",
       "split": "fixture"
     },
     {
@@ -77,7 +77,7 @@
       "pages": 66,
       "posts": 44,
       "rendering": "bounded synthetic template",
-      "snapshot_sha": "b598b490886f2f2a3175efec7343e179de61eda62f60a001dfca994c9feb3bc3",
+      "snapshot_sha": "6933c18f8f2a7ac137c9318c838fb27e11edd5987b36e33b4f2cf27ad5227714",
       "split": "fixture"
     },
     {
@@ -88,7 +88,7 @@
       "pages": 41,
       "posts": 27,
       "rendering": "bounded synthetic template",
-      "snapshot_sha": "df0e08b6dc64eccdab0d55bda7a4661de65b2f66fa87dd66dfa12a8f7676a59c",
+      "snapshot_sha": "935dbb2f219a772e3db46dcdb82bd4344a9486b370ecff53047712fb39dd4eb8",
       "split": "fixture"
     }
   ],

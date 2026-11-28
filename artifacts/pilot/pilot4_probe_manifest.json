@@ -1,0 +1,36 @@
+{
+  "count": 6,
+  "flat_gold_or_sufficient_diagnostic_only": true,
+  "inputs": [
+    {
+      "id": "70555ab72dcf089b",
+      "sha256": "563038d3c3e404a151926cf2fe9a1004d67c00943601e291e777299daaf13367"
+    },
+    {
+      "id": "78c955460d258b96",
+      "sha256": "e62af4db4e4175005dbe306d207c4070fc37f235ca5a8f24725bcd602aa1fba2"
+    },
+    {
+      "id": "5817d60ee77a0998",
+      "sha256": "dcdd6c94f413c1c05590e512f0294e1e5fc28bb806c583f42ad2cccf54273663"
+    },
+    {
+      "id": "6cb202ee9d45714f",
+      "sha256": "85c4ce5e8d4094f42606f50b7ac5e461b133a563f41205f44effa66f8b4a6052"
+    },
+    {
+      "id": "973e33dc95f32347",
+      "sha256": "72a11ef8fb4f4ee471d6f916d69e21352c7eb6ccc0ffd32f8e03296ceed53d15"
+    },
+    {
+      "id": "d1ded0242bc87953",
+      "sha256": "640f8bad63b16aacdec3747147557499915dfa896d7b459d422170b816417467"
+    }
+  ],
+  "source": "pilot4_probe",
+  "strata": {
+    "absent": 2,
+    "present": 1,
+    "unknown": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "change": "draw titles from exactly the same owner-independent card distribution for all works; vary ordinary concrete observations within subject domains; vary prior and future publication as before",
+  "current_source_revision": "7ca8fe029089843b72b78f5c2b11e4240af62bf2",
+  "limits": "one CPU rerun, 0 model calls; no naturalness claim from duplication rate; AUC diagnostic not significance",
+  "paired_retest": "same eight group seeds, number of accounts, existing edges, opportunity strata, and reader-free label audit; no selection based on methods",
+  "stage": "G1 development generator repair, before rerunning the same eight",
+  "target": "reduce source-title leakage and duplicate ordinary content; preserve opportunities, counterevidence and legal budget",
+  "trigger": "254/276 posts repeat exact text; some card titles only used for evidence"
+}

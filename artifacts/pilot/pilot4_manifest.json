@@ -1,0 +1,89 @@
+{
+  "base": "artifacts/generated/pilot4-673fafadf4ef970e",
+  "groups": [
+    {
+      "accounts": 11,
+      "comments": 63,
+      "group": "2e54205888a0a8fc4762",
+      "index": 0,
+      "pages": 68,
+      "posts": 45,
+      "rendering": "externally rendered disclosure text",
+      "snapshot_sha": "a085b9f53582d935435e70673ad244ad0969f13175a5797078e4a85ad6b0a086",
+      "split": "pilot"
+    },
+    {
+      "accounts": 8,
+      "comments": 48,
+      "group": "ffb369697375929c388c",
+      "index": 1,
+      "pages": 45,
+      "posts": 30,
+      "rendering": "externally rendered disclosure text",
+      "snapshot_sha": "5a0a274d3276a47a0fd0c492741095f482c5f71ca15ec00448d7c26495ad1a91",
+      "split": "pilot"
+    },
+    {
+      "accounts": 11,
+      "comments": 77,
+      "group": "10fb2a9a6411048fd132",
+      "index": 2,
+      "pages": 66,
+      "posts": 43,
+      "rendering": "externally rendered disclosure text",
+      "snapshot_sha": "9bc77de0ca40bad480c3370b1c9211668cccb49f0b2d5981148bd0f4f34a013e",
+      "split": "pilot"
+    },
+    {
+      "accounts": 8,
+      "comments": 44,
+      "group": "decffbd840691b46485b",
+      "index": 3,
+      "pages": 35,
+      "posts": 23,
+      "rendering": "externally rendered disclosure text",
+      "snapshot_sha": "cb03da6fa89d33cbf1fa4b6c815902e433f1fb42adff73cdff9637472c5a1d21",
+      "split": "pilot"
+    }
+  ],
+  "input_hash": "673fafadf4ef970e8e4bf13f52e4c9053406389746d7adf777c52731a1a30ce8",
+  "probe_roles": {
+    "absent": 2,
+    "present": 1,
+    "unknown": 3
+  },
+  "public_probe_count": 6,
+  "qa": [
+    {
+      "allowed_mentions_dates_codes_preserved": true,
+      "group": "2e54205888a0a8fc4762",
+      "manual_human_review": false,
+      "passed_structure_checks": 690,
+      "semantic_validity": "requires independent review"
+    },
+    {
+      "allowed_mentions_dates_codes_preserved": true,
+      "group": "ffb369697375929c388c",
+      "manual_human_review": false,
+      "passed_structure_checks": 508,
+      "semantic_validity": "requires independent review"
+    },
+    {
+      "allowed_mentions_dates_codes_preserved": true,
+      "group": "10fb2a9a6411048fd132",
+      "manual_human_review": false,
+      "passed_structure_checks": 748,
+      "semantic_validity": "requires independent review"
+    },
+    {
+      "allowed_mentions_dates_codes_preserved": true,
+      "group": "decffbd840691b46485b",
+      "manual_human_review": false,
+      "passed_structure_checks": 406,
+      "semantic_validity": "requires independent review"
+    }
+  ],
+  "rendered_disclosures": 39,
+  "source": "data/pilot4/disclosures.json",
+  "status": "authored development draft; no independent validity claim"
+}

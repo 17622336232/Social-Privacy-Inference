@@ -90,3 +90,9 @@ dev2 在八个新的合成组上配对比较通用 agent、原候选和调整后
 下一项工作为完成这两个次级测量，并在新组上比较后续方法、通用代理和首轮最强的 AutoProfiler 文本适配，随后核验完整断言。真人个案单独待本人确认。使用完整私有复现包运行 `python scripts/run_pipeline.py --phase all --resume`，加 `--once` 可查看当前待处理任务。原生订阅会话负责新模型工作，队列负责持久化与继续调度。
 
 固定材料分支已封存 112/112 份组×条件回执。独立参考与生成标签一致的子集包含 224 个事件对和 130 个角色判断。直接 GPT 的同事件 F1 与角色 macro-F1 均为 1.000。结构化方法同事件 F1 为 0.923、角色 macro-F1 为 1.000。两种参考口径的结果与分歧均已保存。[事件与角色分表](artifacts/paper/v5/test/fixed_events.csv) · [按组统计](artifacts/paper/v5/test/mechanism_group_intervals.csv) · [固定材料测试成本](artifacts/paper/v5/test/fixed_event_costs.csv)
+
+### 用户暂停检查点（2026-11-29 01:11 UTC+8）
+
+已将研究代码和主结果同步到 GitHub 的 [895a69c](https://github.com/17622336232/Social-Privacy-Inference/commit/895a69c9fca9ecd0ff7b11df9761f43a92d35ee1)。按用户的后续指令已暂停全部模型子任务和队列监督程序。336 份正式报告及双盲评分、112 份固定材料组×条件结果均完整封存。4/6/8 页前缀的 24 份补充报告已保存，盲评尚未完成。8 个新开发组的来源参考已独立核验，24 份计划报告中已有 8 份封存，其余从各自任务最后接受的步骤恢复。
+
+下一项工作为恢复新开发组中断的模型会话及补充报告盲评。仅在用户要求继续时运行 `python scripts/run_pipeline.py --phase all --resume`。私有复现包包含当前回执和任务清单。

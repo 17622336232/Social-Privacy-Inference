@@ -522,7 +522,7 @@ def build(split):
     arms=set(summary['methods'])
     if arms!=required_arms:
         raise ValueError(f'{split}: evaluated roster differs from registered arms')
-    if formal_split(split) and not (rd/'fixed_events.csv').is_file():
+    if split=='test' and not (rd/'fixed_events.csv').is_file():
         raise ValueError('no frozen fixed-material mechanism results')
     rollout_path=PAPER/'source'/(split+'_source_rollouts.csv')
     oracle_path=PAPER/'source'/(split+'_source_oracle.csv')

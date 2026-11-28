@@ -46,6 +46,8 @@ def lock_study(splits,decision,follow=False):
         model=design['transport'],method_hashes={k:sha(ROOT/k) for k in entries},generator_sha256=sha(ROOT/'src/v5_worlds.py'),
         development={s:sha(scoring.ev(s)/'summary.json') for s in splits},prior_outcomes=dict(retest_rationale=decision.get('rationale')),
         primary_estimand=design['primary_estimand'],statistical_plan=design['inference'])
+    if follow:
+        frozen['scope']=decision['scope']
     save(p,frozen);return frozen
 def material(split,n):
     if not (BASE/split/'worlds_sealed.json').exists():prepare(split,n)
@@ -69,11 +71,14 @@ def record(split,n,allow_trials=True):
             if trials['status']=='complete':out['scoring']=scoring.advance(split)
             elif ref['kind']=='catalog_ready':out['scoring']=scoring.prefetch(split)
             scored=out.get('scoring',{}).get('kind')=='scored'
-        if formal:
+        if split=='test':
             out['mechanism']=mechanism_score(split)
             if 'completed' in out['mechanism'] and not (PAPER/split/'mechanism_group_intervals.csv').exists():
                 from scripts.v5_mechanism_statistics import run as mechanism_statistics
                 mechanism_statistics(split)
+            if 'completed' in out['mechanism'] and not (PAPER/split/'fixed_event_costs.csv').exists():
+                from scripts.v5_event_costs import export as event_costs
+                event_costs(split)
             from scripts.v5_prefix import prefix
             out['prefix']=prefix(split)
     if ref['kind']=='catalog_ready' and not (PAPER/split/'audited_sources.csv').exists():export(split)
@@ -88,6 +93,9 @@ def record(split,n,allow_trials=True):
             from scripts.v5_navigation_evidence import run as navigation_evidence
             export(split);measure(split);rare_errors(split);scope(split);source_uncertainty(split);elapsed(split)
             navigation_evidence(split)
+            if split in ('dev3','test2'):
+                from scripts.v5_forecast_audit import audit as lookahead_audit
+                lookahead_audit(split)
             if not (PAPER/'source'/(split+'_source_rollouts.csv')).exists():evaluate(split,n)
             save(done,dict(summary_sha256=fingerprint))
     return out
@@ -129,10 +137,14 @@ def lifecycle(phase,offline=False,resume=True):
         stage='test'
         while True:
             work(stage,frozen['n'])
-            if not scoring.summary_current(stage) or 'completed' not in stages[stage].get('mechanism',{}) or stages[stage].get('prefix',{}).get('kind')!='scored':
-                return need('Run frozen blind inventories, reports, control arms, fixed-event questions and assertion grading in the listed order.', 'Independent observed outcomes or fixed material questions outstanding.')
+            if not scoring.summary_current(stage):
+                return need('Run frozen blind inventories, reports, controls and assertion grading.', 'Independent observed outcomes outstanding.')
+            secondary_ready=('completed' in stages['test'].get('mechanism',{}) and
+                             stages['test'].get('prefix',{}).get('kind')=='scored')
             conclusion=REG/(stage+'_review.json')
             if not conclusion.exists():
+                if not secondary_ready:
+                    return need('Complete the fixed-event and retained-prefix blind experiments.', 'Primary comparison scored; secondary outcomes outstanding.')
                 waiting.append('Evaluate paired F1, evidence headroom, dominant reading errors and genuinely distinct candidate designs. Register follow-up or a supported exhaustion decision.')
                 return result('FORMAL_TEST_COMPLETE','Independent phase scored; scientific decision is outstanding.',waiting[-1])
             verdict=load(conclusion)
@@ -145,12 +157,19 @@ def lifecycle(phase,offline=False,resume=True):
                 decision=REG/'development_decision2.json'
                 if not decision.exists():return need('Assess the new candidate against the registered comparators and resource budget; record decision2.', 'Development review needed.')
                 frozen=lock_study(['dev3'],load(decision),True);stage='test2';continue
+            if not secondary_ready:
+                return need('Complete the fixed-event and retained-prefix blind experiments.', 'Primary comparison scored; secondary outcomes outstanding.')
             if verdict.get('decision') not in ('supported','bounded_exhaustion'):return need('Evaluate or implement the next evidence-backed candidate from the latest review.','Scientific action remains.')
             if not verdict.get('evidence') or not verdict.get('limitations'):raise ValueError('missing substantive scientific review')
             from scripts.v5_paper import build
-            outputs=build(stage)
             from scripts.v5_english_paper import build as english
-            outputs=list(outputs)+[english(stage)]
+            if stage=='test2':
+                from scripts.v5_familywise import export as familywise
+                familywise()
+            outputs=[]
+            for completed in {'test':('test',), 'test2':('test','test2')}[stage]:
+                outputs.extend(build(completed))
+                outputs.append(english(completed))
             if not outputs or not all(Path(x).is_file() for x in outputs):raise ValueError('paper deliverables incomplete')
             from scripts.v5_case_state import status as case_status
             human=case_status()

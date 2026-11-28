@@ -92,10 +92,10 @@ class Session:
             raise TransportError("cannot guarantee included-only near the account limit")
         return [{"used_percent":w["usedPercent"],"window_minutes":w.get("windowDurationMins")} for w in windows]
 
-    def read(self,q,record,on_dispatch):
+    def read(self,q,record,on_dispatch,prompt=PROMPT,schema=SCHEMA,check_id=True):
         cfg={"model":MODEL,"allowProviderModelFallback":False,"cwd":self.cwd,
              "environments":[],"selectedCapabilityRoots":[],"dynamicTools":[],"approvalPolicy":"never",
-             "sandbox":"read-only","ephemeral":True,"baseInstructions":PROMPT}
+             "sandbox":"read-only","ephemeral":True,"baseInstructions":prompt}
         result=self.rpc("thread/start",cfg)
         if result.get("model")!=MODEL:raise TransportError("provider returned a different model before the turn")
         if result.get("instructionSources"):raise TransportError("thread unexpectedly loaded instruction files")
@@ -105,7 +105,7 @@ class Session:
         on_dispatch(record)
         turn=self.rpc("turn/start",{"threadId":thread,"model":MODEL,"effort":EFFORT,"environments":[],
                       "input":[{"type":"text","text":json.dumps(q,ensure_ascii=False),"text_elements":[]}],
-                      "outputSchema":SCHEMA})
+                      **({"outputSchema":schema} if schema is not None else {})})
         tid=turn["turn"]["id"]
         record["turn_id"]=tid
         final_text=None
@@ -128,7 +128,7 @@ class Session:
         record.update({"seconds":round(time.monotonic()-started,3),"raw_output":final_text})
         try:value=json.loads(final_text)
         except (TypeError,ValueError) as e:raise TransportError("invalid JSON returned") from e
-        if value.get("id")!=q["id"]:raise TransportError("returned wrong input id")
+        if check_id and value.get("id")!=q["id"]:raise TransportError("returned wrong input id")
         record["output"]=value
 
     def close(self):

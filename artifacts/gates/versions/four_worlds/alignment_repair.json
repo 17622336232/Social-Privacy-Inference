@@ -1,0 +1,6 @@
+{
+  "precondition": "Direct GPT got all 14 cross-author pairs right. RJ baseline conflated a caption's claimed concert date with the date actually depicted, producing one false merge and two false splits, all in the correction group. All strategies get 6/6 explicit roles and one undecidable slot.",
+  "change": "Track both event mentioned in the original assertion and event subsequently attributed to the photograph. Ask the same frozen factor reader to produce two scores per pair; cluster caption event using the first, retain second for corrected depiction. Role evidence from retracted caption remains invalid. Freeze positive-evidence rules, alternative-explanation threshold, solver and scoring. Test all four original fixed packets; direct reference retained at its perfect operating point.",
+  "limit": 4,
+  "interpretation": "Matching the best baseline would repair a defect, not establish superiority. Examine absolute F1 and coverage together."
+}

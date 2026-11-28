@@ -1,0 +1,13 @@
+{
+  "annotated_author_attributes": 5,
+  "inferlink": {
+    "bound": 4,
+    "direct": 4
+  },
+  "platform_prevalence": null,
+  "scenarios": 4,
+  "selection": "first four by opaque ID SHA256 per dataset; synthetic development transfer only",
+  "synthpai_authors": 4,
+  "synthpai_metric": "literal top-1 sensitivity; official semantic 0/0.5/1 adjudication reported separately when available",
+  "synthpai_strict_top1": 2
+}

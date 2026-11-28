@@ -1,0 +1,41 @@
+{
+  "actual_BQ_training_labels": 0,
+  "branch_ends_with_registered_external_support": 0,
+  "branch_pairs": {
+    "1": {
+      "n": 4,
+      "nonzero_external": 0,
+      "nonzero_registered_U": 0
+    },
+    "3": {
+      "n": 4,
+      "nonzero_external": 0,
+      "nonzero_registered_U": 0
+    }
+  },
+  "reader": "same frozen model, direct factual readout; diagnostic, not certified R_J training labels",
+  "real_static_reader_responses": 20,
+  "references": [
+    {
+      "budget": 8,
+      "external_acquired": 0,
+      "method": "fifo"
+    },
+    {
+      "budget": 16,
+      "external_acquired": 0,
+      "method": "fifo"
+    },
+    {
+      "budget": 8,
+      "external_acquired": 0,
+      "method": "relationship"
+    },
+    {
+      "budget": 16,
+      "external_acquired": 0,
+      "method": "relationship"
+    }
+  ],
+  "sampled_development_states": 4
+}

@@ -29,11 +29,11 @@
       "sha256": "8bd3c1c0e861b39f6e7521693f73d73307fe269a1262ec4465585f7040949cf1"
     },
     {
-      "evidence": null,
+      "evidence": "pilot/reader_gate_evidence.json",
       "gate": "G2",
       "requirement": "同一真实强模型读充分材料，报告服务、误断言、引用及覆盖",
-      "result": "FAIL",
-      "sha256": null
+      "result": "PASS",
+      "sha256": "af7df5602df0406140ea2a9fcde993739f40b86cd7c15925a1e9beb5832ca4ee"
     },
     {
       "evidence": null,

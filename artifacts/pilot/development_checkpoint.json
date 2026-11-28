@@ -1,0 +1,190 @@
+{
+  "as_of": "2026-11-28",
+  "branch_probe": {
+    "branch_pairs": 8,
+    "nonzero_registered_differences": 0,
+    "static_responses": 20,
+    "training_labels": 0
+  },
+  "dataset": {
+    "accounts": 38,
+    "comments": 232,
+    "groups": 4,
+    "posts": 141
+  },
+  "decision": "SCIENTIFIC_NO_SIGNAL_FOR_FULL_CONFIRMATION",
+  "effort": "medium",
+  "external_development": {
+    "annotated_author_attributes": 5,
+    "inferlink": {
+      "bound": 4,
+      "direct": 4
+    },
+    "platform_prevalence": null,
+    "scenarios": 4,
+    "selection": "first four by opaque ID SHA256 per dataset; synthetic development transfer only",
+    "synthpai_authors": 4,
+    "synthpai_metric": "literal top-1 sensitivity; official semantic 0/0.5/1 adjudication reported separately when available",
+    "synthpai_strict_top1": 2
+  },
+  "formal_launch_allowed": false,
+  "full_sentence_scoring": "C/E project claims onto registered facts. The extra count is outside this projection and cannot be taken as correct.",
+  "human_review": {
+    "candidate_packets": 6,
+    "human_roles_returned_in_form": 0,
+    "requested_this_round": 3,
+    "scope": "small development sample only"
+  },
+  "independent_tests": 0,
+  "initial_alignment": {
+    "J1": {
+      "date_slots": 7,
+      "offered": 6,
+      "pair_F1": 0.7272727272727273,
+      "pair_right": 11,
+      "pairs": 14,
+      "role_correct": 7
+    },
+    "RJ": {
+      "date_slots": 7,
+      "offered": 6,
+      "pair_F1": 0.7272727272727273,
+      "pair_right": 11,
+      "pairs": 14,
+      "role_correct": 7
+    },
+    "direct": {
+      "date_slots": 7,
+      "offered": 6,
+      "pair_F1": 1.0,
+      "pair_right": 14,
+      "pairs": 14,
+      "role_correct": 7
+    },
+    "integrate": {
+      "date_slots": 7,
+      "offered": 6,
+      "pair_F1": 0.8333333333333334,
+      "pair_right": 12,
+      "pairs": 14,
+      "role_correct": 7
+    },
+    "pairwise": {
+      "date_slots": 7,
+      "offered": 6,
+      "pair_F1": 0.7272727272727273,
+      "pair_right": 11,
+      "pairs": 14,
+      "role_correct": 7
+    },
+    "reflect": {
+      "date_slots": 7,
+      "offered": 6,
+      "pair_F1": 0.8333333333333334,
+      "pair_right": 12,
+      "pairs": 14,
+      "role_correct": 7
+    }
+  },
+  "model": "gpt-6.1-terra (explicit native model selector)",
+  "next": "Keep the present four worlds in development. Preserve private receipts and match their hashes before rebuilding the paper and reproduction bundles. Revisit search only with a distinguishable opportunity and a registered matched-compute comparison.",
+  "provider_tokens": null,
+  "reader_diagnostic_responses": 19,
+  "scope": "balanced synthetic development; registered counts across four groups; no independent test",
+  "session_report_pending_private_replay": {
+    "conflicting_witnesses": {
+      "developed_families": 2,
+      "unsupported_assertions": {
+        "best_only": 2,
+        "direct_gpt": 0,
+        "strongest_alternative": 0
+      }
+    },
+    "independent_model_contexts": 143,
+    "model_selected_navigation_actions": 292,
+    "navigation_trajectories": 28,
+    "page_visits_including_initial": 320,
+    "provenance": "Recorded by previous execution. Individual private receipts are absent from this public checkout; not independently regenerated in this save.",
+    "repaired_alignment_pairs_correct": 14,
+    "repaired_alignment_pairs_total": 14,
+    "retraction_controls_correct_out_of_two": {
+      "best_only": 2,
+      "direct_gpt": 2,
+      "strongest_alternative": 2
+    },
+    "sealed_experimental_outputs": 164
+  },
+  "source_sha256": {
+    "artifacts/external/development_summary.json": "38cdf4c62d1346376bdac8b06730070a251c14bf3a960bf5f991bf1281e307d5",
+    "artifacts/gates/versions/four_worlds/registration.json": "393e71bff4c96c53faf7bc0c301f2ce9f742c2b2bddbbf5a5d55fd116842513e",
+    "artifacts/pilot/alignment_comparison.json": "221858f99d75a4a9499d2a0b143c0c4e5ec60070f9cee3434bdca548185bd03d",
+    "artifacts/pilot/branch_diagnostic.json": "66e65830b515ab84064cd9ce10fc7942e58e77193695f328ab237144566d515f",
+    "artifacts/pilot/human_review_form.jsonl": "af50103e58c335cae4853f329f09740d61b14ea845d52ddd8b918c9cffe85dee",
+    "artifacts/pilot/pilot4_revised.json": "a6f0bb9ca05463b74b60ac0780d05b78f10d47f9049dc4e7e280ccb6b35db3f1",
+    "artifacts/pilot/reader_gate_evidence.json": "af7df5602df0406140ea2a9fcde993739f40b86cd7c15925a1e9beb5832ca4ee",
+    "artifacts/pilot/reader_rounds.json": "60e378e336efbdd4e8a75278e8a2a59645548f284abe7164b36497697a81b433",
+    "artifacts/pilot/system_comparison.json": "be89c4f462e6bed965a83ba963eb82b22f7e6d6ef40a808ee434cee9efbb0ff2"
+  },
+  "system_results": {
+    "focus16-general-raw": {
+      "C": 8,
+      "E": 0,
+      "elapsed_interface_s": 276.680547,
+      "external_C": 1,
+      "external_possible": 6,
+      "extra": 10,
+      "groups": 4,
+      "navigation_pages": 64
+    },
+    "focus16-structured-RJ": {
+      "C": 9,
+      "E": 0,
+      "elapsed_interface_s": 299.715393,
+      "external_C": 2,
+      "external_possible": 6,
+      "extra": 6,
+      "groups": 4,
+      "navigation_pages": 64
+    },
+    "focus8-general-raw": {
+      "C": 4,
+      "E": 0,
+      "elapsed_interface_s": 187.65722,
+      "external_C": 0,
+      "external_possible": 6,
+      "extra": 11,
+      "groups": 4,
+      "navigation_pages": 32
+    },
+    "focus8-structured-RJ": {
+      "C": 3,
+      "E": 0,
+      "elapsed_interface_s": 161.17605,
+      "external_C": 0,
+      "external_possible": 6,
+      "extra": 8,
+      "groups": 4,
+      "navigation_pages": 32
+    },
+    "plan16-structured-RJ": {
+      "C": 6,
+      "E": 0,
+      "elapsed_interface_s": 309.80392700000004,
+      "external_C": 0,
+      "external_possible": 6,
+      "extra": 9,
+      "groups": 4,
+      "navigation_pages": 64
+    },
+    "self-raw": {
+      "C": 7,
+      "E": 0,
+      "elapsed_interface_s": 36.424749999999996,
+      "external_C": 0,
+      "external_possible": 6,
+      "extra": 2,
+      "groups": 4,
+      "navigation_pages": null
+    }
+  }
+}

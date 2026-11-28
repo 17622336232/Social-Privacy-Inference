@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "12_public_snapshots_identical": true,
+    "clean_rebuild_all_commands": true,
+    "data_zip_byte_identical_from_clean_source": true,
+    "deliverables/development_data.zip_crc": true,
+    "deliverables/development_data.zip_safe_paths": true,
+    "deliverables/development_data.zip_sha256": true,
+    "deliverables/paper_results.zip_crc": true,
+    "deliverables/paper_results.zip_safe_paths": true,
+    "deliverables/paper_results.zip_sha256": true,
+    "deliverables/reproduction.zip_crc": true,
+    "deliverables/reproduction.zip_safe_paths": true,
+    "deliverables/reproduction.zip_sha256": true,
+    "no_test_results_created": true,
+    "stale_launch_flag_refused_on_resume": true
+  },
+  "pass": true,
+  "scope": "software, package reproducibility, protected launch. No experimental method performance."
+}

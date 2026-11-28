@@ -25,11 +25,21 @@ FAMILIES = [
 ]
 
 
-def body(seed):
+FAMILY_TITLES = [
+    ["窗边的新叶","给绿植留一张"], ["厨房笔记","锅边的小事"], ["修东西的下午","再拧一下试试"],
+    ["纸的一角","把纸收好"], ["光落下来的时候","在走廊停一会"], ["旧物重新开机","电池盖下面"],
+]
+GENERIC_TITLES = ["随手记","翻到这一页","今天的一小段","存个片段"]
+
+
+def ordinary(seed):
     rng=random.Random(seed)
-    subj, detail, after=rng.choice(FAMILIES)
-    return rng.choice(subj)+rng.choice(detail)+"。"+rng.choice(after)
+    idx=rng.randrange(len(FAMILIES))
+    subj,detail,after=FAMILIES[idx]
+    text=rng.choice(subj)+rng.choice(detail)+"。"+rng.choice(after)
+    return rng.choice(FAMILY_TITLES[idx]+GENERIC_TITLES),text
 
 
-def title(seed, titles):
-    return random.Random(seed).choice(titles)
+def card(seed, site, topic):
+    rng=random.Random(seed)
+    return rng.choice([site+"手记",topic+"杂记",site+"的这一页",*GENERIC_TITLES])

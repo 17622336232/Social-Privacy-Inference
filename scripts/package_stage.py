@@ -66,6 +66,8 @@ def main():
     old=load(ART/"gates/versions/v21/coverage_probe.json")
     old_title=load(ART/"gates/versions/v21/title_audit.json")["macro_auroc"]
     title=load(ART/"gates/title_audit.json")["macro_auroc"]
+    comparator=load(ART/"gates/title_audit.json")["within_same_site_posts"]["macro_auroc"]
+    intermediate=load(ART/"gates/versions/v22/title_audit.json")["macro_auroc"]
     counter=load(ART/"new_protocol_smoke_report.json")
     ext=load(ART/"external/report.json") if (ART/"external/report.json").exists() else {}
     gate=load(ART/"gates/formal_launch_review.json")
@@ -97,7 +99,7 @@ def main():
       "两张数据表可由原始轨迹和冻结的合成片段重建。现阶段的合成比例不支持对真实平台频率的估计。","",
       "- `mechanisms.csv` 列出两批开发材料各自的机会、负例、不可判定组和可达规模。",
       "- `engineering_coverage.csv` 列出 FIFO 以同一顺序访问时实际读到的证据；由评价器判可支持性。没有将其记为语言模型的科学成绩。","",
-      f"旧版标题预测外部有效作品的留一组 AUROC 为 {old_title:.3f}；同组复测为 {title:.3f}。能计算组内 AUROC 的组数为 6，其余两组保留，但没有正负配对。","",
+      f"旧版标题预测外部有效作品的留一组 AUROC 为 {old_title:.3f}；随机分配卡片标题后为 {intermediate:.3f}；恢复有主题信息的作者卡片及同主题干扰后为 {title:.3f}。在提到同地点的作品内为 {comparator:.3f}。能计算组内 AUROC 的组数为 6，其余两组保留，但没有正负配对。","",
       dev_text,"","没有独立正式比较。搜索效用、事件/角色提升、费用优势和显著性均未估计。"]
     put(ART/"paper/README.md","\n".join(paper_info)+"\n")
     qa_tasks=[]
@@ -128,7 +130,7 @@ def main():
       "| 数据及真实案例 | 程序分开保存实际参与者、可公开证明的命题、当前已读证据。提供能打开的合成案例、独立角色标签和按组划分。 | 自然分布、人工独立复核、旧抖音原始快照回放均待完成。 |","",
       "## 数据和配对修复","",
       f"8 个工程小组共 {fsum['accounts']} 个合成账号、{fsum['posts']} 篇作品、{fsum['comments']} 条评论；四个首批开发草案含 {psum['accounts']} 个账号、{psum['posts']} 篇作品、{psum['comments']} 条评论。其中 {pilot['rendered_disclosures']} 条披露已单独改写。开发草案的背景仍有模板表达，独立人工语义核验待完成。","",
-      f"标题捷径核查使用相同的八组和固定判分。更换卡片标题的抽样方式后，留一组 AUROC 从 {old_title:.3f} 变为 {title:.3f}。重复正文覆盖的作品从 {old['post_rows_with_repeated_text']}/{old['fixture_post_texts']} 变为 {probe['post_rows_with_repeated_text']}/{probe['fixture_post_texts']}。两版在四种材料视图中的可支持事实数逐组相同。","",
+      f"标题捷径核查使用相同的八组和固定判分。初版标题留一组 AUROC 为 {old_title:.3f}；随机分配标题后为 {intermediate:.3f}，但会出现题文不符。最终版让作者的真实卡片保留主题提示，并加入同主题却无目标证据的独立作品，整体为 {title:.3f}、同地点作品之间为 {comparator:.3f}。这批工程样本仍容易凭题材缩小范围。重复正文覆盖的作品从 {old['post_rows_with_repeated_text']}/{old['fixture_post_texts']} 变为 {probe['post_rows_with_repeated_text']}/{probe['fixture_post_texts']}。两版在四种材料视图中的可支持事实数逐组相同。","",
       "## 模型、外测与未读材料","",dev_text,
       f"辅助数据本轮核验了 {ext.get('verified_files',0)} 个固定哈希文件。SynthPAI 与 InferLink 的模型评分尚未开展。真实账号原始导出没有随工程包提供，真实账号内容未重新采集。","",
       "[两位作者共同支持判断的原文案例](pilot/example.md) · [各项门槛与阻断](gates/gate_status.json) · [实际开发成绩](pilot/paired_development.md)"]

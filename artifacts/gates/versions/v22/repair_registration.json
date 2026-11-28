@@ -1,0 +1,8 @@
+{
+  "change": "store source-authored, topic-compatible card metadata on the work itself. Other authors post topically similar but nonidentifying background. All methods get the same useful and distracting titles.",
+  "expectation": "Improve card/body consistency, preserve legitimate semantic clues and identical view opportunities. A higher title AUROC is not itself a failure.",
+  "fixed_recheck": "same eight engineering groups, same coverage traversal, role strata, support paths, and title probe. No strategy comparison or test runs.",
+  "limits": "one CPU pass; no model requests",
+  "reason": "An independent draw across all titles removes a fixture shortcut but can place food or household titles on unrelated event captions; this would conceal the natural information all search methods should see.",
+  "secondary_diagnostic": "After preserving natural topic information, repeat title-only ranking within works whose own caption mentions the event site, using the same prespecified held-group folds and score. This isolates target-specific ranking from topic detection."
+}

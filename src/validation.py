@@ -22,6 +22,7 @@ def check_group(folder):
     check("only_initial_profile_and_cards",all(a["kind"] in ("open_post","profile_next") for a in start.actions()))
     check("profile_owned_by_target",start.seen[e.start]["owner"]==e.target)
     tags=Counter()
+    cards={r["id"]:r["card_title"] for r in rows(e.snapshot/"posts.jsonl")}
     for p in e.pages.values():
         check("closed_page_schema",set(p)==PAGE)
         for f in p["fragments"]:
@@ -42,6 +43,7 @@ def check_group(folder):
             if a["kind"]=="open_profile":
                 check("comment_author_opens_profile",a["to"] in {f["author"] for f in p["fragments"] if f["kind"]=="comment"})
             if a["kind"]=="open_post":
+                check("preview_is_stored_public_card",a["label"]==cards[a["to"]])
                 check("post_via_owners_card",p["kind"] in ("profile_next","open_profile") and dst["owner"]==p["owner"])
             if a["kind"]=="load_more_comments":
                 check("comment_cursor_post_scoped",p["post"]==dst["post"] and dst["owner"]==p["owner"])

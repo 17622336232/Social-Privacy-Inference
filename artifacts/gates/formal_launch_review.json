@@ -12,7 +12,7 @@
       "gate": "G1",
       "requirement": "新版8组导航、引用与恢复",
       "result": "PASS",
-      "sha256": "dc8169a7f92d5dbe2e87fb1f68f83bc906eaf1195966207097873e97bc4c607b"
+      "sha256": "589a527b9e0cab2825ed0a95957a15a9655821becad50a98efe269f674cc0049"
     },
     {
       "evidence": null,
@@ -26,7 +26,7 @@
       "gate": "G2",
       "requirement": "局部固定因子与穷举最优/反解释相符",
       "result": "PASS",
-      "sha256": "889e853719fcbd04dbe24f16b22275c200e0f0e0e2db27e4543dde1777401333"
+      "sha256": "c14c01e63a031fffedc57e11d33a704d3ef24233bc18e3ce226d6e2359c410f0"
     },
     {
       "evidence": null,

@@ -6,7 +6,7 @@ from .scenarios import BACKGROUND, design
 from . import background
 from .study_io import digest, lines, opaque, save
 
-VERSION = "profile-comments-v2.2"
+VERSION = "profile-comments-v2.3"
 
 
 def build(root, split, index, seed, rendered=None):
@@ -96,8 +96,21 @@ def build(root, split, index, seed, rendered=None):
             if i==4 and j==old_pos and "older" in private:slot="older"
             # Preserve layout sampling across the paired fixture revisions; a separate RNG draws card metadata.
             if slot in ("main","binding"):rng.randrange(3)
-            title=background.title(opaque(s,"card",i,j),[item[0] for item in BACKGROUND]+["一页手记","存一份记录","翻翻笔记"])
-            default=background.body(opaque(s,"ordinary",i,j))
+            title,default=background.ordinary(opaque(s,"ordinary",i,j))
+            site=spec["events"]["now"]["site"]
+            topic=spec["topic"]
+            if slot in ("main","binding","older"):
+                title=background.card(opaque(s,"card",i,j),site,topic)
+            elif slot:
+                title={"target_post":"纸袋里的旧票","school":"空白本从头做","interest_a":"二月的观云本","interest_b":"八月最后一张云"}[slot]
+            elif i not in (0,1,2,4) and j==0:
+                # Competing topical entries are independent posts. They disclose nothing about the target.
+                title=background.card(opaque(s,"card",i,j),site,topic)
+                default=random.Random(opaque(s,"topical",i)).choice([
+                    f"柜台有一张{topic}的旧传单，印的还是上次的版式。",
+                    f"给{site}那边的展架裁了张纸。群里问{topic}的海报尺寸，我回头量量。",
+                    f"有人问{topic}的旧公告还有没有，我抽屉里只留了复印件。",
+                    f"{site}的导览牌换位置了，去年那本册子画的是另一边。"])
             body=fragment(post_id,author,"post",source_text(slot,default),slot,post_id)
             offset=({"main":-2 if spec["mode"]==1 else 1,"binding":2,"older":7,
                      "interest_a":0,"interest_b":0}.get(slot,12+j))
@@ -105,7 +118,7 @@ def build(root, split, index, seed, rendered=None):
             if slot in ("interest_a","interest_b"):
                 body["published"]="2026-03-08" if slot=="interest_a" else "2026-09-03"
             by_owner[author].append((post_id,title))
-            posts.append(body)
+            posts.append(body|{"card_title":title})
             thread=[]
             if i==0 and j==0:
                 for order,guest in enumerate(guest_order):

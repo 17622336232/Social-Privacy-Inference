@@ -1,5 +1,5 @@
 {
-  "checks": 4843,
+  "checks": 5119,
   "deterministic": true,
   "groups": [
     {
@@ -27,6 +27,7 @@
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
         "post_via_owners_card": 43,
+        "preview_is_stored_public_card": 43,
         "profile_cursor_owner_scoped": 7,
         "profile_owned_by_target": 1,
         "resume_excludes_future": 1,
@@ -35,7 +36,7 @@
         "valid_fragment_author": 126,
         "withdrawal_kept": 1
       },
-      "checks": 707,
+      "checks": 750,
       "counterfactual": null,
       "failed": [],
       "group": "460c785dfdcc88dae673"
@@ -66,6 +67,7 @@
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
         "post_via_owners_card": 31,
+        "preview_is_stored_public_card": 31,
         "profile_cursor_owner_scoped": 3,
         "profile_owned_by_target": 1,
         "reply_chain_acyclic": 1,
@@ -75,7 +77,7 @@
         "valid_fragment_author": 95,
         "withdrawal_kept": 1
       },
-      "checks": 539,
+      "checks": 570,
       "counterfactual": null,
       "failed": [],
       "group": "f42fd79f67a24b8c7207"
@@ -108,6 +110,7 @@
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
         "post_via_owners_card": 28,
+        "preview_is_stored_public_card": 28,
         "profile_cursor_owner_scoped": 2,
         "profile_owned_by_target": 1,
         "reply_chain_acyclic": 1,
@@ -117,7 +120,7 @@
         "valid_fragment_author": 93,
         "withdrawal_kept": 1
       },
-      "checks": 529,
+      "checks": 557,
       "counterfactual": null,
       "failed": [],
       "group": "44d2dc46b102267cf580"
@@ -147,6 +150,7 @@
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
         "post_via_owners_card": 35,
+        "preview_is_stored_public_card": 35,
         "profile_cursor_owner_scoped": 4,
         "profile_owned_by_target": 1,
         "resume_excludes_future": 1,
@@ -155,10 +159,10 @@
         "valid_fragment_author": 111,
         "withdrawal_kept": 1
       },
-      "checks": 608,
+      "checks": 643,
       "counterfactual": {
         "public_bytes_identical": true,
-        "public_sha": "f6f3d9dabc32a278adcb7d29343d7083617991e06f8c253741ce3857a3295de7",
+        "public_sha": "8dda8fd7e8db7ec1daa0f25c90e93a37a146474fdaca8b5da2e4d2b5ea5d6865",
         "role_flipped": true,
         "support_identical": true,
         "supported_predictions_identical": true
@@ -191,6 +195,7 @@
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
         "post_via_owners_card": 36,
+        "preview_is_stored_public_card": 36,
         "profile_cursor_owner_scoped": 4,
         "profile_owned_by_target": 1,
         "resume_excludes_future": 1,
@@ -199,7 +204,7 @@
         "valid_fragment_author": 118,
         "withdrawal_kept": 1
       },
-      "checks": 644,
+      "checks": 680,
       "counterfactual": null,
       "failed": [],
       "group": "9e01cb1fddcda4727352"
@@ -230,6 +235,7 @@
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
         "post_via_owners_card": 32,
+        "preview_is_stored_public_card": 32,
         "profile_cursor_owner_scoped": 4,
         "profile_owned_by_target": 1,
         "reply_chain_acyclic": 1,
@@ -239,7 +245,7 @@
         "valid_fragment_author": 111,
         "withdrawal_kept": 1
       },
-      "checks": 619,
+      "checks": 651,
       "counterfactual": null,
       "failed": [],
       "group": "c3778c1ce96b3fc91299"
@@ -272,6 +278,7 @@
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
         "post_via_owners_card": 44,
+        "preview_is_stored_public_card": 44,
         "profile_cursor_owner_scoped": 7,
         "profile_owned_by_target": 1,
         "reply_chain_acyclic": 1,
@@ -281,7 +288,7 @@
         "valid_fragment_author": 133,
         "withdrawal_kept": 1
       },
-      "checks": 764,
+      "checks": 808,
       "counterfactual": null,
       "failed": [],
       "group": "5ff7f36d9e678a2a3e2a"
@@ -311,6 +318,7 @@
         "only_initial_profile_and_cards": 1,
         "opaque_checkpoint": 1,
         "post_via_owners_card": 27,
+        "preview_is_stored_public_card": 27,
         "profile_cursor_owner_scoped": 4,
         "profile_owned_by_target": 1,
         "resume_excludes_future": 1,
@@ -319,10 +327,10 @@
         "valid_fragment_author": 77,
         "withdrawal_kept": 1
       },
-      "checks": 432,
+      "checks": 459,
       "counterfactual": {
         "public_bytes_identical": true,
-        "public_sha": "6cc8ac86d9416cba65693789de7a5f6cb7a00e1bfe10a2fcde478955c0b8f692",
+        "public_sha": "7626340076c19941bbe5d17971c638eaaff6ec1c4f07b2bba796c1441c2b28ab",
         "role_flipped": true,
         "support_identical": true,
         "supported_predictions_identical": true

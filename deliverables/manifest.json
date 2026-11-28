@@ -1,22 +1,22 @@
 {
   "archives": [
     {
-      "bytes": 241991,
+      "bytes": 245260,
       "file": "deliverables/development_data.zip",
       "files": 153,
-      "sha256": "7560861091957c95dcc0e646c53eb96cdc4283f98b9038f73e8369a5cde68f6e"
+      "sha256": "70b83e467ebe5fc5ec74e68f2eafd9c2a19de1c3f8428ed21eee3373a3bf99ee"
     },
     {
-      "bytes": 39433,
+      "bytes": 45511,
       "file": "deliverables/paper_results.zip",
-      "files": 31,
-      "sha256": "3e92fccccdebe94a198d456d16474a75f7a16e1e50500484eef9d644912a9dc3"
+      "files": 35,
+      "sha256": "6ca9b5305c40f42fb0f5c3bf6aec36a3e3e8d5a4d716df95101ce76f9c8ada64"
     },
     {
-      "bytes": 203663,
+      "bytes": 212377,
       "file": "deliverables/reproduction.zip",
-      "files": 71,
-      "sha256": "11cff5817f58bde4775934deb8f9dcbdee5697e8ee42e8a82dccd48e592b8c5e"
+      "files": 76,
+      "sha256": "2ccab04dea0c1c8c27ce5ce3af5d6087e61035060451cf2084e32926406a08fd"
     }
   ],
   "status": "development only"

@@ -8,7 +8,7 @@ from src.evidence import Evidence
 from src.study_io import load,save
 
 
-def audit(manifest):
+def audit(manifest, topical=False):
     groups=[]
     for item in manifest["groups"]:
         e=Evidence(ROOT/manifest["base"]/item["split"]/item["group"])
@@ -18,7 +18,10 @@ def audit(manifest):
                 for ref in g:
                     f=e.fragments[ref["fragment"]]
                     if f["post"] and e.pages[f["post"]]["owner"]!=e.target: relevant.add(f["post"])
-        groups.append([(p["title"],p["id"] in relevant) for p in e.pages.values() if p["kind"]=="open_post" and p["owner"]!=e.target])
+        site=load(e.folder/"private/world_spec.json")["events"]["now"]["site"]
+        groups.append([(p["title"],p["id"] in relevant) for p in e.pages.values()
+                       if p["kind"]=="open_post" and p["owner"]!=e.target and
+                       (not topical or site in e.fragments[p["id"]]["text"])])
     scores=[]
     for i,items in enumerate(groups):
         total=Counter(t for j,g in enumerate(groups) if i!=j for t,y in g)
@@ -30,8 +33,11 @@ def audit(manifest):
         scores.append({"group":manifest["groups"][i]["group"],"positive":len(positives),"negative":len(negatives),
                        "pairs":pairs,"concordant":concordant,"auroc":concordant/pairs if pairs else None})
     valid=[s["auroc"] for s in scores if s["auroc"] is not None]
-    return {"source":"card title only; leave-one-group-out; smoothed empirical title rate; synthetic fixture only",
+    result={"source":"card title only; leave-one-group-out; smoothed empirical title rate; synthetic fixture only",
             "macro_auroc":sum(valid)/len(valid) if valid else None,"valid_group_count":len(valid),"groups":scores}
+    if not topical:
+        result["within_same_site_posts"]=audit(manifest,True)
+    return result
 
 
 if __name__=="__main__":

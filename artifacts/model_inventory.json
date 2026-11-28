@@ -1,0 +1,15 @@
+{
+  "api_budget_usd": 0,
+  "chatgpt_login_reported": true,
+  "errors": [
+    "CLI closed its output"
+  ],
+  "model_requests": 0,
+  "models": [],
+  "provider": "existing Codex login",
+  "quota": null,
+  "requested_model": "gpt-6.1-terra",
+  "runtime_error_classes": [
+    "read_only"
+  ]
+}

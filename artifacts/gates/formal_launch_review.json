@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "evidence": "gates/implementation_audit.json",
+      "gate": "G0",
+      "requirement": "audit-completed record",
+      "result": "PASS"
+    },
+    {
+      "evidence": null,
+      "gate": "G1",
+      "requirement": "four-to-24 natural pilot opportunities and independent QA",
+      "result": "FAIL"
+    },
+    {
+      "evidence": null,
+      "gate": "G2",
+      "requirement": "real strong-reader raw validation with denominators and reliable shared system",
+      "result": "FAIL"
+    },
+    {
+      "evidence": null,
+      "gate": "G3",
+      "requirement": "fixed-material and equal-budget strong model comparisons",
+      "result": "FAIL"
+    },
+    {
+      "evidence": null,
+      "gate": "G4",
+      "requirement": "reviewed development tradeoffs plus registered repair history",
+      "result": "FAIL"
+    },
+    {
+      "evidence": null,
+      "gate": "G5",
+      "requirement": "frozen data, real resource plan and versioned evaluation lock",
+      "result": "FAIL"
+    }
+  ],
+  "formal_test_groups_generated": 0,
+  "launch_allowed": false,
+  "reason": "No validated independent formal manifest, development comparison and authorized scaling plan. This development runner cannot launch a formal test."
+}

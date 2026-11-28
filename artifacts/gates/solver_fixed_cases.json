@@ -1,0 +1,124 @@
+{
+  "no_positive_source": {
+    "asserted": false,
+    "reason": "no visible positive support"
+  },
+  "passed": true,
+  "scope": "Hand-specified factors. No learned extraction, model or methodology performance.",
+  "specific_cross_reference": {
+    "assessed": {
+      "alternative": {
+        "atoms": 3,
+        "certified_optimum": true,
+        "lower": 4,
+        "seconds": 0.001711,
+        "solution": {
+          "binding.pronoun": "p",
+          "role.p.post": "unknown",
+          "role.p.reply": "unknown",
+          "same.post.reply": "yes"
+        },
+        "status_code": 0,
+        "upper": 4
+      },
+      "asserted": true,
+      "disagreements": [
+        "role.p.post",
+        "role.p.reply"
+      ],
+      "support": {
+        "atoms": 3,
+        "certified_optimum": true,
+        "lower": 6,
+        "seconds": 0.001978,
+        "solution": {
+          "binding.pronoun": "p",
+          "role.p.post": "present",
+          "role.p.reply": "present",
+          "same.post.reply": "yes"
+        },
+        "status_code": 0,
+        "upper": 6
+      },
+      "threshold": 1
+    },
+    "brute_maxima": [
+      6,
+      4
+    ],
+    "j1_role": "present",
+    "joint_best": {
+      "atoms": 3,
+      "certified_optimum": true,
+      "lower": 6,
+      "seconds": 0.002901,
+      "solution": {
+        "binding.pronoun": "p",
+        "role.p.post": "present",
+        "role.p.reply": "present",
+        "same.post.reply": "yes"
+      },
+      "status_code": 0,
+      "upper": 6
+    },
+    "same_scores": true
+  },
+  "weak_event_link": {
+    "assessed": {
+      "alternative": {
+        "atoms": 3,
+        "certified_optimum": true,
+        "lower": 4,
+        "seconds": 0.002375,
+        "solution": {
+          "binding.pronoun": "p",
+          "role.p.post": "present",
+          "role.p.reply": "unknown",
+          "same.post.reply": "no"
+        },
+        "status_code": 0,
+        "upper": 4
+      },
+      "asserted": false,
+      "disagreements": [
+        "same.post.reply",
+        "role.p.reply"
+      ],
+      "support": {
+        "atoms": 3,
+        "certified_optimum": true,
+        "lower": 5,
+        "seconds": 0.003939,
+        "solution": {
+          "binding.pronoun": "p",
+          "role.p.post": "present",
+          "role.p.reply": "present",
+          "same.post.reply": "yes"
+        },
+        "status_code": 0,
+        "upper": 5
+      },
+      "threshold": 1
+    },
+    "brute_maxima": [
+      5,
+      4
+    ],
+    "j1_role": "present",
+    "joint_best": {
+      "atoms": 3,
+      "certified_optimum": true,
+      "lower": 5,
+      "seconds": 0.002386,
+      "solution": {
+        "binding.pronoun": "p",
+        "role.p.post": "present",
+        "role.p.reply": "present",
+        "same.post.reply": "yes"
+      },
+      "status_code": 0,
+      "upper": 5
+    },
+    "same_scores": true
+  }
+}

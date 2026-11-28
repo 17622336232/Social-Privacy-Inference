@@ -1,0 +1,50 @@
+{
+  "status": "INVENTORY_COMPLETE",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu_count": 9,
+  "disk": {
+    "total_gib": 19.52,
+    "free_gib": 17.39
+  },
+  "nvidia_smi": {
+    "status": "NOT_INSTALLED"
+  },
+  "nvidia_smi_columns": [
+    "name",
+    "memory.total MiB",
+    "memory.free MiB",
+    "driver_version"
+  ],
+  "cuda_toolkit": {
+    "status": "NOT_INSTALLED"
+  },
+  "torch_installed_version": null,
+  "torch_probe": {
+    "status": "NOT_INSTALLED"
+  },
+  "artifact_inventory": [
+    {
+      "root": "/home/tdszy/Documents/Codex/2026-11-17/new-chat/douyin_self_audit",
+      "exists": false,
+      "matches": [],
+      "scanned_entries": 0,
+      "truncated": false
+    },
+    {
+      "root": "/workspace/scratch/6f1eaad7cffb/research-work",
+      "exists": true,
+      "matches": [],
+      "scanned_entries": 27,
+      "truncated": false
+    }
+  ],
+  "credential_access": "NOT_ATTEMPTED",
+  "paid_model_calls": 0,
+  "scientific_experiments_run": false,
+  "notes": [
+    "GPU model name does not establish usable VRAM or training feasibility.",
+    "Artifact filenames indicate candidates only; evidence content is not verified.",
+    "No model ID, API key, account, subscription, or external service entitlement was inferred."
+  ]
+}

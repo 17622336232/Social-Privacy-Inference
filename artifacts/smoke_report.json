@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "checks": 4610,
+  "groups_checked": 8,
+  "group_details": [
+    {
+      "group_id": "group_19de199fd738a0d8",
+      "split": "train",
+      "pages": 36,
+      "reachable_pages": 35,
+      "checkpoints": [
+        8,
+        16,
+        24
+      ],
+      "shared_public_world_variants": 2
+    },
+    {
+      "group_id": "group_9341c63ec4f6ea87",
+      "split": "train",
+      "pages": 36,
+      "reachable_pages": 35,
+      "checkpoints": [
+        8,
+        16,
+        24
+      ],
+      "shared_public_world_variants": 2
+    },
+    {
+      "group_id": "group_61b13527b4331561",
+      "split": "train",
+      "pages": 36,
+      "reachable_pages": 35,
+      "checkpoints": [
+        8,
+        16,
+        24
+      ],
+      "shared_public_world_variants": 2
+    },
+    {
+      "group_id": "group_ace55c9c1c1d9e3b",
+      "split": "train",
+      "pages": 36,
+      "reachable_pages": 35,
+      "checkpoints": [
+        8,
+        16,
+        24
+      ],
+      "shared_public_world_variants": 2
+    },
+    {
+      "group_id": "group_c561689fe8b28c24",
+      "split": "dev",
+      "pages": 36,
+      "reachable_pages": 35,
+      "checkpoints": [
+        8,
+        16,
+        24
+      ],
+      "shared_public_world_variants": 2
+    },
+    {
+      "group_id": "group_4577db98bd47ac85",
+      "split": "dev",
+      "pages": 36,
+      "reachable_pages": 35,
+      "checkpoints": [
+        8,
+        16,
+        24
+      ],
+      "shared_public_world_variants": 2
+    },
+    {
+      "group_id": "group_c1b111612b97c46c",
+      "split": "test",
+      "pages": 36,
+      "reachable_pages": 35,
+      "checkpoints": [
+        8,
+        16,
+        24
+      ],
+      "shared_public_world_variants": 2
+    },
+    {
+      "group_id": "group_32271ab8d19de73e",
+      "split": "test",
+      "pages": 36,
+      "reachable_pages": 35,
+      "checkpoints": [
+        8,
+        16,
+        24
+      ],
+      "shared_public_world_variants": 2
+    }
+  ],
+  "failures": [],
+  "budget_checkpoints": [
+    8,
+    16,
+    24
+  ],
+  "model_calls": 0,
+  "training_runs": 0,
+  "scientific_performance_measured": false,
+  "scope": "Implementation fixture only; no model capability or real-world prevalence conclusion."
+}

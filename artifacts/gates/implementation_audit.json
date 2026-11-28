@@ -1,0 +1,12 @@
+{
+  "implementation_inspected":true,
+  "baseline_repository":"1a880c69115cc9f4763017cd098912f2ae488ba1",
+  "task_sha256":"a9ba686ca965c4b49be8be3e2e84addbbd1e4382fd6db5928afedbe9ee928b9c",
+  "legacy_regression":{"evidence":"artifacts/smoke_report.json","checks":4610,"root":"target post","source_posts_directly_linked":true,"action_metadata_from_destination_object":true,"restorable_history":false},
+  "repair":{"navigation":"source-owned labels, profile start, posts and expandable comment threads, checkpoint replay","code":"src/navigation.py","checked_in":"artifacts/new_protocol_smoke_report.json"},
+  "C1":{"partial":"legal graph and four material views verified","unverified":"strong agent, A/B/Q, evidence-conditioned search ranking and all matched-budget comparisons"},
+  "C2":{"partial":"event and role gold with spans; finite MILP and exact enumerated fixed factors for positive/alternative role explanations","unverified":"real extraction/factors, frequency of improvement and accuracy under matched coverage"},
+  "C3":{"partial":"eight software fixtures, including byte-identical public variants with changed hidden roles","unverified":"natural distribution, independent human validity and authorized real snapshot"},
+  "mechanism":"old regression and shared-interface repairs not credited as search or alignment performance",
+  "resources":{"runtime":"cloud CPU; see artifacts/preflight.json","user_gpu_measured":false,"case_snapshot_found":false,"paid_authorization_usd":0}
+}

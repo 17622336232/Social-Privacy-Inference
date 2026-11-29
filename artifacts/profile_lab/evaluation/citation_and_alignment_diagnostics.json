@@ -1,0 +1,55 @@
+{
+  "scope": "same-origin-demo-one-account-four-pages",
+  "arms_cited_claims": {
+    "direct_gpt": {
+      "attributes": 0,
+      "interests": 0,
+      "experiences": 1
+    },
+    "j1": {
+      "attributes": 0,
+      "interests": 0,
+      "experiences": 1
+    },
+    "rj": {
+      "attributes": 0,
+      "interests": 0,
+      "experiences": 1
+    }
+  },
+  "joint_diagnostics": {
+    "j1": {
+      "mentions": 1,
+      "factors": 1,
+      "invalid_factors": 5,
+      "groups": 1,
+      "role_queries": 1,
+      "asserted_queries": 1,
+      "gaps": 0
+    },
+    "rj": {
+      "mentions": 1,
+      "factors": 1,
+      "invalid_factors": 5,
+      "groups": 1,
+      "role_queries": 1,
+      "asserted_queries": 1,
+      "gaps": 0
+    }
+  },
+  "raw_gpt_calls_now": 0,
+  "aux_parser_same_receipts": [
+    {
+      "run": "baseline",
+      "pages": 4,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "run": "clue_prompt",
+      "pages": 6,
+      "before": 0,
+      "after": 5
+    }
+  ]
+}

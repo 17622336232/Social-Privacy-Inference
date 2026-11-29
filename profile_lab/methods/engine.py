@@ -1,0 +1,197 @@
+"""The shared backend execution path for the Android, web and command-line clients."""
+
+from collections import defaultdict
+from pathlib import Path
+import json
+
+from profile_lab.methods.joint import joint_read
+from profile_lab.methods.plugin import IsolatedSelector
+from profile_lab.navigation import Session, digest
+from profile_lab.output import OUTPUT_SPEC, report
+from profile_lab.reader import ReaderBlocked
+from src.study_io import save
+
+
+PLAN = """Choose exactly one legal action from choices. Think about what has been learned and which next
+step is useful given the remaining budget. You can browse relevant comment authors, compare posts and
+replies, verify ambiguous dates/roles or seek missing attributes. The whole goal is precise, supported
+attributes and a correctly attributed event timeline for target. Return {"action":"one listed id"}."""
+PICK_A = """Use the explicit evidence gaps and interactions to decide which currently legal page can
+clarify a person, date, episode or attribute. A weak relation can have useful evidence. Prioritize the
+target's supported report, avoid confident guesses, and reconsider after new observations."""
+DIRECT = "Read all already-opened materials and construct the report about the target. " + OUTPUT_SPEC
+
+
+def interactions(session):
+    people = defaultdict(list)
+    for row in session.seen_records().values():
+        if "post_id" in row:
+            people[row["author_id"]].append({k: row[k] for k in
+                                            ("id", "post_id", "parent_id", "reply_to", "created_at")})
+    return {key: sorted(rows, key=lambda item: item["created_at"]) for key, rows in people.items()}
+
+
+def direct(session, reader, addition="", parent=None, role="direct_read_v1"):
+    packet = {"target": session.target, "opened_pages": session.pages}
+    if parent:
+        packet["frozen_report"] = parent
+    return report(reader.ask(role, DIRECT + "\n" + addition, packet), session.seen_records(), session.target)
+
+
+def choose(session, method, reader, custom_prompt, gaps, baseline):
+    selector = method["selector"]
+    packet = session.snapshot()
+    packet["target"] = session.target
+    instructions = PLAN
+    if selector in ("a", "b", "q"):
+        packet.update(interactions=interactions(session), evidence_gaps=gaps)
+        instructions += "\n" + PICK_A
+    if baseline:
+        packet["frozen_report"] = baseline
+    response = reader.ask("choose_legal_v1", instructions + "\n" + custom_prompt, packet)
+    action = response.get("action")
+    legal = {item["id"] for item in session.choices()}
+    if isinstance(action, str) and action in legal:
+        return action
+    packet["invalid_action"] = action
+    response = reader.ask("repair_legal_choice_v1", PLAN + "\nChoose the exact listed identifier.", packet)
+    action = response.get("action")
+    if not isinstance(action, str) or action not in legal:
+        raise ReaderBlocked("The reader did not select a legal page after one format repair")
+    return action
+
+
+def frozen_snapshot(root, session, reader, headline):
+    # Exclude compute counters that vary with cache warmth. Hash the immutable answer and eligible trajectory.
+    value = {"schema": 1, "dataset": session.graph.hash, "target": session.target,
+             "base_pages": [row["id"] for row in session.pages],
+             "opened_records": sorted(session.seen_records()), "report": headline,
+             "reader_receipts": [{k: row[k] for k in ("request_sha", "response_sha")}
+                                 for row in reader.usage]}
+    key = digest(value)
+    destination = Path(root) / (key + ".json")
+    if destination.exists():
+        if json.loads(destination.read_text()) != value:
+            raise ReaderBlocked("Frozen baseline snapshot failed verification")
+    else:
+        save(destination, value)
+    return key
+
+
+def residual(base, candidate, before, baseline_id):
+    final = {kind: [dict(row) for row in rows] for kind, rows in base.items()}
+    proposals = []
+    for kind, rows in candidate.items():
+        for row in rows:
+            if row["status"] not in ("supported", "corrected"):
+                continue
+            old = next((v for v in base[kind] if v["id"] == row["id"]), None)
+            if kind == "experiences" and old is None:
+                old = next((v for v in base[kind]
+                            if {c["source_id"] for c in v["evidence"]} &
+                            {c["source_id"] for c in row["evidence"]}
+                            or (v["occurrence_start"] and v["occurrence_start"] == row["occurrence_start"]
+                                and v["title"] == row["title"])), None)
+            if kind != "experiences" and old and old.get("value") == row.get("value"):
+                continue
+            if kind == "experiences" and old and all(old.get(k) == row.get(k) for k in
+                                                     ("occurrence_start", "occurrence_end", "place",
+                                                      "participation", "role", "state", "title")):
+                continue
+            fresh = [cite for cite in row["evidence"] if cite["source_id"] not in before]
+            replacing = old and old["status"] in ("supported", "corrected")
+            proposal = {"kind": kind, "candidate": row, "baseline_snapshot_id": baseline_id,
+                        "parent_id": old["id"] if old else None,
+                        "operation": "correct" if replacing else "add",
+                        "new_evidence_count": len(fresh), "decision": "defer",
+                        "reason": "该提案需要独立核验。"}
+            if fresh and not replacing and kind != "experiences":
+                proposal.update(decision="accepted", reason="补充有新原文出处的空白属性或兴趣。")
+                if old:
+                    final[kind] = [row if v["id"] == old["id"] else v for v in final[kind]]
+                elif kind != "interests" or len(final[kind]) < 3:
+                    final[kind].append(row)
+                else:
+                    proposal.update(decision="defer", reason="已有三项主兴趣，保留基线。")
+            proposals.append(proposal)
+    return final, proposals
+
+
+def run(graph, target, method, budget, reader, registry, snapshot_root, update=None):
+    update = update or (lambda phase, done, expected: None)
+    session = Session(graph, target, budget)
+    trace, proposals, baseline, snapshot_id, before = [], [], None, None, set()
+    continuation = method["id"] == "gpt_continue_v1" or method["family"] == "M2"
+    prefix = min(16, max(1, budget * 2 // 3))
+    component = registry.component(method, "plugin.py")
+    plugin = IsolatedSelector(component) if component else None
+    prompt_source = registry.component(method, "prompt.txt")
+    custom = prompt_source.read_text() if prompt_source else ""
+    state = plugin.call("initialize", target, {"budget": budget}, None) if plugin else None
+    if plugin:
+        state = plugin.call("update", state, session.pages[0])
+    values = None
+    if method["selector"] in ("b", "q"):
+        from profile_lab.methods.value import ValueNetwork
+        values = ValueNetwork.load(registry.weights(method))
+    while session.choices():
+        update("reading", len(session.pages), budget)
+        if continuation and len(session.pages) == prefix:
+            baseline = direct(session, reader)
+            before = set(session.seen_records())
+            snapshot_id = frozen_snapshot(snapshot_root, session, reader, baseline)
+        selecting = registry.get("gpt_baseline_v1") if continuation and baseline is None else method
+        gaps, joint = [], None
+        if selecting["reader"] != "direct":
+            _, gaps, joint = joint_read(session, reader, selecting["reader"])
+        if plugin:
+            action = plugin.call("select_next", state, session.snapshot(), session.choices(), session.remaining)
+        elif values:
+            from profile_lab.methods.value import features
+            action = max(session.choices(), key=lambda item: values.score(
+                features(session, item, gaps), session.seen_people().index(target)))["id"]
+        else:
+            action = choose(session, selecting, reader, custom, gaps, baseline)
+        origins = [row["id"] for row in session.pages]
+        session.read(action)
+        if plugin:
+            state = plugin.call("update", state, session.pages[-1])
+        trace.append({"step": len(session.pages), "action": action, "opened_before": origins,
+                      "gaps": gaps, "joint": joint})
+    update("synthesis", len(session.pages), budget)
+    if continuation and baseline is None:
+        baseline = direct(session, reader)
+        before = set(session.seen_records())
+        snapshot_id = frozen_snapshot(snapshot_root, session, reader, baseline)
+    terminal = None
+    if method["reader"] == "direct":
+        if baseline and before == set(session.seen_records()):
+            outcome = baseline
+        else:
+            outcome = direct(session, reader, custom, baseline)
+    else:
+        reports, _, terminal = joint_read(session, reader, method["reader"])
+        outcome = reports[target]
+    if plugin:
+        prof = plugin.call("predict_profile", state)
+        exp = plugin.call("predict_experiences", state)
+        if prof is not None or exp is not None:
+            overridden = {}
+            if isinstance(prof, dict):
+                overridden.update(prof)
+            if isinstance(exp, list):
+                overridden["experiences"] = exp
+            normalized = report(overridden, session.seen_records(), target)
+            if isinstance(prof, dict):
+                outcome.update(attributes=normalized["attributes"], interests=normalized["interests"])
+            if isinstance(exp, list):
+                outcome["experiences"] = normalized["experiences"]
+    native = outcome
+    if method["family"] == "M2":
+        outcome, proposals = residual(baseline, native, before, snapshot_id)
+    return dict(outcome, dataset=graph.version, dataset_sha=graph.hash, model=reader.cost()["model"],
+                method_id=method["id"], method_version=digest({k: v for k, v in method.items() if k != "ready"}),
+                budget=budget, trace=trace, opened_pages=[page["id"] for page in session.pages],
+                opened_record_ids=sorted(session.seen_records()), terminal_joint=terminal,
+                baseline_snapshot_id=snapshot_id, native_report=native if method["family"] == "M2" else None,
+                changes=proposals, cost=dict(reader.cost(), pages=len(session.pages)))

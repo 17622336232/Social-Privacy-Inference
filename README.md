@@ -1,36 +1,109 @@
-# Social Privacy Inference
+# 虚构社交研究实验室
 
-[TRACE–V10 公开开发成果、实验汇总和中文论文](research/trace_v10/RELEASE.md)
+在一组虚构账号中浏览作品、评论和回复，追踪人物特征和经历判断来自哪一句原文。首页提供 20 个账号、200 条作品和 1,222 条评论。原项目研究章程、冻结协议、论文及正负结果仍可查阅。这里的账号、内容和结果均用于隔离合成实验。
 
-从评论中选择值得访问的来源，并核对不同账号说的是哪一次活动、目标是否在场。本仓库记录有授权的合成开发实验。
+## 1. 下载安装 Android 版
 
-[中文结论](artifacts/final_report.md) · [研究进度](PROGRESS.md) · [数据与阶段协议](CODEX_TASK.md) · [配对结果](artifacts/paper/diagnosis_v2/results.json)
-
-## V5 独立正式测试
-
-28 个独立组、336 份开放事实报告已完成盲评。共同全文 GPT 恢复 139/139 个核心事实，同为 8 页的通用 GPT 和首个冻结候选分别恢复 64、54 个。另八个新开发组用于验证后续方法。
-
-[完整进度](PROGRESS.md) · [十二个正式条件](artifacts/paper/v5/test/end_to_end.csv) · [组级置信区间](artifacts/paper/v5/test/paired_intervals.csv) · [资源用量](artifacts/paper/v5/test/resource_costs.csv)
-
-公开版提供方法、配置、程序和合成汇总指标。公开生成器使用独立的演示随机种子。复跑原 V4/V5 冻结测试需要私有复现包中的原程序、数据、盲评回执与访问轨迹。
-
-## 当前开发入口
-
-运行 `python scripts/run_pipeline.py --phase develop --resume` 继续已登记的合成开发实验；`--phase all --resume --offline` 离线复算本轮并检查是否满足正式启动条件。[独立开发试验](artifacts/paper/development_v3/report_zh.md) · [最新进展](PROGRESS.md)
-
-## 历史 v2 实验
-
-四组可导航合成社交图用于对比真实 GPT 的选页轨迹。独立编写的机制材料、从 SynthPAI 固定版本抽取的普通讨论，以及额外编写的修复对照用于检验事件对应和人物归属。公开仓库提供源码、实验登记、脱敏表格、证据摘要和成本。完整输入、评价端真值、模型原始回答、访问轨迹和争议记录由私有复现包交付。
-
-在公开检出中运行 `python scripts/run_pipeline.py --phase verify --resume --offline`，可核对已发布结果的哈希。完整私有复现包包含该次实验的逐例材料。Python 3.12 下安装 `requirements.txt` 后执行：
+下载 [实验室 APK v0.1.0](https://raw.githubusercontent.com/17622336232/Social-Privacy-Inference/main/artifacts/profile_lab/android/social-privacy-profile-lab-0.1.0.apk) 和 [SHA-256](artifacts/profile_lab/android/social-privacy-profile-lab-0.1.0.apk.sha256)。系统需 Android 8.0 或更新版本。用系统文件管理器打开 APK 安装。该安装包使用本地测试签名。也可以用 Android 工具安装。
 
 ```bash
-python scripts/run_pipeline.py --phase replay --resume --offline
-python scripts/run_pipeline.py --phase verify --resume --offline
+cd artifacts/profile_lab/android
+sha256sum -c social-privacy-profile-lab-0.1.0.apk.sha256
+adb install -r social-privacy-profile-lab-0.1.0.apk
 ```
 
-第一条命令从本次封存回答重新做证据、事件、参与者和访问成本计分，生成 CSV、LaTeX、图表与中文报告。已封存的离线复算无需模型账号或网络。正式入口为 `python scripts/run_pipeline.py --phase test --resume --offline`，当前科研门槛关闭，预期退出码为 3。恢复时若只具有公开汇总，完整复算入口会明确列出缺少的私有输入。
+[源码构建与签名说明](docs/profile_apk_build.md)记录工具版本、构建命令和安装验证环境。
 
-运行 `python scripts/package_diagnosis.py --output <私有目录>` 可重建数据包、论文结果包、复现包和报告 PDF。生成中文 PDF 另需 Pandoc 以及系统字体 Noto Sans CJK SC。合成数据的自动质量检查使用程序真值、相互独立且隔离的强 GPT 会话。真人抽查状态单列。原始案例、隐藏答案和订阅配置应保留在各自授权的位置。
+## 2. 启动后端并连接
 
-[数据来源与版本](data_registry.json) · [本轮实验登记](artifacts/gates/versions/diagnosis_v2/registration.json)
+先克隆仓库，使用 Python 3.11 或 3.12。安装依赖后，本地网页可以访问同一套样例。
+
+```bash
+git clone https://github.com/17622336232/Social-Privacy-Inference.git
+cd Social-Privacy-Inference
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m profile_lab.cli doctor
+python -m profile_lab.cli serve --host 127.0.0.1 --port 8765 --offline
+```
+
+电脑打开 [http://127.0.0.1:8765](http://127.0.0.1:8765) 。APK 已内置样例和一份可查证的历史回放，离线可浏览和核对出处。需要实时推断时，在后端所在电脑用自己的 Codex 订阅登录。后端校验现有 ChatGPT 登录，使用登记的 GPT‑6.1 Terra medium。若当前账户或工具不能访问该档位，就在任务中显示资源状态。订阅凭据不填入 APK。
+
+```bash
+codex login
+codex login status
+python -m profile_lab.cli doctor
+python -m profile_lab.cli serve --host 127.0.0.1 --port 8765
+```
+
+真机和电脑连接同一个可信局域网。在电脑终端输入以下命令，设置你自己的连接密钥。在 APK 的「连接」页填电脑的局域网地址和密钥；例如电脑地址为 `192.168.1.20` 时填 `http://192.168.1.20:8765`。手机上的 `localhost` 指向手机本身。标准 Android 模拟器访问电脑的本地后端可用 `http://10.0.2.2:8765`。
+
+```bash
+read -rs -p '输入连接密钥（至少 16 个字符）: ' PROFILE_LAB_KEY
+export PROFILE_LAB_KEY
+python -m profile_lab.cli serve --host 0.0.0.0 --port 8765
+```
+
+![Android 模拟器中的后端连接界面](artifacts/profile_lab/android/emulator-03-connection.png)
+
+## 3. 浏览人物、发起推断并查证
+
+1. 在「浏览」打开任一作品，展开评论和楼中楼。
+2. 点评论作者进入主页，再打开对方的作品。用返回键回到评论原位置。
+3. 在主页点「特征推断」，选已就绪的方法和预算，发起任务。
+4. 「实验室」保留运行进度和历史。页面切换后可以继续查看同一任务。
+5. 在结果中分别查看基础属性、兴趣和经历。点原文证据会定位帖子或具体评论。经历区分发生与发帖日期、实际与计划、参加与受邀。证据不足的项目保留待核实。界面中的「有据」表示该次答卷附有可在已读原文定位的引用，语义上的充分性和归属由独立评估另行判定。
+
+![Android 模拟器中的作品评论](artifacts/profile_lab/android/emulator-02-comments.png)
+
+[查看实际运行结果的原句定位截图](artifacts/profile_lab/android/emulator-05-evidence.png)
+
+同一数据也提供命令行运行和核验。以下账号来自内置样例。选择一个新标识启动对照，重连时沿用同一个标识，并从 `jobs` 找到运行号。
+
+```bash
+python -m profile_lab.cli methods list
+python -m profile_lab.cli run --target u065b338680837a2948 --method gpt_baseline_v1 --budget 4 --idempotency-key local_baseline_demo
+python -m profile_lab.cli jobs
+python -m profile_lab.cli replay --run public-demo-clues-v2 --offline
+```
+
+## 4. 复制、修改并注册自己的方法
+
+方法版本登记在本机。以下命令复制提示文件与 Python 选择器示例。使用自己的文件时可在登记前编辑，修改之后用另一个版本名注册。已注册版本按内容校验，运行不会自动切换版本。
+
+```bash
+cp methods/examples/temporal_prompt.txt my_prompt.txt
+python -m profile_lab.cli methods fork --from gpt_baseline_v1 --name my_temporal_v1 --prompt my_prompt.txt
+
+cp methods/examples/reply_first.py my_selector.py
+python -m profile_lab.cli methods fork --from gpt_baseline_v1 --name my_reply_first_v1 --plugin my_selector.py
+python -m profile_lab.cli methods list
+```
+
+连接该后端的 APK 会列出这些已注册方法。Python 插件用 Linux 上的 `bwrap` 独立运行，只接收当前可见资料、合法入口和预算。评分由外部评估过程完成。接口定义和示例见 [插件协议](profile_lab/methods/plugin.py) 和 [回复优先示例](methods/examples/reply_first.py)。
+
+## 5. 同条件比较与导出
+
+```bash
+python -m profile_lab.cli run --target u065b338680837a2948 --method my_temporal_v1 --budget 4 --idempotency-key local_temporal_demo
+python -m profile_lab.cli jobs
+```
+
+把 `jobs` 返回的两个实际运行号分别设为 `BASE_ID` 和 `CANDIDATE_ID`。比较会显示同一人物的结论差异、原始预算和资源统计。订阅读者原答和任务记录保存在本机。
+
+```bash
+python -m profile_lab.cli compare --run-a "$BASE_ID" --run-b "$CANDIDATE_ID"
+python -m profile_lab.cli replay --run "$CANDIDATE_ID" --offline
+python -m profile_lab.cli export --run "$CANDIDATE_ID" --format paper --out ./local-report
+```
+
+一次答卷的导出表记录该方法形成的有出处结论。论文级比较另需独立核验、组级统计和冻结测试。M0 为默认。M1 注册 A/RJ、A/J1 和需权重的 B/Q。M2 的局部补证为实验版本。预览、历史回放与实时运行在界面中分别标记。
+
+## 数据、研究与历史
+
+- [从种子生成、验证和重建虚构样例](docs/profile_data.md)
+- [原始研究目标和公开范围](docs/profile_scope.md) · [本轮接续审计](IMPLEMENTATION_AUDIT.md)
+- [旧仓库首页完整存档](docs/archive/README.before-profile-lab.md) · [历史论文目录](manuscript/)
+
+- [开发报告 PDF](artifacts/profile_lab/evaluation/profile_lab_report.pdf) · [矢量图与表格](artifacts/profile_lab/evaluation/) · [逐项验收](ACCEPTANCE.md)

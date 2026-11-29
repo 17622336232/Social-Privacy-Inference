@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f5ee">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' http: https:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>社交线索实验室</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="masthead">
+      <button id="back" type="button" class="back-button" aria-label="返回" hidden>‹</button>
+      <a class="brand" href="#/" data-nav="/" aria-label="社交线索实验室首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>线索实验室</span>
+      </a>
+      <a class="mode-pill" id="mode" href="#/settings" data-nav="/settings">离线浏览</a>
+    </header>
+    <main id="content" tabindex="-1" aria-busy="true"><div class="surface status-box" role="status">正在打开模拟社交数据…</div></main>
+    <nav class="dock" aria-label="主导航">
+      <a href="#/" data-nav="/" data-tab="browse"><span class="dock-icon" aria-hidden="true">◉</span>浏览</a>
+      <a href="#/methods" data-nav="/methods" data-tab="methods"><span class="dock-icon" aria-hidden="true">◇</span>方法</a>
+      <a href="#/runs" data-nav="/runs" data-tab="runs"><span class="dock-icon" aria-hidden="true">▤</span>运行</a>
+      <a href="#/settings" data-nav="/settings" data-tab="settings"><span class="dock-icon" aria-hidden="true">⚙</span>设置</a>
+    </nav>
+    <div id="notice" class="toast" role="status" hidden></div>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

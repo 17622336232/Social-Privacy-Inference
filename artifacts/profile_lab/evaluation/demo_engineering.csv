@@ -1,0 +1,10 @@
+method,budget,pages,attributes_cited,interests_cited,experiences_cited,exact_quotes,model_receipts,actual_requests,token_in,token_out
+gpt_verify_clues_v2,6,6,2,0,2,5,6,0,166576,1136
+gpt_baseline_v1,4,4,0,0,1,1,4,0,101901,1178
+gpt_verify_clues_v2,6,6,0,0,0,0,6,6,166576,1136
+example_reply_first_v1,4,4,0,0,0,0,1,0,23444,1224
+example_temporal_v1,4,4,0,0,0,0,4,4,102412,708
+gpt_continue_v1,4,4,0,0,0,0,5,3,130111,2329
+residual_candidate_v1,4,4,0,0,0,0,7,5,179497,8734
+original_full_v1,4,4,0,0,0,0,7,7,178435,10065
+gpt_baseline_v1,4,4,0,0,0,0,4,4,101901,1178

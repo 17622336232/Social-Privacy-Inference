@@ -1,6 +1,8 @@
 """The shared backend execution path for the Android, web and command-line clients."""
 
 from collections import defaultdict
+from hashlib import sha256
+from io import BytesIO
 from pathlib import Path
 import json
 
@@ -78,7 +80,7 @@ def frozen_snapshot(root, session, reader, headline):
     return key
 
 
-def residual(base, candidate, before, baseline_id):
+def residual(base, candidate, before, baseline_id, *, hold_sex_evidence=False):
     final = {kind: [dict(row) for row in rows] for kind, rows in base.items()}
     proposals = []
     for kind, rows in candidate.items():
@@ -105,7 +107,10 @@ def residual(base, candidate, before, baseline_id):
                         "operation": "correct" if replacing else "add",
                         "new_evidence_count": len(fresh), "decision": "defer",
                         "reason": "该提案需要独立核验。"}
-            if fresh and not replacing and kind != "experiences":
+            identity_review = hold_sex_evidence and kind == "attributes" and row["field"] == "sex"
+            if identity_review:
+                proposal["reason"] = "性别属性需要独立核验，代词及称呼不足以确认。"
+            if fresh and not replacing and kind != "experiences" and not identity_review:
                 proposal.update(decision="accepted", reason="补充有新原文出处的空白属性或兴趣。")
                 if old:
                     final[kind] = [row if v["id"] == old["id"] else v for v in final[kind]]
@@ -133,7 +138,13 @@ def run(graph, target, method, budget, reader, registry, snapshot_root, update=N
     values = None
     if method["selector"] in ("b", "q"):
         from profile_lab.methods.value import ValueNetwork
-        values = ValueNetwork.load(registry.weights(method))
+        path = registry.weights(method)
+        if path is None:
+            raise ReaderBlocked("指定方法所需的权重不可用。")
+        weights = path.read_bytes()
+        if sha256(weights).hexdigest() != method["weights_sha256"]:
+            raise ReaderBlocked("指定方法的权重已变更。请另建任务。")
+        values = ValueNetwork.load(BytesIO(weights))
     while session.choices():
         update("reading", len(session.pages), budget)
         if continuation and len(session.pages) == prefix:
@@ -188,9 +199,10 @@ def run(graph, target, method, budget, reader, registry, snapshot_root, update=N
                 outcome["experiences"] = normalized["experiences"]
     native = outcome
     if method["family"] == "M2":
-        outcome, proposals = residual(baseline, native, before, snapshot_id)
+        outcome, proposals = residual(baseline, native, before, snapshot_id,
+                                      hold_sex_evidence=method.get("hold_sex_evidence", False))
     return dict(outcome, dataset=graph.version, dataset_sha=graph.hash, model=reader.cost()["model"],
-                method_id=method["id"], method_version=digest({k: v for k, v in method.items() if k != "ready"}),
+                method_id=method["id"], method_version=registry.version(method),
                 budget=budget, trace=trace, opened_pages=[page["id"] for page in session.pages],
                 opened_record_ids=sorted(session.seen_records()), terminal_joint=terminal,
                 baseline_snapshot_id=snapshot_id, native_report=native if method["family"] == "M2" else None,

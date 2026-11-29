@@ -97,6 +97,173 @@
     },
     "joint_valid_factors": 4,
     "joint_rejected_factors": 0,
-    "joint_gaps": 0
+    "joint_gaps": 0,
+    "independent_assertion_review": {
+      "by_arm": {
+        "rj": {
+          "experiences": {
+            "supported": 1
+          },
+          "interests": {
+            "supported": 1
+          }
+        },
+        "direct_second": {
+          "experiences": {
+            "overstated": 1,
+            "supported": 2
+          },
+          "interests": {
+            "supported": 1
+          }
+        },
+        "j1": {
+          "experiences": {
+            "supported": 1
+          },
+          "interests": {
+            "supported": 1
+          }
+        },
+        "direct_first": {
+          "experiences": {
+            "overstated": 2,
+            "supported": 1
+          },
+          "interests": {
+            "supported": 1
+          }
+        }
+      },
+      "all_core_occurrences_supported": true,
+      "scope": "One same-material group, all eight event statements and four interest statements. Breadth and exact-field support are separate."
+    }
+  },
+  "independent_output_adjudication": {
+    "scope": "all asserted events in the six paired results; secondary broader semantics from opened pages",
+    "includes_supported_cancellations_and_ordinary_activities": true,
+    "by_arm": {
+      "direct_gpt": {
+        "supported": 9,
+        "occurred_supported": 8,
+        "cancelled_or_planned_supported": 1,
+        "overstated": 1
+      },
+      "one_step_verify": {
+        "supported": 7,
+        "occurred_supported": 6,
+        "overstated": 1,
+        "cancelled_or_planned_supported": 1
+      }
+    },
+    "delta_by_group": [
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0
+    ],
+    "paired_semantic_output_delta": {
+      "groups": 6,
+      "mean": -0.3333333333333333,
+      "95_percent": [
+        -1.0,
+        0.0
+      ]
+    },
+    "role_sensitivity": "one occurrence per arm states actually assisting where evidence confirms only an assignment and attendance"
+  },
+  "path_value_training": {
+    "stage": "development engineering only",
+    "reader": "GPT-6.1 Terra medium",
+    "registered_groups": 8,
+    "registered_branches": 48,
+    "actual_reader_requests": 72,
+    "reviewed_and_canonical_attributes": 3,
+    "adjudicated_change_cells": 3818,
+    "adjudicated_nonzero_change_cells": 1,
+    "additional_cue_prototype": {
+      "training_groups": 3,
+      "branches": 9,
+      "adjudicated_nonzero_change_cells": 1
+    },
+    "param_counts": {
+      "b": 33041,
+      "q": 33170
+    },
+    "updated_steps_per_network": 2880,
+    "weights_reproduced_bytewise": true,
+    "weights_promoted": false
+  },
+  "authored_preview_transfer": {
+    "scope": "two new authored development groups with truncated previews, four pages per arm",
+    "by_language": {
+      "en": {
+        "legal_exact_four_page_paths": 121,
+        "paths_with_key_source": 1,
+        "registered_key_claims": 2,
+        "acquired_key_claims": {
+          "direct_gpt": 0,
+          "one_step_verify": 0
+        },
+        "triggered": false,
+        "actual_calls": 4
+      },
+      "zh": {
+        "legal_exact_four_page_paths": 121,
+        "paths_with_key_source": 1,
+        "registered_key_claims": 2,
+        "acquired_key_claims": {
+          "direct_gpt": 0,
+          "one_step_verify": 0
+        },
+        "triggered": false,
+        "actual_calls": 4
+      }
+    },
+    "total_model_requests": 8,
+    "diagnosis": "The action and proposed verification action were identical in both groups. Key facts take a route whose linking comment does not indicate that its author provides evidence."
+  },
+  "authored_fixed_reader_diagnosis": {
+    "blind_reviewed_assertions": 25,
+    "by_arm_all_assertions": {
+      "direct_incremental": {
+        "overstated": 1,
+        "supported": 6,
+        "unsupported": 1
+      },
+      "native_j1": {
+        "overstated": 1,
+        "supported": 4,
+        "unsupported": 1
+      },
+      "native_rj": {
+        "overstated": 1,
+        "supported": 4,
+        "unsupported": 1
+      },
+      "residual_review_v2": {
+        "deferred_unsupported": 1,
+        "supported": 4
+      },
+      "residual_rj": {
+        "supported": 4,
+        "unsupported": 1
+      }
+    },
+    "fully_supported_key_claims": {
+      "direct_incremental": 4,
+      "native_j1": 4,
+      "native_rj": 4,
+      "residual_review_v2": 2,
+      "residual_rj": 2
+    },
+    "navigator_quality_not_estimated": true,
+    "new_actual_reader_calls_for_same_route": 6,
+    "pre_specified_key_claims": 4,
+    "residual_v2_new_calls": 0,
+    "residual_v2_rule_replay_only": true,
+    "scope": "two scoped fictional groups and the same independently audited four pages per arm"
   }
 }

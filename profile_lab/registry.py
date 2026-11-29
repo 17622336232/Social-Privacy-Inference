@@ -25,6 +25,9 @@ BUILTINS = [
      "reader": "rj", "status": "requires_weights", "description": "同监督自由标量路径价值对照。"},
     {"id": "residual_candidate_v1", "name": "M2 · 局部补证", "family": "M2", "selector": "a",
      "reader": "rj", "status": "experimental", "description": "冻结 GPT 基线后，将局部增量保存为可核查提案。"},
+    {"id": "residual_review_v2", "name": "M2 · 局部补证与身份复核", "family": "M2", "selector": "a",
+     "reader": "rj", "status": "development", "hold_sex_evidence": True,
+     "description": "性别与经历的新断言进入待核实，其他新证据沿用父版本提案规则。"},
 ]
 ID = re.compile(r"^[a-z][a-z0-9_]{2,64}$")
 
@@ -35,7 +38,8 @@ class Registry:
         self.live = live
 
     def all(self):
-        rows = [dict(row, parent_id=(None if row["id"] == "gpt_baseline_v1" else "gpt_baseline_v1"))
+        rows = [dict(row, parent_id={"gpt_baseline_v1": None, "residual_review_v2": "residual_candidate_v1"}
+                    .get(row["id"], "gpt_baseline_v1"))
                 for row in BUILTINS]
         for path in sorted(self.root.glob("*/method.json")):
             row = json.loads(path.read_text())
@@ -49,9 +53,12 @@ class Registry:
                     raise ValueError("Registered method changed in place. Create a new version.")
             rows.append(row)
         for row in rows:
-            identity = row["id"]
+            if row["selector"] in ("b", "q"):
+                weights = self.weights(row)
+                if weights:
+                    row["weights_sha256"] = sha256(weights.read_bytes()).hexdigest()
             row["ready"] = (self.live and
-                            (row["status"] != "requires_weights" or self.weights(row) is not None) and
+                            (row["selector"] not in ("b", "q") or "weights_sha256" in row) and
                             (not row.get("files", {}).get("plugin.py") or IsolatedSelector.available()))
         return rows
 
@@ -60,6 +67,10 @@ class Registry:
             if row["id"] == identity:
                 return row
         raise ValueError("Unknown method")
+
+    @staticmethod
+    def version(row):
+        return digest({key: val for key, val in row.items() if key != "ready"})
 
     def weights(self, row):
         selector = row["selector"]
@@ -77,7 +88,8 @@ class Registry:
         if name in {row["id"] for row in self.all()}:
             raise ValueError("Method exists. Use a new immutable version name.")
         parent = self.get(parent_id)
-        row = {key: parent[key] for key in ("family", "selector", "reader")}
+        row = {key: parent[key] for key in ("family", "selector", "reader", "hold_sex_evidence")
+               if key in parent}
         row.update(id=name, name=name, parent_id=parent_id, status="custom_development",
                    description=description, model=MODEL, effort=EFFORT, interface_version=1,
                    budget_default=24, seed=42, data_contract="public-graph-1",

@@ -19,6 +19,15 @@ python -m profile_lab.cli serve --host 127.0.0.1 --port 8765
 
 运行记录页会保存已查询的任务和结果。断网时可查看本机已有记录，恢复连接后可查同一个任务。首次安装也可直接点“运行”再点“打开演示回放”，查看已公开的真实运行记录、个人属性、经历和原文证据。打开演示回放无需配置后端或模型。联网推断中的新模型请求和缓存命中由对应运行的执行方式及成本记录标明。
 
+后端有明确阻塞时，可以从项目根目录用原启动参数恢复，保留原任务编号和已完成回执。以下命令的目标、方法和预算须与原任务一致。
+
+```sh
+python -m profile_lab.cli run --target "$TARGET_ID" --method gpt_baseline_v1 \
+  --budget 4 --idempotency-key "$ORIGINAL_REQUEST_KEY" --resume
+```
+
+保存的任务绑定实际方法版本。权重或已登记组件有变时，恢复原版本后可接续原任务。训练生成的实验权重默认保存在研究目录。
+
 ## 重新构建
 
 从项目根目录执行。准备 JDK 17、官方 Android SDK Command-Line Tools、Build Tools 35.0.0、API 35 平台和 `zip`。需要安装到设备或模拟器时一并安装 Platform Tools。该构建无需 Gradle 或第三方 Android 库。

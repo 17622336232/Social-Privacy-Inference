@@ -50,12 +50,15 @@ class Lab:
         self.enabled = live
         self.pool = ThreadPoolExecutor(max_workers=workers)
         with closing(self.connect()) as db, db:
+            db.execute("BEGIN IMMEDIATE")
             db.execute("""CREATE TABLE IF NOT EXISTS jobs (
               id TEXT PRIMARY KEY, key TEXT UNIQUE NOT NULL, target_id TEXT NOT NULL,
               method_id TEXT NOT NULL, budget INTEGER NOT NULL, dataset_sha TEXT NOT NULL,
               status TEXT NOT NULL, phase TEXT NOT NULL, progress REAL NOT NULL,
-              created_at TEXT NOT NULL, result TEXT, error TEXT
+              created_at TEXT NOT NULL, result TEXT, error TEXT, method_version TEXT
             )""")
+            if "method_version" not in {row["name"] for row in db.execute("PRAGMA table_info(jobs)")}:
+                db.execute("ALTER TABLE jobs ADD COLUMN method_version TEXT")
             # Safe replay uses sealed cached reads. Uncertain model receipts block without a new request.
             queued = list(db.execute("SELECT id FROM jobs WHERE status IN ('queued','running') AND dataset_sha=?",
                                      (self.graph.hash,)))
@@ -102,7 +105,7 @@ class Lab:
                              (job_id, self.graph.hash)).fetchone()
         return self.display(row) if row else None
 
-    def submit(self, request):
+    def submit(self, request, *, resume=False):
         target, method, budget, key = (request.get(k) for k in
                                        ("target_id", "method_id", "budget", "idempotency_key"))
         if (not isinstance(target, str) or target not in self.graph.users or not isinstance(method, str)
@@ -118,14 +121,23 @@ class Lab:
                         target, method, budget, self.graph.hash):
                     raise ValueError("请求标识已用于另一项任务。")
                 job_id = row["id"]
+                if resume and row["status"] == "blocked":
+                    db.execute("""UPDATE jobs SET status='queued',phase='queued',error=NULL
+                                  WHERE id=?""", (job_id,))
+                    fresh = True
             else:
+                if resume:
+                    raise ValueError("没有匹配的已保存任务。请核对原请求标识。")
                 spec = self.registry().get(method)
                 if not spec["ready"]:
                     raise ReaderBlocked("方法尚不可运行。请检查后端订阅读者或该版本所需权重。")
                 job_id = uuid.uuid4().hex
-                db.execute("""INSERT INTO jobs VALUES(?,?,?,?,?,?,?,?,?,?,NULL,NULL)""",
+                db.execute("""INSERT INTO jobs
+                              (id,key,target_id,method_id,budget,dataset_sha,status,phase,
+                               progress,created_at,method_version)
+                              VALUES(?,?,?,?,?,?,?,?,?,?,?)""",
                            (job_id, key, target, method, budget, self.graph.hash,
-                            "queued", "queued", 0., utc_now()))
+                            "queued", "queued", 0., utc_now(), Registry.version(spec)))
                 fresh = True
         if fresh:
             self.pool.submit(self.execute, job_id)
@@ -142,10 +154,8 @@ class Lab:
         locks = self.private / "job_locks"
         locks.mkdir(mode=0o700, exist_ok=True)
         with (locks / job_id).open("a") as lock:
-            try:
-                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            except BlockingIOError:
-                return
+            # A resumed worker may arrive while the prior worker is saving its blocked status.
+            fcntl.flock(lock, fcntl.LOCK_EX)
             return self.execute_locked(job_id)
 
     def execute_locked(self, job_id):
@@ -172,6 +182,14 @@ class Lab:
             method = registry.get(job["method_id"])
             if not method["ready"]:
                 raise ReaderBlocked("指定方法在当前后端不可用。")
+            version = registry.version(method)
+            if job["method_version"] and job["method_version"] != version:
+                raise ReaderBlocked("保存的任务使用了另一个方法版本。请恢复原版本。")
+            if not job["method_version"]:
+                if method["selector"] in ("b", "q"):
+                    raise ReaderBlocked("旧任务未记录权重版本，无法核实原模型。请新建任务。")
+                with closing(self.connect()) as db, db:
+                    db.execute("UPDATE jobs SET method_version=? WHERE id=?", (version, job_id))
             reader = SubscriptionReader(self.private / "requests", self.reader_cli,
                                         cancelled=cancelled, max_calls=self.max_calls)
             result = run(self.graph, job["target_id"], method, job["budget"], reader, registry,

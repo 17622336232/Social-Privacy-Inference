@@ -3,9 +3,11 @@
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
+from inspect import getfile
 import json
 from pathlib import Path
 import random
+from tempfile import TemporaryDirectory
 
 from profile_lab.methods.joint import joint_read
 from profile_lab.methods.value import ValueNetwork, features
@@ -223,21 +225,34 @@ def execute(benchmark, private, stage, count, cli, max_calls):
     if not any(value != 0 and valid for row in rows
                for deltas, mask in zip(row["changes"], row["mask"]) for value, valid in zip(deltas, mask)):
         raise ValueError("The reviewed reader differences have no nonzero C/E contrast")
-    weights = private / "methods/value_weights"
-    weights.mkdir(parents=True, exist_ok=True)
-    base = {"group_count": count, "branches": len(rows), "valid_cells": sum(
-        sum(sum(row_mask) for row_mask in r["mask"]) for r in rows), "registration": "native_rj_profile_v1",
-        "supervision_sha": digest(rows), "models": {}}
-    if count < 8:
-        weights = store / f"engineering_{count}_groups"
-        weights.mkdir(exist_ok=True)
+    supervision_sha = digest(rows)
+    network_sha = sha256(Path(getfile(ValueNetwork)).read_bytes()).hexdigest()
+    versions = store / f"engineering_{count}_groups"
+    weights = versions / digest([supervision_sha, network_sha, 128, 60, 42])
+    versions.mkdir(parents=True, exist_ok=True)
+    if not weights.exists():
+        base = {"group_count": count, "branches": len(rows), "valid_cells": sum(
+            sum(sum(row_mask) for row_mask in row["mask"]) for row in rows),
+            "registration": "native_rj_profile_v1", "supervision_sha": supervision_sha,
+            "network_sha": network_sha, "models": {}, "activated_in_registry": False}
+        with TemporaryDirectory(dir=versions) as staging:
+            attempt = Path(staging) / "verified"
+            attempt.mkdir()
+            for mode in ("b", "q"):
+                net = ValueNetwork(mode, 128, len(rows[0]["features"][0]))
+                training = net.train(rows)
+                file = attempt / f"{mode}.npz"
+                net.save(file)
+                base["models"][mode] = {**training, "weights": file.name,
+                                        "sha256": sha256(file.read_bytes()).hexdigest()}
+            save(attempt / "training.json", base)
+            try:
+                attempt.rename(weights)
+            except OSError:
+                if not weights.is_dir():
+                    raise
+    manifest = json.loads((weights / "training.json").read_text())
     for mode in ("b", "q"):
-        net = ValueNetwork(mode, 128, len(rows[0]["features"][0]))
-        training = net.train(rows)
-        filename = weights / f"{mode}.npz"
-        net.save(filename)
-        base["models"][mode] = {**training, "weights": filename.name,
-                                "sha256": sha256(filename.read_bytes()).hexdigest()}
-    base["activated_in_registry"] = count == 8
-    save(weights / "training.json", base)
-    return base
+        if manifest["models"][mode]["sha256"] != sha256((weights / f"{mode}.npz").read_bytes()).hexdigest():
+            raise ValueError("Staged weights failed SHA-256 verification")
+    return manifest

@@ -110,7 +110,8 @@ def main(original=None):
             if options.resume and not key:
                 raise ValueError("--resume requires the original --idempotency-key")
             job = lab.submit({"target_id": options.target, "method_id": options.method,
-                              "budget": options.budget, "idempotency_key": key or uuid.uuid4().hex})
+                              "budget": options.budget, "idempotency_key": key or uuid.uuid4().hex},
+                             resume=options.resume)
             print("job=" + job["id"], file=sys.stderr, flush=True)
             while job["status"] in ("queued", "running"):
                 time.sleep(1)

@@ -12,7 +12,7 @@ from src.study_io import opaque, save
 
 
 def _bits(split, i, label):
-    return hashlib.sha256(f"public demonstration group v4/{split}/{i}/{label}".encode()).digest()
+    return hashlib.sha256(f"v4 independent households 2026/{split}/{i}/{label}".encode()).digest()
 
 
 def _rng(split, i, label):

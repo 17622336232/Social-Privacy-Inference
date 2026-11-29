@@ -28,8 +28,8 @@ TAG = ('沙砾','阿鸢','漆铃','小札','玄叶','青鱼','鹭背','桥布')
 def build(split, idx):
     if split != 'dev_alignment' or not 0 <= idx < len(SCENES):
         raise ValueError('only registered independent alignment development groups may be released')
-    rng = Random(int(digest(['public-v6-demo-only', split, idx]), 16))
-    g = opaque('public-v6-demo-worlds', split, idx)[:12]
+    rng = Random(int(digest(['isolated-development-v6', split, idx]), 16))
+    g = opaque('v6-fictional-social-groups', split, idx)[:12]
     activity, venue, hobby, object_name, routine, duty, note, cleanup, record, rival = SCENES[idx]
     people = [a+b+'·'+opaque(g,i)[:2] for i,(a,b) in enumerate(zip(rng.sample(LAST,8),rng.sample(FIRST,8)))]
     target, host, peer, other, helper, archive, friend, caller = people

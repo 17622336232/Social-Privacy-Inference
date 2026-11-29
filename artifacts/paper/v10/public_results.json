@@ -1,0 +1,81 @@
+{
+  "scope": "Fictional development studies",
+  "formal_test_locked": true,
+  "model": "gpt-6.1-terra",
+  "reasoning_effort": "medium",
+  "v10_offline_verified_receipts": 666,
+  "new_verified_receipts": 126,
+  "new_fees_usd": 0,
+  "reading_length": {
+    "verified_receipts": 14,
+    "reading_worlds": 4,
+    "last_visit_worlds": 3,
+    "altered_pages": 5,
+    "columns": ["supported_target_fields", "target_claims_failing_strict_scoring", "events_found", "strict_complete_events", "attained_at_last_visit"],
+    "background_line_long": [11, 3, 11, 5, 6],
+    "witness_line_long": [11, 3, 10, 6, 4],
+    "paired_target_fields_difference": [0, 0, 0, 0]
+  },
+  "interaction_channels": {
+    "verified_receipts": 64,
+    "decision_receipts": 56,
+    "shared_report_receipts": 8,
+    "logical_world_method_cells": 32,
+    "worlds": 4,
+    "additional_visit_budget": 2,
+    "columns": ["new_supported_facts_acquired", "new_supported_facts_strictly_reported", "target_claims_failing_strict_scoring"],
+    "frequency_prompt": [5, 2, 3],
+    "single_root_text": [3, 1, 3],
+    "all_text_without_explicit_structure": [3, 1, 3],
+    "all_text_with_replies": [4, 2, 3],
+    "all_text_with_dates": [4, 2, 3],
+    "all_text_with_full_structure": [3, 1, 3],
+    "visible_interaction_index": [4, 2, 3],
+    "deterministic_frequency_rank": [2, 2, 3],
+    "index_minus_full_structure_mean_acquired": 0.25,
+    "index_minus_full_structure_paired_95_ci": [0.0, 0.75]
+  },
+  "open_occurrences": {
+    "verified_receipts": 48,
+    "worlds": 8,
+    "new_worlds": 4,
+    "calibration_worlds": 4,
+    "known_occurrences": 24,
+    "known_target_fields": 30,
+    "final_answers_blind_reviewed": 24,
+    "final_answers_reviewed_twice": 6,
+    "disagreements_in_overlapping_reviews": 0,
+    "blind_columns": ["supported_complete_events", "extra_events", "supported_target_fields", "unsupported_target_claims", "supported_total_counts"],
+    "direct_blind": [23, 0, 30, 0, 1],
+    "unlinked_blind": [23, 1, 30, 0, 1],
+    "layered_blind": [24, 4, 30, 3, 1],
+    "strict_complete": {"direct": 8, "unlinked": 9, "layered": 10},
+    "strict_complete_with_shared_citation_anchors": {"direct": 9, "unlinked": 10, "layered": 10},
+    "layered_minus_direct_blind_complete_macro_f1": -0.04960317460317462,
+    "layered_minus_direct_blind_complete_paired_95_ci": [-0.11031746031746034, 0.007142857142857131],
+    "total_input_tokens": {"direct": 411143, "unlinked": 409928, "layered": 407220},
+    "total_output_tokens": {"direct": 9028, "unlinked": 10751, "layered": 10619}
+  },
+  "occurrence_boundary_review": {
+    "double_reviewed_records": 19,
+    "total_agreed": 18,
+    "agreed_classes": {"anchored_plan": 11, "ordinary_action_only": 2, "supported_aggregate": 2, "unlocated_instance": 3}
+  },
+  "source_cues_preflight": {
+    "new_worlds": 4,
+    "actionable_worlds": 1,
+    "actionable_paired_choice_changes": 0,
+    "eligible_for_model_dispatch": false,
+    "new_model_calls": 0
+  },
+  "new_corpus_quality": {
+    "new_worlds": 4,
+    "blind_event_references": 12,
+    "independent_root_relations": 14,
+    "pooled_length_only_auc": 0.7585227272727273,
+    "same_page_length_only_auc": 1.0,
+    "same_page_comparable_pairs": 10,
+    "strong_relations_with_independent_new_evidence": [3, 4],
+    "weak_relations_with_independent_new_evidence": [5, 10]
+  }
+}

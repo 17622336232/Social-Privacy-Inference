@@ -1,0 +1,83 @@
+\documentclass[UTF8,11pt,a4paper]{ctexart}
+\usepackage[margin=2.15cm]{geometry}
+\usepackage{amsmath,booktabs,graphicx,needspace}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{artifacts/paper/v10/manuscript/}}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{.22em}
+
+\begin{document}
+\begin{center}
+{\LARGE 有限访问下的跨账号证据与人物经历重建\par}
+\smallskip
+{\large Social-Privacy-Inference 研究开发稿\par}
+\end{center}
+
+\begin{abstract}
+从社交媒体材料恢复与某人有关的事实，取决于先取得哪些材料，也取决于能否把材料对应到同一事件及正确的人。本文在可逐页访问的虚构世界中研究两个问题。第一，目标根帖中的互动何时能帮助找到新增证据。第二，如何从数量未知的活动中发现事件，核验目标参与和职责。依照预设可见规则与独立参考逐步重放，可以定位取证机会不足、访问选择失败、报告遗漏和评分歧义。八组线索干预中，直接 GPT 能使用清晰可见的线索。旧证据缺口排序和等长路线预留尚无稳定的独立收益。在变长图的四组中，通用 GPT 取得全部 12 项预算内事实，成本规划候选取得 10 项。十组独立同路交叉发现，专门择源的效应在两批方向不同，身份复核的局部差异对证据充分性判据敏感。本文报告可以离线复现的开发证据，并说明独立正式确认所需的材料、评分与资源。所有新实测材料均为虚构。
+四组同预算开发对照未发现完整回复和日期字段能稳定改善择源。八组独立起步的还原对照中，分层方法多发现一场且多报四条记录，两法均恢复所有 30 项可证到场或职责。独立语义完整记录的组宏 F1 未出现支持分层方法的开发增益。
+\end{abstract}
+
+\section{问题与研究范围}
+
+互动频率可以提示某些账号熟悉目标，但熟悉程度不能说明对方的作品中一定有新增事实。若一个出处只提到绰号，另一个才说明发生了什么，任一个出处都可能不足以下结论。有限页数会使访错账号、访对账号却漏掉评论、以及拿到材料后错认人物表现为相同的低召回。本研究以有充分证据的正确事实数为主要质量指标，同时追踪召回、精确率、错误归属与无支持断言。
+
+研究包含三项工作。其一，依据目标帖子、回复及时间线逐页探索虚构来源。其二，从每条路径实际取得的相同原文出发，开放地发现并归并目标经历。其三，建立可核验的合成数据和统一系统实验，分开验证两个分支的贡献、结合后的恢复质量、跨作者泛化及开销。若后续使用确有本人及相关参与者具体许可的真实静态材料，结果须单独列出。当前数据和结果只支持所测虚构条件。
+
+\section{相关工作与任务差异}
+
+AutoProfiler 的四角色设计为选择和核验信息提供了强对照。其原实验与公开实现可以先处理大量历史材料再构建索引。本文使用共用逐页接口上的四角色文本改编，匹配可见界面，而将原系统的性能和访问条件留作背景\cite{autoprofiler}。多文档事件抽取与跨文档事件共指提供了场次整理和文档连接的研究基础\cite{meet,cohtp}。本文的读者同时面临未知场次数、未知目标参与及材料尚未取得的情况。固定提及或静态全文指标不能替代整条路径的事实恢复。
+
+自适应次模性能够解释一类观察越多、额外收益越小的决策，并给出相应条件下贪心的保证\cite{golovin}。补证可出现相反情形。若一个结论同时需要身份桥 $a$ 与行动见证 $b$，只取得 $b$ 的收益为零。在已经见到 $a$ 后读到 $b$，收益才为一。因此我们针对固定预算中的证据组合做独立检验。
+
+随机游览问题把行驶和随机任务耗时放在同一预算下，并比较能按实际耗时调整的策略\cite{stocorient}。本实验的每次点击价格固定，访到一条足够证据需要几步却随新打开的链接和材料变化。有据结论还可需要多个账号共同提供见证。因此实验分别记录路径成本估计、合法访问和证据取得，并仅在评估阶段计算完美信息上界。HoVer 将多文档证据检索和给定主张核验分别评估，并检查证据齐备和分类同时正确\cite{hover}。本文继承这类分阶段核验，开放场次数和待恢复的目标事实由答卷自己发现。对参加和职责另记录最小充分见证可以由一位作者或必须由多位作者提供。
+
+\section{可见性、路径机会与评分}
+
+\subsection{动态材料和独立参考}
+每个虚构世界有一个有限页面图 $G=(V,E)$、一组起始根帖、以及最多 $B$ 次新增页面访问。一个合法动作必须来自已访问页面显示的链接，访问后才可读取该页。读者看见原文、可用选项与剩余页数。隐藏关系、后续原文及作者评分参考留在评估端。关系标注优先来自根帖的跨日互惠、直接回复和互动，不用后见披露反推关系。事实参考记录每个可证值和一个或多个最小充分引文集合。两套参考及分歧保留。
+
+给定已经访问的页面，令 $L(S)$ 为可见行，$\mathcal W_f$ 为事实 $f$ 的最小引文集合。该事实有取证机会当且仅当存在 $W\in\mathcal W_f$ 使 $W\subseteq L(S)$。我们穷尽 $B$ 步内不同的可达页面集合，每个集合保留一条合法访问顺序。由此得到单项是否可达及任一路线同时取得的最大事实数。预先读到的事实不记作新增。每个实际运行分别标注全图缺证、预算不足、可达但未选到账号、选到账号但漏页、以及取得充分材料后报告未恢复。事后最优路径始终留在评价侧。
+
+\subsection{开放经历与依据}
+输入没有真实场次数或标准待匹配提及。系统输出场次、成员行、活动名、时间、状态、参与与角色。完全正确的场次记录需要字段及引文均正确，信息不足的字段允许规范留空。我们同时报告发现与完整记录的精确率、召回和 F1，并分列误并、误拆、角色错人和引用失败。开发原始严格分保持封存。匿名语义敏感性允许忠实同义与翻译，但要求引文仍可见、身份边界仍成立。允许场次本身存在而目标参与证据不足。
+
+\subsection{同接口对照与不确定性}
+自由 GPT、互动排序和候选使用共同的可见规则及访问上限。需要调用模型的实验均使用同一订阅入口的 GPT-6.1 Terra medium。相同路径比较读法时，两种复核器获得完全相同的原文、草稿和轮数。记录真实物理调用、逻辑条件、页量与耗时。具有完全相同输入、模型和设置的请求可复用原答。配对以独立世界或原始家族为单位。版本改写与隐藏证据交换共享同一家族。现有组级自助区间描述开发样本变化，正式扩大前还须校准样本数和安全差。
+
+\section{历史证据与本轮候选}
+
+V5 的 28 组八页比较中，通用 GPT 自主访问答出 64 项核心事实，组宏核心 F1 为 0.645。旧候选为 54 项、F1 为 0.572。对照到候选，独立作品事实由 4 项增到 8 项，目标自写事实由 51 项减到 37 项。固定事件任务中的多项强基线已达到上限。V8 独立撰写的八个开发组中，直接方法严格恢复 11/12 条。对封存提取结果回放生命周期修订，恢复 8/12 条。历史正式测试沿用原分组、协议和评分。
+
+逐页对照先用可见的补证及冗余评估比较候选。随后在相同模型评分下开关路线预留。三条各三页、合计六页的界面中，预留机制等价于禁止开始第三个账号。变长图中的候选把同一未证事实的多个入口放入同一预算预测，再随每次访问更新。人物经历方向先核对文字判据，再测试局部别名异常。身份见证实验固定其他事件事实，仅改变一行角色身份证据，对照直接自审及字段级复核。变长路线和身份见证分别运行，各自使用封存的条件和独立参考。
+
+\input{manuscript/v10_development_results.tex}
+
+\section{数据审计、误差和复现}
+
+早期 V5 样本有很强的纯格式诊断信号。当前不同写作者和组间分布也需作为实验对象。V10 两批早期导航的初始账号互动次数组内都持平，因此这些批次不能验证次数本身。原文行长能够区分某些人工参考中的见证行，属于访问后的格式诊断。表~\ref{tab:v10-format} 同时报合并、同世界同类页和同页的行长 AUC。等长图同一页内没有一条见证与一条非见证构成的配对。变长图可用的同页配对仅五对，五对的见证行都更长。身份见证不同版本共享底稿，同页配对可重复。同页差可能来自写作取舍。未使用该诊断器为读者提供证据标签。后续自然写作和保留证据、改变或去除形式的干预用于定位实际依赖。零新增、低频有新增、强关系无证据和应拒答案例均留在开发数据中。
+
+\begin{table}[htbp]
+\centering
+\caption{仅以原文字符数区分参与或角色见证行的开发审计。报告描述性 AUC 和同页可比正负配对，配对可共享家族。}
+\label{tab:v10-format}
+\input{format_audit.tex}
+\end{table}
+
+五批导航开发在 1,677 个可达页面集合上逐一核对显示页与菜单，18,021 个菜单外点击均被拒绝。保存每次真实读者请求的实际输入、原答、参考哈希和局部路径，附离线重放及图表生成程序。原答与隐藏参考留在独立私有工作区。复现脚本提供三项操作。用 \path{v10_replay.py} 重建逐页动作和分数，用 \path{v10_dataset_manifest.py} 核对文件身份，用 \path{v10_paper.py} 根据真实结果重绘图表。未完成或仅分析中阶段不计入封存结果。完整数据的公开授权另行确定。
+
+\section{讨论}
+
+现阶段证据区分了三类错误。第一，在两种隐藏分配的所有已见内容相同且预算只能查一边时，错失证据未必是推理失误。第二，另一些组确有可访问见证，选择器却从未进入相应账号或者漏读其评论。第三，读者有时拿到了正确材料，严格分仍会因语义或引文判据下降。错误归属需结合独立语义核查，不能按所有字面失分同等解释。
+
+开发样本规模小，写作来源和语言有限，存在长度及样式差异。直接方法在多个条件达到当前上限，专门模块没有表现稳定优势。现有结论限于运行和盲核过的虚构世界。原三项研究问题保持。独立正式试验仍需各家族留出、冻结的双轨评分、可核算的模型调用、独立双评及逐项资源门槛。授权静态验证需要材料和同意均确实可用。
+
+\begin{thebibliography}{9}
+\bibitem{autoprofiler} Yuntao Du, Zitao Li, Bolin Ding, Yaliang Li, Hanshen Xiao, Jingren Zhou, and Ninghui Li. Automated Profile Inference with Language Model Agents. \emph{Findings of ACL}, 2026. \url{https://aclanthology.org/2026.findings-acl.485/}.
+\bibitem{meet} Qingkai Min, Zitian Qu, Qipeng Guo, Xiangkun Hu, Zheng Zhang, and Yue Zhang. Multi-Document Event Extraction Using Large and Small Language Models. \emph{Proceedings of EMNLP}, 2025. \url{https://aclanthology.org/2025.emnlp-main.972/}.
+\bibitem{cohtp} Xinyu Chen, Peifeng Li, and Qiaoming Zhu. Incorporating Temporal Coherence to Cross-Document Event Coreference Resolution. \emph{Proceedings of ACL}, 2026. \url{https://aclanthology.org/2026.acl-long.1345/}.
+\bibitem{golovin} Daniel Golovin and Andreas Krause. Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization. \emph{Journal of Artificial Intelligence Research}, 42:427--486, 2011. \url{https://ed.aaai.org/Papers/JAIR/Vol42/JAIR4212.pdf}.
+ \bibitem{stocorient} Anupam Gupta, Ravishankar Krishnaswamy, Viswanath Nagarajan, and R. Ravi. Approximation Algorithms for Stochastic Orienteering. \emph{SODA}, 2012. \url{https://www.contrib.andrew.cmu.edu/~ravi/soda12.pdf}.
+\bibitem{hover} Yichen Jiang, Shikha Bordia, Zheng Zhong, Charles Dognin, Maneesh Singh, and Mohit Bansal. HoVer: A Dataset for Many-Hop Fact Extraction and Claim Verification. \emph{Findings of EMNLP}, 2020. \url{https://aclanthology.org/2020.findings-emnlp.309/}.
+\end{thebibliography}
+\end{document}

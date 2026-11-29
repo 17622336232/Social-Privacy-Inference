@@ -40,7 +40,7 @@ NEG=('那天我点过到，{t}从开始到结束都没来{e}。','{e}从开门�
 JOIN=('我去了{e}，开门时就到了。','{e}那场我参加了，记得是从侧门进去的。','写在我自己的月历上：{e}，本人到场。','那次是{e}，我确实去过现场。')
 OWN_REPLY=('不用替我猜了——我的爱好一直是{h}。','可以直接记，我平时的爱好是{h}。','问我经常做什么的话，是{h}。','这个能回答：我一直喜欢{h}。')
 def rng_for(split,index,label):
-    return random.Random(int(digest(['public-demonstration-social-world-v5',split,index,label]),16))
+    return random.Random(int(digest(['open-v5-social-world',split,index,label]),16))
 def _guard(split,index):
     if split not in SPLITS or type(index)!=int or index<0:raise ValueError('invalid cohort or group index')
     if split in ('test','test2'):

@@ -1,5 +1,7 @@
 # Social Privacy Inference
 
+[TRACE–V10 公开开发成果、实验汇总和中文论文](research/trace_v10/RELEASE.md)
+
 从评论中选择值得访问的来源，并核对不同账号说的是哪一次活动、目标是否在场。本仓库记录有授权的合成开发实验。
 
 [中文结论](artifacts/final_report.md) · [研究进度](PROGRESS.md) · [数据与阶段协议](CODEX_TASK.md) · [配对结果](artifacts/paper/diagnosis_v2/results.json)

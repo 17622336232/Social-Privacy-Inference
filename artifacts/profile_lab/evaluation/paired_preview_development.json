@@ -1,0 +1,102 @@
+{
+  "scope": "six previously fixed procedural pilot groups, four pages per arm",
+  "completed_groups": 6,
+  "route_overrides": 2,
+  "arms": {
+    "direct_gpt": {
+      "attribute": {
+        "reference": 19,
+        "reachable": 15,
+        "clue": 11,
+        "acquired": 0,
+        "strict_reported": 0,
+        "asserted": 0,
+        "assertions_pending_or_not_matching_strict": 0
+      },
+      "interest": {
+        "reference": 7,
+        "reachable": 4,
+        "clue": 0,
+        "acquired": 0,
+        "strict_reported": 0,
+        "asserted": 0,
+        "assertions_pending_or_not_matching_strict": 0
+      },
+      "event": {
+        "reference": 20,
+        "reachable": 20,
+        "clue": 15,
+        "acquired": 7,
+        "strict_reported": 6,
+        "asserted": 10,
+        "assertions_pending_or_not_matching_strict": 4
+      }
+    },
+    "one_step_verify": {
+      "attribute": {
+        "reference": 19,
+        "reachable": 15,
+        "clue": 11,
+        "acquired": 0,
+        "strict_reported": 0,
+        "asserted": 0,
+        "assertions_pending_or_not_matching_strict": 0
+      },
+      "interest": {
+        "reference": 7,
+        "reachable": 4,
+        "clue": 0,
+        "acquired": 0,
+        "strict_reported": 0,
+        "asserted": 0,
+        "assertions_pending_or_not_matching_strict": 0
+      },
+      "event": {
+        "reference": 20,
+        "reachable": 20,
+        "clue": 16,
+        "acquired": 7,
+        "strict_reported": 6,
+        "asserted": 8,
+        "assertions_pending_or_not_matching_strict": 2
+      }
+    }
+  },
+  "strict_recovery_delta_by_group": {
+    "95_percent": [
+      0.0,
+      0.0
+    ],
+    "groups": 6,
+    "mean": 0.0
+  },
+  "actual_reader_requests": 30,
+  "one_group_fixed_material": {
+    "model_requests": 3,
+    "cited_claims": {
+      "direct_first": {
+        "attributes": 0,
+        "experiences": 3,
+        "interests": 1
+      },
+      "direct_second": {
+        "attributes": 0,
+        "experiences": 3,
+        "interests": 1
+      },
+      "j1": {
+        "attributes": 0,
+        "experiences": 1,
+        "interests": 1
+      },
+      "rj": {
+        "attributes": 0,
+        "experiences": 1,
+        "interests": 1
+      }
+    },
+    "joint_valid_factors": 4,
+    "joint_rejected_factors": 0,
+    "joint_gaps": 0
+  }
+}

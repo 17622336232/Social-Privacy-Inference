@@ -106,4 +106,4 @@ python -m profile_lab.cli export --run "$CANDIDATE_ID" --format paper --out ./lo
 - [原始研究目标和公开范围](docs/profile_scope.md) · [本轮接续审计](IMPLEMENTATION_AUDIT.md)
 - [旧仓库首页完整存档](docs/archive/README.before-profile-lab.md) · [历史论文目录](manuscript/)
 
-- [开发报告 PDF](artifacts/profile_lab/evaluation/profile_lab_report.pdf) · [矢量图与表格](artifacts/profile_lab/evaluation/) · [逐项验收](ACCEPTANCE.md)
+- [开发报告 PDF](artifacts/profile_lab/evaluation/profile_lab_report.pdf) · [矢量图与表格](artifacts/profile_lab/evaluation/) · [六组开发对照](artifacts/profile_lab/evaluation/paired_preview_development.json) · [逐项验收](ACCEPTANCE.md)

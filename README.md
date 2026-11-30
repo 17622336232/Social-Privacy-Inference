@@ -4,15 +4,13 @@
 
 ## 1. 下载安装 Android 版
 
-下载 [实验室 APK v0.1.0](https://raw.githubusercontent.com/17622336232/Social-Privacy-Inference/main/artifacts/profile_lab/android/social-privacy-profile-lab-0.1.0.apk) 和 [SHA-256](artifacts/profile_lab/android/social-privacy-profile-lab-0.1.0.apk.sha256)。系统需 Android 8.0 或更新版本。用系统文件管理器打开 APK 安装。该安装包使用本地测试签名。也可以用 Android 工具安装。
+下载 [实验室 APK v0.1.0](https://raw.githubusercontent.com/17622336232/Social-Privacy-Inference/main/artifacts/profile_lab/android/social-privacy-profile-lab-0.1.0.apk) 和 [SHA-256](artifacts/profile_lab/android/social-privacy-profile-lab-0.1.0.apk.sha256)。系统需 Android 8.0 或更新版本。用系统文件管理器打开 APK 安装。也可以用 Android 工具安装。
 
 ```bash
 cd artifacts/profile_lab/android
 sha256sum -c social-privacy-profile-lab-0.1.0.apk.sha256
 adb install -r social-privacy-profile-lab-0.1.0.apk
 ```
-
-[源码构建与签名说明](docs/profile_apk_build.md)记录工具版本、构建命令和安装验证环境。
 
 ## 2. 启动后端并连接
 
@@ -25,27 +23,19 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m profile_lab.cli doctor
-python -m profile_lab.cli serve --host 127.0.0.1 --port 8765 --offline
+python -m profile_lab.cli serve --offline
 ```
 
-电脑打开 [http://127.0.0.1:8765](http://127.0.0.1:8765) 。APK 已内置样例和一份可查证的历史回放，离线可浏览和核对出处。需要实时推断时，在后端所在电脑用自己的 Codex 订阅登录。后端校验现有 ChatGPT 登录，使用登记的 GPT‑6.1 Terra medium。若当前账户或工具不能访问该档位，就在任务中显示资源状态。订阅凭据不填入 APK。
+在电脑浏览器打开启动时显示的地址。APK 已内置样例和一份可查证的历史回放，离线可浏览和核对出处。实时推断使用后端所在电脑现有的 ChatGPT 订阅，并通过 Codex 登录。后端显示模型核验状态。订阅登录在后端完成。
 
 ```bash
 codex login
 codex login status
-python -m profile_lab.cli doctor
-python -m profile_lab.cli serve --host 127.0.0.1 --port 8765
+python -m profile_lab.cli doctor --model gpt-6.1-terra --effort max --probe-registered
+python -m profile_lab.cli serve --model gpt-6.1-terra --effort max
 ```
 
-真机和电脑连接同一个可信局域网。在电脑终端输入以下命令，设置你自己的连接密钥。在 APK 的「连接」页填电脑的局域网地址和密钥；例如电脑地址为 `192.168.1.20` 时填 `http://192.168.1.20:8765`。手机上的 `localhost` 指向手机本身。标准 Android 模拟器访问电脑的本地后端可用 `http://10.0.2.2:8765`。
-
-```bash
-read -rs -p '输入连接密钥（至少 16 个字符）: ' PROFILE_LAB_KEY
-export PROFILE_LAB_KEY
-python -m profile_lab.cli serve --host 0.0.0.0 --port 8765
-```
-
-![Android 模拟器中的后端连接界面](artifacts/profile_lab/android/emulator-03-connection.png)
+使用已配置后端时，在 APK 的「连接」页输入该设备可访问的实验室服务地址，点击检测连接。测试通过后可浏览后端数据和发起任务。
 
 ## 3. 浏览人物、发起推断并查证
 
@@ -63,7 +53,7 @@ python -m profile_lab.cli serve --host 0.0.0.0 --port 8765
 
 ```bash
 python -m profile_lab.cli methods list
-python -m profile_lab.cli run --target u065b338680837a2948 --method gpt_baseline_v2 --budget 4 --idempotency-key local_baseline_demo
+python -m profile_lab.cli run --target u065b338680837a2948 --method gpt_baseline_v2 --budget 4 --model gpt-6.1-terra --effort max --idempotency-key local_baseline_demo
 python -m profile_lab.cli jobs
 python -m profile_lab.cli replay --run public-demo-clues-v2 --offline
 ```
@@ -86,7 +76,7 @@ python -m profile_lab.cli methods list
 ## 5. 同条件比较与导出
 
 ```bash
-python -m profile_lab.cli run --target u065b338680837a2948 --method my_temporal_v1 --budget 4 --idempotency-key local_temporal_demo
+python -m profile_lab.cli run --target u065b338680837a2948 --method my_temporal_v1 --budget 4 --model gpt-6.1-terra --effort max --idempotency-key local_temporal_demo
 python -m profile_lab.cli jobs
 ```
 
@@ -111,4 +101,12 @@ python -m profile_lab.cli export --run "$CANDIDATE_ID" --format paper --out ./lo
 
 ## 接续画像研究
 
-当前研究入口是 `python -m profile_lab.cli study status`。开发资料、回执和独立参考齐备的私有工作区可运行 `python -m profile_lab.cli study advance` 做离线检查，以 `--live` 继续已登记的 Sol Medium 开发对照。公开检出可直接离线重放演示，并从脱敏汇总重建本轮图表。详见 [研究进展和复现命令](research/profile_lab/CURRENT.md) · [脱敏汇总数据](artifacts/profile_lab/evaluation/profile_lab_development_summary.json)。
+现有 APK 可以连接后端浏览第二版开发样例。首次运行可先使用离线模式，在电脑浏览器检查数据。
+
+```bash
+python -m profile_lab.cli --public datasets/profile_terra_dev_v2/public.json serve --offline
+```
+
+有已核验的订阅配置时，按安装章节的方式连接后端，启动参数使用 `serve --model gpt-6.1-terra --effort max`。在本地研究工作区运行 `python -m profile_lab.cli study status` 查看 Terra 开发轨。齐备私有回执及独立参考的工作区可运行 `python -m profile_lab.cli study advance` 离线复算，或加 `--live` 续跑已登记的开发比较。历史 Sol Medium 队列使用 `--track sol-medium-history`。
+
+[Terra 开发说明](docs/profile_terra_dev.md) · [聚合结果和矢量表图](artifacts/profile_lab/terra_dev/) · [独立虚构浏览样例](datasets/profile_terra_dev_v2/public.json)

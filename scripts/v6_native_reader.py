@@ -85,18 +85,36 @@ def navigation_history(arm, batch, stage):
     return history
 
 
-def read_answer(attempt, meta):
+def read_answer(attempt, meta, *, recover_final_event=False):
     events = [json.loads(row) for row in (attempt / 'events.jsonl').read_text().splitlines()]
     turn_start = next((i for i, e in enumerate(events) if e.get('type') == 'turn.started'), None)
     turn = events[turn_start:] if turn_start is not None else []
     completed = [e for e in turn if e.get('type') == 'turn.completed']
-    item_types = {e['item'].get('type') for e in turn if 'item' in e and not (
-        e['item'].get('type') == 'error'
-        and e['item'].get('message', '').startswith('Falling back from WebSockets to HTTPS transport.')
-    )}
+    def benign_runtime_warning(item):
+        if item.get('type') != 'error':
+            return False
+        message = item.get('message', '')
+        if message.startswith('Falling back from WebSockets to HTTPS transport.'):
+            return True
+        # The exact provider run remains in events.jsonl. Permit known startup warnings only.
+        return recover_final_event and ((message.startswith('Codex is ignoring 1 unrecognized configuration setting.')
+                                        and message.rstrip().endswith('`features.remote_connections` is ignored.'))
+                                       or message.startswith('Ignoring malformed agent role definition: duplicate field ')
+                                       or (message.startswith('Code Mode is unavailable because failed to spawn code-mode host ')
+                                           and 'Code mode will fail closed' in message))
+
+    item_types = {e['item'].get('type') for e in turn if 'item' in e and not benign_runtime_warning(e['item'])}
     if len(completed) != 1 or item_types - {'reasoning', 'agent_message', 'plan'}:
         raise ValueError('Reader turn failed or used an action outside the assigned packet')
-    raw = (attempt / 'response.txt').read_text().strip()
+    response_path = attempt / 'response.txt'
+    raw = response_path.read_text().strip() if response_path.exists() or not recover_final_event else ''
+    if not raw and recover_final_event:
+        final = [e['item']['text'] for e in turn if e.get('type') == 'item.completed'
+                 and e['item'].get('type') == 'agent_message' and isinstance(e['item'].get('text'), str)]
+        if len(final) != 1 or turn.index(completed[0]) != len(turn) - 1:
+            raise ValueError('Completed turn does not have one verifiable final response')
+        raw = final[0].strip()
+        meta['response_origin'] = 'completed_cli_agent_message'
     if raw.startswith('```json\n') and raw.endswith('\n```'):
         raw = raw[len('```json\n'):-len('\n```')]
     response = json.loads(raw)

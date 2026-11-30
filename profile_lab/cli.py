@@ -27,12 +27,16 @@ def parser():
     doctor = commands.add_parser("doctor")
     doctor.add_argument("--probe-registered", action="store_true",
                         help="Make one explicit request to verify the registered subscribed model")
+    doctor.add_argument("--model", default=MODEL)
+    doctor.add_argument("--effort", default=EFFORT)
     commands.add_parser("data", add_help=False)
     server = commands.add_parser("serve")
     server.add_argument("--host", default="127.0.0.1")
     server.add_argument("--port", type=int, default=8765)
     server.add_argument("--offline", action="store_true")
     server.add_argument("--max-calls", type=int, default=70)
+    server.add_argument("--model", default=MODEL)
+    server.add_argument("--effort", default=EFFORT)
     method = commands.add_parser("methods")
     m = method.add_subparsers(dest="method_command", required=True)
     m.add_parser("list")
@@ -49,6 +53,8 @@ def parser():
     inference.add_argument("--budget", type=int, default=8)
     inference.add_argument("--idempotency-key")
     inference.add_argument("--max-calls", type=int, default=70)
+    inference.add_argument("--model", default=MODEL)
+    inference.add_argument("--effort", default=EFFORT)
     inference.add_argument("--resume", action="store_true")
     commands.add_parser("jobs")
     replay = commands.add_parser("replay")
@@ -62,7 +68,8 @@ def parser():
     export.add_argument("--format", choices=("json", "csv", "paper"), required=True)
     export.add_argument("--out", type=Path, required=True)
     study = commands.add_parser("study", help="Current Profile Lab research queue")
-    study.add_argument("action", choices=("status", "advance"))
+    study.add_argument("action", choices=("status", "advance", "pause", "resume"))
+    study.add_argument("--track", choices=("terra", "sol-medium-history"), default="terra")
     study.add_argument("--live", action="store_true", help="Execute registered development comparisons on the existing subscription")
     research = commands.add_parser("research", help="Historical sealed Terra branch diagnostic")
     research.add_argument("--benchmark", type=Path, required=True)
@@ -82,15 +89,16 @@ def main(original=None):
     options = parser().parse_args(args)
     command = options.command
     if command == "doctor":
-        reader = SubscriptionReader(options.private / "requests", options.codex)
+        reader = SubscriptionReader(options.private / "requests", options.codex, model=options.model,
+                                    effort=options.effort)
         if options.probe_registered:
             from profile_lab.reader import probe_registered
-            result = probe_registered(options.private, options.codex)
+            result = probe_registered(options.private, options.codex, model=options.model, effort=options.effort)
             dump(result)
             return 0 if result["usable"] else 2
         exists = reader.cli.is_file()
         dump({"python": sys.version.split()[0], "data_exists": options.public.is_file(),
-              "model": MODEL, "effort": EFFORT, "reader_cli": str(find_cli(options.codex)),
+              "model": reader.model, "effort": reader.effort, "reader_cli": str(find_cli(options.codex)),
               "subscription_ready": exists and reader.status(), "reader_availability": reader.availability(), "bwrap": bool(shutil.which("bwrap")),
               "gpu_cli": bool(shutil.which("nvidia-smi")), "kvm_read_write": os.access("/dev/kvm", os.R_OK | os.W_OK)})
     elif command == "methods":
@@ -102,16 +110,23 @@ def main(original=None):
             dump(registry.fork(options.parent, options.name, options.prompt, options.plugin,
                                options.description, acceptor=options.acceptor))
     elif command == "study":
-        from profile_lab.study import advance, status
-        dump(status(options.private) if options.action == "status" else
-             advance(options.private, live=options.live, cli=options.codex))
+        if options.track == "terra":
+            from profile_lab.terra_study import execute
+            dump(execute(options.private, options.action, live=options.live))
+        else:
+            from profile_lab.study import advance, status
+            if options.action not in ("status", "advance"):
+                raise ValueError("The historical Sol Medium entry supports status and advance only")
+            dump(status(options.private) if options.action == "status" else
+                 advance(options.private, live=options.live, cli=options.codex))
     elif command == "research":
         from profile_lab.research import execute
         dump(execute(options.benchmark, options.private, options.stage, options.groups,
                      options.codex, options.max_calls))
     else:
         lab = Lab(options.public, options.private, options.codex, live=command in ("serve", "run") and
-                  not getattr(options, "offline", False), max_calls=getattr(options, "max_calls", 70))
+                  not getattr(options, "offline", False), max_calls=getattr(options, "max_calls", 70),
+                  model=getattr(options, "model", MODEL), effort=getattr(options, "effort", EFFORT))
         if command == "serve":
             return serve(lab, options.host, options.port, os.environ.get("PROFILE_LAB_KEY"))
         if command == "run":

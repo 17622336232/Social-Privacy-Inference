@@ -17,7 +17,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from profile_lab.methods.engine import run
 from profile_lab.navigation import PublicGraph
-from profile_lab.reader import LEGACY_MODEL, MODEL, ReaderBlocked, SubscriptionReader, utc_now
+from profile_lab.reader import EFFORT, LEGACY_MODEL, MODEL, READER_CONFIGS, ReaderBlocked, SubscriptionReader, utc_now
 from profile_lab.registry import Registry
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -35,7 +35,10 @@ PUBLIC_ROW_FIELDS = {
 
 
 class Lab:
-    def __init__(self, public, private, reader_cli=None, workers=2, max_calls=70, live=True):
+    def __init__(self, public, private, reader_cli=None, workers=2, max_calls=70, live=True, *,
+                 model=MODEL, effort=EFFORT):
+        if effort not in READER_CONFIGS.get(model, ()):
+            raise ValueError("The requested model and effort are not a registered reader configuration")
         payload = json.loads(Path(public).read_text())
         window = set(payload.get("window", {}))
         if (set(payload) - PUBLIC_GRAPH_FIELDS or window - {"start", "end", "end_exclusive"} or
@@ -48,6 +51,7 @@ class Lab:
         self.private.mkdir(mode=0o700, parents=True, exist_ok=True)
         self.db = self.private / "jobs.sqlite3"
         self.reader_cli, self.max_calls = reader_cli, max_calls
+        self.reader_model, self.reader_effort = model, effort
         self.enabled = live
         self.pool = ThreadPoolExecutor(max_workers=workers)
         with closing(self.connect()) as db, db:
@@ -56,10 +60,10 @@ class Lab:
               id TEXT PRIMARY KEY, key TEXT UNIQUE NOT NULL, target_id TEXT NOT NULL,
               method_id TEXT NOT NULL, budget INTEGER NOT NULL, dataset_sha TEXT NOT NULL,
               status TEXT NOT NULL, phase TEXT NOT NULL, progress REAL NOT NULL,
-              created_at TEXT NOT NULL, result TEXT, error TEXT, method_version TEXT, reader_model TEXT
+              created_at TEXT NOT NULL, result TEXT, error TEXT, method_version TEXT, reader_model TEXT, reader_effort TEXT
             )""")
             columns = {row["name"] for row in db.execute("PRAGMA table_info(jobs)")}
-            for addition in ("method_version", "reader_model"):
+            for addition in ("method_version", "reader_model", "reader_effort"):
                 if addition not in columns:
                     db.execute(f"ALTER TABLE jobs ADD COLUMN {addition} TEXT")
             # Safe replay uses sealed cached reads. Uncertain model receipts block without a new request.
@@ -74,14 +78,22 @@ class Lab:
         db.row_factory = sqlite3.Row
         return db
 
-    def model_available(self):
+    def reader(self, model=None, effort=None, **options):
+        return SubscriptionReader(self.private / "requests", self.reader_cli,
+                                  model=model or self.reader_model, effort=effort or self.reader_effort, **options)
+
+    def model_available(self, model=None, effort=None):
         try:
-            return self.enabled and SubscriptionReader(self.private / "requests", self.reader_cli).available()
+            reader = self.reader(model, effort)
+            if (reader.model == LEGACY_MODEL and reader.effort in ("low", "max")
+                    and reader.availability()["state"] != "catalog_verified"):
+                return False
+            return self.enabled and reader.available()
         except (OSError, subprocess.SubprocessError):
             return False
 
-    def registry(self):
-        return Registry(self.private / "methods", self.model_available())
+    def registry(self, model=None, effort=None):
+        return Registry(self.private / "methods", self.model_available(model, effort))
 
     @staticmethod
     def display(row):
@@ -137,10 +149,10 @@ class Lab:
                 job_id = uuid.uuid4().hex
                 db.execute("""INSERT INTO jobs
                               (id,key,target_id,method_id,budget,dataset_sha,status,phase,
-                               progress,created_at,method_version,reader_model)
-                              VALUES(?,?,?,?,?,?,?,?,?,?,?,?)""",
+                               progress,created_at,method_version,reader_model,reader_effort)
+                              VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                            (job_id, key, target, method, budget, self.graph.hash,
-                            "queued", "queued", 0., utc_now(), Registry.version(spec), MODEL))
+                            "queued", "queued", 0., utc_now(), Registry.version(spec), self.reader_model, self.reader_effort))
                 fresh = True
         if fresh:
             self.pool.submit(self.execute, job_id)
@@ -181,7 +193,8 @@ class Lab:
                            (phase, min(0.98, done / expected * 0.92), job_id))
 
         try:
-            registry = self.registry()
+            model, effort = job["reader_model"] or LEGACY_MODEL, job["reader_effort"] or EFFORT
+            registry = self.registry(model, effort)
             method = registry.get(job["method_id"])
             if not method["ready"]:
                 raise ReaderBlocked("指定方法在当前后端不可用。")
@@ -193,9 +206,7 @@ class Lab:
                     raise ReaderBlocked("旧任务未记录权重版本，无法核实原模型。请新建任务。")
                 with closing(self.connect()) as db, db:
                     db.execute("UPDATE jobs SET method_version=? WHERE id=?", (version, job_id))
-            reader = SubscriptionReader(self.private / "requests", self.reader_cli,
-                                        cancelled=cancelled, max_calls=self.max_calls if job["reader_model"] else 0,
-                                        model=job["reader_model"] or LEGACY_MODEL)
+            reader = self.reader(model, effort, cancelled=cancelled, max_calls=self.max_calls if job["reader_model"] else 0)
             result = run(self.graph, job["target_id"], method, job["budget"], reader, registry,
                          self.private / "snapshots", update)
             with closing(self.connect()) as db, db:
@@ -223,9 +234,12 @@ def compare_jobs(left, right):
         a, b = ({row["id"]: row for row in job["result"][panel]} for job in (left, right))
         differences[panel] = [{"before": a.get(key), "after": b.get(key)}
                               for key in sorted(a.keys() | b.keys()) if a.get(key) != b.get(key)]
+    costs = [left["result"]["cost"], right["result"]["cost"]]
+    configs = [(cost.get("model"), cost.get("effort")) for cost in costs]
     return {"run_a": left["id"], "run_b": right["id"], "target_id": left["target_id"],
             "equal_budget": left["budget"] == right["budget"],
-            "differences": differences, "costs": [left["result"]["cost"], right["result"]["cost"]]}
+            "equal_reader": configs[0] == configs[1] if all(all(conf) for conf in configs) else None,
+            "differences": differences, "costs": costs}
 
 
 def serve(lab, host, port, key=None):
@@ -287,7 +301,7 @@ def serve(lab, host, port, key=None):
                     if path == "/api/health":
                         return self.reply({"service": "synthetic-profile-lab", "api": 1,
                                            "dataset": lab.graph.version, "model_ready": lab.model_available(),
-                                           "reader": SubscriptionReader(lab.private / "requests", lab.reader_cli).availability()})
+                                           "reader": lab.reader().availability()})
                     if path in ("/api/public", "/public.json"):
                         return self.reply(lab.graph.graph)
                     if path == "/replay.json" and lab.graph.version == "profile_demo_v1":

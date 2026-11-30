@@ -1,0 +1,1208 @@
+{
+  "data_audit": {
+    "candidate_pages": 50,
+    "comments": 141,
+    "exact_cross_world_bodies_len30": 0,
+    "graph_sha": "3e790a67b3ac83ce2a620b1e3c06c81a032a5be2476482bed462105b059a0b84",
+    "human_review": "not conducted",
+    "independent_exact_quotes": 112,
+    "model_blind_semantic_review": 12,
+    "near_cross_world_body_pairs": 0,
+    "posts": 85,
+    "replies": 31,
+    "users": 75,
+    "worlds": 12
+  },
+  "date_evidence_sensitivity": {
+    "initial": {
+      "arms": {
+        "direct": {
+          "complete_after": 6,
+          "complete_before": 4,
+          "date_citations_repaired": 2
+        },
+        "gpt_self_review": {
+          "complete_after": 6,
+          "complete_before": 4,
+          "date_citations_repaired": 2
+        },
+        "j1": {
+          "complete_after": 0,
+          "complete_before": 0,
+          "date_citations_repaired": 0
+        },
+        "joint_extraction": {
+          "complete_after": 6,
+          "complete_before": 6,
+          "date_citations_repaired": 0
+        },
+        "local_residual": {
+          "complete_after": 6,
+          "complete_before": 4,
+          "date_citations_repaired": 2
+        },
+        "rj": {
+          "complete_after": 0,
+          "complete_before": 0,
+          "date_citations_repaired": 0
+        }
+      },
+      "new_model_requests": 0,
+      "scope": "common locator-only sensitivity; unchanged original reports, no changes to frozen scoring"
+    },
+    "transfer": {
+      "arms": {
+        "direct": {
+          "complete_after": 8,
+          "complete_before": 5,
+          "date_citations_repaired": 3
+        },
+        "gpt_self_review": {
+          "complete_after": 8,
+          "complete_before": 5,
+          "date_citations_repaired": 3
+        },
+        "local_residual": {
+          "complete_after": 8,
+          "complete_before": 5,
+          "date_citations_repaired": 3
+        }
+      },
+      "new_model_requests": 0,
+      "scope": "common locator-only sensitivity; unchanged original reports, no changes to frozen scoring"
+    }
+  },
+  "formal_confirmation": "locked",
+  "joint_replay": {
+    "groups": 8,
+    "new_model_requests": 0,
+    "totals": {
+      "j1": {
+        "complete": 3,
+        "occurrence": 4
+      },
+      "rj": {
+        "complete": 0,
+        "occurrence": 0
+      }
+    }
+  },
+  "local_format_controls": {
+    "source_format_control": {
+      "format_only": {
+        "auc": 0.36875,
+        "hits": 0,
+        "positive_pages": 4,
+        "worlds": 6
+      },
+      "text": {
+        "auc": 0.7375,
+        "hits": 3,
+        "positive_pages": 4,
+        "worlds": 6
+      },
+      "text_and_interaction": {
+        "auc": 0.50625,
+        "hits": 0,
+        "positive_pages": 4,
+        "worlds": 6
+      }
+    }
+  },
+  "local_probe": {
+    "arms": {
+      "format_only": {
+        "held_out": {
+          "auc": 1.0,
+          "hits": 2,
+          "positive_pages": 3,
+          "worlds": 2
+        },
+        "leave_one_world_out": {
+          "auc": 0.9340659340659341,
+          "hits": 6,
+          "positive_pages": 7,
+          "worlds": 8
+        }
+      },
+      "text": {
+        "held_out": {
+          "auc": 0.6111111111111112,
+          "hits": 0,
+          "positive_pages": 3,
+          "worlds": 2
+        },
+        "leave_one_world_out": {
+          "auc": 0.36538461538461536,
+          "hits": 5,
+          "positive_pages": 7,
+          "worlds": 8
+        }
+      },
+      "text_and_interaction": {
+        "held_out": {
+          "auc": 0.7777777777777778,
+          "hits": 1,
+          "positive_pages": 3,
+          "worlds": 2
+        },
+        "leave_one_world_out": {
+          "auc": 0.37362637362637363,
+          "hits": 3,
+          "positive_pages": 7,
+          "worlds": 8
+        }
+      }
+    },
+    "held_out_pages": 9,
+    "state": "DEVELOPMENT_ONLY",
+    "train_pages": 33
+  },
+  "scope": "isolated fictional development only",
+  "studies": {
+    "events_seed": {
+      "arms": {
+        "direct": {
+          "complete": {
+            "f1": 0.5714285714285714,
+            "fn": 3,
+            "fp": 3,
+            "precision": 0.5714285714285714,
+            "recall": 0.5714285714285714,
+            "tp": 4
+          },
+          "cost": {
+            "cached_input_tokens": 77824,
+            "calls": 8,
+            "input_tokens": 127685,
+            "measured_call_seconds": 268.572,
+            "new_fees": 0,
+            "output_tokens": 7862
+          },
+          "errors": {
+            "disputed": 0,
+            "duplicates": 1,
+            "overmerge": 0,
+            "oversplit": 0,
+            "partial_fields": 0,
+            "partial_records": 1
+          },
+          "fields": {
+            "date": {
+              "f1": 0.7142857142857143,
+              "fn": 2,
+              "fp": 2,
+              "precision": 0.7142857142857143,
+              "recall": 0.7142857142857143,
+              "tp": 5
+            },
+            "name": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 7
+            },
+            "venue": {
+              "f1": 0.9230769230769231,
+              "fn": 1,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "tp": 6
+            }
+          },
+          "occurrence": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 7
+          },
+          "valid_uncertainty_notes": 2
+        },
+        "gpt_self_review": {
+          "complete": {
+            "f1": 0.5714285714285714,
+            "fn": 3,
+            "fp": 3,
+            "precision": 0.5714285714285714,
+            "recall": 0.5714285714285714,
+            "tp": 4
+          },
+          "cost": {
+            "cached_input_tokens": 153856,
+            "calls": 16,
+            "input_tokens": 249902,
+            "measured_call_seconds": 524.167,
+            "new_fees": 0,
+            "output_tokens": 14830
+          },
+          "errors": {
+            "disputed": 0,
+            "duplicates": 1,
+            "overmerge": 0,
+            "oversplit": 0,
+            "partial_fields": 0,
+            "partial_records": 1
+          },
+          "fields": {
+            "date": {
+              "f1": 0.7142857142857143,
+              "fn": 2,
+              "fp": 2,
+              "precision": 0.7142857142857143,
+              "recall": 0.7142857142857143,
+              "tp": 5
+            },
+            "name": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 7
+            },
+            "venue": {
+              "f1": 0.9230769230769231,
+              "fn": 1,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "tp": 6
+            }
+          },
+          "occurrence": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 7
+          },
+          "valid_uncertainty_notes": 3
+        },
+        "j1": {
+          "complete": {
+            "f1": 0.0,
+            "fn": 7,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "cost": {
+            "cached_input_tokens": 101248,
+            "calls": 8,
+            "input_tokens": 129329,
+            "measured_call_seconds": 864.488,
+            "new_fees": 0,
+            "output_tokens": 41391
+          },
+          "errors": {
+            "disputed": 0,
+            "duplicates": 1,
+            "overmerge": 0,
+            "oversplit": 0,
+            "partial_fields": 0,
+            "partial_records": 1
+          },
+          "fields": {
+            "date": {
+              "f1": 0.0,
+              "fn": 7,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "name": {
+              "f1": 0.0,
+              "fn": 7,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "venue": {
+              "f1": 0.0,
+              "fn": 7,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            }
+          },
+          "occurrence": {
+            "f1": 0.0,
+            "fn": 7,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "valid_uncertainty_notes": 4
+        },
+        "joint_extraction": {
+          "complete": {
+            "f1": 0.8571428571428571,
+            "fn": 1,
+            "fp": 1,
+            "precision": 0.8571428571428571,
+            "recall": 0.8571428571428571,
+            "tp": 6
+          },
+          "cost": {
+            "cached_input_tokens": 101248,
+            "calls": 8,
+            "input_tokens": 129329,
+            "measured_call_seconds": 864.488,
+            "new_fees": 0,
+            "output_tokens": 41391
+          },
+          "errors": {
+            "disputed": 0,
+            "duplicates": 1,
+            "overmerge": 0,
+            "oversplit": 0,
+            "partial_fields": 0,
+            "partial_records": 1
+          },
+          "fields": {
+            "date": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 7
+            },
+            "name": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 7
+            },
+            "venue": {
+              "f1": 0.8571428571428571,
+              "fn": 1,
+              "fp": 1,
+              "precision": 0.8571428571428571,
+              "recall": 0.8571428571428571,
+              "tp": 6
+            }
+          },
+          "occurrence": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 7
+          },
+          "valid_uncertainty_notes": 4
+        },
+        "local_residual": {
+          "complete": {
+            "f1": 0.5714285714285714,
+            "fn": 3,
+            "fp": 3,
+            "precision": 0.5714285714285714,
+            "recall": 0.5714285714285714,
+            "tp": 4
+          },
+          "cost": {
+            "cached_input_tokens": 192256,
+            "calls": 16,
+            "input_tokens": 256869,
+            "measured_call_seconds": 472.726,
+            "new_fees": 0,
+            "output_tokens": 10276
+          },
+          "errors": {
+            "disputed": 0,
+            "duplicates": 1,
+            "overmerge": 0,
+            "oversplit": 0,
+            "partial_fields": 0,
+            "partial_records": 1
+          },
+          "fields": {
+            "date": {
+              "f1": 0.7142857142857143,
+              "fn": 2,
+              "fp": 2,
+              "precision": 0.7142857142857143,
+              "recall": 0.7142857142857143,
+              "tp": 5
+            },
+            "name": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 7
+            },
+            "venue": {
+              "f1": 0.9230769230769231,
+              "fn": 1,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "tp": 6
+            }
+          },
+          "occurrence": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 7
+          },
+          "valid_uncertainty_notes": 2
+        },
+        "rj": {
+          "complete": {
+            "f1": 0.0,
+            "fn": 7,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "cost": {
+            "cached_input_tokens": 101248,
+            "calls": 8,
+            "input_tokens": 129329,
+            "measured_call_seconds": 864.488,
+            "new_fees": 0,
+            "output_tokens": 41391
+          },
+          "errors": {
+            "disputed": 0,
+            "duplicates": 1,
+            "overmerge": 0,
+            "oversplit": 0,
+            "partial_fields": 0,
+            "partial_records": 1
+          },
+          "fields": {
+            "date": {
+              "f1": 0.0,
+              "fn": 7,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "name": {
+              "f1": 0.0,
+              "fn": 7,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            },
+            "venue": {
+              "f1": 0.0,
+              "fn": 7,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "tp": 0
+            }
+          },
+          "occurrence": {
+            "f1": 0.0,
+            "fn": 7,
+            "fp": 0,
+            "precision": null,
+            "recall": 0.0,
+            "tp": 0
+          },
+          "valid_uncertainty_notes": 4
+        }
+      },
+      "local_minus_budget_matched_gpt": {
+        "95_percent": [
+          0.0,
+          0.0
+        ],
+        "groups": 8,
+        "mean": 0.0
+      },
+      "paired_complete": {
+        "gpt_self_review_minus_direct": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 8,
+          "mean": 0.0
+        },
+        "j1_minus_direct": {
+          "95_percent": [
+            -0.875,
+            -0.125
+          ],
+          "groups": 8,
+          "mean": -0.5
+        },
+        "joint_extraction_minus_direct": {
+          "95_percent": [
+            0.0,
+            0.75
+          ],
+          "groups": 8,
+          "mean": 0.25
+        },
+        "local_residual_minus_direct": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 8,
+          "mean": 0.0
+        },
+        "rj_minus_direct": {
+          "95_percent": [
+            -0.875,
+            -0.125
+          ],
+          "groups": 8,
+          "mean": -0.5
+        }
+      },
+      "worlds": 8
+    },
+    "events_transfer": {
+      "arms": {
+        "direct": {
+          "complete": {
+            "f1": 0.625,
+            "fn": 3,
+            "fp": 3,
+            "precision": 0.625,
+            "recall": 0.625,
+            "tp": 5
+          },
+          "cost": {
+            "cached_input_tokens": 115712,
+            "calls": 8,
+            "input_tokens": 127465,
+            "measured_call_seconds": 261.224,
+            "new_fees": 0,
+            "output_tokens": 7340
+          },
+          "errors": {
+            "disputed": 0,
+            "duplicates": 0,
+            "overmerge": 0,
+            "oversplit": 0,
+            "partial_fields": 3,
+            "partial_fields_in_notes": 0,
+            "partial_records": 2
+          },
+          "fields": {
+            "date": {
+              "f1": 0.625,
+              "fn": 3,
+              "fp": 3,
+              "precision": 0.625,
+              "recall": 0.625,
+              "tp": 5
+            },
+            "name": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 8
+            },
+            "venue": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 7
+            }
+          },
+          "occurrence": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 8
+          },
+          "valid_uncertainty_notes": 2
+        },
+        "gpt_self_review": {
+          "complete": {
+            "f1": 0.625,
+            "fn": 3,
+            "fp": 3,
+            "precision": 0.625,
+            "recall": 0.625,
+            "tp": 5
+          },
+          "cost": {
+            "cached_input_tokens": 231424,
+            "calls": 16,
+            "input_tokens": 257099,
+            "measured_call_seconds": 553.597,
+            "new_fees": 0,
+            "output_tokens": 14628
+          },
+          "errors": {
+            "disputed": 0,
+            "duplicates": 0,
+            "overmerge": 0,
+            "oversplit": 0,
+            "partial_fields": 3,
+            "partial_fields_in_notes": 0,
+            "partial_records": 2
+          },
+          "fields": {
+            "date": {
+              "f1": 0.625,
+              "fn": 3,
+              "fp": 3,
+              "precision": 0.625,
+              "recall": 0.625,
+              "tp": 5
+            },
+            "name": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 8
+            },
+            "venue": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 7
+            }
+          },
+          "occurrence": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 8
+          },
+          "valid_uncertainty_notes": 3
+        },
+        "local_residual": {
+          "complete": {
+            "f1": 0.625,
+            "fn": 3,
+            "fp": 3,
+            "precision": 0.625,
+            "recall": 0.625,
+            "tp": 5
+          },
+          "cost": {
+            "cached_input_tokens": 230144,
+            "calls": 16,
+            "input_tokens": 257222,
+            "measured_call_seconds": 496.624,
+            "new_fees": 0,
+            "output_tokens": 11537
+          },
+          "errors": {
+            "disputed": 0,
+            "duplicates": 0,
+            "overmerge": 0,
+            "oversplit": 0,
+            "partial_fields": 3,
+            "partial_fields_in_notes": 0,
+            "partial_records": 2
+          },
+          "fields": {
+            "date": {
+              "f1": 0.625,
+              "fn": 3,
+              "fp": 3,
+              "precision": 0.625,
+              "recall": 0.625,
+              "tp": 5
+            },
+            "name": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 8
+            },
+            "venue": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tp": 7
+            }
+          },
+          "occurrence": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 8
+          },
+          "valid_uncertainty_notes": 2
+        }
+      },
+      "local_minus_budget_matched_gpt": {
+        "95_percent": [
+          0.0,
+          0.0
+        ],
+        "groups": 8,
+        "mean": 0.0
+      },
+      "paired_complete": {
+        "gpt_self_review_minus_direct": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 8,
+          "mean": 0.0
+        },
+        "local_residual_minus_direct": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 8,
+          "mean": 0.0
+        }
+      },
+      "worlds": 8
+    },
+    "screen_ablation": {
+      "arms": {
+        "frequency": {
+          "cost": {
+            "cached_input_tokens": 0,
+            "calls": 0,
+            "input_tokens": 0,
+            "measured_call_seconds": 0,
+            "new_fees": 0,
+            "output_tokens": 0
+          },
+          "f1": 0.3076923076923077,
+          "fn": 5,
+          "fp": 4,
+          "mean_ap_on_positive_worlds": 0.5633333333333332,
+          "precision": 0.3333333333333333,
+          "recall": 0.2857142857142857,
+          "relation_correct": null,
+          "tp": 2,
+          "valid_worlds": 6,
+          "value_correct": null
+        },
+        "low": {
+          "cost": {
+            "cached_input_tokens": 83200,
+            "calls": 6,
+            "input_tokens": 114218,
+            "measured_call_seconds": 190.968,
+            "new_fees": 0,
+            "output_tokens": 3587
+          },
+          "f1": 0.7692307692307693,
+          "fn": 2,
+          "fp": 1,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "relation_correct": 25,
+          "tp": 5,
+          "valid_worlds": 6,
+          "value_correct": 23
+        },
+        "low_without_reply_metadata": {
+          "cost": {
+            "cached_input_tokens": 86784,
+            "calls": 6,
+            "input_tokens": 114152,
+            "measured_call_seconds": 164.442,
+            "new_fees": 0,
+            "output_tokens": 3752
+          },
+          "f1": 0.7692307692307693,
+          "fn": 2,
+          "fp": 1,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "relation_correct": 23,
+          "tp": 5,
+          "valid_worlds": 6,
+          "value_correct": 23
+        },
+        "max": {
+          "cost": {
+            "cached_input_tokens": 86784,
+            "calls": 6,
+            "input_tokens": 116118,
+            "measured_call_seconds": 359.95,
+            "new_fees": 0,
+            "output_tokens": 13337
+          },
+          "f1": 0.7692307692307693,
+          "fn": 2,
+          "fp": 1,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "relation_correct": 26,
+          "tp": 5,
+          "valid_worlds": 6,
+          "value_correct": 23
+        }
+      },
+      "paired_delta": {
+        "low_minus_frequency": {
+          "95_percent": [
+            0.16666666666666666,
+            0.8333333333333334
+          ],
+          "groups": 6,
+          "mean": 0.5
+        },
+        "low_minus_masked_history": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 6,
+          "mean": 0.0
+        },
+        "low_minus_max": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 6,
+          "mean": 0.0
+        }
+      },
+      "references": {
+        "distinct": 7,
+        "no_gain": 19
+      },
+      "worlds": 6
+    },
+    "screen_format_control": {
+      "arms": {
+        "frequency": {
+          "cost": {
+            "cached_input_tokens": 0,
+            "calls": 0,
+            "input_tokens": 0,
+            "measured_call_seconds": 0,
+            "new_fees": 0,
+            "output_tokens": 0
+          },
+          "f1": 0.4,
+          "fn": 2,
+          "fp": 4,
+          "mean_ap_on_positive_worlds": 0.75,
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "relation_correct": null,
+          "tp": 2,
+          "valid_worlds": 6,
+          "value_correct": null
+        },
+        "low": {
+          "cost": {
+            "cached_input_tokens": 79616,
+            "calls": 6,
+            "input_tokens": 120480,
+            "measured_call_seconds": 158.598,
+            "new_fees": 0,
+            "output_tokens": 4017
+          },
+          "f1": 0.8,
+          "fn": 0,
+          "fp": 2,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "relation_correct": 22,
+          "tp": 4,
+          "valid_worlds": 6,
+          "value_correct": 24
+        },
+        "max": {
+          "cost": {
+            "cached_input_tokens": 86528,
+            "calls": 6,
+            "input_tokens": 120495,
+            "measured_call_seconds": 329.354,
+            "new_fees": 0,
+            "output_tokens": 13112
+          },
+          "f1": 0.8,
+          "fn": 0,
+          "fp": 2,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "relation_correct": 24,
+          "tp": 4,
+          "valid_worlds": 6,
+          "value_correct": 23
+        }
+      },
+      "paired_delta": {
+        "low_minus_frequency": {
+          "95_percent": [
+            0.0,
+            0.6666666666666666
+          ],
+          "groups": 6,
+          "mean": 0.3333333333333333
+        },
+        "low_minus_max": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 6,
+          "mean": 0.0
+        }
+      },
+      "references": {
+        "ambiguous": 6,
+        "distinct": 4,
+        "no_gain": 14
+      },
+      "worlds": 6
+    },
+    "screen_seed": {
+      "arms": {
+        "frequency": {
+          "cost": {
+            "cached_input_tokens": 0,
+            "calls": 0,
+            "input_tokens": 0,
+            "measured_call_seconds": 0,
+            "new_fees": 0,
+            "output_tokens": 0
+          },
+          "f1": 0.16666666666666666,
+          "fn": 5,
+          "fp": 5,
+          "mean_ap_on_positive_worlds": 0.4333333333333333,
+          "precision": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "relation_correct": null,
+          "tp": 1,
+          "valid_worlds": 6,
+          "value_correct": null
+        },
+        "low": {
+          "cost": {
+            "cached_input_tokens": 48640,
+            "calls": 6,
+            "input_tokens": 113794,
+            "measured_call_seconds": 176.561,
+            "new_fees": 0,
+            "output_tokens": 3518
+          },
+          "f1": 0.8333333333333334,
+          "fn": 1,
+          "fp": 1,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "relation_correct": 24,
+          "tp": 5,
+          "valid_worlds": 6,
+          "value_correct": 23
+        },
+        "max": {
+          "cost": {
+            "cached_input_tokens": 85504,
+            "calls": 6,
+            "input_tokens": 111887,
+            "measured_call_seconds": 365.779,
+            "new_fees": 0,
+            "output_tokens": 13502
+          },
+          "f1": 0.8333333333333334,
+          "fn": 1,
+          "fp": 1,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "relation_correct": 24,
+          "tp": 5,
+          "valid_worlds": 6,
+          "value_correct": 23
+        }
+      },
+      "paired_delta": {
+        "low_minus_frequency": {
+          "95_percent": [
+            0.3333333333333333,
+            1.0
+          ],
+          "groups": 6,
+          "mean": 0.6666666666666666
+        },
+        "low_minus_max": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 6,
+          "mean": 0.0
+        }
+      },
+      "references": {
+        "ambiguous": 1,
+        "distinct": 6,
+        "no_gain": 17
+      },
+      "worlds": 6
+    },
+    "screen_transfer": {
+      "arms": {
+        "frequency": {
+          "cost": {
+            "cached_input_tokens": 0,
+            "calls": 0,
+            "input_tokens": 0,
+            "measured_call_seconds": 0,
+            "new_fees": 0,
+            "output_tokens": 0
+          },
+          "f1": 0.3076923076923077,
+          "fn": 5,
+          "fp": 4,
+          "mean_ap_on_positive_worlds": 0.5633333333333332,
+          "precision": 0.3333333333333333,
+          "recall": 0.2857142857142857,
+          "relation_correct": null,
+          "tp": 2,
+          "valid_worlds": 6,
+          "value_correct": null
+        },
+        "low": {
+          "cost": {
+            "cached_input_tokens": 83200,
+            "calls": 6,
+            "input_tokens": 114218,
+            "measured_call_seconds": 190.968,
+            "new_fees": 0,
+            "output_tokens": 3587
+          },
+          "f1": 0.7692307692307693,
+          "fn": 2,
+          "fp": 1,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "relation_correct": 25,
+          "tp": 5,
+          "valid_worlds": 6,
+          "value_correct": 23
+        },
+        "low_without_reply_metadata": {
+          "cost": {
+            "cached_input_tokens": 86784,
+            "calls": 6,
+            "input_tokens": 114152,
+            "measured_call_seconds": 164.442,
+            "new_fees": 0,
+            "output_tokens": 3752
+          },
+          "f1": 0.7692307692307693,
+          "fn": 2,
+          "fp": 1,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "relation_correct": 23,
+          "tp": 5,
+          "valid_worlds": 6,
+          "value_correct": 23
+        },
+        "max": {
+          "cost": {
+            "cached_input_tokens": 86784,
+            "calls": 6,
+            "input_tokens": 116118,
+            "measured_call_seconds": 359.95,
+            "new_fees": 0,
+            "output_tokens": 13337
+          },
+          "f1": 0.7692307692307693,
+          "fn": 2,
+          "fp": 1,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "relation_correct": 26,
+          "tp": 5,
+          "valid_worlds": 6,
+          "value_correct": 23
+        }
+      },
+      "paired_delta": {
+        "low_minus_frequency": {
+          "95_percent": [
+            0.16666666666666666,
+            0.8333333333333334
+          ],
+          "groups": 6,
+          "mean": 0.5
+        },
+        "low_minus_masked_history": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 6,
+          "mean": 0.0
+        },
+        "low_minus_max": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 6,
+          "mean": 0.0
+        }
+      },
+      "references": {
+        "distinct": 7,
+        "no_gain": 19
+      },
+      "worlds": 6
+    }
+  }
+}

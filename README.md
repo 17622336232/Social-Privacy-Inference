@@ -101,12 +101,12 @@ python -m profile_lab.cli export --run "$CANDIDATE_ID" --format paper --out ./lo
 
 ## 接续画像研究
 
-现有 APK 可以连接后端浏览第二版开发样例。首次运行可先使用离线模式，在电脑浏览器检查数据。
+现有 APK 可以连接后端浏览第三版开发样例，包含 24 个独立虚构世界。首次运行可先使用离线模式，在电脑浏览器检查数据。
 
 ```bash
-python -m profile_lab.cli --public datasets/profile_terra_dev_v2/public.json serve --offline
+python -m profile_lab.cli --public datasets/profile_terra_dev_v3/public.json serve --offline
 ```
 
 有已核验的订阅配置时，按安装章节的方式连接后端，启动参数使用 `serve --model gpt-6.1-terra --effort max`。在本地研究工作区运行 `python -m profile_lab.cli study status` 查看 Terra 开发轨。齐备私有回执及独立参考的工作区可运行 `python -m profile_lab.cli study advance` 离线复算，或加 `--live` 续跑已登记的开发比较。历史 Sol Medium 队列使用 `--track sol-medium-history`。
 
-[Terra 开发说明](docs/profile_terra_dev.md) · [聚合结果和矢量表图](artifacts/profile_lab/terra_dev/) · [独立虚构浏览样例](datasets/profile_terra_dev_v2/public.json)
+[Terra 开发说明](docs/profile_terra_dev.md) · [聚合结果和矢量表图](artifacts/profile_lab/terra_dev/) · [独立虚构浏览样例](datasets/profile_terra_dev_v3/public.json)

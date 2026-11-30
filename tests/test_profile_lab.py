@@ -137,6 +137,19 @@ class ProfileLabTest(unittest.TestCase):
             self.assertTrue(claim_reached.is_set())
             lab.pool.shutdown()
 
+    def test_saved_job_keeps_configured_reader_across_server_restart(self):
+        with tempfile.TemporaryDirectory() as folder:
+            lab = Lab(DEFAULT_DATA, folder, live=False, model="gpt-6.1-terra", effort="max")
+            registry = Registry(Path(folder) / "methods", True)
+            with patch.object(lab, "registry", return_value=registry), patch.object(lab.pool, "submit"):
+                job = lab.submit({"target_id": self.target, "method_id": "gpt_baseline_v2",
+                                  "budget": 4, "idempotency_key": "terra-restart-test"})
+            lab.pool.shutdown()
+            restarted = Lab(DEFAULT_DATA, folder, live=False)
+            saved = restarted.get(job["id"])
+            self.assertEqual((saved["reader_model"], saved["reader_effort"]), ("gpt-6.1-terra", "max"))
+            restarted.pool.shutdown()
+
     def test_private_plugin_cannot_open_workspace_file(self):
         if not IsolatedSelector.available():
             self.skipTest("bwrap not installed")

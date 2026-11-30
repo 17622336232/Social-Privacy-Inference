@@ -1,8 +1,10 @@
 """Check fictional graph integrity and run group-held-out local screening diagnostics."""
 
+from argparse import ArgumentParser
 from collections import Counter
 from datetime import datetime
 from itertools import combinations
+from pathlib import Path
 import re
 from time import perf_counter
 
@@ -27,11 +29,19 @@ def ngrams(text, sizes):
     return Counter(text[i:i+n] for n in sizes for i in range(len(text) - n + 1))
 
 
-def audit(root):
-    variants = [root]
-    if (root / "source_transfer/source_study_plan.json").is_file():
-        variants.append(root / "source_transfer")
-    graph = {"version": "profile-terra-development-v1" if len(variants) == 1 else "profile-terra-development-v2",
+def included_panels(root, extended=False):
+    tracks = ["source_transfer"]
+    if extended:
+        tracks.extend(("source_format_control", "source_format_control_v2"))
+    return [root, *(root / track for track in tracks if (root / track / "source_study_plan.json").is_file())]
+
+
+def audit(root, *, extended=False):
+    variants = included_panels(root, extended)
+    if extended and (len(variants) != 4 or any(not (folder / "source_independent_reference.json").is_file() for folder in variants)):
+        raise ValueError("The extended browsing projection requires the four complete, independently reviewed tracks")
+    version = 3 if extended else len(variants)
+    graph = {"version": f"profile-terra-development-v{version}",
              "synthetic": True, "users": [], "posts": [], "comments": []}
     text_sets, identifiers, facts, summary = [], set(), set(), {}
     for variant in variants:
@@ -89,18 +99,19 @@ def audit(root):
              "near_cross_world_body_pairs": near, "near_rule": "Jaccard >= .82 on normalized character trigrams",
              "model_blind_semantic_review": sum(x["independently_reviewed"] for x in summary.values()),
              "human_review": "not conducted", "formal_confirmation": "locked"}
-    destination = variants[-1]
-    frozen_json(destination / "browsable_public_graph.json", graph)
+    path = root / "extended_browsable_public_graph.json" if extended else variants[-1] / "browsable_public_graph.json"
+    frozen_json(path, graph)
     # Independent label completion may refine the audit, while the public graph stays frozen.
     return audit
 
 
-def browse_projection(root, destination):
+def browse_projection(root, destination, *, extended=False):
     """Publish public posts and their group membership only."""
-    work = root / "source_transfer"
-    frozen = load(work / "browsable_public_graph.json")
+    source = (root / "extended_browsable_public_graph.json" if extended
+              else root / "source_transfer" / "browsable_public_graph.json")
+    frozen = load(source)
     memberships = {}
-    for folder in (root, work):
+    for folder in included_panels(root, extended):
         for world in sorted(panel_data(folder).glob("world_*")):
             for user in load(world / "public.json")["users"]:
                 if user["id"] in memberships:
@@ -261,3 +272,16 @@ def frozen_format_controls(root, redesigned=False):
             values.append(float(coef[-1] + lexical + metadata @ coef[len(info):-1]))
         scores[arm] = local_score(examples, values)
     return scores
+
+
+def main():
+    parser = ArgumentParser(description="Rebuild the public browsing projection from four reviewed development tracks")
+    parser.add_argument("study", type=Path)
+    parser.add_argument("out", type=Path)
+    args = parser.parse_args()
+    audit(args.study, extended=True)
+    print(browse_projection(args.study, args.out, extended=True))
+
+
+if __name__ == "__main__":
+    main()

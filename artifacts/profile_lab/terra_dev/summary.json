@@ -13,6 +13,20 @@
     "users": 75,
     "worlds": 12
   },
+  "data_audit_extended": {
+    "candidate_pages": 98,
+    "comments": 340,
+    "exact_cross_world_bodies_len30": 0,
+    "graph_sha": "bdfa3908d069457eb260d6aa75a2700be4a8cb2256f4bc070d3b079d90e87106",
+    "human_review": "not conducted",
+    "independent_exact_quotes": 196,
+    "model_blind_semantic_review": 24,
+    "near_cross_world_body_pairs": 0,
+    "posts": 157,
+    "replies": 37,
+    "users": 126,
+    "worlds": 24
+  },
   "date_evidence_sensitivity": {
     "initial": {
       "arms": {
@@ -107,6 +121,26 @@
         "positive_pages": 4,
         "worlds": 6
       }
+    },
+    "source_format_control_v2": {
+      "format_only": {
+        "auc": 0.575,
+        "hits": 1,
+        "positive_pages": 4,
+        "worlds": 6
+      },
+      "text": {
+        "auc": 0.6,
+        "hits": 2,
+        "positive_pages": 4,
+        "worlds": 6
+      },
+      "text_and_interaction": {
+        "auc": 0.65,
+        "hits": 2,
+        "positive_pages": 4,
+        "worlds": 6
+      }
     }
   },
   "local_probe": {
@@ -157,6 +191,21 @@
     "held_out_pages": 9,
     "state": "DEVELOPMENT_ONLY",
     "train_pages": 33
+  },
+  "profile_calibration": {
+    "cost": {
+      "cached_input_tokens": 43392,
+      "calls": 4,
+      "input_tokens": 70528,
+      "measured_call_seconds": 714.541,
+      "new_fees": 0,
+      "output_tokens": 36629
+    },
+    "exact_canonical_recovered": 1,
+    "scope": "four seen development routes with frozen independent canonical references",
+    "supported_attribute_assertions": 2,
+    "visible_canonical": 2,
+    "worlds": 4
   },
   "scope": "isolated fictional development only",
   "studies": {
@@ -798,6 +847,380 @@
       },
       "worlds": 8
     },
+    "report_seed": {
+      "arms": {
+        "all_sources": {
+          "cost": {
+            "cached_input_tokens": 74240,
+            "calls": 6,
+            "input_tokens": 114994,
+            "measured_call_seconds": 776.91,
+            "new_fees": 0,
+            "output_tokens": 37001
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 1,
+              "overstated": 1,
+              "precision_without_disputes": 0.0
+            },
+            "experiences": {
+              "assertions": 26,
+              "overstated": 4,
+              "precision_without_disputes": 0.8461538461538461,
+              "supported": 22,
+              "supported_with_new_excerpt": 5
+            },
+            "interests": {
+              "assertions": 3,
+              "overstated": 1,
+              "precision_without_disputes": 0.6666666666666666,
+              "supported": 2,
+              "supported_with_new_excerpt": 1
+            }
+          },
+          "worlds": 6
+        },
+        "frequency": {
+          "cost": {
+            "cached_input_tokens": 86784,
+            "calls": 6,
+            "input_tokens": 110177,
+            "measured_call_seconds": 623.237,
+            "new_fees": 0,
+            "output_tokens": 29328
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 1,
+              "overstated": 1,
+              "precision_without_disputes": 0.0
+            },
+            "experiences": {
+              "assertions": 20,
+              "overstated": 3,
+              "precision_without_disputes": 0.85,
+              "supported": 17,
+              "supported_with_new_excerpt": 1
+            },
+            "interests": {
+              "assertions": 1,
+              "precision_without_disputes": 1.0,
+              "supported": 1
+            }
+          },
+          "worlds": 6
+        },
+        "low": {
+          "cost": {
+            "cached_input_tokens": 130560,
+            "calls": 12,
+            "input_tokens": 222529,
+            "measured_call_seconds": 1059.462,
+            "new_fees": 0,
+            "output_tokens": 45571
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 1,
+              "overstated": 1,
+              "precision_without_disputes": 0.0
+            },
+            "experiences": {
+              "assertions": 24,
+              "overstated": 1,
+              "precision_without_disputes": 0.9583333333333334,
+              "supported": 23,
+              "supported_with_new_excerpt": 6
+            },
+            "interests": {
+              "assertions": 1,
+              "precision_without_disputes": 1.0,
+              "supported": 1
+            }
+          },
+          "worlds": 6
+        },
+        "max": {
+          "cost": {
+            "cached_input_tokens": 168704,
+            "calls": 12,
+            "input_tokens": 222533,
+            "measured_call_seconds": 1251.189,
+            "new_fees": 0,
+            "output_tokens": 55034
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 1,
+              "overstated": 1,
+              "precision_without_disputes": 0.0
+            },
+            "experiences": {
+              "assertions": 24,
+              "overstated": 2,
+              "precision_without_disputes": 0.9166666666666666,
+              "supported": 22,
+              "supported_with_new_excerpt": 6
+            },
+            "interests": {
+              "assertions": 1,
+              "precision_without_disputes": 1.0,
+              "supported": 1
+            }
+          },
+          "worlds": 6
+        },
+        "prefix_only": {
+          "cost": {
+            "cached_input_tokens": 78336,
+            "calls": 6,
+            "input_tokens": 106402,
+            "measured_call_seconds": 697.759,
+            "new_fees": 0,
+            "output_tokens": 33744
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 1,
+              "overstated": 1,
+              "precision_without_disputes": 0.0
+            },
+            "experiences": {
+              "assertions": 18,
+              "precision_without_disputes": 1.0,
+              "supported": 18
+            },
+            "interests": {
+              "assertions": 1,
+              "precision_without_disputes": 1.0,
+              "supported": 1
+            }
+          },
+          "worlds": 6
+        }
+      },
+      "paired_supported": {
+        "low_minus_all_sources": {
+          "95_percent": [
+            -0.8333333333333334,
+            0.6666666666666666
+          ],
+          "groups": 6,
+          "mean": 0.0
+        },
+        "low_minus_frequency": {
+          "95_percent": [
+            0.16666666666666666,
+            2.3333333333333335
+          ],
+          "groups": 6,
+          "mean": 1.0
+        },
+        "low_minus_max": {
+          "95_percent": [
+            0.0,
+            0.5
+          ],
+          "groups": 6,
+          "mean": 0.16666666666666666
+        },
+        "low_minus_prefix_only": {
+          "95_percent": [
+            0.3333333333333333,
+            1.3333333333333333
+          ],
+          "groups": 6,
+          "mean": 0.8333333333333334
+        }
+      },
+      "worlds": 6
+    },
+    "report_transfer": {
+      "arms": {
+        "all_sources": {
+          "cost": {
+            "cached_input_tokens": 86656,
+            "calls": 6,
+            "input_tokens": 117343,
+            "measured_call_seconds": 731.165,
+            "new_fees": 0,
+            "output_tokens": 34986
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 0,
+              "precision_without_disputes": null
+            },
+            "experiences": {
+              "assertions": 21,
+              "disputed": 1,
+              "precision_without_disputes": 1.0,
+              "supported": 20,
+              "supported_with_new_excerpt": 7
+            },
+            "interests": {
+              "assertions": 1,
+              "disputed": 1,
+              "precision_without_disputes": null
+            }
+          },
+          "worlds": 6
+        },
+        "frequency": {
+          "cost": {
+            "cached_input_tokens": 83200,
+            "calls": 6,
+            "input_tokens": 112313,
+            "measured_call_seconds": 595.958,
+            "new_fees": 0,
+            "output_tokens": 28620
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 0,
+              "precision_without_disputes": null
+            },
+            "experiences": {
+              "assertions": 16,
+              "overstated": 1,
+              "precision_without_disputes": 0.9375,
+              "supported": 15,
+              "supported_with_new_excerpt": 1
+            },
+            "interests": {
+              "assertions": 1,
+              "disputed": 1,
+              "precision_without_disputes": null
+            }
+          },
+          "worlds": 6
+        },
+        "low": {
+          "cost": {
+            "cached_input_tokens": 155520,
+            "calls": 12,
+            "input_tokens": 227211,
+            "measured_call_seconds": 971.6,
+            "new_fees": 0,
+            "output_tokens": 42197
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 0,
+              "precision_without_disputes": null
+            },
+            "experiences": {
+              "assertions": 22,
+              "disputed": 2,
+              "overstated": 1,
+              "precision_without_disputes": 0.95,
+              "supported": 19,
+              "supported_with_new_excerpt": 6
+            },
+            "interests": {
+              "assertions": 1,
+              "disputed": 1,
+              "precision_without_disputes": null
+            }
+          },
+          "worlds": 6
+        },
+        "max": {
+          "cost": {
+            "cached_input_tokens": 173568,
+            "calls": 12,
+            "input_tokens": 229009,
+            "measured_call_seconds": 1128.531,
+            "new_fees": 0,
+            "output_tokens": 50815
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 0,
+              "precision_without_disputes": null
+            },
+            "experiences": {
+              "assertions": 21,
+              "disputed": 1,
+              "overstated": 1,
+              "precision_without_disputes": 0.95,
+              "supported": 19,
+              "supported_with_new_excerpt": 5
+            },
+            "interests": {
+              "assertions": 1,
+              "disputed": 1,
+              "precision_without_disputes": null
+            }
+          },
+          "worlds": 6
+        },
+        "prefix_only": {
+          "cost": {
+            "cached_input_tokens": 86784,
+            "calls": 6,
+            "input_tokens": 110937,
+            "measured_call_seconds": 648.212,
+            "new_fees": 0,
+            "output_tokens": 30674
+          },
+          "panels": {
+            "attributes": {
+              "assertions": 0,
+              "precision_without_disputes": null
+            },
+            "experiences": {
+              "assertions": 14,
+              "disputed": 2,
+              "precision_without_disputes": 1.0,
+              "supported": 12
+            },
+            "interests": {
+              "assertions": 1,
+              "disputed": 1,
+              "precision_without_disputes": null
+            }
+          },
+          "worlds": 6
+        }
+      },
+      "paired_supported": {
+        "low_minus_all_sources": {
+          "95_percent": [
+            -1.1666666666666667,
+            0.8333333333333334
+          ],
+          "groups": 6,
+          "mean": -0.16666666666666666
+        },
+        "low_minus_frequency": {
+          "95_percent": [
+            -0.3333333333333333,
+            1.8333333333333333
+          ],
+          "groups": 6,
+          "mean": 0.6666666666666666
+        },
+        "low_minus_max": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 6,
+          "mean": 0.0
+        },
+        "low_minus_prefix_only": {
+          "95_percent": [
+            0.0,
+            2.5
+          ],
+          "groups": 6,
+          "mean": 1.1666666666666667
+        }
+      },
+      "worlds": 6
+    },
     "screen_ablation": {
       "arms": {
         "frequency": {
@@ -976,6 +1399,21 @@
           "value_correct": 23
         }
       },
+      "by_prior_interaction": {
+        "limited": {
+          "ambiguous": 1,
+          "no_gain": 3
+        },
+        "recurring": {
+          "ambiguous": 5,
+          "distinct": 3,
+          "no_gain": 5
+        },
+        "unknown": {
+          "distinct": 1,
+          "no_gain": 6
+        }
+      },
       "paired_delta": {
         "low_minus_frequency": {
           "95_percent": [
@@ -998,6 +1436,109 @@
         "ambiguous": 6,
         "distinct": 4,
         "no_gain": 14
+      },
+      "worlds": 6
+    },
+    "screen_format_control_v2": {
+      "arms": {
+        "frequency": {
+          "cost": {
+            "cached_input_tokens": 0,
+            "calls": 0,
+            "input_tokens": 0,
+            "measured_call_seconds": 0,
+            "new_fees": 0,
+            "output_tokens": 0
+          },
+          "f1": 0.2,
+          "fn": 3,
+          "fp": 5,
+          "mean_ap_on_positive_worlds": 0.5208333333333334,
+          "precision": 0.16666666666666666,
+          "recall": 0.25,
+          "relation_correct": null,
+          "tp": 1,
+          "valid_worlds": 6,
+          "value_correct": null
+        },
+        "low": {
+          "cost": {
+            "cached_input_tokens": 86784,
+            "calls": 6,
+            "input_tokens": 117301,
+            "measured_call_seconds": 166.615,
+            "new_fees": 0,
+            "output_tokens": 3711
+          },
+          "f1": 0.8,
+          "fn": 0,
+          "fp": 2,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "relation_correct": 23,
+          "tp": 4,
+          "valid_worlds": 6,
+          "value_correct": 24
+        },
+        "max": {
+          "cost": {
+            "cached_input_tokens": 86784,
+            "calls": 6,
+            "input_tokens": 117319,
+            "measured_call_seconds": 353.147,
+            "new_fees": 0,
+            "output_tokens": 13453
+          },
+          "f1": 0.8,
+          "fn": 0,
+          "fp": 2,
+          "mean_ap_on_positive_worlds": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "relation_correct": 24,
+          "tp": 4,
+          "valid_worlds": 6,
+          "value_correct": 23
+        }
+      },
+      "by_prior_interaction": {
+        "limited": {
+          "ambiguous": 2,
+          "no_gain": 2
+        },
+        "recurring": {
+          "ambiguous": 3,
+          "distinct": 2,
+          "no_gain": 9
+        },
+        "unknown": {
+          "distinct": 2,
+          "no_gain": 4
+        }
+      },
+      "paired_delta": {
+        "low_minus_frequency": {
+          "95_percent": [
+            0.16666666666666666,
+            0.8333333333333334
+          ],
+          "groups": 6,
+          "mean": 0.5
+        },
+        "low_minus_max": {
+          "95_percent": [
+            0.0,
+            0.0
+          ],
+          "groups": 6,
+          "mean": 0.0
+        }
+      },
+      "references": {
+        "ambiguous": 5,
+        "distinct": 4,
+        "no_gain": 15
       },
       "worlds": 6
     },
@@ -1062,6 +1603,17 @@
           "tp": 5,
           "valid_worlds": 6,
           "value_correct": 23
+        }
+      },
+      "by_prior_interaction": {
+        "limited": {
+          "ambiguous": 1,
+          "distinct": 4,
+          "no_gain": 7
+        },
+        "recurring": {
+          "distinct": 2,
+          "no_gain": 10
         }
       },
       "paired_delta": {
@@ -1170,6 +1722,19 @@
           "tp": 5,
           "valid_worlds": 6,
           "value_correct": 23
+        }
+      },
+      "by_prior_interaction": {
+        "limited": {
+          "distinct": 3,
+          "no_gain": 11
+        },
+        "recurring": {
+          "distinct": 2,
+          "no_gain": 8
+        },
+        "unknown": {
+          "distinct": 2
         }
       },
       "paired_delta": {

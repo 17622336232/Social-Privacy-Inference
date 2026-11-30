@@ -8,7 +8,8 @@ from typing import Callable
 from profile_lab.evaluation import terra_events as events
 from profile_lab.evaluation import terra_sources as sources
 from profile_lab.evaluation.terra_data import audit, frozen_format_controls, local_diagnostic
-from profile_lab.evaluation.terra_metrics import downstream_metrics, event_date_sensitivity, event_metrics, joint_replay_metrics, selection_metrics
+from profile_lab.evaluation.terra_metrics import (calibration_metrics, downstream_metrics, event_date_sensitivity,
+                                                   event_metrics, joint_replay_metrics, selection_metrics)
 from profile_lab.reader import ReaderBlocked, utc_now
 from src.study_io import load, save
 
@@ -26,6 +27,30 @@ def count_units(folder):
     return sum(1 for _ in folder.glob("*.json"))
 
 
+def candidate_decisions(root):
+    outcome = {}
+    folders = (root, root / "source_transfer")
+    files = [path / "source_downstream_metrics.json" for path in folders]
+    if all(path.is_file() for path in files):
+        arms = [load(path)["arms"] for path in files]
+        totals = {key: (sum(sum(row.get("supported", 0) for row in group[key]["panels"].values()) for group in arms),
+                        sum(group[key]["cost"]["measured_call_seconds"] for group in arms))
+                  for key in ("low", "all_sources")}
+        weak = totals["low"][0] < totals["all_sources"][0] or totals["low"][1] >= totals["all_sources"][1]
+        outcome["source_low_end_to_end"] = {"state": "CANDIDATE_FAILED" if weak else "REVIEW_AVAILABLE",
+                                            "metric": "supported assertions and cumulative call seconds",
+                                            "comparison": totals}
+    files = [path / "event_metrics.json" for path in (root, root / "event_transfer")]
+    if all(path.is_file() for path in files):
+        arms = [load(path)["arms"] for path in files]
+        result = {key: sum(group[key]["complete"]["tp"] for group in arms)
+                  for key in ("direct", "gpt_self_review", "local_residual")}
+        outcome["local_public_event_residual"] = {
+            "state": "CANDIDATE_FAILED" if result["local_residual"] <= result["direct"] else "REVIEW_AVAILABLE",
+            "metric": "complete grounded records with a separate additional-call review arm", "comparison": result}
+    return outcome
+
+
 def plan(private, root):
     stages = []
     old = private / "current_study" / "v4_transfer_registration.json"
@@ -33,6 +58,13 @@ def plan(private, root):
     stages.append(Stage("max_profile_baseline", historic > 0,
                         historic > 0 and count_units(root / "profile_baseline") == historic, True,
                         lambda: events.profile_baseline(private, root, 2)))
+    calibration = (root / "calibration_blind_packet.json").is_file()
+    stages.extend((
+        Stage("calibration_blind", stages[0].done, calibration, False, lambda: events.calibration_blind(private, root)),
+        Stage("calibration_aggregate", calibration and (root / "calibration_blind_scores.json").is_file(),
+              (root / "calibration_metrics.json").is_file(), False,
+              lambda: save(root / "calibration_metrics.json", calibration_metrics(private, root))),
+    ))
 
     for folder in (root, root / "event_transfer"):
         source = events.event_data(folder) / "model_visible.json"
@@ -115,6 +147,10 @@ def plan(private, root):
             Stage(mode + "/aggregate", checked and screened, (folder / "source_metrics.json").is_file(), False,
                   lambda f=folder: save(f / "source_metrics.json", selection_metrics(private, f))),
         ))
+    reviewed = all((folder / "source_independent_reference.json").is_file() for folder in (
+        root, root / "source_transfer", root / "source_format_control", root / "source_format_control_v2"))
+    stages.append(Stage("extended_browsable_data_audit", reviewed, (root / "data_audit_extended.json").is_file(), False,
+                        lambda: save(root / "data_audit_extended.json", audit(root, extended=True))))
     return stages
 
 
@@ -124,39 +160,58 @@ def state(private):
     attempt = root / "last_advance.json"
     latest = load(attempt) if attempt.is_file() else {}
     steps = plan(private, root)
+    lifecycle = "USER_PAUSED" if paused else "DEVELOPMENT_BATCHES_COMPLETE" if all(step.done for step in steps) else "DEVELOPMENT_PENDING"
+    resource_blocks = latest.get("resource_blocked", {})
+    input_blocks = latest.get("input_blocked", {})
     return {"track": "GPT-6.1 Terra Low and Max", "formal_confirmation": "LOCKED", "research_complete": False,
-            "lifecycle": "USER_PAUSED" if paused else "DEVELOPMENT_ACTIVE",
-            "stages": {step.name: ("BATCH_COMPLETE" if step.done else "AVAILABLE" if step.ready else "WAITING_INPUT")
+            "lifecycle": lifecycle,
+            "candidate_decisions": candidate_decisions(root),
+            "stages": {step.name: ("BATCH_COMPLETE" if step.done else "RESOURCE_BLOCKED" if step.name in resource_blocks
+                                   else "INPUT_VALIDATION_BLOCKED" if step.name in input_blocks
+                                   else "AVAILABLE" if step.ready else "WAITING_INPUT")
                        for step in steps}, "latest": latest}
 
 
 def advance(private, live=False):
     root = private / "terra_screen_v1"
     root.mkdir(parents=True, exist_ok=True)
-    attempted, blocked = [], {}
+    attempted = []
     with (root / "advance.lock").open("a") as lock:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             return {**state(private), "another_advance_is_active": True}
+        last = root / "last_advance.json"
+        previous = load(last) if last.is_file() else {}
+        blocked = previous.get("resource_blocked", {})
+        data_blocked = previous.get("input_blocked", {})
         while not (root / "USER_PAUSED").exists():
             step = next((item for item in plan(private, root) if item.ready and not item.done
                          and (live or not item.live) and item.name not in attempted), None)
             if step is None:
                 break
             attempted.append(step.name)
+            blocked.pop(step.name, None)
+            data_blocked.pop(step.name, None)
             try:
                 result = step.action()
             except ReaderBlocked as error:
                 blocked[step.name] = [str(error)]
                 continue
+            except (ValueError, FileNotFoundError) as error:
+                data_blocked[step.name] = [str(error)]
+                continue
             if step.live and isinstance(result, list):
                 failures = {row["id"]: row["message"] for row in result if row.get("state") == "RESOURCE_BLOCKED"}
                 if failures:
                     blocked[step.name] = failures
-        if (root / "source_study_plan.json").exists():
-            save(root / "data_audit.json", audit(root))
-        save(root / "last_advance.json", {"attempted": attempted, "resource_blocked": blocked,
+        if not (root / "USER_PAUSED").exists() and (root / "source_study_plan.json").exists():
+            try:
+                save(root / "data_audit.json", audit(root))
+                data_blocked.pop("browse_audit", None)
+            except (ValueError, FileNotFoundError) as error:
+                data_blocked["browse_audit"] = [str(error)]
+        save(last, {"attempted": attempted, "resource_blocked": blocked, "input_blocked": data_blocked,
                                          "mode": "subscription" if live else "offline", "updated_at": utc_now()})
     return state(private)
 

@@ -5,8 +5,10 @@ from datetime import date, timedelta
 from unicodedata import normalize
 
 from profile_lab.evaluation import group_bootstrap
+from profile_lab.evaluation.development import observed_witness
 from profile_lab.evaluation.terra_events import EVENT_FIELDS, event_data, exact_spans
-from profile_lab.navigation import digest
+from profile_lab.navigation import OBSERVED, PublicGraph, Session, digest
+from profile_lab.output import FIELDS, field_value
 from src.study_io import load
 from src.v8_evaluation import prf
 
@@ -44,7 +46,7 @@ def matched_pair(groups, first, second, key):
 def selection_metrics(private, root):
     cases = load(root / "source_study_plan.json")["cases"]
     reference = load(root / "source_independent_reference.json")["cases"]
-    groups, costs, labels = {}, defaultdict(list), Counter()
+    groups, costs, labels, interactions = {}, defaultdict(list), Counter(), defaultdict(Counter)
     detail = []
     for case in cases:
         name = case["id"]
@@ -56,6 +58,8 @@ def selection_metrics(private, root):
         if set(candidates) != set(case["candidates"]):
             raise ValueError("The independent source references do not cover the fixed panel")
         labels.update(row["value"] for row in candidates.values())
+        for row in candidates.values():
+            interactions[row["prior_interaction"]][row["value"]] += 1
         positive = {key for key, row in candidates.items() if row["value"] == "distinct"}
         arms = {}
         for arm, outcome in replies.items():
@@ -100,7 +104,8 @@ def selection_metrics(private, root):
              "low_minus_frequency": matched_pair(groups, "low", "frequency", "correct")}
     if "low_without_reply_metadata" in summary:
         pairs["low_minus_masked_history"] = matched_pair(groups, "low", "low_without_reply_metadata", "correct")
-    return {"groups": groups, "arms": summary, "references": dict(labels), "formal_confirmation": "locked",
+    return {"groups": groups, "arms": summary, "references": dict(labels),
+            "by_prior_interaction": {key: dict(value) for key, value in interactions.items()}, "formal_confirmation": "locked",
             "paired_delta": pairs,
             "private_details": detail}
 
@@ -373,8 +378,52 @@ def downstream_metrics(private, root):
             costs.append(load(root / "source_downstream" / f"{case}.json")["arms"][arm]["cost"])
             if arm in ("low", "max"):
                 costs.append(load(root / "source_screening" / f"{case}.json")["arms"][arm]["cost"])
-        summary[arm] = {"worlds": worlds, "panels": {name: dict(values) for name, values in tallies.items()},
+        panel_stats = {}
+        for name, values in tallies.items():
+            reviewed = sum(value for status, value in values.items() if status not in ("disputed", "supported_with_new_excerpt"))
+            panel_stats[name] = {**values, "assertions": reviewed + values["disputed"],
+                                 "precision_without_disputes": values["supported"] / reviewed if reviewed else None}
+        summary[arm] = {"worlds": worlds, "panels": panel_stats,
                         "cost": verified_cost(private, costs)}
     return {"groups": dict(groups), "arms": summary, "formal_confirmation": "locked",
             "paired_supported": {f"low_minus_{arm}": matched_pair(groups, "low", arm, "supported")
                                  for arm in arms if arm != "low" and any("low" in r and arm in r for r in groups.values())}}
+
+
+def calibration_metrics(private, root):
+    packets = load(root / "calibration_blind_packet.json")["cases"]
+    mapping = load(root / "calibration_blind_mapping.json")
+    judges = load(root / "calibration_blind_scores.json")["cases"]
+    if digest(packets) != mapping["packet_sha"] or set(packets) != set(judges):
+        raise ValueError("Calibration judgments do not cover the masked reports")
+    source = private / "profile_signal_dev_v4"
+    graph = PublicGraph(load(source / "public.json"))
+    refs = {row["group_id"]: row for row in load(source / "independent_reference.json")["groups"]}
+    plans = {row["id"]: row for row in load(root / "profile_baseline_plan.json")["plans"]}
+    measured, visible_count, exact_recovered = {}, 0, 0
+    for label, packet in packets.items():
+        group = mapping["cases"][label]
+        plan = plans[group]
+        session = Session(graph, plan["target"], len(plan["pages"]), protocol=OBSERVED)
+        for page in plan["pages"][1:]:
+            session.read(page)
+        if len(packet["assertions"]) != len(judges[label]):
+            raise ValueError("Calibration score does not cover every assertion")
+        expected = [row for row in refs[group]["claims"] if row["kind"] == "attribute" and row["status"] == "supported"
+                    and row.get("field") in FIELDS and observed_witness(row, session)]
+        sources = {item["id"]: item["text"] for item in packet["seen_records"]}
+        supported = [row["claim"] for row, judgment in zip(packet["assertions"], judges[label])
+                     if row["panel"] == "attributes" and judgment["status"] == "supported"
+                     and exact_spans(row["claim"]["evidence"], sources)]
+        exact = [row for row in expected if any(
+            item["field"] == row["field"] and field_value(row["field"], item["value"]) == field_value(row["field"], row["value"])
+            for item in supported)]
+        visible_count += len(expected)
+        exact_recovered += len(exact)
+        measured[group] = {"expected": expected, "supported_attributes": supported, "exact_matches": exact,
+                           "statuses": dict(Counter(j["status"] for j in judges[label]))}
+    costs = [load(root / "profile_baseline" / f"{group}.json")["cost"] for group in measured]
+    return {"scope": "four seen development routes with frozen independent canonical references",
+            "worlds": len(measured), "visible_canonical": visible_count, "exact_canonical_recovered": exact_recovered,
+            "supported_attribute_assertions": sum(len(row["supported_attributes"]) for row in measured.values()),
+            "cost": verified_cost(private, costs), "private_rows": measured}

@@ -28,7 +28,8 @@ def collect(root):
             continue
         value = load(folder / path)
         studies[name] = {"worlds": len(value["groups"]), **{key: value[key] for key in (
-            "arms", "references", "paired_delta", "paired_complete", "local_minus_budget_matched_gpt", "paired_supported")
+            "arms", "references", "by_prior_interaction", "paired_delta", "paired_complete",
+            "local_minus_budget_matched_gpt", "paired_supported")
             if key in value}}
     out = {"scope": "isolated fictional development only", "formal_confirmation": "locked", "studies": studies}
     if (root / "event_joint_span_replay_metrics.json").is_file():
@@ -44,12 +45,18 @@ def collect(root):
         if controls.is_file():
             out.setdefault("local_format_controls", {})[mode] = {
                 arm: {k: v for k, v in scores.items() if k != "predictions"} for arm, scores in load(controls).items()}
-    if (root / "data_audit.json").is_file():
-        audit = load(root / "data_audit.json")
+    calibration = root / "calibration_metrics.json"
+    if calibration.is_file():
+        result = load(calibration)
+        out["profile_calibration"] = {key: v for key, v in result.items() if key != "private_rows"}
+    for output, filename in (("data_audit", "data_audit.json"), ("data_audit_extended", "data_audit_extended.json")):
+        if not (root / filename).is_file():
+            continue
+        audit = load(root / filename)
         worlds = audit["worlds"]
         counts = {key: sum(row[key] for row in worlds.values()) for key in
                   ("users", "posts", "comments", "replies", "candidate_pages", "independent_exact_quotes")}
-        out["data_audit"] = {"worlds": len(worlds), **counts, **{key: audit[key] for key in
+        out[output] = {"worlds": len(worlds), **counts, **{key: audit[key] for key in
                              ("exact_cross_world_bodies_len30", "near_cross_world_body_pairs", "model_blind_semantic_review",
                               "human_review", "graph_sha")}}
     if (root / "local_selection_diagnostic.json").is_file():
@@ -79,7 +86,7 @@ def export(root, folder):
     save(folder / "summary.json", out)
     studies = out["studies"]
     labels = {"seed": "Initial", "transfer": "Transfer", "format_control": "Format preflight", "format_control_v2": "Format redesign"}
-    sources, events = [], []
+    sources, events, reports = [], [], []
     for track, display in labels.items():
         if f"screen_{track}" in studies:
             comparison = studies[f"screen_{track}"]
@@ -94,12 +101,29 @@ def export(root, folder):
                     row = comparison[method]
                     events.append((display, METHODS[method], str(row["occurrence"]["tp"]), str(row["complete"]["tp"]),
                                    f"{row['complete']['f1']:.2f}", str(row["cost"]["calls"])))
+        if f"report_{track}" in studies:
+            report_names = {"prefix_only": "Prefix only", "all_sources": "All sources", "frequency": "Frequency + Max",
+                            "low": "Low + Max", "max": "Max + Max"}
+            for arm, name in report_names.items():
+                row = studies[f"report_{track}"]["arms"].get(arm)
+                if row:
+                    panels = tuple(f"{x.get('supported', 0)}/{x['assertions']}" for x in
+                                   (row["panels"][part] for part in ("attributes", "interests", "experiences")))
+                    reports.append((display, name, *panels, f"{row['cost']['measured_call_seconds']:.1f}"))
     if sources:
         tex_table(folder, "source_screening.tex", ("Panel", "Selector", "Top-one hits", "Page recall", "Call seconds"), sources)
     if events:
         tex_table(folder, "public_events.tex", ("Panel", "Method", "Occurrences", "Complete", "Complete F1", "Calls"), events)
+    if reports:
+        tex_table(folder, "profile_reports.tex", ("Panel", "Method", "Attributes", "Interests", "Experiences", "Call seconds"), reports)
 
-    with plt.rc_context({"font.family": "DejaVu Sans", "font.size": 10, "svg.fonttype": "none", "pdf.fonttype": 42}):
+    def save_plot(figure, name):
+        for extension, metadata in (("svg", {"Date": None}), ("pdf", {"CreationDate": None, "ModDate": None})):
+            figure.savefig(folder / f"{name}.{extension}", metadata=metadata)
+        plt.close(figure)
+
+    with plt.rc_context({"font.family": "DejaVu Sans", "font.size": 10, "svg.fonttype": "none",
+                         "svg.hashsalt": "profile-lab-terra-development", "pdf.fonttype": 42}):
         for prefix, ylabel, metric in (("screen", "Fraction of worlds with a top-one hit", None),
                                        ("events", "Complete-record F1", "complete")):
             options = [(track, studies[f"{prefix}_{track}"]) for track in ("seed", "transfer") if f"{prefix}_{track}" in studies]
@@ -125,9 +149,21 @@ def export(root, folder):
                 ax.set_yticks([0, .25, .5, .75, 1.])
                 ax.spines[["top", "right"]].set_visible(False)
             plots[0][0].set_ylabel(ylabel)
-            for ext in ("svg", "pdf"):
-                fig.savefig(folder / f"{prefix}_development.{ext}")
-            plt.close(fig)
+            save_plot(fig, f"{prefix}_development")
+        controls = out.get("local_format_controls", {})
+        if "format_only" in out.get("local_probe", {}).get("arms", {}) and controls:
+            cv = out["local_probe"]["arms"]["format_only"]["leave_one_world_out"]
+            variants = [("Leave one world out", cv)]
+            variants.extend((label, controls[mode]["format_only"]) for label, mode in (
+                ("Format preflight", "source_format_control"), ("Format redesign", "source_format_control_v2")) if mode in controls)
+            fig, ax = plt.subplots(figsize=(6.5, 3.3), layout="constrained")
+            bars = ax.bar(range(len(variants)), [row["auc"] for _, row in variants], color="#476784", width=.57)
+            ax.bar_label(bars, fmt="%.3f", padding=3)
+            ax.axhline(.5, color="#6E7275", linestyle="--", linewidth=1)
+            ax.set(ylabel="AUC of the format-only probe", ylim=(0, 1.07))
+            ax.set_xticks(range(len(variants)), [f"{label}\n({row['worlds']} worlds)" for label, row in variants])
+            ax.spines[["top", "right"]].set_visible(False)
+            save_plot(fig, "format_control_probe")
     return out
 
 

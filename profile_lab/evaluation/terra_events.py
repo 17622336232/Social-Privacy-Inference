@@ -202,6 +202,31 @@ def profile_baseline(private, root, workers):
     return run_batch(root, "profile_baseline", plans, measure, workers)
 
 
+def calibration_blind(private, root):
+    plans = load(root / "profile_baseline_plan.json")["plans"]
+    graph = PublicGraph(load(private / "profile_signal_dev_v4" / "public.json"))
+    packets, mapping = {}, {}
+    random.Random(20261203).shuffle(plans)
+    for index, plan in enumerate(plans, 1):
+        case = f"C{index:02d}"
+        session = Session(graph, plan["target"], BUDGET, protocol=OBSERVED)
+        for page in plan["pages"][1:]:
+            session.read(page)
+        result = load(root / "profile_baseline" / f"{plan['id']}.json")
+        if digest(session.pages) != result["visible_sha"]:
+            raise ValueError("Profile calibration route changed")
+        reports = result["report"]
+        packets[case] = {"target": plan["target"], "seen_records": list(session.seen_records().values()),
+                         "visible_profiles": [page["user"] for page in session.pages if "user" in page],
+                         "assertions": [{"panel": name, "claim": row}
+                                        for name in ("attributes", "interests", "experiences")
+                                        for row in reports[name] if row["status"] in ("supported", "corrected")]}
+        mapping[case] = plan["id"]
+    frozen_json(root / "calibration_blind_packet.json", {"cases": packets})
+    frozen_json(root / "calibration_blind_mapping.json", {"cases": mapping, "packet_sha": digest(packets)})
+    return len(packets)
+
+
 def event_data(root):
     return root.parent / "anonymous_transfer" if root.name == "event_transfer" else root / "anonymous_events"
 
@@ -432,7 +457,7 @@ def blind_events(root):
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("arm", choices=("profiles", "events", "event-review", "event-joint", "event-blind", "joint-span-replay"))
+    parser.add_argument("arm", choices=("profiles", "calibration-blind", "events", "event-review", "event-joint", "event-blind", "joint-span-replay"))
     parser.add_argument("--private", type=Path, default=Path("artifacts/local/profile_lab"))
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--transfer", action="store_true", help="Independent development transfer, not formal testing")
@@ -444,6 +469,9 @@ def main():
         root = root / "event_transfer"
     if args.arm == "event-blind":
         print(f"{blind_events(root)} distinct event reports ready for independent rating")
+        return 0
+    if args.arm == "calibration-blind":
+        print(f"{calibration_blind(args.private, root)} fixed-route calibration reports ready for independent rating")
         return 0
     if args.arm == "joint-span-replay":
         print(f"{len(replay_joint(root))} joint projections replayed without model calls")

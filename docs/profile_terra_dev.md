@@ -4,16 +4,17 @@
 
 ## 浏览与离线复算
 
-当前 Android 安装包可连接兼容后端浏览 [新版样例](../datasets/profile_terra_dev_v2/public.json)。该图提供 12 个隔离世界、75 个账号、85 篇帖子和 141 条评论，其中 31 条为回复。按 [README](../README.md) 安装客户端及设置连接。该样例也可在后端所在电脑离线浏览。
+当前 Android 安装包可连接兼容后端浏览 [第三版样例](../datasets/profile_terra_dev_v3/public.json)。该图提供 24 个隔离世界、126 个账号、157 篇帖子和 340 条评论，其中 37 条为回复。[第二版](../datasets/profile_terra_dev_v2/public.json)保留在原路径。按 [README](../README.md) 安装客户端及设置连接。
 
 ```bash
-python -m profile_lab.cli --public datasets/profile_terra_dev_v2/public.json serve --offline
+python -m profile_lab.cli --public datasets/profile_terra_dev_v3/public.json serve --offline
 python -m profile_lab.cli study status
 python -m profile_lab.cli study advance
+python -m profile_lab.evaluation.terra_data artifacts/local/profile_lab/terra_screen_v1 datasets/profile_terra_dev_v3/public.json
 python -m profile_lab.evaluation.terra_figures artifacts/local/profile_lab/terra_screen_v1 artifacts/profile_lab/terra_dev
 ```
 
-最后两条命令在包含冻结原始回执与盲评参考的研究工作区复算。公开仓库提供代码、浏览投影和[聚合结果](../artifacts/profile_lab/terra_dev/summary.json)。本地轻量训练、格式探针、事件分析的过程记录和原始答卷留在私有检查点。
+后三条命令在包含冻结原始回执与盲评参考的研究工作区复算。公开仓库提供代码、浏览投影和[聚合结果](../artifacts/profile_lab/terra_dev/summary.json)。本地轻量训练、格式探针、事件分析的过程记录和原始答卷留在私有检查点。
 
 现有订阅支持两档模型。需要重新核验时分别运行 `doctor --model gpt-6.1-terra --effort low --probe-registered` 及同命令的 `--effort max`。正在研究的阶段需要显式加 `--live`。模型比较使用实际订阅回执和用量，没有新增费用。
 
@@ -25,8 +26,16 @@ python -m profile_lab.evaluation.terra_figures artifacts/local/profile_lab/terra
 
 额外格式预检有 6 个新世界、24 页，其中 4 页有新增证据、6 页有未决歧义。Low 和 Max 各找到全部 4 页，频次对照找到 2 页。在同样的新页上，冻结格式探针的 AUC 为 0.369，文本模型为 0.738。预检仍有个别单一格式特征与作者设定高度相关，保持其原始数据和指标，另版检查自然正文长度与标签的关系。
 
+另版包含 6 个新世界，也有 4 页经独立判定包含新增证据。Low 和 Max 各找到全部 4 页，频次对照找到 1 页。该版冻结格式探针 AUC 为 0.575，文本及互动轻量模型为 0.650。四批合计，Low 和 Max 各在 18/24 组命中，频次对照为 6/24。两档筛选调用累计分别为 692.7 和 1,408.2 秒。公开第三版通过 98 个合法候选、196 处独立引文和跨世界正文重复检查。数据仍属于开发，存在有限样本和模型标注共同偏差。
+
+两批各六组最终报告使用同一 Terra Max 读者。Low 筛选再读得到 43 条有据断言，全读材料得到 44 条；两种流程各有 42 条有据经历。Low 筛选再读累计约 2,031 秒，全读材料约 1,508 秒。Low 在筛选阶段的节省没有转化为全流程节省。复评的有据、表述过强和未决项均计入汇总，按世界配对的区间也在汇总中。两批报告的基本属性没有经盲核确认的恢复。四批候选中，观察到重复互动的作者对应 49 页，其中 9 页有独立新增证据；有限互动对应 34 页，其中 7 页新增。样本来自有意分层的开发材料，不能用于推断现实关系强度。
+
+独立盲核的四条既有开发路线中，最终 Max 报告写对两条有据基本属性。严格值匹配只有一条，另一条职业保留了工作类别、少了参考记录中的机构。人称代词造成的性别断言单列为无充分证据。四条校准路线均为已经查看的开发数据。
+
 匿名事件的第一批，直接 Max 发现了 7 个被确认的已举行事件，得到 4 条字段完整且具备准确引文的记录。普通自审与局部复核仍各得到 4 条。第二批迁移开发三法均得到 5 条完整记录。在初批共享的联合提取上，整文档排重使 J1/RJ 遗漏正确证据。改用原文区间重放后，J1 找回 4 个事件，3 条完整；RJ 没有恢复已确认的完整记录。冻结的原答、盲评分和修改前后的投影均得到保留。
 
 对同一参考地点存在语义分歧时，单独记录该案例。模型列出的匿名活动，可以保留有据日期或地点。完整名称和字段的评分使用共同的证据口径。事件候选均未晋升。正式确认集继续锁定。
+
+第三版数据上实测完成一项后端 Terra Max 作业。零调用重放核对了同一条模型回执和三处原文证据。安装包沿用已有版本。
 
 公共日期引文复算分开保留可见文档日期和逐字正文。只有模型已经给出日期、同一文档的正文含对应相对日期、该日期算术一致并有独立支持时才纳入。首批三种方法的完整记录由 4 复算至 6，迁移批均由 5 复算至 8。冻结原评分与该零调用敏感性分析均可查。

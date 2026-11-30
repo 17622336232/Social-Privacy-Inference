@@ -63,7 +63,7 @@ python -m profile_lab.cli serve --host 0.0.0.0 --port 8765
 
 ```bash
 python -m profile_lab.cli methods list
-python -m profile_lab.cli run --target u065b338680837a2948 --method gpt_baseline_v1 --budget 4 --idempotency-key local_baseline_demo
+python -m profile_lab.cli run --target u065b338680837a2948 --method gpt_baseline_v2 --budget 4 --idempotency-key local_baseline_demo
 python -m profile_lab.cli jobs
 python -m profile_lab.cli replay --run public-demo-clues-v2 --offline
 ```
@@ -74,10 +74,10 @@ python -m profile_lab.cli replay --run public-demo-clues-v2 --offline
 
 ```bash
 cp methods/examples/temporal_prompt.txt my_prompt.txt
-python -m profile_lab.cli methods fork --from gpt_baseline_v1 --name my_temporal_v1 --prompt my_prompt.txt
+python -m profile_lab.cli methods fork --from gpt_baseline_v2 --name my_temporal_v1 --prompt my_prompt.txt
 
 cp methods/examples/reply_first.py my_selector.py
-python -m profile_lab.cli methods fork --from gpt_baseline_v1 --name my_reply_first_v1 --plugin my_selector.py
+python -m profile_lab.cli methods fork --from gpt_baseline_v2 --name my_reply_first_v1 --plugin my_selector.py
 python -m profile_lab.cli methods list
 ```
 
@@ -107,3 +107,8 @@ python -m profile_lab.cli export --run "$CANDIDATE_ID" --format paper --out ./lo
 - [旧仓库首页完整存档](docs/archive/README.before-profile-lab.md) · [历史论文目录](manuscript/)
 
 - [开发报告 PDF](artifacts/profile_lab/evaluation/profile_lab_report.pdf) · [矢量图与表格](artifacts/profile_lab/evaluation/) · [六组开发对照](artifacts/profile_lab/evaluation/paired_preview_development.json) · [逐项验收](ACCEPTANCE.md)
+
+
+## 接续画像研究
+
+当前研究入口是 `python -m profile_lab.cli study status`。开发资料、回执和独立参考齐备的私有工作区可运行 `python -m profile_lab.cli study advance` 做离线检查，以 `--live` 继续已登记的 Sol Medium 开发对照。公开检出可直接离线重放演示，并从脱敏汇总重建本轮图表。详见 [研究进展和复现命令](research/profile_lab/CURRENT.md) · [脱敏汇总数据](artifacts/profile_lab/evaluation/profile_lab_development_summary.json)。

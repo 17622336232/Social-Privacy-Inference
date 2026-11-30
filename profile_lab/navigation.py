@@ -5,6 +5,10 @@ from hashlib import sha256
 import json
 
 
+LEGACY = "detail-clipped-v1"
+OBSERVED = "visible-preview-full-menu-v2"
+
+
 def digest(value):
     return sha256(json.dumps(value, ensure_ascii=False, sort_keys=True,
                              separators=(",", ":")).encode()).hexdigest()
@@ -101,9 +105,12 @@ class PublicGraph:
 
 
 class Session:
-    def __init__(self, graph, target, budget):
+    def __init__(self, graph, target, budget, protocol=LEGACY):
         if target not in graph.users or type(budget) is not int or not 1 <= budget <= 24:
             raise ValueError("Choose a synthetic account and budget from 1 through 24")
+        if protocol not in (LEGACY, OBSERVED):
+            raise ValueError("Unknown observation protocol")
+        self.protocol = protocol
         self.graph = graph
         self.target = target
         self.total = budget
@@ -131,7 +138,7 @@ class Session:
 
     def choices(self):
         options = list(self.available().values())
-        if len(options) <= 16:
+        if self.protocol == OBSERVED or len(options) <= 16:
             return options
         # Choose from visible links only, covering types without scoring hidden bodies.
         groups = defaultdict(list)
@@ -152,13 +159,35 @@ class Session:
         if self.remaining <= 0 or not (initial or key in {link["id"] for link in self.choices()}):
             self.denied.append(key)
             raise ValueError("Page was unopened, repeated, outside the shared menu, or over budget")
-        self.pages.append(self.graph.page(key))
+        page = self.graph.page(key)
+        if self.protocol == OBSERVED:
+            for link in page["links"]:
+                if link["kind"] == "post":
+                    link["preview"] = {"source_id": link["id"].split(":", 1)[1],
+                                       "start": 0, "end": len(link["label"])}
+        self.pages.append(page)
 
     def snapshot(self):
         return {"remaining": self.remaining, "pages": self.pages, "choices": self.choices()}
 
+    def preview_records(self):
+        """Visible post excerpts only. No hidden text is fetched to resolve a preview."""
+        visible = {}
+        for page in self.pages:
+            for link in page["links"]:
+                if link["kind"] != "post":
+                    continue
+                source_id = link["id"].split(":", 1)[1]
+                record = visible.setdefault(source_id, {
+                    "id": source_id, "author_id": link["author_id"], "created_at": link["created_at"],
+                    "text": link["label"], "view": "preview", "seen_on": [],
+                })
+                record["seen_on"].append(page["id"])
+        return visible
+
     def seen_records(self):
-        return {row["id"]: row for page in self.pages for row in page["records"]}
+        opened = {row["id"]: row for page in self.pages for row in page["records"]}
+        return {**self.preview_records(), **opened} if self.protocol == OBSERVED else opened
 
     def seen_people(self):
         return sorted({self.target} |

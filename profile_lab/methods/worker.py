@@ -12,4 +12,7 @@ operation = request["operation"]
 allowed = {"initialize", "select_next", "update", "predict_profile", "predict_experiences", "propose_changes"}
 if operation not in allowed:
     raise ValueError("Unsupported plugin operation")
-print(json.dumps(getattr(module.Plugin(), operation)(*request["args"]), ensure_ascii=False))
+plugin = module.Plugin()
+hook = getattr(plugin, operation, None)
+output = None if hook is None and operation == "propose_changes" else hook(*request["args"])
+print(json.dumps(output, ensure_ascii=False))

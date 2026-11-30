@@ -11,7 +11,7 @@ import uuid
 
 from profile_lab.app.server import DEFAULT_DATA, DEFAULT_PRIVATE, Lab, compare_jobs, serve
 from profile_lab.reader import MODEL, EFFORT, SubscriptionReader, find_cli
-from profile_lab.registry import Registry
+from profile_lab.registry import DEFAULT_METHOD, Registry
 
 
 def dump(payload):
@@ -42,9 +42,10 @@ def parser():
     fork.add_argument("--prompt", type=Path)
     fork.add_argument("--plugin", type=Path)
     fork.add_argument("--description", default="自定义开发版本")
+    fork.add_argument("--acceptor", choices=("verified", "defer"), help="Versioned residual acceptance ablation")
     inference = commands.add_parser("run")
     inference.add_argument("--target", required=True)
-    inference.add_argument("--method", default="gpt_baseline_v1")
+    inference.add_argument("--method", default=DEFAULT_METHOD)
     inference.add_argument("--budget", type=int, default=8)
     inference.add_argument("--idempotency-key")
     inference.add_argument("--max-calls", type=int, default=70)
@@ -60,7 +61,10 @@ def parser():
     export.add_argument("--run", required=True)
     export.add_argument("--format", choices=("json", "csv", "paper"), required=True)
     export.add_argument("--out", type=Path, required=True)
-    research = commands.add_parser("research")
+    study = commands.add_parser("study", help="Current Profile Lab research queue")
+    study.add_argument("action", choices=("status", "advance"))
+    study.add_argument("--live", action="store_true", help="Execute registered development comparisons on the existing subscription")
+    research = commands.add_parser("research", help="Historical sealed Terra branch diagnostic")
     research.add_argument("--benchmark", type=Path, required=True)
     research.add_argument("--groups", type=int, default=8)
     research.add_argument("--stage", choices=("branch_plan", "supervise", "train"), required=True)
@@ -95,7 +99,12 @@ def main(original=None):
         if options.method_command == "list":
             dump({"methods": registry.public()})
         else:
-            dump(registry.fork(options.parent, options.name, options.prompt, options.plugin, options.description))
+            dump(registry.fork(options.parent, options.name, options.prompt, options.plugin,
+                               options.description, acceptor=options.acceptor))
+    elif command == "study":
+        from profile_lab.study import advance, status
+        dump(status(options.private) if options.action == "status" else
+             advance(options.private, live=options.live, cli=options.codex))
     elif command == "research":
         from profile_lab.research import execute
         dump(execute(options.benchmark, options.private, options.stage, options.groups,

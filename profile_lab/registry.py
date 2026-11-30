@@ -5,12 +5,44 @@ from pathlib import Path
 import re
 from hashlib import sha256
 
-from profile_lab.navigation import digest
+from profile_lab.navigation import OBSERVED, digest
 from profile_lab.methods.plugin import IsolatedSelector
 from profile_lab.reader import MODEL, EFFORT
 
 
+DEFAULT_METHOD = "gpt_baseline_v2"
+
 BUILTINS = [
+    {"id": DEFAULT_METHOD, "name": "M0 · GPT 导航", "family": "M0", "selector": "gpt",
+     "reader": "direct", "status": "recommended", "observation_protocol": OBSERVED,
+     "description": "逐页重读，按完整合法菜单导航，并可引用已见预览。"},
+    {"id": "gpt_continue_verified_v2", "name": "M0 · GPT 续看和语义核验", "family": "M0",
+     "selector": "gpt", "reader": "direct", "status": "development",
+     "observation_protocol": OBSERVED, "proposal_policy": "verified", "freeze_prefix": True,
+     "description": "冻结共同前缀，给直接 GPT 同等续看、提案和语义复核机会。"},
+    {"id": "original_full_v2", "name": "M1 · A / RJ 与缺口反馈", "family": "M1", "selector": "a",
+     "reader": "rj", "status": "experimental", "observation_protocol": OBSERVED,
+     "description": "按可见互动重建线索，逐页复核字段、兴趣、经历和解释冲突。"},
+    {"id": "original_a_j1_v2", "name": "M1 · A / J1", "family": "M1", "selector": "a", "reader": "j1",
+     "status": "development", "observation_protocol": OBSERVED,
+     "description": "同导航和已见预览，采用最佳联合解释。"},
+    {"id": "residual_semantic_v3", "name": "M2 · 残差与语义核验", "family": "M2", "selector": "a", "reader": "rj",
+     "status": "experimental", "observation_protocol": OBSERVED, "proposal_policy": "verified",
+     "description": "保留冻结原答，核验新增及更正的属性、兴趣与经历提案。"},
+    {"id": "gpt_continue_dates_v3", "name": "M0 · GPT 续看与发生时间补全", "family": "M0",
+     "selector": "gpt", "reader": "direct", "status": "development", "observation_protocol": OBSERVED,
+     "proposal_policy": "verified", "freeze_prefix": True, "refine_event_dates": True,
+     "description": "同一核验规则。获证实的同经历时间补全保留父项的标题和原描述。"},
+    {"id": "gpt_baseline_explicit_v3", "name": "M0 · GPT 导航与显式证据核验", "family": "M0",
+     "selector": "gpt", "reader": "direct", "status": "development", "observation_protocol": OBSERVED,
+     "verify_explicit_sex": True, "description": "共同核验性别断言，保留原答与核验理由。"},
+    {"id": "original_explicit_v3", "name": "M1 · A / RJ 与显式证据核验", "family": "M1",
+     "selector": "a", "reader": "rj", "status": "experimental", "observation_protocol": OBSERVED,
+     "verify_explicit_sex": True, "description": "与强 GPT 使用相同的终端显式证据核验。"},
+    {"id": "residual_dates_v4", "name": "M2 · 残差和发生时间补全", "family": "M2",
+     "selector": "a", "reader": "rj", "status": "experimental", "observation_protocol": OBSERVED,
+     "proposal_policy": "verified", "refine_event_dates": True,
+     "description": "分开核验经历新增和已知经历的发生时间补全。"},
     {"id": "gpt_baseline_v1", "name": "M0 · GPT 导航", "family": "M0", "selector": "gpt",
      "reader": "direct", "status": "recommended", "description": "按同一预算自主浏览并直接形成有据报告。"},
     {"id": "gpt_continue_v1", "name": "M0 · GPT 等预算续看", "family": "M0", "selector": "gpt",
@@ -38,8 +70,12 @@ class Registry:
         self.live = live
 
     def all(self):
-        rows = [dict(row, parent_id={"gpt_baseline_v1": None, "residual_review_v2": "residual_candidate_v1"}
-                    .get(row["id"], "gpt_baseline_v1"))
+        parents = {"gpt_baseline_v1": None, DEFAULT_METHOD: None,
+                   "residual_review_v2": "residual_candidate_v1", "residual_semantic_v3": "residual_review_v2",
+                   "gpt_continue_dates_v3": "gpt_continue_verified_v2", "residual_dates_v4": "residual_semantic_v3",
+                   "gpt_baseline_explicit_v3": DEFAULT_METHOD, "original_explicit_v3": "original_full_v2"}
+        rows = [dict(row, parent_id=parents.get(row["id"],
+                     DEFAULT_METHOD if row.get("observation_protocol") == OBSERVED else "gpt_baseline_v1"))
                 for row in BUILTINS]
         for path in sorted(self.root.glob("*/method.json")):
             row = json.loads(path.read_text())
@@ -82,14 +118,20 @@ class Registry:
     def component(self, row, filename):
         return self.root / row["id"] / filename if filename in row.get("files", {}) else None
 
-    def fork(self, parent_id, name, prompt=None, plugin=None, description="自定义开发版本"):
+    def fork(self, parent_id, name, prompt=None, plugin=None, description="自定义开发版本", *, acceptor=None):
         if not ID.fullmatch(name):
             raise ValueError("Use a lowercase method name with underscores")
         if name in {row["id"] for row in self.all()}:
             raise ValueError("Method exists. Use a new immutable version name.")
         parent = self.get(parent_id)
-        row = {key: parent[key] for key in ("family", "selector", "reader", "hold_sex_evidence")
+        row = {key: parent[key] for key in ("family", "selector", "reader", "hold_sex_evidence",
+                                             "observation_protocol", "proposal_policy", "freeze_prefix",
+                                             "refine_event_dates", "verify_explicit_sex")
                if key in parent}
+        if acceptor is not None:
+            if "proposal_policy" not in row or acceptor not in ("verified", "defer"):
+                raise ValueError("Only a method with proposal review can select a residual acceptor")
+            row["proposal_policy"] = acceptor
         row.update(id=name, name=name, parent_id=parent_id, status="custom_development",
                    description=description, model=MODEL, effort=EFFORT, interface_version=1,
                    budget_default=24, seed=42, data_contract="public-graph-1",
@@ -115,4 +157,9 @@ class Registry:
 
     def public(self):
         keys = ("id", "name", "family", "parent_id", "status", "ready", "description")
-        return [{key: row[key] for key in keys} for row in self.all()]
+        rows = [{key: row[key] for key in keys} for row in self.all()]
+        for row in rows:
+            if row["id"] == "gpt_baseline_v1":
+                row["status"] = "historical"
+                row["name"] = "M0 · 历史入口"
+        return rows

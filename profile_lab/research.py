@@ -13,7 +13,7 @@ from profile_lab.methods.joint import joint_read
 from profile_lab.methods.value import ValueNetwork, features
 from profile_lab.navigation import PublicGraph, Session, digest
 from profile_lab.output import FIELDS, field_value, evidence_spans
-from profile_lab.reader import ReaderBlocked, SubscriptionReader
+from profile_lab.reader import LEGACY_MODEL, ReaderBlocked, SubscriptionReader
 from src.study_io import save
 
 REVIEW = """Independently judge the public observations of a fictional world. You see no hidden truth
@@ -130,7 +130,7 @@ def supervise_one(index, graph, group, plan, truth, store, reader_cli, cap):
     if result.exists():
         return json.loads(result.read_text())
     partial = store / f"group_{index:02d}_status.json"
-    reader = SubscriptionReader(store.parent / "requests", reader_cli, max_calls=cap)
+    reader = SubscriptionReader(store.parent / "requests", reader_cli, max_calls=cap, model=LEGACY_MODEL)
     union = {}
     target = group["target_ids"][0]
     for pref in plan:

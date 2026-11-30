@@ -77,6 +77,8 @@ def evidence_spans(requested, seen):
         item = {"post_id": record.get("post_id", source), "comment_id": source if "post_id" in record else None,
                 "author_id": record["author_id"], "posted_at": record["created_at"],
                 "source_id": source, "quote": quote, "start": start, "end": start + len(quote)}
+        if record.get("view") == "preview":
+            item.update(view="preview", observed_on=list(record["seen_on"]))
         if item not in result:
             result.append(item)
     return result

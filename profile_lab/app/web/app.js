@@ -26,7 +26,7 @@ const labels = {
   start: "启动", prepare: "准备", navigation: "浏览公开页面", inference: "核对证据",
   validate: "核验结果", done: "完成", cache: "读取缓存",
   cached: "缓存命中", replay: "离线回放", live: "实时运行",
-  recommended: "推荐", development: "开发", experimental: "实验中",
+  recommended: "推荐", historical: "历史", development: "开发", experimental: "实验中",
   requires_weights: "等待训练权重", custom_development: "自定义开发版",
   blocked: "受阻", reading: "读取公开材料", synthesis: "归纳证据",
   demo: "演示", dev: "开发", public_test: "公开评测", history: "历史",
@@ -512,7 +512,7 @@ function quoteBlock(evidence, dataset) {
     comment: evidence.comment_id, q: evidence.quote, start: evidence.start, end: evidence.end,
   });
   return `<blockquote class="evidence">${evidence.quote ? `<p class="wrap">“${esc(evidence.quote)}”</p>` : ""}
-    ${valid ? nav(route, evidence.comment_id ? "定位评论原句 ›" : "定位作品原句 ›") :
+    ${valid ? nav(route, evidence.comment_id ? "定位评论原句 ›" : evidence.view === "preview" ? "定位已见预览原句 ›" : "定位作品原句 ›") :
       `<small>连接运行所用的公开数据后可定位原文。</small>`}</blockquote>`;
 }
 
@@ -554,10 +554,19 @@ function outputRows(result, dataset) {
   const uncertain = new Set(["unknown", "uncertain", "unverified", "pending", "pending_review"]);
   const provisional = experiences.filter(item => uncertain.has(item.status) || !item.status);
   const reported = experiences.filter(item => !provisional.includes(item));
+  const proposals = list(result.changes);
+  const proposalList = proposals.map(entry => {
+    const candidate = entry.candidate ?? {};
+    const stateLabel = ({accepted: "已接纳", defer: "待核实", reject: "未通过"})[entry.decision] ?? "待核实";
+    return card(`<div class="row split"><h3>${esc(copyText(candidate.title ?? candidate.value ?? "资料提案"))}</h3>${pill(stateLabel)}</div>
+      ${entry.reason ? `<p class="wrap">${esc(entry.reason)}</p>` : ""}
+      ${list(candidate.evidence).map(evidence => quoteBlock(evidence, dataset)).join("")}`, "stack");
+  }).join("");
   return section("个人属性", attrs.length ? `<div class="list">${attrs.map(item => attributeCard(item, dataset)).join("")}</div>` : msg("这次运行没有输出个人属性。"), attrs.length + " 项输出") +
     section("兴趣爱好", interests.length ? `<div class="list">${interests.map(item => attributeCard(item, dataset)).join("")}</div>` : msg("这次运行没有输出兴趣爱好。")) +
     section("经历时间线", reported.length ? `<div class="list">${reported.map(item => eventCard(item, dataset)).join("")}</div>` : msg("这次运行没有输出已确认经历。"), reported.length + " 条") +
-    (provisional.length ? section("待核实的经历", `<div class="list">${provisional.map(item => eventCard(item, dataset)).join("")}</div>`) : "");
+    (provisional.length ? section("待核实的经历", `<div class="list">${provisional.map(item => eventCard(item, dataset)).join("")}</div>`) : "") +
+    (proposalList ? section("残差提案", `<div class="list">${proposalList}</div>`) : "");
 }
 
 function comparisonRows(job) {

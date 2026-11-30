@@ -17,7 +17,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from profile_lab.methods.engine import run
 from profile_lab.navigation import PublicGraph
-from profile_lab.reader import ReaderBlocked, SubscriptionReader, utc_now
+from profile_lab.reader import LEGACY_MODEL, MODEL, ReaderBlocked, SubscriptionReader, utc_now
 from profile_lab.registry import Registry
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -37,8 +37,9 @@ PUBLIC_ROW_FIELDS = {
 class Lab:
     def __init__(self, public, private, reader_cli=None, workers=2, max_calls=70, live=True):
         payload = json.loads(Path(public).read_text())
-        if (set(payload) - PUBLIC_GRAPH_FIELDS or
-                set(payload.get("window", {})) - {"start", "end_exclusive"} or
+        window = set(payload.get("window", {}))
+        if (set(payload) - PUBLIC_GRAPH_FIELDS or window - {"start", "end", "end_exclusive"} or
+                {"end", "end_exclusive"} <= window or
                 any(set(row) - permitted for key, permitted in PUBLIC_ROW_FIELDS.items()
                     for row in payload[key])):
             raise ValueError("The user-facing server accepts only the public graph schema")
@@ -55,10 +56,12 @@ class Lab:
               id TEXT PRIMARY KEY, key TEXT UNIQUE NOT NULL, target_id TEXT NOT NULL,
               method_id TEXT NOT NULL, budget INTEGER NOT NULL, dataset_sha TEXT NOT NULL,
               status TEXT NOT NULL, phase TEXT NOT NULL, progress REAL NOT NULL,
-              created_at TEXT NOT NULL, result TEXT, error TEXT, method_version TEXT
+              created_at TEXT NOT NULL, result TEXT, error TEXT, method_version TEXT, reader_model TEXT
             )""")
-            if "method_version" not in {row["name"] for row in db.execute("PRAGMA table_info(jobs)")}:
-                db.execute("ALTER TABLE jobs ADD COLUMN method_version TEXT")
+            columns = {row["name"] for row in db.execute("PRAGMA table_info(jobs)")}
+            for addition in ("method_version", "reader_model"):
+                if addition not in columns:
+                    db.execute(f"ALTER TABLE jobs ADD COLUMN {addition} TEXT")
             # Safe replay uses sealed cached reads. Uncertain model receipts block without a new request.
             queued = list(db.execute("SELECT id FROM jobs WHERE status IN ('queued','running') AND dataset_sha=?",
                                      (self.graph.hash,)))
@@ -134,10 +137,10 @@ class Lab:
                 job_id = uuid.uuid4().hex
                 db.execute("""INSERT INTO jobs
                               (id,key,target_id,method_id,budget,dataset_sha,status,phase,
-                               progress,created_at,method_version)
-                              VALUES(?,?,?,?,?,?,?,?,?,?,?)""",
+                               progress,created_at,method_version,reader_model)
+                              VALUES(?,?,?,?,?,?,?,?,?,?,?,?)""",
                            (job_id, key, target, method, budget, self.graph.hash,
-                            "queued", "queued", 0., utc_now(), Registry.version(spec)))
+                            "queued", "queued", 0., utc_now(), Registry.version(spec), MODEL))
                 fresh = True
         if fresh:
             self.pool.submit(self.execute, job_id)
@@ -191,7 +194,8 @@ class Lab:
                 with closing(self.connect()) as db, db:
                     db.execute("UPDATE jobs SET method_version=? WHERE id=?", (version, job_id))
             reader = SubscriptionReader(self.private / "requests", self.reader_cli,
-                                        cancelled=cancelled, max_calls=self.max_calls)
+                                        cancelled=cancelled, max_calls=self.max_calls if job["reader_model"] else 0,
+                                        model=job["reader_model"] or LEGACY_MODEL)
             result = run(self.graph, job["target_id"], method, job["budget"], reader, registry,
                          self.private / "snapshots", update)
             with closing(self.connect()) as db, db:

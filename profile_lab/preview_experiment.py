@@ -8,7 +8,7 @@ from pathlib import Path
 from profile_lab.evaluation import group_bootstrap
 from profile_lab.methods.engine import PLAN, choose, direct
 from profile_lab.navigation import PublicGraph, Session, digest
-from profile_lab.reader import ReaderBlocked, SubscriptionReader
+from profile_lab.reader import LEGACY_MODEL, ReaderBlocked, SubscriptionReader
 from profile_lab.research import frozen_json
 from src.study_io import save
 
@@ -93,7 +93,7 @@ def run_pair(index, graph, target, private, with_cli):
     out = private / "preview_navigation_v1" / f"{index:02d}.json"
     if out.exists():
         return json.loads(out.read_text())
-    reader = SubscriptionReader(private / "requests", with_cli, max_calls=9)
+    reader = SubscriptionReader(private / "requests", with_cli, max_calls=9, model=LEGACY_MODEL)
     initial = Session(graph, target, 4)
     try:
         first = reader.ask("paired_preview_first_v1", FIRST, dict(initial.snapshot(), target=target))

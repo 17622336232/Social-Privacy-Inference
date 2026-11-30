@@ -1,6 +1,6 @@
 \documentclass[10pt]{article}
 \usepackage[margin=0.88in]{geometry}
-\usepackage{booktabs,graphicx}
+\usepackage{booktabs,graphicx,caption}
 \title{Development Report on Evidence-Linked Fictional Social Navigation}
 \author{}
 \date{30 November 2026}
@@ -8,15 +8,25 @@
 \maketitle
 \input{manuscript/profile_lab_development.tex}
 \section{Outcome and remaining evaluation}
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=.87\linewidth]{artifacts/profile_lab/evaluation/citation_parser_replay.pdf}
-\caption{Exact source locations recovered by a shared identifier-parser correction on frozen model answers. Both sides use the same original answer for each run and no new model requests.}
-\end{figure}
 The installed Android client supports fictional posts and threaded replies,
 account navigation, recorded results with source anchors, and a bundled
 offline projection. Same-budget controls and paired uncertainty are
 necessary to interpret changes in evidence quality. The development
 results here support the application and diagnostic protocol, while
 method comparison and formal confirmation remain incomplete.
+
+\clearpage
+\section*{Development figures and scoring table}
+\begin{center}
+\includegraphics[width=.60\linewidth]{artifacts/profile_lab/evaluation/citation_parser_replay.pdf}
+\captionof{figure}{Exact source locations recovered by the shared identifier-parser correction on frozen answers.}
+\end{center}
+\IfFileExists{artifacts/profile_lab/evaluation/visible_evidence_funnel.pdf}{
+\begin{center}
+\includegraphics[width=.92\linewidth]{artifacts/profile_lab/evaluation/visible_evidence_funnel.pdf}
+\captionof{figure}{Strict-score diagnosis on the six historical worlds. Each arm had the same counts.}
+\captionof{table}{Attribute and interest reference counts, with the separate semantic replay.}
+\input{artifacts/profile_lab/evaluation/visible_evidence_funnel.tex}
+\end{center}
+}{}
 \end{document}

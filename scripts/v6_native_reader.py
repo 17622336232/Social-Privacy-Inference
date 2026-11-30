@@ -132,8 +132,8 @@ def model_request(cli, prompt, attempt, meta, timeout, online=False, thread=None
         argv.append('resume')
     if not online:
         argv.append('--ephemeral')
-    argv += ['--json', '--skip-git-repo-check', '-m', MODEL,
-             '-c', f'model_reasoning_effort="{EFFORT}"', '-c', 'forced_login_method="chatgpt"',
+    argv += ['--json', '--skip-git-repo-check', '-m', meta['model'],
+             '-c', 'model_reasoning_effort=' + json.dumps(meta['effort']), '-c', 'forced_login_method="chatgpt"',
              '-c', 'features.apps=false', '-c', 'web_search="disabled"', '-o', str(attempt / 'response.txt')]
     if thread:
         argv.append(thread['thread_id'])

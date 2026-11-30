@@ -1,0 +1,366 @@
+{
+  "bq_fixed_controls": {
+    "summary": {
+      "double_abstention": 21,
+      "masked": 1,
+      "nonzero": 2
+    },
+    "weights_keep_isolated": true
+  },
+  "bq_sampling_feasibility": {
+    "budget": 5,
+    "expected_known_bundle_coverage": {
+      "contact_mixture": 0.06801867773858514,
+      "uniform": 0.03158926121889084
+    },
+    "paths": 2883
+  },
+  "cross_thread_ablation": {
+    "groups": 2,
+    "new_witnesses": {
+      "chronological": 1,
+      "grouped": 1
+    }
+  },
+  "date_refinement_replay": {
+    "actual_calls": 0,
+    "dates_refined": 1,
+    "jobs": 4
+  },
+  "explicit_evidence_controls": {
+    "actual_calls": 5,
+    "explicit_positives_retained": 2,
+    "observed_errors_held": 3
+  },
+  "fixed_interest_followup": {
+    "interest_verdicts": {
+      "direct": {
+        "supported": 1
+      },
+      "sweep": {
+        "supported": 1
+      }
+    }
+  },
+  "format": "profile-lab-development-summary-v1",
+  "fresh_four_group_blind": {
+    "counts": {
+      "direct:attributes:supported": 2,
+      "direct:attributes:unsupported": 2,
+      "direct:experiences:duplicate": 1,
+      "direct:experiences:overstated": 3,
+      "direct:experiences:supported": 12,
+      "direct:interests:overstated": 1,
+      "rj:attributes:supported": 2,
+      "rj:attributes:unsupported": 1,
+      "rj:experiences:overstated": 1,
+      "rj:experiences:supported": 7,
+      "rj:interests:overstated": 1
+    }
+  },
+  "fresh_four_group_data": {
+    "data": {
+      "accounts": 20,
+      "comments": 50,
+      "exact_duplicate_combined_bodies": 0,
+      "posts": 38
+    },
+    "exact_excerpts": 15,
+    "groups": 4,
+    "legally_replayed_independent_routes": 4
+  },
+  "historical_funnel": {
+    "new_model_calls": 0,
+    "rows": 148,
+    "semantic_matches_by_arm": {
+      "direct_gpt": 2,
+      "one_step_verify": 2
+    },
+    "summary": {
+      "direct_gpt": {
+        "attribute": {
+          "actual_path_visible_complete_witness": 13,
+          "any_omitted_feasible_action_on_actual_path": 1,
+          "extra_preview_protocol_matches_on_same_raw": 10,
+          "full_menu_route_possible": 15,
+          "old_route_possible": 15,
+          "primary_exits": {
+            "missed_feasible_route": 2,
+            "no_four_page_detail_route": 4,
+            "reference_insufficient": 13,
+            "visible_but_not_citable_repaired": 10,
+            "visible_but_not_citable_still_unresolved": 3
+          },
+          "supported_reference": 19
+        },
+        "event": {
+          "actual_path_visible_complete_witness": 16,
+          "any_omitted_feasible_action_on_actual_path": 1,
+          "extra_preview_protocol_matches_on_same_raw": 6,
+          "full_menu_route_possible": 20,
+          "old_route_possible": 20,
+          "primary_exits": {
+            "acquired_reading_or_granularity": 1,
+            "missed_feasible_route": 4,
+            "recovered_under_frozen_scoring": 6,
+            "reference_canceled": 6,
+            "reference_insufficient": 6,
+            "visible_but_not_citable_repaired": 6,
+            "visible_but_not_citable_still_unresolved": 3
+          },
+          "supported_reference": 20
+        },
+        "interest": {
+          "actual_path_visible_complete_witness": 2,
+          "any_omitted_feasible_action_on_actual_path": 0,
+          "extra_preview_protocol_matches_on_same_raw": 0,
+          "full_menu_route_possible": 4,
+          "old_route_possible": 4,
+          "primary_exits": {
+            "missed_feasible_route": 2,
+            "no_four_page_detail_route": 3,
+            "reference_insufficient": 3,
+            "visible_but_not_citable_still_unresolved": 2
+          },
+          "supported_reference": 7
+        }
+      },
+      "one_step_verify": {
+        "attribute": {
+          "actual_path_visible_complete_witness": 13,
+          "any_omitted_feasible_action_on_actual_path": 1,
+          "extra_preview_protocol_matches_on_same_raw": 10,
+          "full_menu_route_possible": 15,
+          "old_route_possible": 15,
+          "primary_exits": {
+            "missed_feasible_route": 2,
+            "no_four_page_detail_route": 4,
+            "reference_insufficient": 13,
+            "visible_but_not_citable_repaired": 10,
+            "visible_but_not_citable_still_unresolved": 3
+          },
+          "supported_reference": 19
+        },
+        "event": {
+          "actual_path_visible_complete_witness": 16,
+          "any_omitted_feasible_action_on_actual_path": 1,
+          "extra_preview_protocol_matches_on_same_raw": 6,
+          "full_menu_route_possible": 20,
+          "old_route_possible": 20,
+          "primary_exits": {
+            "acquired_reading_or_granularity": 1,
+            "missed_feasible_route": 4,
+            "recovered_under_frozen_scoring": 6,
+            "reference_canceled": 6,
+            "reference_insufficient": 6,
+            "visible_but_not_citable_repaired": 6,
+            "visible_but_not_citable_still_unresolved": 3
+          },
+          "supported_reference": 20
+        },
+        "interest": {
+          "actual_path_visible_complete_witness": 2,
+          "any_omitted_feasible_action_on_actual_path": 0,
+          "extra_preview_protocol_matches_on_same_raw": 0,
+          "full_menu_route_possible": 4,
+          "old_route_possible": 4,
+          "primary_exits": {
+            "missed_feasible_route": 2,
+            "no_four_page_detail_route": 3,
+            "reference_insufficient": 3,
+            "visible_but_not_citable_still_unresolved": 2
+          },
+          "supported_reference": 7
+        }
+      }
+    }
+  },
+  "joint_policy_difference_blind": {
+    "counts": {
+      "j1:experiences:overstated": 1,
+      "j1:experiences:supported": 1
+    }
+  },
+  "joint_policy_replay": {
+    "actual_calls": 0,
+    "groups": 4,
+    "j1_rj_identical_reports": 3
+  },
+  "navigation_feedback": {
+    "counts": {
+      "attribute_gap_named": 2,
+      "cross_root_available": 0,
+      "decisions": 6,
+      "episode_gap_named": 6,
+      "other_profile_open": 2,
+      "reply_thread_open": 1,
+      "solver_queries": 17,
+      "terminal_solver_queries": 10,
+      "terminal_unresolved_queries": 2
+    }
+  },
+  "old_bq_supervision": {
+    "branches": 48,
+    "new_model_calls": 0,
+    "summary": {
+      "adjudicated_signed_components": 3818,
+      "end_supported_outputs": 15,
+      "field_unadjudicated": 11,
+      "masked_signed_components": 22,
+      "new_certified_complete_field_opportunities": 1,
+      "positive_signed_components": 1,
+      "start_supported_outputs": 9,
+      "zeros_abstain_both": 1905,
+      "zeros_with_existing_assertion": 3
+    }
+  },
+  "random_route_interest": {
+    "bq": {
+      "double_abstention": 48
+    },
+    "interest_verdicts": {
+      "direct": {
+        "overstated": 2,
+        "supported": 1
+      },
+      "prefix": {
+        "overstated": 1,
+        "supported": 1
+      },
+      "sweep": {
+        "supported": 1
+      }
+    }
+  },
+  "reader_audit": {
+    "effort": "medium",
+    "model": "gpt-6.1-sol",
+    "recorded_new_calls": 87,
+    "stages": {
+      "bq_positive_control": {
+        "cached": 2,
+        "logical": 6,
+        "new": 4
+      },
+      "cross_thread_ablation": {
+        "cached": 0,
+        "logical": 6,
+        "new": 6
+      },
+      "explicit_attribute_control": {
+        "cached": 0,
+        "logical": 5,
+        "new": 5
+      },
+      "fixed_route": {
+        "cached": 2,
+        "logical": 8,
+        "new": 6
+      },
+      "interest_followup": {
+        "cached": 0,
+        "logical": 2,
+        "new": 2
+      },
+      "interest_reading": {
+        "cached": 0,
+        "logical": 18,
+        "new": 18
+      },
+      "observable_navigation": {
+        "cached": 0,
+        "logical": 28,
+        "new": 28
+      },
+      "v4_transfer": {
+        "cached": 0,
+        "logical": 8,
+        "new": 8
+      },
+      "verified_residual": {
+        "cached": 25,
+        "logical": 35,
+        "new": 10
+      }
+    },
+    "unique_receipts_verified": 87
+  },
+  "scope": "Aggregated results from fictional development worlds. Formal confirmation remains locked.",
+  "shared_parent_continuation_blind": {
+    "assertions": 44,
+    "counts": {
+      "gpt_continue_verified_v2:final:experiences": {
+        "overstated": 1,
+        "supported": 9
+      },
+      "gpt_continue_verified_v2:final:interests": {
+        "supported": 1
+      },
+      "gpt_continue_verified_v2:parent:experiences": {
+        "overstated": 1,
+        "supported": 4
+      },
+      "gpt_continue_verified_v2:parent:interests": {
+        "supported": 1
+      },
+      "gpt_continue_verified_v2:proposal:attributes": {
+        "defer:uncertain": 1,
+        "uncertain": 1
+      },
+      "gpt_continue_verified_v2:proposal:experiences": {
+        "accepted:supported": 5,
+        "defer:uncertain": 1,
+        "overstated": 1,
+        "reject:overstated": 1,
+        "reject:supported": 4,
+        "supported": 9,
+        "uncertain": 1
+      },
+      "residual_semantic_v3:final:experiences": {
+        "overstated": 1,
+        "supported": 4
+      },
+      "residual_semantic_v3:final:interests": {
+        "supported": 1
+      },
+      "residual_semantic_v3:parent:experiences": {
+        "overstated": 1,
+        "supported": 4
+      },
+      "residual_semantic_v3:parent:interests": {
+        "supported": 1
+      },
+      "residual_semantic_v3:proposal:experiences": {
+        "defer:supported": 1,
+        "overstated": 1,
+        "reject:overstated": 1,
+        "reject:supported": 1,
+        "supported": 2
+      }
+    }
+  },
+  "shared_route_comparison": {
+    "counts": {
+      "direct:attributes:overstated": 1,
+      "direct:experiences:overstated": 1,
+      "direct:experiences:supported": 5,
+      "rj_same_path:attributes:overstated": 1,
+      "rj_same_path:experiences:supported": 4
+    }
+  },
+  "six_group_data": {
+    "data": {
+      "accounts": 33,
+      "comments": 64,
+      "exact_duplicate_combined_bodies": 0,
+      "posts": 58
+    },
+    "exact_excerpts": 107,
+    "groups": 6,
+    "legally_replayed_independent_routes": 6
+  },
+  "status": {
+    "formal_confirmation": "locked",
+    "project_complete": false
+  }
+}

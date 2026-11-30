@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import random
 
-from profile_lab.navigation import Session, digest
+from profile_lab.navigation import LEGACY, Session, digest
 
 
 def replay(lab, identity):
@@ -14,7 +14,8 @@ def replay(lab, identity):
         raise ValueError("Select a completed run")
     result = job["result"]
     route = result["opened_pages"]
-    session = Session(lab.graph, job["target_id"], job["budget"])
+    session = Session(lab.graph, job["target_id"], job["budget"],
+                      protocol=result.get("observation_protocol", LEGACY))
     if session.pages[0]["id"] != route[0]:
         raise ValueError("Wrong starting page")
     for recorded, entry in zip(route[1:], result["trace"]):

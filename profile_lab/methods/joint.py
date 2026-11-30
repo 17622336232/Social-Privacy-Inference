@@ -1,11 +1,12 @@
 """Adapt open, cited semantic factors to the existing joint MILP."""
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 from itertools import combinations
 import re
 import time
 
-from profile_lab.navigation import digest
+from profile_lab.methods.planning import OBSERVATION_GUIDE
+from profile_lab.navigation import OBSERVED, digest
 from profile_lab.output import OUTPUT_SPEC, evidence_spans, report
 from src.joint_model import Joint
 from src.joint_model import ROLES, link, role
@@ -77,7 +78,10 @@ def joint_read(session, reader, method="rj", seconds=2, delta=1):
     people = session.seen_people()
     seen = session.seen_records()
     packet = {"visible_people": people, "opened_pages": session.pages}
-    raw = reader.ask("open_joint_v1", JOINT_SPEC, packet)
+    if session.protocol == OBSERVED:
+        raw = reader.ask("open_joint_observed_v2", JOINT_SPEC + OBSERVATION_GUIDE, packet)
+    else:
+        raw = reader.ask("open_joint_v1", JOINT_SPEC, packet)
     mentions = {}
     for record in typed_rows(raw, "mentions"):
         name = record.get("id")
@@ -134,6 +138,7 @@ def joint_read(session, reader, method="rj", seconds=2, delta=1):
         groups = [items for items in groups if items not in others] + [block]
     start = time.monotonic()
     solvers, decisions, gaps, assigned = {}, {}, [], {}
+    skipped_components = Counter()
     for group in groups:
         member_mentions = sorted(group - {key for key in group if key.startswith("alias.")})
         group_atoms = [atom for atom in atoms if any(
@@ -142,20 +147,35 @@ def joint_read(session, reader, method="rj", seconds=2, delta=1):
         group_people = sorted({term["var"].split(".")[1] for atom in group_atoms for reading in atom["readings"]
                                for term in reading if term["var"].startswith("role.")})
         active_aliases = {key: alias[key.split(".", 1)[1]] for key in group if key.startswith("alias.")}
-        if not member_mentions or len(member_mentions) > 24 or not group_atoms or time.monotonic() - start >= seconds:
+        reason = ("no_mentioned_event" if not member_mentions else "component_limit" if len(member_mentions) > 24
+                  else "no_supported_factor" if not group_atoms else "time_budget" if time.monotonic() - start >= seconds
+                  else None)
+        if reason:
+            skipped_components[reason] += 1
             continue
         try:
             solver = Joint(member_mentions, group_people, active_aliases, group_atoms)
             best = solver.solve(seconds=max(0.001, min(0.2, seconds - (time.monotonic() - start))))
         except (KeyError, ValueError):
+            skipped_components["solver_rejected"] += 1
             continue
+        if not best.get("solution"):
+            skipped_components["no_feasible_solution_within_budget"] += 1
         for stable in member_mentions:
             solvers[stable] = (solver, best)
         for var, val in (best["solution"] or {}).items():
             if val == "yes" and var.startswith("same."):
                 _, left, right = var.split(".")
-                assigned[left] = min(left, right, assigned.get(left, left), assigned.get(right, right))
-                assigned[right] = assigned[left]
+                if session.protocol == OBSERVED:
+                    a, b = assigned.get(left, left), assigned.get(right, right)
+                    root = min(a, b)
+                    for member in list(assigned):
+                        if assigned[member] in (a, b):
+                            assigned[member] = root
+                    assigned[left] = assigned[right] = root
+                else:
+                    assigned[left] = min(left, right, assigned.get(left, left), assigned.get(right, right))
+                    assigned[right] = assigned[left]
     raw_queries = sorted(typed_rows(raw, "queries"),
                          key=lambda q: (str(q.get("mention")), str(q.get("person")), str(q.get("value"))))
     for query in raw_queries[:64]:
@@ -188,6 +208,8 @@ def joint_read(session, reader, method="rj", seconds=2, delta=1):
                                      {cite["source_id"] for cite in mentions[key]["cites"]})
             current_origins = [page["id"] for page in session.pages
                                if {row["id"] for row in page["records"]} & set(visible_sources)]
+            if session.protocol == OBSERVED:
+                current_origins.extend(origin for source in visible_sources for origin in seen[source].get("seen_on", ()))
             gaps.append({"person": person, "anchor": stable, "activity": mentions[key]["activity"],
                          "disagreements": info.get("disagreements", []), "source_ids": visible_sources,
                          "possible_entries": [a["id"] for a in session.choices()
@@ -214,9 +236,28 @@ def joint_read(session, reader, method="rj", seconds=2, delta=1):
                     seen_clusters.add((cluster, role_value))
             projected.append(entry)
         reports[person] = report(dict(output, experiences=projected), seen, person)
-    return reports, gaps, {
+    if session.protocol == OBSERVED:
+        existing = {(g["person"], g["anchor"]) for g in gaps}
+        for person, output in reports.items():
+            for item in output["experiences"]:
+                if item["status"] != "uncertain" or not item["evidence"]:
+                    continue
+                key = (person, item["id"])
+                if key in existing:
+                    continue
+                source_ids = {c["source_id"] for c in item["evidence"]}
+                origins = {page["id"] for page in session.pages
+                           if source_ids & {r["id"] for r in page["records"]}}
+                origins.update(origin for source in source_ids for origin in seen[source].get("seen_on", ()))
+                gaps.append({"person": person, "anchor": item["id"], "activity": item["title"],
+                             "disagreements": [], "source_ids": sorted(source_ids),
+                             "possible_entries": [a["id"] for a in session.choices() if origins & set(a["seen_on"])]})
+    stats = {
         "mode": method, "mentions": len(mentions), "factors": len(atoms),
         "invalid_factors": invalid_factors, "groups": len(groups),
         "queries": [{"subject": p, "mention": mentions[m]["id"], "value": v, **info}
                     for (p, m, v), info in decisions.items()],
         "seconds": round(time.monotonic() - start, 5)}
+    if session.protocol == OBSERVED:
+        stats["skipped_components"] = dict(skipped_components)
+    return reports, gaps, stats

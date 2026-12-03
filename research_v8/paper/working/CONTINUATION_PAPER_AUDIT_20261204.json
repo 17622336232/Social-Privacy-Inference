@@ -1,0 +1,226 @@
+{
+  "audit_id": "CONTINUATION_PAPER_AUDIT_20261204",
+  "recorded_at_utc": "2026-12-03T17:08:44.891241+00:00",
+  "scope": "English manuscript content update after once-only V8.2 confirmation; no experimental source, data, predictions, official layout, or bibliography changes.",
+  "scientific_release_label": "PRE_SUBMISSION_DRAFT",
+  "style_confidence_label": "STYLE_LIMITED",
+  "submission_ready": false,
+  "narrative_control": {
+    "mode": "ordinary paragraph-and-sentence function mapping; target-native adaptation",
+    "controller": "EgoPrivacy ICML 2025",
+    "strict_sentence_isomorphism_requested": false,
+    "strict_sentence_isomorphism_claimed": false,
+    "independent_hash_bound_full_style_gates_completed": false
+  },
+  "changed_files": {
+    "paper/manuscript/main.tex": "44d87a0ffdeea7918a1528a5196f687c4f713003473dfeb9c07ff071a4c929eb",
+    "paper/manuscript/introduction.tex": "dbec117e7f514fdd00c1f98b0a2c77cca2d023c30acf64ab950efefdc5b5c3c1",
+    "paper/manuscript/task_data.tex": "088752f74adeccd1d21c6c605b33ecc5f9f7ad2c07bc19d787ae495c7c3e18b6",
+    "paper/manuscript/experiments_revised.tex": "b296f548d596182d532e0f11bdbac115f6627914190de9a33099ab255e0d3fca",
+    "paper/manuscript/selection_results.tex": "2b4f221e5c87778e082f758fa7acd850cdcaed4559f52069cf9ec8870a309609",
+    "paper/manuscript/backmatter.tex": "96a6b4e1eeac7061aa82fd942bb2dab5507baba060aa30d760ebbb449b3d2c49",
+    "paper/manuscript/confirmation_results.tex": "906704fe86d2c966b6757cb1ddd749791d441239231f9f919dfbda75e4157960"
+  },
+  "preserved_backup": {
+    "paper/working/previous_20261204/backmatter.tex": "3e688b54439d9dc12971b144e039c84ac967a5eb694f7fb14e5e39bbca3dfdc4",
+    "paper/working/previous_20261204/experiments_revised.tex": "4190bccba3826c45970e1d05d2e2560aa2063d58dc27a16f26b233fe6365784f",
+    "paper/working/previous_20261204/introduction.tex": "c0b088e878069ae2faad8fa2aa1992eba97acb4d62066e2fdb06cfb7b62975c8",
+    "paper/working/previous_20261204/main.tex": "3bc5b07c6d725169eec8944b0228d73f0eb6b442ea63a941ae7405a56a0c4bed",
+    "paper/working/previous_20261204/method.tex": "93c4af70699c8990b6127a3a4b1c86a2e135eb3481c6d920fee60ccf1c185d3e",
+    "paper/working/previous_20261204/selection_results.tex": "82b2317eaf8e919d39d65b77a647d4d7a840460aca0d3ba2da9907c5dd0c5614",
+    "paper/working/previous_20261204/task_data.tex": "536a3b8f3db44baf1b79c81536beb2d219eb45253770b65571f6023ced61ef95"
+  },
+  "evidence_sources": {
+    "reports/V82_CONFIRMATION_RESULTS.json": "645f844935c7bf2c4c4dbca6d53f5c7ba17bb8a78735471e1cff6bd95017a87a",
+    "reports/V82_SELECTION_RESULTS.json": "e2bd0d7e117ae22cdd5d0d2f01a96dc97d9e0abe0b961c02e66898ac6409322c",
+    "reports/DATASET_REBUILD_CLOSEOUT_V82.json": "1cde5557c829d077620ec7e319d22f27ce8a0a78ebbeef040b450b9f78a8719b"
+  },
+  "scientific_edits": [
+    "Replaced development-only abstract with full synthetic setup, profile-selection rejection and negative once-only acquaintance confirmation.",
+    "Kept exactly three concrete contributions: archive construction/audit setup, implemented source mechanism and controlled evaluation; no algorithmic breakthrough or probabilistic theorem claim.",
+    "Added AP/table, retained all-negative-world threshold counts, exact paired sign-flip tests, paired bootstrap intervals and conservative four-comparison Holm values.",
+    "Distinguished raw false-positive/recall tradeoff from ranking and development-fitted calibrated threshold; no general superiority or equivalence conclusion.",
+    "Reported no structured profile candidate eligibility, strong-prompt rereading selection, graph-guided synthesis counts/coverage and three-session composition boundary.",
+    "Preserved whole-output graph validation failures and prospectively defined relation-only retention without repair/rerun.",
+    "Added secondary fine-type summary and kept profile confirmation unadvanced.",
+    "Removed real convenience-sample empirical counts and comparisons so quantitative manuscript evidence is synthetic only.",
+    "Closed future/reserved wording and aligned conclusion and model-session counts with completed experiment."
+  ],
+  "checked_quantities": {
+    "confirmation_worlds": 16,
+    "confirmation_pairs": 480,
+    "confirmation_positive_pairs": 50,
+    "confirmation_sessions": 48,
+    "AP_defined_worlds": 15,
+    "AP_undefined_worlds": [
+      "w24"
+    ],
+    "macro_AP": {
+      "direct": 0.41746346999793116,
+      "graph_prompt": 0.389438452698791,
+      "source_graph": 0.3661441751525785
+    },
+    "contrasts": {
+      "direct": {
+        "status": "estimable",
+        "paired_world_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16",
+          "w17",
+          "w18",
+          "w19",
+          "w20",
+          "w21",
+          "w22",
+          "w23"
+        ],
+        "independent_worlds": 15,
+        "mean_difference": -0.05131929484535262,
+        "per_world_differences": [
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          0.0,
+          -0.06668386652906766,
+          0.0,
+          -0.1411893704850361,
+          -0.07555555555555549,
+          0.008928571428571425,
+          0.07202380952380955,
+          0.0,
+          0.03465909090909092,
+          -0.0035714285714285587,
+          -0.5,
+          -0.015067340067340063
+        ],
+        "paired_bootstrap_95_percent_interval": [
+          -0.12699706376259523,
+          0.00018407861106521187
+        ],
+        "bootstrap_repetitions": 20000,
+        "test": "exact paired sign flip, two-sided",
+        "p_two_sided": 0.111328125,
+        "scope": "World-level paired descriptive/confirmatory inference according to the separately frozen phase; no target-level independence assumption.",
+        "holm_adjusted_p_family_4": 0.4453125,
+        "positive_superiority_at_0_05": false
+      },
+      "graph_prompt": {
+        "status": "estimable",
+        "paired_world_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16",
+          "w17",
+          "w18",
+          "w19",
+          "w20",
+          "w21",
+          "w22",
+          "w23"
+        ],
+        "independent_worlds": 15,
+        "mean_difference": -0.023294277546212515,
+        "per_world_differences": [
+          0.0,
+          0.0,
+          0.023809523809523836,
+          0.0,
+          -0.016683866529067615,
+          0.0,
+          -0.35692401960784315,
+          0.022272727272727277,
+          0.004761904761904759,
+          -0.04464285714285715,
+          0.0,
+          0.01799242424242431,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "paired_bootstrap_95_percent_interval": [
+          -0.07465289877248081,
+          0.0063593073593073614
+        ],
+        "bootstrap_repetitions": 20000,
+        "test": "exact paired sign flip, two-sided",
+        "p_two_sided": 0.59375,
+        "scope": "World-level paired descriptive/confirmatory inference according to the separately frozen phase; no target-level independence assumption.",
+        "holm_adjusted_p_family_4": 1.0,
+        "positive_superiority_at_0_05": false
+      }
+    },
+    "selection_profile_best": {
+      "arm": "strong-prompt refinement",
+      "C": 65,
+      "E": 1,
+      "mean_utility": 15.75,
+      "reference_covered": "52/54",
+      "external_reference_covered": "8/8"
+    },
+    "corpus": {
+      "total_worlds": 24,
+      "total_fictional_actors": 384,
+      "total_targets": 48,
+      "total_sources": 12985,
+      "total_public_reference_atoms": 370,
+      "total_private_alignment_counts": {
+        "confirmed": 160,
+        "contradicted": 0,
+        "undetermined": 210
+      }
+    }
+  },
+  "verification": {
+    "citation_keys_resolve": true,
+    "all_cited_keys_in_existing_provenance_ledger": true,
+    "citation_keys": [
+      "egoprivacy2025",
+      "graphprofiler2026",
+      "inferlink2026",
+      "lermen2026",
+      "llmbp2025",
+      "mtkg2025",
+      "scripts2026",
+      "socaog2021",
+      "staab2024"
+    ],
+    "bibliography_changed": false,
+    "missing_cross_references": [],
+    "duplicate_labels": [],
+    "preamble_sha256": "62f14bc0ee832fab47be27f7dbec7931e01d36170aef648213d13c4e235e97a3",
+    "preamble_matches_TemplateContract": true,
+    "official_dependencies_match_supplied_bytes": {
+      "icml2027.sty": true,
+      "icml2027.bst": true,
+      "algorithm.sty": true,
+      "algorithmic.sty": true,
+      "fancyhdr.sty": true
+    },
+    "numeric_cross_check": "Confirmation and selection summaries checked against frozen reports. Secondary conditional multi-label type micro-F1 is deterministically aggregated from saved per-world TP/FP/FN, with unknown-role counts reported separately.",
+    "new_browsing_or_new_citations": false,
+    "new_experiments": false,
+    "new_figures": false,
+    "compile_and_visual_inspection": "Delegated by root assignment to root; this content-only audit does not assert completed render inspection or eight-page compliance."
+  },
+  "remaining_risks": [
+    "Root must compile, check actual main-text length before impact/references, inspect every rendered page and resolve any overflow within content slots.",
+    "No independent human realism or truth audit; synthetic worlds and model-public-support judgments limit real-world claims.",
+    "Only acquaintance AP is confirmatory. Fine types, threshold metrics and exposure strata are secondary; profiles have development/selection evidence only.",
+    "Source graph ranking advantage selected on four worlds does not persist in sixteen-world confirmation; no superiority, equivalence or family-prior benefit demonstrated.",
+    "Most public references are privately undetermined; zero contradictions is not independent verification of all reference atoms.",
+    "Existing single-anchor planning contracts do not constitute full manuscript style conformance or candidate-bound originality validation; STYLE_LIMITED retained.",
+    "Existing ProjectSpec and preparation/style contracts are historical pre-result artifacts and were intentionally not overwritten in this content-only scope.",
+    "Fixed acquired archives do not evaluate cold-start collection, deployment success, isolated latency or a speed advantage."
+  ]
+}

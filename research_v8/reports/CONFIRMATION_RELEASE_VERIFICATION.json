@@ -1,0 +1,104 @@
+{
+  "scope": "Hash integrity and exact deterministic reproduction of saved once-only outputs, not a new prediction or independent semantic audit.",
+  "worlds": [
+    {
+      "world_id": "w09",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w10",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w11",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w12",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w13",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w14",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w15",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w16",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w17",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w18",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w19",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w20",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w21",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w22",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w23",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    },
+    {
+      "world_id": "w24",
+      "verified_files": 30,
+      "relation_arms_rescored": 3,
+      "exact_saved_result_match": true
+    }
+  ],
+  "aggregate_counts_ap_intervals_tests_and_strata_exact": true,
+  "no_private_files_required": true,
+  "privacy_clarification": "These verified shards include hidden confirmation relation labels and are delivered privately. no_private_files_required means no files outside these private shards are needed; it does not mean the shards are public."
+}

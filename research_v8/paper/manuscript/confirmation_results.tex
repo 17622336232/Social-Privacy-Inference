@@ -1,0 +1,48 @@
+\subsection{Once-Only Acquaintance Confirmation}
+The frozen source-graph component and two one-session controls were run once on
+sixteen unseen worlds, using 48 fresh predictor sessions. All 480 target--candidate
+pairs are retained, including 50 true acquaintances. One all-negative world has
+undefined AP, leaving fifteen paired worlds for the primary ranking comparison.
+Threshold counts include all sixteen worlds (Table~\ref{tab:confirmation}).
+
+\begin{table}[t]
+\caption{Once-only confirmation. AP is the mean over fifteen worlds with positive pairs. Counts and F1 use all 480 pairs at the raw $0.5$ threshold. Each condition uses one fresh session per world and the same complete archive.}
+\label{tab:confirmation}
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+Condition & AP & TP & FP & FN & F1 \\
+\midrule
+Direct & 0.417 & 26 & 175 & 24 & 0.207 \\
+Strong prompt & 0.389 & 24 & 121 & 26 & 0.246 \\
+Source extraction & 0.366 & 18 & 71 & 32 & 0.259 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Source extraction has lower mean AP than direct prompting: the paired difference
+is $-0.0513$, with a world-bootstrap 95\% interval $[-0.1270,0.0002]$ and exact
+two-sided sign-flip $p=0.1113$. Against the strong prompt, the difference is
+$-0.0233$ (interval $[-0.0747,0.0064]$, $p=0.5938$). Holm-adjusted values in the
+retained four-comparison family are $0.4453$ and $1.0000$. The two unexecuted
+profile contrasts enter this calculation only as conservative $p=1$ placeholders.
+Neither comparison establishes superiority; absence of significance also does
+not establish equivalence. Intervals use 20,000 paired world bootstrap samples.
+
+The threshold outcomes show a different tradeoff. Source extraction reduces raw
+false positives from 175 to 71 relative to direct prompting, but also reduces
+true positives from 26 to 18: precision rises from $0.129$ to $0.202$ while recall
+falls from $0.520$ to $0.360$. The development-fitted score-only calibration and
+threshold yield only four true positives, no false positives, and 46 false
+negatives for source extraction. This low-recall operating point does not supply
+a general performance advantage. Exposure-shift AP falls for all conditions;
+source extraction averages $0.476$ in the eight unshifted worlds and $0.241$ in
+the seven shifted worlds with defined AP, compared with direct prompting at
+$0.522$ and $0.298$. These strata and fine-type outcomes are secondary.
+
+Two source graphs fail whole-output validation: one binds first-person facts to
+the wrong source author, and another contains an invalid date. They are preserved
+without repair or rerunning. Their relation rows pass the separately frozen
+relation-only checks and remain in acquaintance scoring. Profile confirmation
+was not advanced after selection, so these graphs provide neither a scored
+confirmation profile nor evidence that the compiler's semantic gates suffice.

@@ -1,0 +1,36 @@
+\section{Tasks, Access, and Data}
+\subsection{Archive and Output Definitions}
+For account $v$, let $A_v$ contain its acquired public profile fields, posts, and hosted comment threads. A comment retains its author, host, original post, explicit reply parent, and available timestamp. The union $D=\bigcup_{v\in V_A} A_v$ is the acquired archive. Every acquired record is retained; splitting a large input into display chunks does not filter it. Completeness refers to this finite archive and does not assert access to deleted, private, or unavailable platform content.
+
+For target $t$, acquaintance discovery assigns a score $s_{ut}\in[0,1]$ to every other observed account $u$. Fine relationship inference returns weighted configurations $\{(h,\pi_{ut}(h))\}$, where a configuration can contain several directed roles, such as classmate and roommate. The weights sum to one and represent model judgments conditional on acquaintance. An unknown role is permitted. A historical classmate or roommate remains an acquaintance after the role's interval ends.
+
+A profile is a set of claims
+\begin{equation}
+ c=(t,a,v,\tau,m,\ell,P),
+\end{equation}
+where $a$ is a semantic predicate, $v$ its value, $\tau$ the relevant time, $m$ the modality or completion state, $\ell$ an ordinal evidence status, and $P$ the supporting source paths. We distinguish three output families: basic attributes, personal characteristics, and experiences. Basic attributes keep school association, current enrollment, and attained qualification separate, as well as self-identified hometown, birthplace, residence, and displayed IP region. Characteristics include preferences, familiarity, practice, skills, and routines. Experiences record meaningful actions and participation rather than every utterance, object observation, or weather reaction.
+
+The statuses are supported, probable, and possible. A short technical comment may warrant probable familiarity or practice; repeated autobiographical statements are not required. A single correction does not automatically establish professional skill or a long-term habit. Possible claims are retained separately and do not enter the asserted-profile score.
+
+\subsection{Exposure Before Language}
+The generator first fixes fictional biographies, time-indexed and potentially overlapping relations, activity, interests, and public profile switches. It then fixes a communication schedule whose exposure and interaction probabilities depend on relationship, activity, topic, recommendation, and time. Comment authors and reply parents are therefore determined before their text. Strangers can interact repeatedly, acquaintances can interact sparsely, and some ties can remain publicly unobservable. A source author's activity is not a coded answer label.
+
+An independent author renders the fixed schedule into short Chinese captions, media observations, and replies. Captions can express feelings, opinions, questions, jokes, or no text. Media descriptions contain observable details rather than hidden biographies. Specific events and private knowledge require an earlier event plan and information receipt. Each receipt records who obtained which fact, through which channel, and when. The author can inspect the private world, so this is an audited output knowledge boundary rather than a claim of cognitively isolated simulated agents.
+
+The complete authored corpus contains 24 worlds, 384 fictional accounts, 3,909 posts, 8,134 comments, and 12,985 public source records including profiles and fields. A deterministic hash selects two targets per world after the authored public archive is sealed. The first four worlds are development, the next four method selection, and the remaining sixteen form the once-only confirmation set. The last eight worlds use a prospectively specified exposure shift. These splits are independent worlds, not random partitions of individual posts.
+
+The original development release contains 741 posts, 1,361 comments, and 2,245 sources. Its private acquaintance history labels 20 of 120 target--candidate pairs positive. These are clustered observations from four independent worlds, not 120 independent experimental replicates. Authoring, independent annotation, validation, and predictive evaluation are separately recorded phases; a completed source packet alone is not a completed experiment.
+
+\subsection{Public Support and Private Truth}
+A fresh public-only annotator reads the entire archive before any predictor runs. It freezes meaningful supported or probable reference atoms, sufficient source sets, relation observability, and quality issues. A separate validator subsequently checks the authored archive and aligns each reference to the private biography and event record. Publicly plausible but privately unspecified claims remain undetermined. Private alignment never inserts a hidden fact into the public references.
+
+All 24 public annotations and separate private semantic audits are complete. The 370 frozen reference atoms include 92 requiring externally hosted evidence. Private records independently confirm 160 atoms and leave 210 undetermined; none is independently contradicted. These are model-audited alignments, not a human truth study. Profile comparisons use the 81 development and 54 selection references; the remaining 235 references are not scored as a confirmation profile experiment.
+
+Concrete authoring contradictions are repaired before prediction through archived revisions. The original and revised records, hashes, reasons, and rechecks are preserved. One development world began drafting before its plan was frozen; this disclosed process deviation prevents a strict plan-first claim for the entire development release. No world or utterance is retained or removed because a particular predictor succeeds or fails.
+
+The authored language permits fragments, teasing, and dependence on media or thread context. Median caption and comment lengths are 10 and 8 characters, respectively. Short text alone does not establish realistic platform language: stylized phrasing, sparse repeated strings, and limited surface variation remain possible artifacts. The corpus is not a representative platform sample and has no completed independent human realism assessment.
+
+\subsection{Prospective Life-Event Extension}
+Development exposed a coverage limitation: many interpretable traits were not independently represented in the private biography, and the selected targets provided few opportunities to compare relation-dependent transfer rules. We therefore froze a prospective extension before generating its worlds. It adds sparse life-event agendas, actual versus intended participants, ownership versus use, family visits and migration, and bounded domain familiarity or practice. Communication opportunities are sampled separately; an event can remain completely unmentioned. There is no required number of recoverable facts per target.
+
+This extension defines the completed selection and confirmation archives. It is a new distribution informed by development, not a retroactive change to the original preregistration. Its event seeds, splits, and audit rules were fixed before authoring. Structural checks and model prediction remain separate stages.

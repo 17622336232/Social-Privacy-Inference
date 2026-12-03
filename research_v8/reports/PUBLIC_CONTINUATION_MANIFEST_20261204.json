@@ -1,0 +1,113 @@
+{
+  "scope": "Authorized public continuation update; no real identifiers/texts, hidden confirmation labels, private seeds or raw private logs.",
+  "files": [
+    {
+      "path": "research_v8/README.md",
+      "sha256": "97f196e50ae3a605b256095961f025d793b84e6cb68c1aa816c88fdb03e73141",
+      "bytes": 15248
+    },
+    {
+      "path": "research_v8/src/build_continuation_report.py",
+      "sha256": "e4eea6af3a9bf093eb7f58af2f49c34582a341a71282776b31fd5e8f32d24ec4",
+      "bytes": 22609
+    },
+    {
+      "path": "research_v8/src/render_continuation_report.py",
+      "sha256": "147d832d66fac0c5da9b8dd0634430990180749cf42939931d6c29abb6b77985",
+      "bytes": 5351
+    },
+    {
+      "path": "research_v8/src/prepare_owner_relation_diagnostic.py",
+      "sha256": "85728c2cd8b86c0e87d6b9ba69e4989ca71da0da6a4a0ead86116cc4b782b7f9",
+      "bytes": 6904
+    },
+    {
+      "path": "research_v8/src/score_owner_relation_diagnostic.py",
+      "sha256": "1f3ab51ac3459b835d6da08c4727cd5655622bbee25d459fbefabe27e78013c7",
+      "bytes": 10561
+    },
+    {
+      "path": "research_v8/src/replay_private_continuation.py",
+      "sha256": "cb23eec06e5ea02f320098da857c8ce7b3d12dc29521101dff1ea2a89c3648b5",
+      "bytes": 5193
+    },
+    {
+      "path": "research_v8/reports/V82_CONFIRMATION_RESULTS.json",
+      "sha256": "645f844935c7bf2c4c4dbca6d53f5c7ba17bb8a78735471e1cff6bd95017a87a",
+      "bytes": 132452
+    },
+    {
+      "path": "research_v8/reports/INDEPENDENT_CONFIRMATION_AUDIT_20261204.json",
+      "sha256": "54755007ac5412fd01b9bd8590f122ab795eeba51052b9b79153f4948b5f807e",
+      "bytes": 29679
+    },
+    {
+      "path": "research_v8/reports/INDEPENDENT_CONFIRMATION_AUDIT_20261204.txt",
+      "sha256": "3ea5668b8d9f7733d8870d5d92873bbd42f02c4984bdf0feec84c335b68bd128",
+      "bytes": 7924
+    },
+    {
+      "path": "research_v8/reports/CONFIRMATION_RELEASE_VERIFICATION.json",
+      "sha256": "b272fd9a4ac3d24a856bd66c2666a574e4d7be33ce7694ff2349c5d3e0de8fd6",
+      "bytes": 2755
+    },
+    {
+      "path": "research_v8/reports/PAPER_VISUAL_REVIEW_20261204.json",
+      "sha256": "954227641745419e3110519045cbc1badfc6325b7e1b8f28f9ea70e76f8b52c8",
+      "bytes": 12733
+    },
+    {
+      "path": "research_v8/reports/V82_FINAL_SUMMARY_20261204.txt",
+      "sha256": "3e3ffcdd3fc1341131650f72f6ca58325c3b06daebc40e6c782e98fe8566b64a",
+      "bytes": 3550
+    },
+    {
+      "path": "research_v8/paper/working/CONTINUATION_PAPER_AUDIT_20261204.json",
+      "sha256": "ab26b0eba2c0e993d15fa71437ce74634a3dec12566816f6118a5e434016732a",
+      "bytes": 10305
+    },
+    {
+      "path": "research_v8/paper/manuscript/main.tex",
+      "sha256": "44d87a0ffdeea7918a1528a5196f687c4f713003473dfeb9c07ff071a4c929eb",
+      "bytes": 3851
+    },
+    {
+      "path": "research_v8/paper/manuscript/introduction.tex",
+      "sha256": "dbec117e7f514fdd00c1f98b0a2c77cca2d023c30acf64ab950efefdc5b5c3c1",
+      "bytes": 5371
+    },
+    {
+      "path": "research_v8/paper/manuscript/task_data.tex",
+      "sha256": "088752f74adeccd1d21c6c605b33ecc5f9f7ad2c07bc19d787ae495c7c3e18b6",
+      "bytes": 7242
+    },
+    {
+      "path": "research_v8/paper/manuscript/experiments_revised.tex",
+      "sha256": "b296f548d596182d532e0f11bdbac115f6627914190de9a33099ab255e0d3fca",
+      "bytes": 8164
+    },
+    {
+      "path": "research_v8/paper/manuscript/selection_results.tex",
+      "sha256": "2b4f221e5c87778e082f758fa7acd850cdcaed4559f52069cf9ec8870a309609",
+      "bytes": 4108
+    },
+    {
+      "path": "research_v8/paper/manuscript/backmatter.tex",
+      "sha256": "96a6b4e1eeac7061aa82fd942bb2dab5507baba060aa30d760ebbb449b3d2c49",
+      "bytes": 12026
+    },
+    {
+      "path": "research_v8/paper/manuscript/confirmation_results.tex",
+      "sha256": "906704fe86d2c966b6757cb1ddd749791d441239231f9f919dfbda75e4157960",
+      "bytes": 2885
+    },
+    {
+      "path": "research_v8/paper/manuscript/main.pdf",
+      "sha256": "6dad5aa447f2a17e4f5b6877c01094dfb063f59615c532f97be477402a7a6f68",
+      "bytes": 273961
+    }
+  ],
+  "owner_name_scan_passed": true,
+  "confirmation_label_archives_excluded": true,
+  "parent_commit": "4b0bbed0b6b689c28a97cd06262e5db92c510448"
+}

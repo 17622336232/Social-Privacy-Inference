@@ -1,0 +1,268 @@
+{
+  "review_id": "PAPER_VISUAL_REVIEW_20261204",
+  "recorded_at_utc": "2026-12-03T17:12:16.908512+00:00",
+  "scope": "Read-only visual review of all 12 supplied page renders of the compiled English manuscript, active TeX, and supplied continuation-content audit. No paper edits, recompilation, experiments, statistical recomputation, exports or GitHub writes. Applied PDF skill visual-first workflow.",
+  "scientific_release_label": "PRE_SUBMISSION_DRAFT",
+  "style_confidence_label": "STYLE_LIMITED",
+  "submission_ready": false,
+  "verdict": "PASS_VISUAL_LAYOUT_NO_CORRECTION_BLOCKER_OBSERVED",
+  "pdf": {
+    "path": "paper/manuscript/main.pdf",
+    "sha256": "6dad5aa447f2a17e4f5b6877c01094dfb063f59615c532f97be477402a7a6f68",
+    "pages": 12,
+    "metadata_author": "Anonymous Authors",
+    "metadata_title": "Relationship-Conditioned Inference from Social Media Archives"
+  },
+  "page_reviews": [
+    {
+      "page": 1,
+      "image": "tmp/paper_render/main_01.png",
+      "image_sha256": "bbdce574c7c205cced289fb6102ef92e4e523639cf32022f2f8aca1b6f8b7ae5",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Title, anonymous author line, abstract, opening introduction and anonymous affiliation footnote are legible; two columns and footer have clear separation. Abstract reports source AP 0.366 versus direct 0.417 and prompt 0.389 and states no superiority."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 2,
+      "image": "tmp/paper_render/main_02.png",
+      "image_sha256": "33f1f2fe62713179780c9c926a473e737449df446aa66b7728805f5c9a8c1739",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Related-work and task/data definitions are legible. Equation 1 stays within its column. Section headings, citations and text have no clipping or collisions. Larger paragraph gaps in related work are cosmetic."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 3,
+      "image": "tmp/paper_render/main_03.png",
+      "image_sha256": "db778468833d677885c114b775f63a4b779c63cff0b0a029b8ad9b384e020ca9",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Corpus counts, private/public separation, prospective extension and method opening are legible. The 24-world, 384-account and 12,985-source statements are consistent with the supplied continuation audit. No clipped column ending."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 4,
+      "image": "tmp/paper_render/main_04.png",
+      "image_sha256": "b5f934ce5d352656beca59da44d58f5e772c38f2b90f57d21a39cc1b4c4c629d",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Full-width Figure 1 is sharp and readable. Boxes, arrowheads, connectors and caption stay inside the page and do not overlap body text. Equations 2 and 3 fit their columns. Source graph versus compiler/second-reader distinction is visible."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 5,
+      "image": "tmp/paper_render/main_05.png",
+      "image_sha256": "46f0bd6de7a2eec2588e97cd37e41968c64934db26628b1dca573452b80b9370",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Method sections and experiment opening are legible. Equation 4 and metric equation 5 fit their columns. The page distinguishes configured model receipts from provider telemetry and equal readers from equal bytes."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 6,
+      "image": "tmp/paper_render/main_06.png",
+      "image_sha256": "b5d1a4fd0fe9bbaed3e7abd84b3c12a1b64100e220b59c513df9210d6e94baa6",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Development and independent-selection discussion is legible, with no overlap. Selection narrative correctly reports source AP 0.580, no structured-profile eligibility and graph-synthesis coverage 50/54 below the baseline 51/54."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 7,
+      "image": "tmp/paper_render/main_07.png",
+      "image_sha256": "4471cf60fde21ebdb996b30d866e7fac74aa7976373c33dc6f05b59aa37835f8",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Full-width Table 1 and right-column Table 2 are readable, properly ruled, and do not collide with narrative. Table 1 values and profile winner agree with the supplied continuation audit; Table 2 matches the active confirmation TeX and previously audited saved figures. Two-column flow resumes around the float; the continuing decision paragraph is readable. Exact-test and Holm statements are legible."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 8,
+      "image": "tmp/paper_render/main_08.png",
+      "image_sha256": "834500495477a626cfe5634a76788153a8538c02039ad89acc5f8d567906ccb7",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Remaining confirmation findings, resource scope, and all of section 6 fit on the page. The conclusion ends in the upper right column before Impact Statement. Impact Statement, AI Disclosure Statement and References begin on this page. No main-text spill beyond page 8; no clipping or overlap."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 9,
+      "image": "tmp/paper_render/main_09.png",
+      "image_sha256": "e3ce8a34d7ef36a58339ad5243f85ecc385c0fb5a3b92355a5135e3ba2ed6f63",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "References remain readable across columns; wrapped URLs are contained. Appendix A begins below the final references in the right column, followed by Appendix B. No author/repository identifiers appear; cited researchers and publication URLs are ordinary bibliography content."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 10,
+      "image": "tmp/paper_render/main_10.png",
+      "image_sha256": "6a75522409d46a606d985b062c770777730cb15ad902e34883987ccfe9007711",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Full-width Table 3 is legible; three columns have adequate width and row separation. Appendix C and D text does not collide with table/caption. No cropped rows, equations, or text."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 11,
+      "image": "tmp/paper_render/main_11.png",
+      "image_sha256": "b418210c675383117cc84f2221ebf2df01dabaf101a98bc7f5a074bfc84d6b2f",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Appendix evaluation/secondary outcomes and development-history text are readable. Table 4 fits the right column with legible numeric columns and correct section placement. No layout blocker."
+      ],
+      "image_mtime_after_pdf": true
+    },
+    {
+      "page": 12,
+      "image": "tmp/paper_render/main_12.png",
+      "image_sha256": "67833b880445b9e1962547e8fd8050a2b52c4849812a6967bad284e672573173",
+      "inspected_via": "functions.view_image",
+      "inspection_status": "VISUALLY_INSPECTED_PASS",
+      "clipping": false,
+      "overlap": false,
+      "unreadable_glyphs": false,
+      "findings": [
+        "Full-width Table 5, left-column Tables 6 and 7, and right-column Figure 2 are readable without collision or clipping. Captions and axis labels fit. Large float whitespace reduces density but does not impair content. Development table utility arithmetic is internally consistent with U=C-2E averaged over four worlds; these historical rounds are labeled separately."
+      ],
+      "image_mtime_after_pdf": true
+    }
+  ],
+  "main_page_boundary": {
+    "main_text_start_page": 1,
+    "main_text_final_page": 8,
+    "final_main_section": "6. Limitations and Conclusion",
+    "conclusion_ends_before_impact_statement": true,
+    "impact_statement_start_page": 8,
+    "ai_disclosure_start_page": 8,
+    "references_start_page": 8,
+    "references_continue_on_page": 9,
+    "appendix_start_page": 9,
+    "main_within_eight_pages": true,
+    "basis": "Visual inspection of page 8 and page 9, corroborated by extracted section text. No external venue-rule or submission-readiness claim."
+  },
+  "anonymity_and_identifiers": {
+    "anonymous_author_block": true,
+    "anonymous_affiliation_and_placeholder_email": true,
+    "pdf_metadata_author": "Anonymous Authors",
+    "observed_repository_owner_or_real_account_identifier": false,
+    "observed_workspace_path_or_repository_url": false,
+    "citation_author_names_and_publication_urls": "Expected bibliography content; not manuscript-author identifiers.",
+    "scope": "Checked all page images, PDF text/metadata and active main/backmatter TeX. This is an observation-based anonymity check, not a full external deanonymization or metadata-forensics audit."
+  },
+  "number_and_claim_consistency": {
+    "confirmation_table_and_abstract_consistent": true,
+    "confirmation_AP_source_direct_prompt": [
+      0.366,
+      0.417,
+      0.389
+    ],
+    "raw_confirmation_counts": {
+      "direct": {
+        "TP": 26,
+        "FP": 175,
+        "FN": 24,
+        "F1": 0.207
+      },
+      "strong_prompt": {
+        "TP": 24,
+        "FP": 121,
+        "FN": 26,
+        "F1": 0.246
+      },
+      "source_extraction": {
+        "TP": 18,
+        "FP": 71,
+        "FN": 32,
+        "F1": 0.259
+      }
+    },
+    "AP_denominator_and_threshold_denominator_distinguished": true,
+    "fifteen_AP_defined_worlds_all_sixteen_threshold_worlds": true,
+    "selection_graph_synthesis_failure_scope_clear": true,
+    "strong_prompt_refinement_U_15_75_and_three_session_composition_clear": true,
+    "no_AP_superiority_or_equivalence_claim": true,
+    "raw_0_5_and_development_fitted_operating_point_distinguished": true,
+    "two_invalid_source_graphs_disclosed": true,
+    "model_and_timing_receipt_limits_disclosed": true,
+    "private_synthetic_truth_not_presented_as_human_verification": true,
+    "basis": "Visual/source consistency with the supplied continuation audit and existing independent numerical audit; no statistical audit repeated."
+  },
+  "issues_requiring_correction": [],
+  "nonblocking_layout_observations": [
+    {
+      "pages": [
+        2
+      ],
+      "finding": "Related-work paragraphs contain visibly generous vertical separation; text remains readable and within limits."
+    },
+    {
+      "pages": [
+        12
+      ],
+      "finding": "Appendix floats leave substantial whitespace. Table and chart placement remains clear; no resizing or template modification is required for this limited review."
+    }
+  ],
+  "limitations": [
+    "This review does not certify submission readiness, strict reference-style conformance, originality, scientific novelty, or external venue compliance.",
+    "Bibliographic existence, literature claims, and individual evidence judgments were not independently re-researched.",
+    "The review inspects provided PNG renders and binds their hashes to the current PDF record; render timestamps are later than the current PDF.",
+    "No manuscript content, template, official dependencies, experiment output, raw data, labels, or frozen source was changed."
+  ],
+  "source_audit_sha256": "ab26b0eba2c0e993d15fa71437ce74634a3dec12566816f6118a5e434016732a"
+}

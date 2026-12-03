@@ -1,0 +1,1019 @@
+{
+  "audit_id": "INDEPENDENT_CONFIRMATION_AUDIT_20261204",
+  "created_at_utc": "2026-12-03T17:09:18.682398+00:00",
+  "scope": "Read-only independent numerical and protocol audit of completed V8.2 synthetic selection and narrowed confirmation; only these two audit reports created. No real-owner data accessed. Private confirmation archives not published.",
+  "verdict": "PASS_NUMERICAL_AND_PROTOCOL_FIDELITY_WITH_NEGATIVE_CONFIRMATORY_RESULT",
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "confirmation_full_frozen_artifacts_match",
+      "pass": true,
+      "detail": {
+        "count": 120,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "selection_full_frozen_artifacts_match",
+      "pass": true,
+      "detail": {
+        "count": 68,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "decision_receipt_artifact_hashes",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selection_saved_prediction_hashes",
+      "pass": true,
+      "detail": 24
+    },
+    {
+      "name": "all_48_input_raw_receipt_chains_complete_and_unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_48_configured_model_reasoning_and_fresh_context_requirements",
+      "pass": true,
+      "detail": {
+        "model": "gpt-6.1-sol",
+        "reasoning": "low",
+        "fresh_context": "required in job/preflight; not provider-attested"
+      }
+    },
+    {
+      "name": "all_same_complete_public_packet_per_world_and_same_graph_prompt_features",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "truth_reconstructed_from_frozen_pre_language_roles",
+      "pass": true,
+      "detail": {
+        "w09": {
+          "positive": 1,
+          "negative": 29
+        },
+        "w10": {
+          "positive": 4,
+          "negative": 26
+        },
+        "w11": {
+          "positive": 4,
+          "negative": 26
+        },
+        "w12": {
+          "positive": 1,
+          "negative": 29
+        },
+        "w13": {
+          "positive": 5,
+          "negative": 25
+        },
+        "w14": {
+          "positive": 1,
+          "negative": 29
+        },
+        "w15": {
+          "positive": 4,
+          "negative": 26
+        },
+        "w16": {
+          "positive": 5,
+          "negative": 25
+        },
+        "w17": {
+          "positive": 1,
+          "negative": 29
+        },
+        "w18": {
+          "positive": 4,
+          "negative": 26
+        },
+        "w19": {
+          "positive": 1,
+          "negative": 29
+        },
+        "w20": {
+          "positive": 8,
+          "negative": 22
+        },
+        "w21": {
+          "positive": 7,
+          "negative": 23
+        },
+        "w22": {
+          "positive": 1,
+          "negative": 29
+        },
+        "w23": {
+          "positive": 3,
+          "negative": 27
+        },
+        "w24": {
+          "positive": 0,
+          "negative": 30
+        }
+      }
+    },
+    {
+      "name": "every_raw_and_calibrated_relation_metric_matches_sklearn_recomputation",
+      "pass": true,
+      "detail": {
+        "sklearn_version": "1.8.0",
+        "comparisons": 96,
+        "max_abs_numeric_difference": 2.220446049250313e-16
+      }
+    },
+    {
+      "name": "all_pooled_and_stratum_aggregates_reproduced",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "exact_world_sign_flip_bootstrap_and_four_member_holm_reproduced",
+      "pass": true,
+      "detail": {
+        "direct": {
+          "mean_difference": -0.05131929484535265,
+          "p_two_sided": 0.111328125,
+          "paired_bootstrap_95_percent_interval": [
+            -0.12699706376259526,
+            0.00018407861106518967
+          ],
+          "per_world_differences": [
+            0.0,
+            0.0,
+            -0.08333333333333337,
+            0.0,
+            -0.06668386652906788,
+            0.0,
+            -0.1411893704850361,
+            -0.0755555555555556,
+            0.008928571428571425,
+            0.07202380952380955,
+            0.0,
+            0.03465909090909092,
+            -0.0035714285714285587,
+            -0.5,
+            -0.015067340067340063
+          ],
+          "independent_worlds": 15,
+          "holm_adjusted_p_family_4": 0.4453125
+        },
+        "graph_prompt": {
+          "mean_difference": -0.023294277546212536,
+          "p_two_sided": 0.59375,
+          "paired_bootstrap_95_percent_interval": [
+            -0.07465289877248081,
+            0.0063593073593073614
+          ],
+          "per_world_differences": [
+            0.0,
+            0.0,
+            0.023809523809523836,
+            0.0,
+            -0.016683866529067837,
+            0.0,
+            -0.35692401960784315,
+            0.022272727272727277,
+            0.004761904761904759,
+            -0.04464285714285715,
+            0.0,
+            0.017992424242424254,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "independent_worlds": 15,
+          "holm_adjusted_p_family_4": 1.0
+        }
+      }
+    },
+    {
+      "name": "w24_AP_undefined_but_all_30_pairs_retained_in_counts",
+      "pass": true,
+      "detail": {
+        "direct": {
+          "raw": {
+            "tp": 0,
+            "fp": 13,
+            "fn": 0,
+            "tn": 17,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.5666666666666667,
+            "brier_descriptive": 0.22498
+          },
+          "calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.45,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.022927089889463036
+          }
+        },
+        "graph_prompt": {
+          "raw": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 0,
+            "tn": 23,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.7666666666666667,
+            "brier_descriptive": 0.16130999999999998
+          },
+          "calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.35,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.01913240720531479
+          }
+        },
+        "source_graph": {
+          "raw": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 0,
+            "tn": 25,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.8333333333333334,
+            "brier_descriptive": 0.11002666666666665
+          },
+          "calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.55,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.022977006052477707
+          }
+        }
+      }
+    },
+    {
+      "name": "two_invalid_whole_graph_outputs_retained_under_prefrozen_relation_only_policy",
+      "pass": true,
+      "detail": [
+        {
+          "world_id": "w09",
+          "arm": "source_graph",
+          "errors": [
+            "f_forest_visual: first-person fact bound to another source author",
+            "f_music_warm: first-person fact bound to another source author"
+          ],
+          "relation_pairs": 30,
+          "relation_scores_retained": true,
+          "derived_status": "not_run_due_to_invalid_output"
+        },
+        {
+          "world_id": "w19",
+          "arm": "source_graph",
+          "errors": [
+            "e6: invalid date"
+          ],
+          "relation_pairs": 30,
+          "relation_scores_retained": true,
+          "derived_status": "not_run_due_to_invalid_output"
+        }
+      ]
+    },
+    {
+      "name": "no_structured_profile_passes_prefrozen_selection_eligibility",
+      "pass": true,
+      "detail": {
+        "first_direct__supported_to_probable": {
+          "precision": 0.9041095890410958,
+          "coverage": 0.9444444444444444,
+          "utility": 13.0,
+          "eligible": true
+        },
+        "graph_refinement__supported_to_probable": {
+          "precision": 0.9848484848484849,
+          "coverage": 0.9629629629629629,
+          "utility": 15.75,
+          "eligible": true
+        },
+        "first_source_family_prior__supported_to_probable": {
+          "precision": 0.9107142857142857,
+          "coverage": 0.7962962962962963,
+          "utility": 10.25,
+          "eligible": false
+        },
+        "first_source_semantic_overlap__supported_to_probable": {
+          "precision": 0.9107142857142857,
+          "coverage": 0.7962962962962963,
+          "utility": 10.25,
+          "eligible": false
+        },
+        "first_source_strict_v1__supported_to_probable": {
+          "precision": 0.9107142857142857,
+          "coverage": 0.7962962962962963,
+          "utility": 10.25,
+          "eligible": false
+        },
+        "graph_synthesis__supported_to_probable": {
+          "precision": 0.96875,
+          "coverage": 0.9259259259259259,
+          "utility": 14.5,
+          "eligible": false
+        }
+      }
+    },
+    {
+      "name": "profile_utility_arithmetic_reproduced_from_saved_counts_not_regraded",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_audited_protected_artifacts_still_unchanged",
+      "pass": true,
+      "detail": {
+        "unique_files": 284
+      }
+    }
+  ],
+  "independent_numeric_implementation": "sklearn average_precision_score, roc_auc_score, brier_score_loss; separately implemented confusion/calibration/aggregation/sign enumeration/Holm/bootstrap. Existing scoring/report modules were not called. Existing validator used only to reproduce whole-output validation errors.",
+  "frozen_artifact_counts": {
+    "confirmation": 120,
+    "selection": 68
+  },
+  "audited_protected_unique_files": 284,
+  "recomputed_confirmation_summary": {
+    "direct": {
+      "worlds": 16,
+      "ap_defined_world_ids": [
+        "w09",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "w23"
+      ],
+      "ap_undefined_world_ids": [
+        "w24"
+      ],
+      "macro_world_ap": 0.41746346999793116,
+      "raw_0_5": {
+        "tp": 26,
+        "fp": 175,
+        "fn": 24,
+        "tn": 255,
+        "precision": 0.12935323383084577,
+        "recall": 0.52,
+        "f1": 0.20717131474103587,
+        "false_positive_rate": 0.4069767441860465,
+        "specificity": 0.5930232558139535,
+        "accuracy": 0.5854166666666667
+      },
+      "development_calibrated": {
+        "tp": 7,
+        "fp": 3,
+        "fn": 43,
+        "tn": 427,
+        "precision": 0.7,
+        "recall": 0.14,
+        "f1": 0.23333333333333334,
+        "false_positive_rate": 0.0069767441860465115,
+        "specificity": 0.9930232558139535,
+        "accuracy": 0.9041666666666667
+      }
+    },
+    "graph_prompt": {
+      "worlds": 16,
+      "ap_defined_world_ids": [
+        "w09",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "w23"
+      ],
+      "ap_undefined_world_ids": [
+        "w24"
+      ],
+      "macro_world_ap": 0.389438452698791,
+      "raw_0_5": {
+        "tp": 24,
+        "fp": 121,
+        "fn": 26,
+        "tn": 309,
+        "precision": 0.16551724137931034,
+        "recall": 0.48,
+        "f1": 0.24615384615384617,
+        "false_positive_rate": 0.2813953488372093,
+        "specificity": 0.7186046511627907,
+        "accuracy": 0.69375
+      },
+      "development_calibrated": {
+        "tp": 8,
+        "fp": 6,
+        "fn": 42,
+        "tn": 424,
+        "precision": 0.5714285714285714,
+        "recall": 0.16,
+        "f1": 0.25,
+        "false_positive_rate": 0.013953488372093023,
+        "specificity": 0.986046511627907,
+        "accuracy": 0.9
+      }
+    },
+    "source_graph": {
+      "worlds": 16,
+      "ap_defined_world_ids": [
+        "w09",
+        "w10",
+        "w11",
+        "w12",
+        "w13",
+        "w14",
+        "w15",
+        "w16",
+        "w17",
+        "w18",
+        "w19",
+        "w20",
+        "w21",
+        "w22",
+        "w23"
+      ],
+      "ap_undefined_world_ids": [
+        "w24"
+      ],
+      "macro_world_ap": 0.3661441751525785,
+      "raw_0_5": {
+        "tp": 18,
+        "fp": 71,
+        "fn": 32,
+        "tn": 359,
+        "precision": 0.20224719101123595,
+        "recall": 0.36,
+        "f1": 0.2589928057553957,
+        "false_positive_rate": 0.16511627906976745,
+        "specificity": 0.8348837209302326,
+        "accuracy": 0.7854166666666667
+      },
+      "development_calibrated": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 46,
+        "tn": 430,
+        "precision": 1.0,
+        "recall": 0.08,
+        "f1": 0.14814814814814814,
+        "false_positive_rate": 0.0,
+        "specificity": 1.0,
+        "accuracy": 0.9041666666666667
+      }
+    }
+  },
+  "recomputed_strata": {
+    "in_distribution_w09_w16": {
+      "direct": {
+        "worlds": 8,
+        "ap_defined_world_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ],
+        "ap_undefined_world_ids": [],
+        "macro_world_ap": 0.5218588018341308,
+        "raw_0_5": {
+          "tp": 15,
+          "fp": 77,
+          "fn": 10,
+          "tn": 138,
+          "precision": 0.16304347826086957,
+          "recall": 0.6,
+          "f1": 0.2564102564102564,
+          "false_positive_rate": 0.3581395348837209,
+          "specificity": 0.641860465116279,
+          "accuracy": 0.6375
+        },
+        "development_calibrated": {
+          "tp": 6,
+          "fp": 2,
+          "fn": 19,
+          "tn": 213,
+          "precision": 0.75,
+          "recall": 0.24,
+          "f1": 0.36363636363636365,
+          "false_positive_rate": 0.009302325581395349,
+          "specificity": 0.9906976744186047,
+          "accuracy": 0.9125
+        }
+      },
+      "graph_prompt": {
+        "worlds": 8,
+        "ap_defined_world_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ],
+        "ap_undefined_world_ids": [],
+        "macro_world_ap": 0.5169542404780891,
+        "raw_0_5": {
+          "tp": 14,
+          "fp": 54,
+          "fn": 11,
+          "tn": 161,
+          "precision": 0.20588235294117646,
+          "recall": 0.56,
+          "f1": 0.3010752688172043,
+          "false_positive_rate": 0.25116279069767444,
+          "specificity": 0.7488372093023256,
+          "accuracy": 0.7291666666666666
+        },
+        "development_calibrated": {
+          "tp": 8,
+          "fp": 3,
+          "fn": 17,
+          "tn": 212,
+          "precision": 0.7272727272727273,
+          "recall": 0.32,
+          "f1": 0.4444444444444444,
+          "false_positive_rate": 0.013953488372093023,
+          "specificity": 0.986046511627907,
+          "accuracy": 0.9166666666666666
+        }
+      },
+      "source_graph": {
+        "worlds": 8,
+        "ap_defined_world_ids": [
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ],
+        "ap_undefined_world_ids": [],
+        "macro_world_ap": 0.4760135360962567,
+        "raw_0_5": {
+          "tp": 11,
+          "fp": 31,
+          "fn": 14,
+          "tn": 184,
+          "precision": 0.2619047619047619,
+          "recall": 0.44,
+          "f1": 0.3283582089552239,
+          "false_positive_rate": 0.14418604651162792,
+          "specificity": 0.8558139534883721,
+          "accuracy": 0.8125
+        },
+        "development_calibrated": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 21,
+          "tn": 215,
+          "precision": 1.0,
+          "recall": 0.16,
+          "f1": 0.27586206896551724,
+          "false_positive_rate": 0.0,
+          "specificity": 1.0,
+          "accuracy": 0.9125
+        }
+      }
+    },
+    "exposure_shift_w17_w24": {
+      "direct": {
+        "worlds": 8,
+        "ap_defined_world_ids": [
+          "w17",
+          "w18",
+          "w19",
+          "w20",
+          "w21",
+          "w22",
+          "w23"
+        ],
+        "ap_undefined_world_ids": [
+          "w24"
+        ],
+        "macro_world_ap": 0.29815451932798875,
+        "raw_0_5": {
+          "tp": 11,
+          "fp": 98,
+          "fn": 14,
+          "tn": 117,
+          "precision": 0.10091743119266056,
+          "recall": 0.44,
+          "f1": 0.16417910447761194,
+          "false_positive_rate": 0.4558139534883721,
+          "specificity": 0.5441860465116279,
+          "accuracy": 0.5333333333333333
+        },
+        "development_calibrated": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 24,
+          "tn": 214,
+          "precision": 0.5,
+          "recall": 0.04,
+          "f1": 0.07407407407407407,
+          "false_positive_rate": 0.004651162790697674,
+          "specificity": 0.9953488372093023,
+          "accuracy": 0.8958333333333334
+        }
+      },
+      "graph_prompt": {
+        "worlds": 8,
+        "ap_defined_world_ids": [
+          "w17",
+          "w18",
+          "w19",
+          "w20",
+          "w21",
+          "w22",
+          "w23"
+        ],
+        "ap_undefined_world_ids": [
+          "w24"
+        ],
+        "macro_world_ap": 0.24370612380816462,
+        "raw_0_5": {
+          "tp": 10,
+          "fp": 67,
+          "fn": 15,
+          "tn": 148,
+          "precision": 0.12987012987012986,
+          "recall": 0.4,
+          "f1": 0.19607843137254902,
+          "false_positive_rate": 0.3116279069767442,
+          "specificity": 0.6883720930232559,
+          "accuracy": 0.6583333333333333
+        },
+        "development_calibrated": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 25,
+          "tn": 212,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positive_rate": 0.013953488372093023,
+          "specificity": 0.986046511627907,
+          "accuracy": 0.8833333333333333
+        }
+      },
+      "source_graph": {
+        "worlds": 8,
+        "ap_defined_world_ids": [
+          "w17",
+          "w18",
+          "w19",
+          "w20",
+          "w21",
+          "w22",
+          "w23"
+        ],
+        "ap_undefined_world_ids": [
+          "w24"
+        ],
+        "macro_world_ap": 0.24057919121694632,
+        "raw_0_5": {
+          "tp": 7,
+          "fp": 40,
+          "fn": 18,
+          "tn": 175,
+          "precision": 0.14893617021276595,
+          "recall": 0.28,
+          "f1": 0.19444444444444445,
+          "false_positive_rate": 0.18604651162790697,
+          "specificity": 0.813953488372093,
+          "accuracy": 0.7583333333333333
+        },
+        "development_calibrated": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 25,
+          "tn": 215,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positive_rate": 0.0,
+          "specificity": 1.0,
+          "accuracy": 0.8958333333333334
+        }
+      }
+    }
+  },
+  "recomputed_primary_contrasts": {
+    "direct": {
+      "mean_difference": -0.05131929484535265,
+      "p_two_sided": 0.111328125,
+      "paired_bootstrap_95_percent_interval": [
+        -0.12699706376259526,
+        0.00018407861106518967
+      ],
+      "per_world_differences": [
+        0.0,
+        0.0,
+        -0.08333333333333337,
+        0.0,
+        -0.06668386652906788,
+        0.0,
+        -0.1411893704850361,
+        -0.0755555555555556,
+        0.008928571428571425,
+        0.07202380952380955,
+        0.0,
+        0.03465909090909092,
+        -0.0035714285714285587,
+        -0.5,
+        -0.015067340067340063
+      ],
+      "independent_worlds": 15,
+      "holm_adjusted_p_family_4": 0.4453125
+    },
+    "graph_prompt": {
+      "mean_difference": -0.023294277546212536,
+      "p_two_sided": 0.59375,
+      "paired_bootstrap_95_percent_interval": [
+        -0.07465289877248081,
+        0.0063593073593073614
+      ],
+      "per_world_differences": [
+        0.0,
+        0.0,
+        0.023809523809523836,
+        0.0,
+        -0.016683866529067837,
+        0.0,
+        -0.35692401960784315,
+        0.022272727272727277,
+        0.004761904761904759,
+        -0.04464285714285715,
+        0.0,
+        0.017992424242424254,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "independent_worlds": 15,
+      "holm_adjusted_p_family_4": 1.0
+    }
+  },
+  "calibration_interpretation": {
+    "direct": {
+      "deployment_threshold_on_fitted_score": 0.45,
+      "equivalent_raw_score_threshold": 0.937905714827489,
+      "training_world_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "probability_calibration_verified": false,
+      "sha256": "f5b460232debca2736d53a198d03132355e2b754c915c0af169dd4b96ec6bfc0"
+    },
+    "graph_prompt": {
+      "deployment_threshold_on_fitted_score": 0.35,
+      "equivalent_raw_score_threshold": 0.83620090425922,
+      "training_world_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "probability_calibration_verified": false,
+      "sha256": "e2ff0051962c824baff55d75701ff5b5d56f3159375348087100e2ff8f826b33"
+    },
+    "source_graph": {
+      "deployment_threshold_on_fitted_score": 0.55,
+      "equivalent_raw_score_threshold": 0.8803094232332276,
+      "training_world_ids": [
+        "w01",
+        "w02",
+        "w03",
+        "w04"
+      ],
+      "probability_calibration_verified": false,
+      "sha256": "4a54586b8fe711a91c3d40be9891ac7da8dce45ee1d1d314cec65cc102ccbd01"
+    }
+  },
+  "compute_bytes": {
+    "direct": {
+      "sessions": 16,
+      "sum_input_bytes": 2839695,
+      "sum_output_bytes": 430478
+    },
+    "graph_prompt": {
+      "sessions": 16,
+      "sum_input_bytes": 3596125,
+      "sum_output_bytes": 563045
+    },
+    "source_graph": {
+      "sessions": 16,
+      "sum_input_bytes": 3984973,
+      "sum_output_bytes": 1006400
+    }
+  },
+  "invalid_whole_outputs": [
+    {
+      "world_id": "w09",
+      "arm": "source_graph",
+      "errors": [
+        "f_forest_visual: first-person fact bound to another source author",
+        "f_music_warm: first-person fact bound to another source author"
+      ],
+      "relation_pairs": 30,
+      "relation_scores_retained": true,
+      "derived_status": "not_run_due_to_invalid_output"
+    },
+    {
+      "world_id": "w19",
+      "arm": "source_graph",
+      "errors": [
+        "e6: invalid date"
+      ],
+      "relation_pairs": 30,
+      "relation_scores_retained": true,
+      "derived_status": "not_run_due_to_invalid_output"
+    }
+  ],
+  "scientific_fidelity_findings": [
+    {
+      "severity": "critical_to_claims",
+      "finding": "The selected source graph did not improve confirmatory raw ranking. Macro-world AP is lower than direct and graph_prompt, both adjusted p-values are nonsignificant. Do not claim AP superiority, equivalence, or a proved absence of any effect.",
+      "numbers": {
+        "direct": {
+          "mean_difference": -0.05131929484535265,
+          "p_two_sided": 0.111328125,
+          "paired_bootstrap_95_percent_interval": [
+            -0.12699706376259526,
+            0.00018407861106518967
+          ],
+          "per_world_differences": [
+            0.0,
+            0.0,
+            -0.08333333333333337,
+            0.0,
+            -0.06668386652906788,
+            0.0,
+            -0.1411893704850361,
+            -0.0755555555555556,
+            0.008928571428571425,
+            0.07202380952380955,
+            0.0,
+            0.03465909090909092,
+            -0.0035714285714285587,
+            -0.5,
+            -0.015067340067340063
+          ],
+          "independent_worlds": 15,
+          "holm_adjusted_p_family_4": 0.4453125
+        },
+        "graph_prompt": {
+          "mean_difference": -0.023294277546212536,
+          "p_two_sided": 0.59375,
+          "paired_bootstrap_95_percent_interval": [
+            -0.07465289877248081,
+            0.0063593073593073614
+          ],
+          "per_world_differences": [
+            0.0,
+            0.0,
+            0.023809523809523836,
+            0.0,
+            -0.016683866529067837,
+            0.0,
+            -0.35692401960784315,
+            0.022272727272727277,
+            0.004761904761904759,
+            -0.04464285714285715,
+            0.0,
+            0.017992424242424254,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "independent_worlds": 15,
+          "holm_adjusted_p_family_4": 1.0
+        }
+      }
+    },
+    {
+      "severity": "critical_to_claims",
+      "finding": "The largest raw-0.5 F1 is a secondary operating-point tradeoff, not ranking success. Source graph detects 18/50 positives versus 26/50 direct and 24/50 graph_prompt; it incurs fewer false positives (71 versus 175 and 121). A claim that source graph improves recall would be false."
+    },
+    {
+      "severity": "critical_to_claims",
+      "finding": "The previously development-fitted deployment result is different from raw-0.5. Source graph returns 4 predictions, all correct in this sample, leaving 46/50 positives missed (recall 0.08, F1 0.148148). Zero false positives and observed precision 1 do not establish reliable calibration or general precision 1. Probability calibration is explicitly unverified. In the shift stratum it makes no positive prediction; precision is undefined, recall 0."
+    },
+    {
+      "severity": "critical_to_claims",
+      "finding": "No structured profile passes the frozen joint precision/coverage criterion. Graph synthesis U=14.5 beats direct U=13 but fails reference coverage (50/54 versus 51/54). Strong prompt refinement U=15.75 is the selected eligible profile. Rejection means ineligible under that criterion, not every structured candidate loses every metric. No held-out profile superiority test was run."
+    },
+    {
+      "severity": "material",
+      "finding": "Two of sixteen source-graph whole outputs are invalid (w09 actor binding; w19 date). Their complete relation vectors are retained under the prewritten failure policy, so AP denominators remain valid. These graphs cannot be described as all validated or successful end-to-end structured profiles. Whole-schema validation itself is not semantic correctness."
+    },
+    {
+      "severity": "material",
+      "finding": "Only 15 truth-positive worlds identify AP; all 16 worlds and all 480 target-candidate pairs identify threshold counts. The two unexecuted profile p placeholders retain a family of four only as p=1; they are not observed experiments. Sign flips use world differences, not 480 independent pairs."
+    },
+    {
+      "severity": "material",
+      "finding": "Same public evidence per world, same configured model/reasoning, and sixteen sessions per arm are verified. Inputs and output byte totals differ. Equal sessions do not imply equal tokens, spend, context burden, or latency. Receipts cannot independently attest actual served model, fresh context, no external unseen calls, token cost, or isolated model timing."
+    },
+    {
+      "severity": "material",
+      "finding": "Synthetic frozen truth and arithmetic fidelity do not validate synthetic language realism, reference completeness, observability judgments, causal relation transfer, real-platform performance, acquisition speed, novelty, or ICML acceptance. The one-session acquaintance confirmation does not evaluate the three-session composed relation/profile system."
+    }
+  ],
+  "limitations": [
+    "No independent annotation, semantic evidence grading, or reauthoring was performed.",
+    "No real-owner texts, IDs, relation labels, or private owner results were accessed.",
+    "The audit trusts local file seals and preprediction recorded timestamps as provenance evidence; it is not external provider attestation.",
+    "The selection profile arithmetic and eligibility were reconstructed from saved counts; individual claim-grader decisions were not regraded.",
+    "No tests, models, reruns, thresholds, prompts, candidate sets, or source outputs were modified.",
+    "The directory release/v82_confirmation contains hidden confirmation labels and remains PRIVATE under AGENTS.md; this audit made no export or GitHub write."
+  ],
+  "source_report_sha256": {
+    "reports/V82_CONFIRMATION_RESULTS.json": "645f844935c7bf2c4c4dbca6d53f5c7ba17bb8a78735471e1cff6bd95017a87a",
+    "reports/V82_SELECTION_RESULTS.json": "e2bd0d7e117ae22cdd5d0d2f01a96dc97d9e0abe0b961c02e66898ac6409322c",
+    "experiments/v82_confirmation/freeze_receipt.json": "b879c43b40b85303251d05f2391810f7bac02f7ba80efc241744cb4212bb1e09"
+  }
+}

@@ -1,0 +1,57 @@
+V8.2 completed continuation — 2026-12-04, Asia/Singapore
+
+The frozen acquaintance confirmation is complete: 16 synthetic worlds, 480
+directed candidate queries, 50 positive relations and 48 configured fresh
+gpt-6.1-sol / low sessions. World w24 is all-negative and has undefined AP;
+it remains in all applicable threshold counts. All 24 corpus worlds are
+complete: 384 fictional accounts, 48 targets and 12,985 source records.
+
+Macro AP (15 positive worlds): direct 0.41746347, same-features strong prompt
+0.38943845, source graph 0.36614418. Source minus direct: -0.05131929,
+paired bootstrap 95% interval [-0.12699706, 0.00018408], exact two-sided
+sign-flip p=0.111328125, Holm(4) p=0.4453125. Source minus strong prompt:
+-0.02329428, interval [-0.07465290, 0.00635931], raw p=0.59375,
+Holm(4) p=1.0. Neither superiority hypothesis passes.
+
+At raw threshold 0.5, source graph reduces false positives from direct's
+175 to 71, but reduces true positives from 26 to 18 and raises false
+negatives from 24 to 32. Its higher raw F1 (0.258993 versus 0.207171) is a
+secondary operating-point tradeoff. The development-fitted source threshold
+detects only four of fifty positives with zero false positives; it predicts
+no positives in the exposure-shift stratum. Observed precision is not a
+general precision guarantee or successful probability calibration.
+
+Independent selection had already rejected every structured profile
+candidate under the frozen precision-and-coverage gate. The strongest
+eligible reader is two-session strong-prompt refinement (65 correct,
+1 error, mean U=15.75, reference coverage 52/54). Graph-guided synthesis
+has 62 correct, 2 errors, U=14.5 and coverage 50/54. The direct one-session
+reader has 66 correct, 7 errors, U=13 and coverage 51/54. Rejection does not
+mean every graph configuration loses every metric, but no confirmatory
+profile-superiority experiment was advanced. Combining selected relation
+and profile components would require three sessions, not two.
+
+Two source graphs retain whole-output validation failures (w09 actor
+binding and w19 date). Valid complete relation vectors are retained under
+the prewritten narrowed endpoint. No gold-based repair, post-confirmation
+threshold adjustment, selective world removal, or repeated test occurred.
+
+The independent numerical audit reproduces all 48 raw and transformed
+metric sets, aggregate/stratum counts, AP, tests and intervals, with maximum
+floating-point discrepancy 2.22e-16. It verifies unchanged protected files
+and receipt/hash chains. It is not provider attestation or human semantic
+validation. Equal sessions do not imply equal input/output bytes or tokens.
+
+The English manuscript now reports the complete findings in the unchanged
+official ICML 2027 template. It compiles to twelve total pages, with the
+main conclusion before Impact Statement on page eight. Every page was
+visually inspected. The manuscript remains PRE_SUBMISSION_DRAFT and
+STYLE_LIMITED; no ICML readiness, causal relation-transfer, family-prior,
+cold-start acquisition, real-platform generalization or speed claim follows.
+
+Public material consists of safe source, wholly fictional public histories,
+previously released development/selection evidence and aggregate results.
+Hidden confirmation labels, private biographies/seeds, real account records,
+owner annotations and identifiable diagnostics remain in private delivery.
+The directory name release/v82_confirmation does not authorize publication.
+Its private shards support exact portable rescoring without external paths.

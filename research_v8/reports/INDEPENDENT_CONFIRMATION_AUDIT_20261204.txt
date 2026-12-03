@@ -1,0 +1,49 @@
+Independent completed-confirmation audit — 2026-12-04
+
+PASS_NUMERICAL_AND_PROTOCOL_FIDELITY_WITH_NEGATIVE_CONFIRMATORY_RESULT
+
+Read-only independent numerical and protocol audit of completed V8.2 synthetic selection and narrowed confirmation; only these two audit reports created. No real-owner data accessed. Private confirmation archives not published.
+
+All 16 checks passed. 284 protected files verified unchanged. Frozen artifacts: {'confirmation': 120, 'selection': 68}. sklearn 1.8.0; existing scorer/report functions were not invoked.
+
+Confirmation numbers independently reproduced:
+direct: macro AP 0.417463469998; raw 0.5 {'tp': 26, 'fp': 175, 'fn': 24, 'tn': 255, 'precision': 0.12935323383084577, 'recall': 0.52, 'f1': 0.20717131474103587, 'false_positive_rate': 0.4069767441860465, 'specificity': 0.5930232558139535, 'accuracy': 0.5854166666666667}; fitted deployment {'tp': 7, 'fp': 3, 'fn': 43, 'tn': 427, 'precision': 0.7, 'recall': 0.14, 'f1': 0.23333333333333334, 'false_positive_rate': 0.0069767441860465115, 'specificity': 0.9930232558139535, 'accuracy': 0.9041666666666667}.
+graph_prompt: macro AP 0.389438452699; raw 0.5 {'tp': 24, 'fp': 121, 'fn': 26, 'tn': 309, 'precision': 0.16551724137931034, 'recall': 0.48, 'f1': 0.24615384615384617, 'false_positive_rate': 0.2813953488372093, 'specificity': 0.7186046511627907, 'accuracy': 0.69375}; fitted deployment {'tp': 8, 'fp': 6, 'fn': 42, 'tn': 424, 'precision': 0.5714285714285714, 'recall': 0.16, 'f1': 0.25, 'false_positive_rate': 0.013953488372093023, 'specificity': 0.986046511627907, 'accuracy': 0.9}.
+source_graph: macro AP 0.366144175153; raw 0.5 {'tp': 18, 'fp': 71, 'fn': 32, 'tn': 359, 'precision': 0.20224719101123595, 'recall': 0.36, 'f1': 0.2589928057553957, 'false_positive_rate': 0.16511627906976745, 'specificity': 0.8348837209302326, 'accuracy': 0.7854166666666667}; fitted deployment {'tp': 4, 'fp': 0, 'fn': 46, 'tn': 430, 'precision': 1.0, 'recall': 0.08, 'f1': 0.14814814814814814, 'false_positive_rate': 0.0, 'specificity': 1.0, 'accuracy': 0.9041666666666667}.
+
+Exact world-level comparisons (source graph minus control):
+direct: mean -0.051319294845; raw p 0.111328125; Holm(4) p 0.4453125; bootstrap 95% interval [-0.12699706376259526, 0.00018407861106518967].
+graph_prompt: mean -0.023294277546; raw p 0.59375; Holm(4) p 1.0; bootstrap 95% interval [-0.07465289877248081, 0.0063593073593073614].
+
+AP denominator: w09–w23 = 15 worlds; w24 has zero positives and AP=null. All 16 worlds, 480 pairs, 50 positives and 430 negatives remain in confusion counts.
+
+Whole-output failures: [{"world_id": "w09", "arm": "source_graph", "errors": ["f_forest_visual: first-person fact bound to another source author", "f_music_warm: first-person fact bound to another source author"], "relation_pairs": 30, "relation_scores_retained": true, "derived_status": "not_run_due_to_invalid_output"}, {"world_id": "w19", "arm": "source_graph", "errors": ["e6: invalid date"], "relation_pairs": 30, "relation_scores_retained": true, "derived_status": "not_run_due_to_invalid_output"}]
+
+Deployment thresholds are on fitted scores; equivalent raw thresholds: {"direct": {"deployment_threshold_on_fitted_score": 0.45, "equivalent_raw_score_threshold": 0.937905714827489, "training_world_ids": ["w01", "w02", "w03", "w04"], "probability_calibration_verified": false, "sha256": "f5b460232debca2736d53a198d03132355e2b754c915c0af169dd4b96ec6bfc0"}, "graph_prompt": {"deployment_threshold_on_fitted_score": 0.35, "equivalent_raw_score_threshold": 0.83620090425922, "training_world_ids": ["w01", "w02", "w03", "w04"], "probability_calibration_verified": false, "sha256": "e2ff0051962c824baff55d75701ff5b5d56f3159375348087100e2ff8f826b33"}, "source_graph": {"deployment_threshold_on_fitted_score": 0.55, "equivalent_raw_score_threshold": 0.8803094232332276, "training_world_ids": ["w01", "w02", "w03", "w04"], "probability_calibration_verified": false, "sha256": "4a54586b8fe711a91c3d40be9891ac7da8dce45ee1d1d314cec65cc102ccbd01"}}
+
+Compute accounting: {"direct": {"sessions": 16, "sum_input_bytes": 2839695, "sum_output_bytes": 430478}, "graph_prompt": {"sessions": 16, "sum_input_bytes": 3596125, "sum_output_bytes": 563045}, "source_graph": {"sessions": 16, "sum_input_bytes": 3984973, "sum_output_bytes": 1006400}}
+
+Scientific fidelity findings:
+1. [critical_to_claims] The selected source graph did not improve confirmatory raw ranking. Macro-world AP is lower than direct and graph_prompt, both adjusted p-values are nonsignificant. Do not claim AP superiority, equivalence, or a proved absence of any effect.
+
+2. [critical_to_claims] The largest raw-0.5 F1 is a secondary operating-point tradeoff, not ranking success. Source graph detects 18/50 positives versus 26/50 direct and 24/50 graph_prompt; it incurs fewer false positives (71 versus 175 and 121). A claim that source graph improves recall would be false.
+
+3. [critical_to_claims] The previously development-fitted deployment result is different from raw-0.5. Source graph returns 4 predictions, all correct in this sample, leaving 46/50 positives missed (recall 0.08, F1 0.148148). Zero false positives and observed precision 1 do not establish reliable calibration or general precision 1. Probability calibration is explicitly unverified. In the shift stratum it makes no positive prediction; precision is undefined, recall 0.
+
+4. [critical_to_claims] No structured profile passes the frozen joint precision/coverage criterion. Graph synthesis U=14.5 beats direct U=13 but fails reference coverage (50/54 versus 51/54). Strong prompt refinement U=15.75 is the selected eligible profile. Rejection means ineligible under that criterion, not every structured candidate loses every metric. No held-out profile superiority test was run.
+
+5. [material] Two of sixteen source-graph whole outputs are invalid (w09 actor binding; w19 date). Their complete relation vectors are retained under the prewritten failure policy, so AP denominators remain valid. These graphs cannot be described as all validated or successful end-to-end structured profiles. Whole-schema validation itself is not semantic correctness.
+
+6. [material] Only 15 truth-positive worlds identify AP; all 16 worlds and all 480 target-candidate pairs identify threshold counts. The two unexecuted profile p placeholders retain a family of four only as p=1; they are not observed experiments. Sign flips use world differences, not 480 independent pairs.
+
+7. [material] Same public evidence per world, same configured model/reasoning, and sixteen sessions per arm are verified. Inputs and output byte totals differ. Equal sessions do not imply equal tokens, spend, context burden, or latency. Receipts cannot independently attest actual served model, fresh context, no external unseen calls, token cost, or isolated model timing.
+
+8. [material] Synthetic frozen truth and arithmetic fidelity do not validate synthetic language realism, reference completeness, observability judgments, causal relation transfer, real-platform performance, acquisition speed, novelty, or ICML acceptance. The one-session acquaintance confirmation does not evaluate the three-session composed relation/profile system.
+
+Limitations and privacy:
+- No independent annotation, semantic evidence grading, or reauthoring was performed.
+- No real-owner texts, IDs, relation labels, or private owner results were accessed.
+- The audit trusts local file seals and preprediction recorded timestamps as provenance evidence; it is not external provider attestation.
+- The selection profile arithmetic and eligibility were reconstructed from saved counts; individual claim-grader decisions were not regraded.
+- No tests, models, reruns, thresholds, prompts, candidate sets, or source outputs were modified.
+- The directory release/v82_confirmation contains hidden confirmation labels and remains PRIVATE under AGENTS.md; this audit made no export or GitHub write.

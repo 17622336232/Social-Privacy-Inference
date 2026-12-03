@@ -1,0 +1,72 @@
+\section*{Impact Statement}
+Inferring personal information from associated accounts can reveal information that a person did not disclose on their own page. A system capable of this inference can assist a consenting person's privacy audit, but can also increase the scale of unwanted profiling. The public experimental release contains fictional accounts. Real account archives, identifiers, owner-provided relationship labels, and private confirmations are excluded from public artifacts. The study does not recover civil identities or treat co-occurrence as authorization to profile other people. Any evaluation on identifiable real accounts requires an appropriate basis for access and careful separation between a public display, a plausible inference, and a verified fact.
+
+\section*{AI Disclosure Statement}
+AI systems were used substantively for research design, literature analysis, implementation, synthetic language authoring, public-evidence annotation, prediction, analysis, and manuscript drafting. The predictor sessions and the author/auditor sessions are distinguished in the experimental protocol. Verification includes source and schema checks, frozen hashes, independent public-only model audits, separate private synthetic-world alignment, executable mechanism tests, and code-to-method review. These steps do not constitute human annotation or independent confirmation of real-world biographies. The reported model configuration is recorded from the session invocation, and provider billing or token telemetry is unavailable. No unexecuted experiment or proposed future method is reported as a measured result.
+
+\bibliography{references}
+\bibliographystyle{icml2027}
+
+\appendix
+\section{Reproducibility and Evidence Boundaries}
+The reproducibility package separates public source archives, private latent states, author plans, public reference annotations, private validation, model inputs, raw outputs, deterministic decodings, anonymous claim audits, and aggregate reports. Source IDs are stable within a world. Content hashes identify the exact input and output of each stage. Private seed registries are withheld where publication would reconstruct hidden evaluation answers. Public examples and released development labels use entirely fictional identities.
+
+Targets are selected by a fixed hash rule after language is sealed. This prevents authors from being instructed to place a required number of clues about the eventual targets. Authors retain the complete scheduled post and comment set, including blank captions and low-information exchanges. A semantic repair must identify a concrete chronology, subject, knowledge, or visible-content error. Original records and repair receipts remain available; a change cannot be justified by lowering a baseline score.
+
+The public-support annotator and the private validator have different tasks. The former identifies what an observer could reasonably infer. The latter checks whether the latent world confirms, contradicts, or leaves that inference undetermined. A public annotator can plausibly overestimate acquaintance from repeated interactions while the private history states that the pair has no personal contact. Such a case is a useful classification error, not a reason to change the private relationship label after observing the text.
+
+\section{Relationship Permissions}
+\begin{table*}[t]
+\caption{Implemented eligibility distinctions. Each row additionally requires the actual source subject and relevant context. Permissions specify candidates to evaluate; they do not certify personal facts.}
+\label{tab:permissions}
+\centering
+\begin{tabular}{p{0.17\textwidth}p{0.35\textwidth}p{0.37\textwidth}}
+\toprule
+Relationship & Potentially supported proposition & Scope restriction \\
+\midrule
+Parent or sibling & Family-region connection; an optional probable target-origin hypothesis & Distinguish self-identified origin, birthplace, upbringing, residence, and IP; inspect contrary upbringing or migration evidence. \\
+Classmate & School association during a compatible shared period & A present profile tag alone does not identify an old cohort, an attained degree, or current occupation. \\
+Roommate & Co-residence in a corresponding life period & An ended room-sharing interval can support historical acquaintance; current residence is separate. \\
+Coworker & Association with a common workplace during a compatible period & Colleagues can have different roles and occupations; geography can differ for remote work. \\
+Friend or unknown acquaintance & Target-directed testimony, a bound joint event, or the target's own external comment & Friendship alone does not transfer the friend's school, job, birthplace, skill, or travel. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The source compiler accepts multi-role configurations and sums only the weights of configurations licensing a particular attribute route. For example, uncertainty between classmate and friend lowers school-association eligibility; it does not force the pair to become non-acquaintances. Unknown or disjoint periods remain unresolved. A source fact about a family member can support a family connection even when the stronger target-origin hypothesis is withheld.
+
+\section{Mechanical Properties and Their Limits}
+Tests exercise argument binding, parent--child direction, calendar and semantic scope, planned versus actual participation, source duplication, and citation-chain boundaries. In a finite max--min support lattice, inserting an exact duplicate path leaves the maximum unchanged. This implementation property does not establish the truth of the path or the independence of different accounts. The system stores alternative proofs for inspection rather than interpreting repeated reports as repeated independent measurements.
+
+Citation closure follows only an observed post edge and explicit parent-comment ancestors. It detects missing parents, cycles, cross-thread edges, and author mismatches rather than guessing links. Original evidence-atom and proof-source lists remain unchanged when context is added. Nested factor outputs receive the same closure in their inner claim and the same optional status cap in their outer decoded status, preventing a representation mismatch from favoring one method.
+
+The semantic-period repair uses an already extracted local label with literal anchor support. It leaves unknown ISO dates unknown and does not transfer a period between two events merely because the same people appear. Actual co-participants are restored with their own actions and support levels. A lender, driver, passenger, recipient, and owner remain separate roles.
+
+\section{Evaluation Details}
+\paragraph{Acquaintance truth.}
+A private role that began by the snapshot creates an acquaintance label. A role ending before the snapshot does not erase that history. Metrics include every target--other pair, and AP groups ties instead of choosing a favorable order. Fine-type results use the same private role history, with an independently frozen public-observable subset reported separately.
+
+\paragraph{Claim scoring.}
+Anonymous candidate normalization removes method identity and epistemic labels from the semantic audit input. The auditor determines the maximum warranted strength from evidence; a private mapping later compares the method's asserted status with that maximum. Unsupported subject, time, completion, or inherited-attribute errors remain errors even when another field is accidentally labeled strong. Equivalent or entailed assertions share a meaning group and earn one discovery credit. A contradicted asserted variant is not hidden by producing a second, more cautious paraphrase.
+
+\paragraph{Reference coverage.}
+References are frozen before prediction and need not enumerate all valid discoveries. An open candidate outside the reference set can earn grounded-claim credit. Conversely, matching a reference does not excuse inadequate citations or excessive certainty. External-required coverage needs a genuinely necessary source hosted on another account; an external duplicate of an own-sufficient source does not count as additional information.
+
+Coverage is accumulated from individually adequate claim atoms, whereas a meaning group counts as erroneous if it also contains an erroneous asserted variant. A mixed group can therefore incur an error and still express one adequate reference match. This frozen convention occurs in a native development/selection diagnostic; no coverage-bearing mixed erroneous group affects the primary common-ceiling selection eligibility. It is not silently changed after observing results. The selection reporter additionally verifies the exact declared arm roster, so a missing condition cannot disappear through an intersection of available files. A reporting-code hardening check reproduces every saved selection result exactly.
+
+\paragraph{Secondary fine-type outcomes.}
+Across the 50 true-acquaintance confirmation pairs, conditional multi-label type micro-F1 is $0.140$ for direct prompting, $0.092$ for the strong prompt, and $0.075$ for source extraction. These scores include unknown-role abstentions: the respective methods return unknown for 29, 27, and 33 true pairs. Only two true pairs have a fine role independently marked publicly observable before prediction; all three methods recover both. This small observable stratum does not establish general fine-type reliability, and fine types are outside the narrowed confirmatory endpoint.
+
+\paragraph{Selection and confirmation.}
+The prospective protocol reserved four selection worlds and sixteen confirmation worlds, with an exposure-shift subset. Candidate implementations and selection rules were frozen before selection prediction. Completed selection rejects every structured profile candidate under its coverage requirement. A subsequent decision, recorded before confirmation prediction, advances only the frozen source-graph acquaintance component. It retains paired two-sided world-level sign-flip tests, paired bootstrap intervals, and conservatively the original four-comparison Holm family. The two unexecuted profile comparisons enter only as multiplicity placeholders of one, not measured p-values. Repeated development audits and mechanical fixtures do not count as confirmation worlds. The completed acquaintance tests do not establish superiority; no additional selection or confirmation rerun follows these outcomes.
+
+\section{Relation to Auxiliary-Evidence Privacy Attacks}
+EgoPrivacy separates privacy tasks, auxiliary access, and augmentation mechanisms \citep{egoprivacy2025}. Our tasks are acquaintance ranking, fine relation identification, and attributable profile recovery. The access distinction is between an account's own history and acquired associated-account histories. The measured main comparison grants every condition the same acquired evidence; it consequently isolates a representation choice rather than retrieval access. EgoPrivacy's first-person-to-external-video retrieval mechanism is not implemented here. Our text-based compiler instead evaluates whether an external assertion has the required subject, relationship, and event scope. Neither dataset modality nor the stronger claims about external visual identification transfer automatically to this setting.
+
+\section{Preserved Development History}
+\label{app:development-history}
+\input{tables/development_relations.tex}
+\input{tables/development_final_profiles.tex}
+\input{tables/development_profiles.tex}
+The initial audit precedes the common output-policy experiment. It is retained to show the actual development failure, not pooled with later judgments as independent evidence. Identical model outputs can receive different judgments in independent model-audit rounds. Within each reported comparison, methods share one anonymous candidate union and a common rubric. The final synthesis extension appends only newly phrased candidates and does not revise any earlier judgment or arm score.
+\input{revised_results.tex}

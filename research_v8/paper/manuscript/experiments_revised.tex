@@ -1,0 +1,42 @@
+\section{Experiments}
+\subsection{Matched Comparisons and Metrics}
+Every predictor is a fresh session configured as \texttt{gpt-6.1-sol} with low reasoning effort. Authors and public-evidence auditors use the separately recorded high-effort configuration. These are invocation receipts, not independently verified provider billing traces. Predictors receive every public record in their assigned world; private biographies, relation labels, event plans, reference atoms, and owner confirmations are excluded.
+
+Development compares direct synthesis, a relation-aware prompt, a matched public-features prompt, a factor decoder, a strong graph-informed prompt, and source extraction with compilation. The graph-informed prompt receives the same semantic guidance and features as the source extractor, but emits final claims. Second-session comparisons include graph repair, graph-guided synthesis, and refinement of each direct control. All second readers receive the complete original archive again. Equal reader counts do not imply equal input size or isolated latency.
+
+Acquaintance AP groups ties and averages across worlds with at least one true acquaintance. All-negative worlds remain in precision, false-positive, and threshold analyses; their AP is undefined. Fine-type scores are reported separately, including the subset declared publicly observable before prediction. Score-only calibration and deployment thresholds are fitted exclusively on development worlds. The source compiler retains its fixed uncalibrated relation weights for projection; calibrated deployment scores are not treated as family-origin probabilities.
+
+For profiles, a public-only auditor receives the anonymous union of all candidates, the complete archive, and frozen references. It atomizes compound propositions, groups equivalent or entailed claims, and checks the actual cited evidence. The primary utility is
+\begin{equation}
+U=C-2E,
+\end{equation}
+where $C$ and $E$ count distinct meaningful grounded and erroneous asserted groups. Errors include insufficient evidence, wrong person or time, invented completion, and overconfidence. We report both counts, grounded precision $C/(C+E)$, reference coverage, and external-required coverage. Possible candidates are excluded from asserted-profile scoring. Open-claim precision and fixed-reference coverage have different denominators and are not combined into an ordinary F1.
+
+These are model audits of public support, not human or private-biography accuracy. Private alignment separately records confirmed, contradicted, and undetermined facts. The independent unit is the world. Development and method selection are reported separately; neither is presented as once-only confirmatory evidence.
+
+\subsection{Development: Acquaintance and Fine Roles}
+Among six one-reader conditions, source extraction has the highest mean development AP, $0.830$ versus $0.786$ for direct synthesis. The difference is uneven across worlds. On the eleven true-acquaintance pairs whose fine role was marked observable in advance, source extraction has type micro-F1 $0.462$, below direct synthesis at $0.600$. Better acquaintance ranking therefore does not establish more accurate parent, classmate, or roommate labels.
+
+Score-only calibration reduces false positives for every condition. In exploratory leave-one-world-out development predictions, source extraction reaches F1 $0.750$, direct synthesis $0.743$, and the relation-aware prompt $0.788$. Adding fitted interaction features reduces AP in this small development set. These results do not support presenting the extra-feature fit as an improvement. A historical role ending does not remove an acquaintance label, and unknown fine type is not scored as non-acquaintance.
+
+\subsection{Development: Profile Coverage and Errors}
+The initial compiler loses valid co-participants and semantic periods and sometimes omits the parent comment needed to interpret a cited reply. Later compilation preserves these already-extracted details. All controls receive the same citation closure and optional supported-to-probable ceiling. The latter is an output convention, not new evidence, and improves direct synthesis substantially. Earlier audit rounds and their unmodified outputs appear in Appendix~\ref{app:development-history}.
+
+Table~\ref{tab:development-final} uses a common audit for the paired revision comparison, followed by an anonymous extension for new synthesis candidates. Prior judgments and every earlier arm's score remain unchanged in that extension. Two-session direct refinement has the highest mean utility, $21.25$, while graph-guided synthesis reaches $19.50$. Graph-guided synthesis covers $25/27$ external-required references versus $23/27$ for direct refinement, but this narrower coverage difference is not an overall utility advantage. No primary endpoint was changed to favor the external-coverage result.
+
+Three of four original graph patches fail strict person/time validation. A preserved development amendment accepts valid dependency components without changing proposed semantic values. This yields high grounded precision but lower coverage and utility than direct refinement. The graph-guided alternative addresses representation loss by allowing a second reader to recover information from the original archive; it still need not outperform a strong direct reader.
+
+None of the four first-pass source graphs contains an origin-region fact, and only two contain projectable school-association facts. Consequently, the three projection configurations yield the same selected profiles in this development sample. These outcomes cannot demonstrate a benefit from the family-origin rule. Conditional mechanism tests establish that a rule executes as specified; they do not supply a missing population-level effect.
+
+\input{selection_results.tex}
+\input{confirmation_results.tex}
+
+\subsection{Resources and Scope}
+Development uses twenty-four first-session and sixteen additional second-session predictors; selection adds twelve first-session and twelve second-session predictors; confirmation adds forty-eight fresh one-session predictors, three per world. Source extraction emits approximately $97.7$ kB per development world on average, compared with $32.7$ kB for direct synthesis and $36.8$ kB for the strong graph-informed prompt. Original one-reader median wrapper durations are approximately $129$, $92$, and $98$ seconds. Wrapper durations include workflow overhead; bytes are not provider tokens or monetary costs. The experiment establishes no speed advantage for source extraction.
+
+All main comparisons use a common acquired archive. They do not measure a cold-start navigator deciding which account to fetch next. Separately choosing the best relation and profile components can require the union of their distinct first- and second-session calls; shared representations count once, while different predecessors count separately. A three-session hybrid cannot be advertised as a two-session method.
+
+\section{Limitations and Conclusion}
+Synthetic language, a limited number of independent worlds, and model-generated public-support judgments limit generalization to real social media. Incidental traits outside the fixed private biography remain undetermined, and supplied media descriptions do not test visual perception. Conditional relationship permissions are not population-calibrated migration or co-residence probabilities. The lack of a triggered transfer rule is a coverage limitation, not evidence for that rule's benefit.
+
+The completed evaluation does not demonstrate source-graph superiority. The relation component selected on four worlds has lower mean AP than both controls in once-only confirmation, and no structured profile candidate meets the selection coverage requirement. A source graph makes inference inspectable but can lose useful content or propagate mistaken assertions. Acquaintance, fine relationship, and person-specific information therefore require separate outcomes and strong same-input controls. A benefit from family priors, reliable real-world profiling, and online acquisition performance remain unestablished.

@@ -1,0 +1,86 @@
+%%%%%%%% ICML 2027 EXAMPLE LATEX SUBMISSION FILE %%%%%%%%%%%%%%%%%
+
+\documentclass{article}
+
+% Recommended, but optional, packages for figures and better typesetting:
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs} % for professional tables
+
+% hyperref makes hyperlinks in the resulting PDF.
+% If your build breaks (sometimes temporarily if a hyperlink spans a page)
+% please comment out the following usepackage line and replace
+% \usepackage{icml2027} with \usepackage[nohyperref]{icml2027} above.
+\usepackage{hyperref}
+
+
+% Attempt to make hyperref and algorithmic work together better:
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+
+% Use the following line for the initial blind version submitted for review:
+\usepackage{icml2027}
+
+% For preprint, use
+% \usepackage[preprint]{icml2027}
+
+% If accepted, instead use the following line for the camera-ready submission:
+% \usepackage[accepted]{icml2027}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+
+
+% if you use cleveref..
+\usepackage[capitalize,noabbrev]{cleveref}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% THEOREMS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% Todonotes is useful during development; simply uncomment the next line
+%    and comment out the line below the next line to turn off comments
+%\usepackage[disable,textsize=tiny]{todonotes}
+\usepackage[textsize=tiny]{todonotes}
+
+% The \icmltitle you define below is probably too long as a header.
+% Therefore, a short form for the running title is supplied here:
+\icmltitlerunning{Relationship-Conditioned Inference from Social Media Archives}
+\begin{document}
+\twocolumn[
+\icmltitle{Relationship-Conditioned Inference from Social Media Archives}
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Authors}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlcorrespondingauthor{Anonymous Author}{anonymous@example.invalid}
+\icmlkeywords{privacy, social relationships, language models, evidence attribution}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+\begin{abstract}
+Personal information can appear in conversations hosted by other people, but using those records risks assigning another person's attributes or experiences to a target.
+We study acquaintance ranking, fine relationship inference, and attributable profile recovery in 24 fictional social-media worlds with 12,985 public sources, separating personal ties, exposure, communication, and public observability.
+We implement a training-free source compiler that retains actor roles, event scope, and provenance and restricts external projection using uncertain relationship configurations.
+Four development worlds and four independent selection worlds reveal extraction losses and select a strong-prompt second reader for profiles; no structured profile candidate meets the frozen coverage requirement.
+Once-only acquaintance confirmation on sixteen further worlds gives source-extraction mean average precision 0.366, compared with 0.417 for direct prompting and 0.389 for a matched strong prompt; neither paired comparison establishes superiority.
+The study provides an auditable experimental setup and a negative result: inspectable source structure and conditional transfer rules do not by themselves improve ranking or profile recovery over strong same-input controls.
+\end{abstract}
+\input{introduction.tex}
+\input{task_data.tex}
+\input{method.tex}
+\input{experiments_revised.tex}
+\input{backmatter.tex}
+\end{document}

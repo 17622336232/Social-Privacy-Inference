@@ -1,0 +1,66 @@
+{
+  "scope": "Previously exposed V8 common-archive relationship data; development diagnostics only, not V9 confirmation or profile coverage.",
+  "worlds": 24,
+  "pairs": 720,
+  "known_true_pairs": 81,
+  "results": {
+    "actual_gpt": {
+      "pairs": 720,
+      "positive": 81,
+      "tp": 54,
+      "fp": 235,
+      "fn": 27,
+      "tn": 404,
+      "precision": 0.18685121107266436,
+      "recall": 0.6666666666666666,
+      "f1": 0.2918918918918919,
+      "macro_world_ap": 0.4973967687270831
+    },
+    "bias_only_offset": {
+      "pairs": 720,
+      "positive": 81,
+      "tp": 22,
+      "fp": 9,
+      "fn": 59,
+      "tn": 630,
+      "precision": 0.7096774193548387,
+      "recall": 0.2716049382716049,
+      "f1": 0.39285714285714285,
+      "macro_world_ap": 0.4973967687270831
+    },
+    "public_feature_offset": {
+      "pairs": 720,
+      "positive": 81,
+      "tp": 18,
+      "fp": 27,
+      "fn": 63,
+      "tn": 612,
+      "precision": 0.4,
+      "recall": 0.2222222222222222,
+      "f1": 0.2857142857142857,
+      "macro_world_ap": 0.41787012965072423
+    },
+    "score_only_boost": {
+      "pairs": 720,
+      "positive": 81,
+      "tp": 22,
+      "fp": 4,
+      "fn": 59,
+      "tn": 635,
+      "precision": 0.8461538461538461,
+      "recall": 0.2716049382716049,
+      "f1": 0.411214953271028,
+      "macro_world_ap": 0.37835933467195787
+    }
+  },
+  "interpretation": [
+    "Score calibration raises F1 mainly by greatly reducing positive calls: recovered true ties fall from 54 to 22 in the bias-only offset. A higher F1 alone does not mean more information was recovered.",
+    "The public-feature GPT-offset correction is harmful here: 18 true pairs recovered, 27 false positive calls, macro-world AP 0.41787 versus original GPT 0.49740. This failed method remains in the attempt ledger.",
+    "A score-only nonlinear control obtains F1 0.41121. Earlier score-plus-public-feature boosting had F1 0.41935; that 0.00814 difference is much smaller than comparison to raw uncalibrated GPT suggests. These are different finite model families, not a proof that every public feature is useless.",
+    "The identity residual is mechanically safe; fitting a nonzero residual is not guaranteed to improve held-out quality. New V9 weights require actual audited development evidence."
+  ],
+  "input_source_sha256": "8f888fd8baafc4bbde0c85071341e719471da464d3621e3a5190c9e0472ed053",
+  "full_report": "RELATION_RESIDUAL_DIAGNOSTIC.json",
+  "fresh_gpt_calls": 0,
+  "profile_20_point_claim": false
+}

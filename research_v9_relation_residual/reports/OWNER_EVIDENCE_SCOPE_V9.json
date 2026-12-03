@@ -1,0 +1,19 @@
+{
+  "scope": "Evidence boundary for the previously completed owner-authorized relation diagnostic, not a new real-person inference run.",
+  "known_positive_roster": 17,
+  "candidate_count": 91,
+  "sources": 328,
+  "direct_known_positives_recovered": 16,
+  "context_prompt_known_positives_recovered": 13,
+  "direct_additional_positive_calls": 14,
+  "context_additional_positive_calls": 9,
+  "stored_metadata_asserts_roster_exhaustive": true,
+  "original_exhaustiveness_user_message_recovered_in_this_review": false,
+  "recovery_attempt": "Preserved private metadata and available user transcript checked; connected personal context unavailable. No real identifiers or raw text copied into this report.",
+  "reporting_rule": "Known-positive coverage can be stated. Treat precision/F1 and labeling the additional calls as false positives as conditional on the stored exhaustive-roster assertion, whose original user wording was not independently recovered in this review. Primary relationship descriptions are not exhaustive multi-role negatives.",
+  "limitations": [
+    "One owner snapshot is not population-level generalization.",
+    "No real profile accuracy or +20-point inference follows.",
+    "Private labels and real text never enter public predictors or release."
+  ]
+}

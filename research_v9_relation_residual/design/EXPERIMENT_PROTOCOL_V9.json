@@ -1,6 +1,6 @@
 {
-  "schema_version": "v9-prospective-experiment-protocol-3",
-  "status": "frozen_before_any_v9_reader_predictions",
+  "schema_version": "v9-prospective-experiment-protocol-5",
+  "status": "v4_registered_before_first_reader; v5_annotation_clarification_before_first_claim_adjudication",
   "user_facing_date": "2026-12-04",
   "project": "Social-Privacy-Inference",
   "contributions": [
@@ -57,14 +57,70 @@
       "w30"
     ],
     "independence_limit": "Disjoint randomized worlds share one generator and language-model family; disconnection does not establish independence from real-platform or model-family biases.",
-    "historical_v8": "All unblinded V8 data are historical diagnostics only, with namespaced v8: world IDs. They cannot supply V9 confirmation."
+    "historical_v8": "All unblinded V8 data are historical diagnostics only, with namespaced v8: world IDs. They cannot supply V9 confirmation.",
+    "generation_regimes": [
+      {
+        "name": "original_generator_pilot",
+        "world_ids": [
+          "w01",
+          "w02",
+          "w03"
+        ],
+        "planned_actors": 150,
+        "private_root": "private/corpus_v9",
+        "public_root": "data/corpus_v9"
+      },
+      {
+        "name": "prospective_relation_mechanism_enrichment",
+        "world_ids": [
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16",
+          "w17",
+          "w18",
+          "w19",
+          "w20",
+          "w21",
+          "w22",
+          "w23",
+          "w24",
+          "w25",
+          "w26",
+          "w27",
+          "w28",
+          "w29",
+          "w30"
+        ],
+        "planned_actors": 1350,
+        "private_root": "private/corpus_v9_1",
+        "public_root": "data/corpus_v9_1"
+      }
+    ],
+    "mechanism_amendment": {
+      "specification": "design/v9_1/CORPUS_AMENDMENT.json",
+      "timing": "Before any V9 reader prediction or target selection; no baseline errors or scores consulted. The first three authored worlds remain original-generator pilots.",
+      "rates": "Prospective independent per-slot draws: third-person reference opportunities 0.10, shared-context opportunities 0.08, with eligibility checks and original-opportunity fallback; no world rejection or minimum recoverability quotas.",
+      "truth_and_disclosure": "All latent truth is provided to omniscient authors for consistency only. Dated per-actor utterance permissions separately control disclosure.",
+      "interpretation": "Designed mechanism-enriched stratum, not observed social-platform prevalence. All confirmation worlds use this version; conclusions are conditional on this construction. Original and enriched developmental worlds must be reported separately.",
+      "target_randomization": "Original committed seed, count and ranking retained; exact amended audited archive hash binds each selection."
+    }
   },
   "primary_comparison": {
     "endpoint": "Common-archive recovery of independently annotated, publicly supportable and latent-confirmed target facts",
     "baseline": "Actual GPT first pass followed by strong direct refinement, both gpt-6.1-sol / low in fresh contexts",
     "candidate": "Same actual first-pass baseline plus one relation-conditioned residual proposal pass and CPU fitted edit selection",
     "archive": "All 1050 public records of the sealed world, identical complete archive for both arms; all five targets evaluated together. No source truncation.",
-    "reader_budget": "Two configured model-reader stages per arm. The shared first pass is reused unchanged. Different output lengths and CPU cost are measured; equal call counts do not imply equal token cost.",
+    "reader_budget": "Two configured fresh reader sessions/stages per arm, sharing the exact actual first pass. Tool reads inside a session are logged; equality of sessions does not establish equality of provider calls or tokens. Actual token usage unavailable through this runner must be marked unavailable; input/output bytes and elapsed time are recorded.",
     "metric": "Macro-world reference coverage: within each world, number of unique eligible target facts recovered with correct subject, value, time and modality divided by the complete eligible reference inventory",
     "reference_eligibility": "Public support is sufficient at the asserted strength and the exact fact is independently confirmed by the synthetic world. Hidden true but unobservable facts are excluded. Unknown or contradicted latent facts are excluded and reported separately.",
     "precision": "Among definite emitted claims, fraction independently judged publicly supported at the asserted strength and not contradicted by latent truth. Publicly supported but latent-unverified claims remain valid grounding with an explicit separate count; unknown truth is not false. Also report truth precision only among truth-assessable claims.",
@@ -80,7 +136,7 @@
     "Same proposals with unlearned edit selection, to isolate learned edit advantage",
     "Same proposals with hard maximum-role conditioning, to isolate mixture treatment",
     "The unchanged first-pass baseline, to measure inherited correct claims lost and inherited errors corrected",
-    "Online discovery from the target archive plus four additional linked account visits, full acquired histories and equal reader-stage budget for both policies; report as a separate endpoint, never mix added access with same-input reasoning gains"
+    "Online discovery evaluated separately for a single target seed account plus four additional visible linked account visits, with complete acquired histories. The existing multi-target harness acquires five seed accounts plus four shared visits and is a distinct diagnostic, not this per-target endpoint. Access budgets and reader stages must match across acquisition policies."
   ],
   "relationship_endpoints": {
     "acquaintance": "Average precision per target with at least one positive; all-negative targets retained for error/false-positive reporting. Precision, recall and F1 at a development/selection-frozen threshold are secondary.",
@@ -90,7 +146,7 @@
   },
   "annotation": {
     "prediction_blinding": "Annotators receive normalized claims with randomized arm identifiers, sources and target IDs, but no system names, scores or desired gains.",
-    "atomicity": "One subject/value/time/modality proposition per semantic group. Paraphrase repetitions count once; narrower valid claims and distinct experiences remain distinct.",
+    "atomicity": "An independent auditor partitions compound reader entries into minimal propositions with faithful subject/time/modality. Semantic groups deduplicate paraphrases. Do not manufacture extra general propositions merely by weakening a detailed assertion.",
     "verdicts": [
       "supported_true",
       "supported_unverified",
@@ -99,10 +155,10 @@
       "contradicted",
       "unresolved"
     ],
-    "reference_matching": "A claim may match several reference IDs only if it actually asserts all those distinct facts. Matching is independently audited, not inferred from source-ID overlap.",
+    "reference_matching": "Independent semantic entailment of the exact frozen narrow public-supported/registry-confirmed core, including subject, value, time and modality. Source-ID overlap or matching a general hobby does not verify a specific event. Compound claims are segmented before precision counting. Full-archive factual support and adequacy of the reader-selected citations are recorded separately.",
     "disagreement": "Retain both judgments and concrete reasons; separate adjudication before numerical scoring. No systematic promotion of candidate-only additions.",
     "coverage": "Reference inventories are model-audited rather than proven exhaustive; report that limitation and the number of supported emitted facts outside the inventory.",
-    "unknown_truth": "A supported claim absent from the finite biography registry is supported_unverified, not a factual error. A failed judgment is unresolved; report its count and conservative grounding precision bounds separately. Only supported_true claims can match confirmed primary references."
+    "unknown_truth": "A publicly supported proposition absent from the finite biography registry is supported_unverified, not false. Its finer details do not become verified because a narrower reference core is verified. An independently audited entailment match can recover that exact confirmed core from either supported_true or supported_unverified propositions; uncertain or erroneous propositions cannot gain definite coverage. Unresolved judgments receive explicit bounds."
   },
   "development_rules": {
     "allowed": "Analyze acquisition, proposal, attribution, temporal, relationship, calibration and decoding failures on development worlds; modify implementation and fit CPU models. Retain every attempted version and negative result.",
@@ -122,5 +178,24 @@
     "temporal_relation_labels": "design/TEMPORAL_RELATION_LABEL_CONTRACT.json",
     "compact_relation_response": "design/PIPELINE_IMPLEMENTATION.txt",
     "decision_timing": "All were specified before any V9 reader or target selection; no prediction scores were consulted."
-  }
+  },
+  "amendment_history": [
+    {
+      "previous_file_sha256": "a8d6d1d08eb2e7ed370632084e6ab406e91793a6615c55f0d946447fa51b76b7",
+      "previous_snapshot": "checkpoints/EXPERIMENT_PROTOCOL_V9.pre_v91.v3.json",
+      "version": 4,
+      "reason": "Prospective V9.1 speaker/host/described-actor and shared-context opportunities; complete private consistency visibility separated from disclosure permissions. Correct reader-stage and single-target acquisition budget descriptions before execution.",
+      "reader_predictions_consulted": false,
+      "v9_reader_jobs_completed_at_amendment": 0
+    },
+    {
+      "version": 5,
+      "previous_file_sha256": "47b1c0fc746192ce54bb491be2086c14315ae39f210f384013c8bb67f0cbb1ee",
+      "snapshot": "checkpoints/EXPERIMENT_PROTOCOL_V9.before_atomic_clarification.v4.json",
+      "timing": "After first w01 development reader outputs, before any V9 claim adjudication or profile score. Independent core definitions were made without access to outputs.",
+      "reason": "Implement the registered atomic fact endpoint faithfully: coarse reference truth cannot verify unregistered episode detail; unverified detail cannot erase an independently entailed true core. Avoid rewarding assertion bundling or penalizing verbosity. Preserve implicit-but-definite public support rather than equating direct_contextual/presupposed with uncertainty.",
+      "applies_to": "Every arm and all future worlds identically; old inputs and preliminary reference draft preserved.",
+      "desired_gain_or_audit_scores_used": false
+    }
+  ]
 }

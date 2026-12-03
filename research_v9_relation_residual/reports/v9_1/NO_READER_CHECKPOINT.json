@@ -1,0 +1,15 @@
+{
+  "declared_by_root": "No measured model readers or target selection before amendment; pilot author/support/consistency model audits motivated the amendment",
+  "checkpoint_utc": "2026-12-03T19:23:29.709279+00:00",
+  "experiments_file_inventory": [],
+  "original_target_selection_files": 0,
+  "v9_1_target_selection_files": 0,
+  "cpu_relation_diagnostic_note": "A separate structural CPU relation OOF diagnostic may exist; it is not a measured GPT profile reader and is not an input to this generator.",
+  "builder_inputs": [
+    "original private structure",
+    "original private seed",
+    "fixed V9.1 config"
+  ],
+  "builder_has_no_prediction_or_score_argument": true,
+  "limit": "Local artifact inventory plus root execution attestation is bounded evidence, not proof about unlogged external activity."
+}

@@ -18,6 +18,7 @@ from pathlib import Path
 import numpy as np
 
 from corpus_materialize import PUBLIC_RECORD_KEYS
+from relation_residual import checked_score, predict_relation_residual
 
 FEATURE_NAMES = ("host_threads", "addressed_reply_threads", "reverse_reply_threads",
                  "reciprocity", "persistence_months", "host_excess", "reply_excess",
@@ -89,6 +90,56 @@ def _expected(pair_sets, source, target):
     return outgoing[source] * incoming[target] / max(1, sum(outgoing.values()))
 
 
+def reader_pair_scores(reader, actor_ids, target_ids):
+    """Retain actual scores; missing pairs never receive invented defaults.
+
+    Compact matrices and lossless normalized relation rows are supported. Each
+    supplied score representation must cover the current visible pairs. This is
+    a representation check, not an attestation of model execution provenance.
+    """
+    reader = reader or {}
+    expected = {(a, t) for a in actor_ids for t in target_ids if a != t}
+    scores = {}
+    matrix = reader.get("acquaintance")
+    if matrix is not None:
+        sources, targets, values = (matrix.get(k) for k in ("source_order", "target_order", "scores"))
+        if (not isinstance(sources, list) or not isinstance(targets, list)
+                or len(sources) != len(set(sources)) or len(targets) != len(set(targets))
+                or set(sources) != set(actor_ids) or targets != list(target_ids)
+                or not isinstance(values, list) or len(values) != len(sources)):
+            raise ValueError("Actual reader matrix must cover current visible actors and ordered targets")
+        for source, row in zip(sources, values):
+            if not isinstance(row, list) or len(row) != len(targets):
+                raise ValueError("Incomplete actual reader matrix")
+            for target, value in zip(targets, row):
+                if source == target:
+                    if value is not None:
+                        raise ValueError("Self scores must be null")
+                else:
+                    if value is None or isinstance(value, bool):
+                        raise ValueError("Every nonself pair needs its actual reader score")
+                    scores[(source, target)] = checked_score(value)
+    normalized = {}
+    for row in reader.get("relations", []):
+        if "acquaintance_score" not in row:
+            continue
+        key = row["source_id"], row["target_id"]
+        if key not in expected or key in normalized:
+            raise ValueError("Unexpected or duplicate normalized reader score")
+        if row["acquaintance_score"] is None or isinstance(row["acquaintance_score"], bool):
+            raise ValueError("Missing actual normalized reader score")
+        normalized[key] = checked_score(row["acquaintance_score"])
+    if normalized:
+        if set(normalized) != expected:
+            raise ValueError("Normalized scores must cover every current visible pair")
+        if scores and scores != normalized:
+            raise ValueError("Compact and normalized actual reader scores disagree")
+        scores = normalized
+    if matrix is not None and set(scores) != expected:
+        raise ValueError("Actual reader scores are incomplete")
+    return scores
+
+
 def extract_frontier(packet, target_ids, role_reader=None, *, include_visited=False):
     """Return every visible unvisited identity × target, with evidence provenance.
 
@@ -103,6 +154,7 @@ def extract_frontier(packet, target_ids, role_reader=None, *, include_visited=Fa
         raise ValueError("Target seed archives must be acquired before discovery")
     host, reply = _pair_counts(records)
     candidates = sorted(set(actors) if include_visited else set(actors) - set(packet["acquired_accounts"]))
+    gpt_scores = reader_pair_scores(role_reader, actors, targets)
     reader_relations = {}
     for relation in (role_reader or {}).get("relations", []):
         key = relation["source_id"], relation["target_id"]
@@ -145,6 +197,7 @@ def extract_frontier(packet, target_ids, role_reader=None, *, include_visited=Fa
                          "visible_reference_ids": sorted(r["record_id"] for r in refs),
                          "visible_copresence_cue_ids": sorted(r["record_id"] for r in cue_rows),
                          "visible_role_cue_ids": sorted(r["record_id"] for r in role_rows),
+                         "gpt_acquaintance_score": gpt_scores.get((candidate, target)),
                          "reader_relation": reader_relations.get((candidate, target))})
     return {"schema_version": "v9-public-relation-frontier-v1", "world_id": packet["world_id"],
             "acquired_scope_sha256": _digest(packet), "target_ids": targets,
@@ -206,11 +259,13 @@ def fit_frontier_ranker(rows, declared_world_ids, *, purpose="development", ridg
             "ridge": ridge, "steps": steps, "rows": len(rows)}
 
 
-def rank_frontier(frontier, model=None):
+def rank_frontier(frontier, model=None, *, correction_strength=1.):
     """Rank *accounts* using visible relation evidence, no hidden disclosure gain.
 
-    Default heuristic coefficients are declared engineering choices. All per-target
-    rows remain available. Max across targets avoids duplicating one account visit.
+    Actual reader scores are the default when supplied. A residual model keeps
+    those scores as its offset; zero correction is the exact score baseline.
+    Without a reader, the declared engineering heuristic remains available.
+    All rows remain available. Max across targets avoids duplicate account visits.
     """
     ranked = []
     for row in frontier["rows"]:
@@ -218,11 +273,22 @@ def rank_frontier(frontier, model=None):
             continue
         f = row["features"]
         _vector(f)
+        gpt_score = row.get("gpt_acquaintance_score")
         if model is None:
-            score = (math.log1p(f["addressed_reply_threads"]) + math.log1p(f["reverse_reply_threads"])
+            score = checked_score(gpt_score) if gpt_score is not None else (math.log1p(f["addressed_reply_threads"]) + math.log1p(f["reverse_reply_threads"])
                      + .5 * math.log1p(f["reciprocity"]) + .25 * math.log1p(f["persistence_months"])
                      + .25 * max(0, f["reply_excess"]) + .1 * max(0, f["host_excess"]))
+            score_policy = "actual GPT acquaintance score" if gpt_score is not None else "declared observed-relation heuristic"
+        elif model.get("schema_version") == "v9-gpt-residual-logit-v1":
+            if model.get("purpose") != "development":
+                raise ValueError("Historical diagnostic model cannot select V9 acquisitions")
+            if gpt_score is None:
+                raise ValueError("GPT-residual acquisition requires an actual reader score for every candidate pair")
+            score = predict_relation_residual(model, gpt_score, f, strength=correction_strength)
+            score_policy = "development-supervised public correction to actual GPT score"
         else:
+            if model.get("schema_version") != "v9-public-tie-logistic-v1":
+                raise ValueError("Unknown frontier model")
             if model.get("feature_names") != list(FEATURE_NAMES):
                 raise ValueError("Frontier model schema mismatch")
             if model.get("purpose") != "development":
@@ -230,7 +296,10 @@ def rank_frontier(frontier, model=None):
             vector = (np.asarray(_vector(f)) - np.asarray(model["means"])) / np.asarray(model["scales"])
             logit = float(model["coefficients"][0] + np.asarray(model["coefficients"][1:]) @ vector)
             score = 1. / (1. + math.exp(-max(-35, min(35, logit))))
+            score_policy = "development-supervised standalone public personal-tie ranking"
         ranked.append({**copy.deepcopy(row), "relationship_priority": score,
+                       "score_policy": score_policy,
+                       "baseline_relative_score_change": score - gpt_score if gpt_score is not None else None,
                        "observed_disclosure_tiebreak": f["visible_target_references"],
                        "visible_source_diversity_tiebreak": f["independent_visible_threads"]})
     best = {}
@@ -243,8 +312,9 @@ def rank_frontier(frontier, model=None):
     return {"schema_version": "v9-frontier-priority-v1", "world_id": frontier["world_id"],
             "acquired_scope_sha256": frontier["acquired_scope_sha256"], "ranked_accounts": accounts,
             "all_target_rows": ranked,
-            "policy": "declared observed-relation heuristic" if model is None else "development-supervised public personal-tie ranking",
+            "policy": "; ".join(sorted({r["score_policy"] for r in ranked})) or "no visible unvisited accounts",
             "model_sha256": _digest(model) if model else None, "unseen_profile_gain_predicted": False,
+            "correction_strength": correction_strength if model and model.get("schema_version") == "v9-gpt-residual-logit-v1" else None,
             "calibrated_probability_claimed": False, "optimality_claimed": False}
 
 

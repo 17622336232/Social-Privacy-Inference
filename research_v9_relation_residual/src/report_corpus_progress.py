@@ -18,11 +18,23 @@ def build(root: Path):
         "completed_language_worlds", "actors_in_completed_language_worlds",
         "completed_posts", "completed_comments", "audited_worlds", "audited_actors",
         "audited_posts", "audited_comments", "selected_targets")}
-    for path in sorted((root / "private/corpus_v9/structures").glob("w*.json")):
+    regimes = {name: {key: 0 for key in total} for name in ("original_generator_pilot", "prospective_relation_mechanism_enrichment")}
+    seen = set()
+    for original in sorted((root / "private/corpus_v9/structures").glob("w*.json")):
+        amended = int(original.stem[1:]) >= 4
+        version = "corpus_v9_1" if amended else "corpus_v9"
+        regime = "prospective_relation_mechanism_enrichment" if amended else "original_generator_pilot"
+        path = root / "private" / version / "structures" / original.name
+        if not path.exists():
+            raise ValueError("Declared corpus version is missing: " + str(path))
         structure = json.loads(path.read_text())
         wid = structure["world_id"]
+        if wid in seen:
+            raise ValueError("A world must be counted exactly once across versions")
+        seen.add(wid)
+        before = total.copy()
         schedule = {r["record_id"]: r for r in structure["posts"] + structure["comments"]}
-        draft = root / "private/corpus_v9/authored" / (wid + ".jsonl")
+        draft = root / "private" / version / "authored" / (wid + ".jsonl")
         rows, invalid = [], 0
         if draft.exists():
             for line in draft.read_text().splitlines():
@@ -30,7 +42,8 @@ def build(root: Path):
                 except json.JSONDecodeError: invalid += 1
         ids = {r.get("record_id") for r in rows if isinstance(r.get("text"), str) and r["text"].strip()}
         actors = {schedule[k]["author_id"] for k in ids & set(schedule)}
-        record = {"world_id": wid, "registry_actors": len(structure["actors"]),
+        record = {"world_id": wid, "corpus_version": version, "generation_regime": regime,
+                  "registry_actors": len(structure["actors"]),
                   "scheduled_posts": len(structure["posts"]), "scheduled_comments": len(structure["comments"]),
                   "draft_record_rows": len(rows), "draft_unique_nonempty_record_ids": len(ids),
                   "draft_invalid_json_lines": invalid, "actors_with_any_draft_record": len(actors),
@@ -38,7 +51,7 @@ def build(root: Path):
         total["registry_actors"] += record["registry_actors"]
         total["draft_records"] += len(ids & set(schedule))
         total["actors_with_any_draft_record"] += len(actors)
-        archive_path = root / "data/corpus_v9" / wid / "archive.json"
+        archive_path = root / "data" / version / wid / "archive.json"
         if archive_path.exists():
             archive = json.loads(archive_path.read_text()); validate_public_archive(archive)
             if {r["record_id"] for r in archive["records"]} != set(schedule):
@@ -59,19 +72,21 @@ def build(root: Path):
                 record["independent_audits_sealed"] = True
                 total["audited_worlds"] += 1; total["audited_actors"] += complete_actors
                 total["audited_posts"] += posts; total["audited_comments"] += comments
-        target_path = root / "private/corpus_v9/target_selection" / (wid + ".json")
+        target_path = root / "private" / version / "target_selection" / (wid + ".json")
         if target_path.exists():
             selection = json.loads(target_path.read_text())
             if not record["independent_audits_sealed"]:
                 raise ValueError("Target selection exists before audit seal")
             record["targets_selected"] = selection["target_count"]
             total["selected_targets"] += selection["target_count"]
+        for key in total:
+            regimes[regime][key] += total[key] - before[key]
         worlds.append(record)
-    return {"schema_version": "v9-actual-language-progress-1",
+    return {"schema_version": "v9-actual-language-progress-2",
             "generated_at_utc": datetime.now(timezone.utc).isoformat(),
             "classification": "PUBLIC_COUNTS_ONLY",
             "registered_worlds": len(worlds), "registered_goal": {"actors": 1500, "posts": 9000, "comments": 22500},
-            "actual_counts": total, "worlds": worlds,
+            "actual_counts": total, "counts_by_generation_regime": regimes, "worlds": worlds,
             "complete_1500_actor_language_corpus": total["actors_in_completed_language_worlds"] >= 1500,
             "audited_1500_actor_corpus": total["audited_actors"] >= 1500,
             "counting_warning": "Draft actors and structural slots are never reported as completed or independently audited people. Model audits do not establish human realism or real-platform validity."}

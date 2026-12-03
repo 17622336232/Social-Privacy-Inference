@@ -1,0 +1,159 @@
+{
+  "version": "v9.1-third-person-and-shared-context-opportunities-1",
+  "config": {
+    "version": "v9.1-third-person-and-shared-context-opportunities-1",
+    "amended_world_ids": [
+      "w04",
+      "w05",
+      "w06",
+      "w07",
+      "w08",
+      "w09",
+      "w10",
+      "w11",
+      "w12",
+      "w13",
+      "w14",
+      "w15",
+      "w16",
+      "w17",
+      "w18",
+      "w19",
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24",
+      "w25",
+      "w26",
+      "w27",
+      "w28",
+      "w29",
+      "w30"
+    ],
+    "preserved_initial_generator_pilot": [
+      "w01",
+      "w02",
+      "w03"
+    ],
+    "third_person_opportunity_probability": 0.1,
+    "shared_context_opportunity_probability": 0.08,
+    "draw": "One uniform independent draw per existing comment; <.10 third person, [.10,.18) shared context, otherwise original opportunity. If no eligible candidate, retain original opportunity, without resampling the world or another mechanism.",
+    "third_person_candidate_sampling": "Uniform among eligible dated fact/host-alter-relation pairs. No target, support label, reader score, failure case or profile gain is an input.",
+    "shared_context_transfer_keys": [
+      "education_institution",
+      "employer"
+    ],
+    "rates_status": "Prospectively enriched mechanism distribution; not representative platform prevalence.",
+    "recoverability": "Opportunities do not guarantee public evidence, public entity resolution, relation recovery or target coverage. Omission/ambiguity may remain; independent public audit decides actual availability.",
+    "role_receipt_temporal_rule": "Shared work/education/housing membership must overlap the host-alter role interval; a family third actor cannot know before birth. Dated private reports require pre-existing acquaintance paths.",
+    "writer_truth_visibility": "All latent facts are visible to the omniscient writer strictly for consistency; only dated per-actor permission buckets authorize utterance.",
+    "no_reader_basis": "Pilot author/public-support/latent-consistency audits identified sparse conditional relational transfer and interest/practice inconsistency before target selection or reader prediction. Not amended using model inference errors or desired score gains."
+  },
+  "config_sha256": "e95be2557e74ec83cfa2829dd730966bfda617855fdb181e41fd7163d1583ca4",
+  "status": "prospective_structural_amendment_no_language_or_reader_outputs_generated",
+  "authorization": "Root approved prospective reconstruction amendment under user authorization; w01-w03 original-generator pilot preserved",
+  "amendment_basis": "Pilot author/public-support/latent-consistency audits identified sparse conditional relational transfer and interest/practice inconsistency before target selection or reader prediction. Not amended using model inference errors or desired score gains.",
+  "counting": {
+    "initial_generator_pilot_actors": 150,
+    "v9_1_registered_actors": 1350,
+    "total_distinct_registered_actors": 1500,
+    "completed_language_actors_created_by_builder": 0,
+    "posts_registered_total": 9000,
+    "comments_registered_total": 22500
+  },
+  "strata": {
+    "initial_generator_pilot": [
+      "w01",
+      "w02",
+      "w03"
+    ],
+    "v9_1_development": [
+      "w04",
+      "w05",
+      "w06",
+      "w07",
+      "w08",
+      "w09",
+      "w10"
+    ],
+    "v9_1_selection_calibration": [
+      "w11",
+      "w12",
+      "w13",
+      "w14",
+      "w15",
+      "w16"
+    ],
+    "v9_1_confirmation": [
+      "w17",
+      "w18",
+      "w19",
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24",
+      "w25",
+      "w26",
+      "w27",
+      "w28",
+      "w29",
+      "w30"
+    ],
+    "inference_scope": "Confirmation is conditional on the enriched V9.1 generating regime. Initial three pilot worlds are not claimed homogeneous. Slot mechanism rates are designed, not platform prevalence."
+  },
+  "target_protocol": {
+    "original_protocol_sha256_unchanged": "863ebe15f4590fc2537da21d1473cac4b5ae1cbc1b0e80f8f8841a5e9c75d001",
+    "target_seed_commitment_sha256_unchanged": "f2acfccf198d8c89502b6bab82a02215c7412df21c13e46ed48d5cec43644a19",
+    "targets_per_world": 5,
+    "version_binding": "w01-w03 use original archives; w04-w30 use V9.1 archives. Same committed seed and original post-audited-language-seal ranking applied to each exact version's archive hash. No mixed duplicate world scoring."
+  },
+  "preserved": [
+    "all original V9 structures/author inputs/texts",
+    "base actors/facts/relations/contexts/knowledge/exposures",
+    "post/comment authors, IDs, dates, parents and exposure IDs",
+    "original seed values",
+    "target seed and commitment"
+  ],
+  "modified_only_in_new_version": [
+    "private writer receives ALL latent facts as non-disclosable constraints",
+    "separate dated utterance permissions",
+    "10% third-person/8% shared-context opportunity draws with eligibility filtering and no replacement",
+    "dated third-actor relationship knowledge receipts",
+    "optional earlier discourse/identity premises",
+    "version-specific schedule/structure hashes"
+  ],
+  "observability": "Independent public-only model audit determines actual identity resolution, relation premises and atomic support after fresh language; no latent metadata is public gold; unobservable truth stays unobservable.",
+  "aggregate_mechanism_opportunities": {
+    "counts": {
+      "drawn:original_opportunity": 16607,
+      "drawn:third_person_reference": 2005,
+      "unrealized_no_candidate:third_person_reference": 685,
+      "drawn:shared_context_disclosure": 1638,
+      "realized_opportunity:shared_context_disclosure": 334,
+      "unrealized_no_candidate:shared_context_disclosure": 1304,
+      "realized_opportunity:third_person_reference": 1320
+    },
+    "denominator_comment_slots": 20250,
+    "third_person_eligible_rate": 0.06518518518518518,
+    "shared_context_eligible_rate": 0.016493827160493826,
+    "status": "Authorship opportunities only; zero public evidence availability is asserted by this report"
+  },
+  "engineering_checks": {
+    "command": "python -m unittest discover -s src -p 'corpus*_tests.py' -v",
+    "passed": 16,
+    "v9_1_specific_tests": 7,
+    "fixture_status": "Artificial engineering strings in temporary fixtures; never study language"
+  },
+  "packet_summary": {
+    "worlds_ready": 27,
+    "latent_truth_rows_consistency_only": 18197,
+    "directly_optional_fact_rows": 15258,
+    "post_slots": 8100,
+    "comment_slots": 20250,
+    "completed_language_records_created_by_builder": 0
+  },
+  "private_build_mapping_retained_not_published": true,
+  "scope": "Prospectively declared fictional corpus opportunities; no latent facts, author packets, private seeds or selected targets are included."
+}

@@ -55,10 +55,27 @@ def evaluate_world(reference, prediction, audit):
         raise ValueError("Duplicate prediction or audit claim identifier")
     if set(rows) != set(claims):
         raise ValueError("Every emitted claim needs an audit, including errors")
-    groups = defaultdict(list)
-    matched, source_categories = set(), defaultdict(set)
+    # An independently segmented claim can contain several propositions. The raw
+    # reader entry is retained, but precision counts audited atomic propositions.
+    # Legacy one-proposition rows remain supported for old fixtures/receipts.
+    atomic_rows = []
+    atomic_ids = set()
     for cid, claim in claims.items():
         row = rows[cid]
+        atoms = row.get("atoms")
+        if atoms is None:
+            atoms = [row]
+        elif not isinstance(atoms, list) or not atoms:
+            raise ValueError("Every emitted claim needs at least one independently audited proposition")
+        for index, atom in enumerate(atoms):
+            atom_id = atom.get("atom_id", cid + ":" + str(index))
+            if atom_id in atomic_ids:
+                raise ValueError("Duplicate audited atomic proposition")
+            atomic_ids.add(atom_id)
+            atomic_rows.append((cid, claim, atom))
+    groups = defaultdict(list)
+    matched, source_categories = set(), defaultdict(set)
+    for cid, claim, row in atomic_rows:
         if claim["target_id"] not in targets or row["verdict"] not in VERDICTS:
             raise ValueError("Invalid target or audit verdict")
         if not row.get("semantic_group_id"):
@@ -68,12 +85,15 @@ def evaluate_world(reference, prediction, audit):
             raise ValueError("Unknown reference match")
         if any(refs[x]["target_id"] != claim["target_id"] for x in hits):
             raise ValueError("A neighboring actor's fact is not a target match")
-        if hits and row["verdict"] not in {"supported_true", "qualified_plausible"}:
+        if hits and row["verdict"] not in {"supported_true", "supported_unverified", "qualified_plausible"}:
             raise ValueError("An erroneous claim cannot recover a reference")
         groups[(claim["target_id"], row["semantic_group_id"])].append((claim, row))
         # Qualified assertions retain their separate uncertainty status. They cannot
         # silently earn the definite/confirmed endpoint used for the 20-point goal.
-        if claim["epistemic"] == "supported" and row["verdict"] == "supported_true":
+        # Matching is a separate independent entailment judgment about the exact
+        # confirmed core. Unverified finer detail does not erase an asserted core,
+        # and it does not become verified merely because the core is verified.
+        if claim["epistemic"] == "supported" and row["verdict"] in {"supported_true", "supported_unverified"}:
             matched.update(hits & eligible)
             for rid in hits & eligible:
                 source_categories[refs[rid].get("source_category", "unspecified")].add(rid)
@@ -110,7 +130,8 @@ def evaluate_world(reference, prediction, audit):
         "definite_unresolved_groups": unresolved, "definite_error_groups": errors,
         "false_definite_groups_per_target": errors / len(targets) if targets else None,
         "definite_verdicts": dict(definite_verdicts), "qualified_verdicts": dict(qualified_verdicts),
-        "emitted_claims": len(claims), "unique_semantic_groups": len(groups),
+        "emitted_claims": len(claims), "audited_atomic_propositions": len(atomic_rows),
+        "unique_semantic_groups": len(groups),
         "by_route": {k: {"eligible": n, "recovered": len(source_categories[k])}
                      for k, n in sorted(total_by_route.items())},
         "prediction_sha256": canonical_hash(prediction), "audit_sha256": canonical_hash(audit),

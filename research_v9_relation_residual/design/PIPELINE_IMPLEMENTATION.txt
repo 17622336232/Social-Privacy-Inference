@@ -99,7 +99,11 @@ Prepare audited candidate rows: {world_id,candidate_id,features,utility_delta}; 
 namespaced old IDs such as v8:w01 to avoid collisions with new V9 worlds. The utility
 label counts correct added/lost and false added/removed from independent candidate audits,
 not anchor overlap or registry membership. Supported_unverified is not automatically false;
-confirmed public reference credit requires supported_true under the empirical protocol.
+confirmed public reference credit requires an independently audited entailment of the
+exact frozen narrow core. Under protocol v5, a publicly supported proposition with
+unverified finer detail may entail such a core, without verifying that extra detail.
+Compound entries are independently partitioned into atomic propositions for precision;
+no extra weakened propositions are manufactured to inflate counts.
 An audit manifest records annotation_scope='audited_candidate_edit_deltas', raw_rows_sha256,
 exact world_ids and actual audit_execution_ids. Provenance fields do not prove semantics.
 

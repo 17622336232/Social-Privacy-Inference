@@ -1,6 +1,6 @@
 {
-  "schema_version": "v9-actual-language-progress-1",
-  "generated_at_utc": "2026-12-03T19:00:12.134179+00:00",
+  "schema_version": "v9-actual-language-progress-2",
+  "generated_at_utc": "2026-12-03T20:30:40.569000+00:00",
   "classification": "PUBLIC_COUNTS_ONLY",
   "registered_worlds": 30,
   "registered_goal": {
@@ -10,21 +10,85 @@
   },
   "actual_counts": {
     "registry_actors": 1500,
-    "draft_records": 1900,
-    "actors_with_any_draft_record": 137,
-    "completed_language_worlds": 1,
-    "actors_in_completed_language_worlds": 50,
-    "completed_posts": 300,
-    "completed_comments": 750,
-    "audited_worlds": 0,
-    "audited_actors": 0,
-    "audited_posts": 0,
-    "audited_comments": 0,
-    "selected_targets": 0
+    "draft_records": 5250,
+    "actors_with_any_draft_record": 250,
+    "completed_language_worlds": 5,
+    "actors_in_completed_language_worlds": 250,
+    "completed_posts": 1500,
+    "completed_comments": 3750,
+    "audited_worlds": 3,
+    "audited_actors": 150,
+    "audited_posts": 900,
+    "audited_comments": 2250,
+    "selected_targets": 15
+  },
+  "counts_by_generation_regime": {
+    "original_generator_pilot": {
+      "registry_actors": 150,
+      "draft_records": 3150,
+      "actors_with_any_draft_record": 150,
+      "completed_language_worlds": 3,
+      "actors_in_completed_language_worlds": 150,
+      "completed_posts": 900,
+      "completed_comments": 2250,
+      "audited_worlds": 2,
+      "audited_actors": 100,
+      "audited_posts": 600,
+      "audited_comments": 1500,
+      "selected_targets": 10
+    },
+    "prospective_relation_mechanism_enrichment": {
+      "registry_actors": 1350,
+      "draft_records": 2100,
+      "actors_with_any_draft_record": 100,
+      "completed_language_worlds": 2,
+      "actors_in_completed_language_worlds": 100,
+      "completed_posts": 600,
+      "completed_comments": 1500,
+      "audited_worlds": 1,
+      "audited_actors": 50,
+      "audited_posts": 300,
+      "audited_comments": 750,
+      "selected_targets": 5
+    }
   },
   "worlds": [
     {
       "world_id": "w01",
+      "corpus_version": "corpus_v9",
+      "generation_regime": "original_generator_pilot",
+      "registry_actors": 50,
+      "scheduled_posts": 300,
+      "scheduled_comments": 750,
+      "draft_record_rows": 1050,
+      "draft_unique_nonempty_record_ids": 1050,
+      "draft_invalid_json_lines": 0,
+      "actors_with_any_draft_record": 50,
+      "language_complete": true,
+      "independent_audits_sealed": true,
+      "targets_selected": 5,
+      "archive_sha256": "51d8b4ec088d24186ff4575863bf5085ec1f9418d54affdcea0f4ad85262a8c4"
+    },
+    {
+      "world_id": "w02",
+      "corpus_version": "corpus_v9",
+      "generation_regime": "original_generator_pilot",
+      "registry_actors": 50,
+      "scheduled_posts": 300,
+      "scheduled_comments": 750,
+      "draft_record_rows": 1050,
+      "draft_unique_nonempty_record_ids": 1050,
+      "draft_invalid_json_lines": 0,
+      "actors_with_any_draft_record": 50,
+      "language_complete": true,
+      "independent_audits_sealed": true,
+      "targets_selected": 5,
+      "archive_sha256": "52155acb7bd5a556926514fd8a73d25e2c0a3394d96c5b966d981c6fb0531e91"
+    },
+    {
+      "world_id": "w03",
+      "corpus_version": "corpus_v9",
+      "generation_regime": "original_generator_pilot",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -35,62 +99,44 @@
       "language_complete": true,
       "independent_audits_sealed": false,
       "targets_selected": 0,
-      "archive_sha256": "c3825cd391bf66a29b432197230c4b2be5659dbceab152df9514e91df74519d3"
-    },
-    {
-      "world_id": "w02",
-      "registry_actors": 50,
-      "scheduled_posts": 300,
-      "scheduled_comments": 750,
-      "draft_record_rows": 750,
-      "draft_unique_nonempty_record_ids": 750,
-      "draft_invalid_json_lines": 0,
-      "actors_with_any_draft_record": 49,
-      "language_complete": false,
-      "independent_audits_sealed": false,
-      "targets_selected": 0
-    },
-    {
-      "world_id": "w03",
-      "registry_actors": 50,
-      "scheduled_posts": 300,
-      "scheduled_comments": 750,
-      "draft_record_rows": 100,
-      "draft_unique_nonempty_record_ids": 100,
-      "draft_invalid_json_lines": 0,
-      "actors_with_any_draft_record": 38,
-      "language_complete": false,
-      "independent_audits_sealed": false,
-      "targets_selected": 0
+      "archive_sha256": "09461d8e3b431601a717b81725a6bb48c0094d3fda1c96fe5ab9d99458ff3d8b"
     },
     {
       "world_id": "w04",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
-      "draft_record_rows": 0,
-      "draft_unique_nonempty_record_ids": 0,
+      "draft_record_rows": 1050,
+      "draft_unique_nonempty_record_ids": 1050,
       "draft_invalid_json_lines": 0,
-      "actors_with_any_draft_record": 0,
-      "language_complete": false,
-      "independent_audits_sealed": false,
-      "targets_selected": 0
+      "actors_with_any_draft_record": 50,
+      "language_complete": true,
+      "independent_audits_sealed": true,
+      "targets_selected": 5,
+      "archive_sha256": "576081f82077fee87730684bf709a1a1922f158b71a59dbf8c5fd10c4841601b"
     },
     {
       "world_id": "w05",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
-      "draft_record_rows": 0,
-      "draft_unique_nonempty_record_ids": 0,
+      "draft_record_rows": 1050,
+      "draft_unique_nonempty_record_ids": 1050,
       "draft_invalid_json_lines": 0,
-      "actors_with_any_draft_record": 0,
-      "language_complete": false,
+      "actors_with_any_draft_record": 50,
+      "language_complete": true,
       "independent_audits_sealed": false,
-      "targets_selected": 0
+      "targets_selected": 0,
+      "archive_sha256": "d105da10663fb00dfbbfbbd1cf780ceff4351092889958b5591b69c41e7e43ac"
     },
     {
       "world_id": "w06",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -104,6 +150,8 @@
     },
     {
       "world_id": "w07",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -117,6 +165,8 @@
     },
     {
       "world_id": "w08",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -130,6 +180,8 @@
     },
     {
       "world_id": "w09",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -143,6 +195,8 @@
     },
     {
       "world_id": "w10",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -156,6 +210,8 @@
     },
     {
       "world_id": "w11",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -169,6 +225,8 @@
     },
     {
       "world_id": "w12",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -182,6 +240,8 @@
     },
     {
       "world_id": "w13",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -195,6 +255,8 @@
     },
     {
       "world_id": "w14",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -208,6 +270,8 @@
     },
     {
       "world_id": "w15",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -221,6 +285,8 @@
     },
     {
       "world_id": "w16",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -234,6 +300,8 @@
     },
     {
       "world_id": "w17",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -247,6 +315,8 @@
     },
     {
       "world_id": "w18",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -260,6 +330,8 @@
     },
     {
       "world_id": "w19",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -273,6 +345,8 @@
     },
     {
       "world_id": "w20",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -286,6 +360,8 @@
     },
     {
       "world_id": "w21",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -299,6 +375,8 @@
     },
     {
       "world_id": "w22",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -312,6 +390,8 @@
     },
     {
       "world_id": "w23",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -325,6 +405,8 @@
     },
     {
       "world_id": "w24",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -338,6 +420,8 @@
     },
     {
       "world_id": "w25",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -351,6 +435,8 @@
     },
     {
       "world_id": "w26",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -364,6 +450,8 @@
     },
     {
       "world_id": "w27",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -377,6 +465,8 @@
     },
     {
       "world_id": "w28",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -390,6 +480,8 @@
     },
     {
       "world_id": "w29",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -403,6 +495,8 @@
     },
     {
       "world_id": "w30",
+      "corpus_version": "corpus_v9_1",
+      "generation_regime": "prospective_relation_mechanism_enrichment",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,

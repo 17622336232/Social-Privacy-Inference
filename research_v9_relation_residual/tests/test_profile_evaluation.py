@@ -61,6 +61,22 @@ class EvaluationTests(unittest.TestCase):
         self.assertEqual(result["definite_precision_upper_bound"], 1)
         self.assertEqual(result["definite_error_groups"], 0)
 
+    def test_independently_verified_core_survives_unverified_finer_detail(self):
+        self.audit["claims"][0]["verdict"] = "supported_unverified"
+        result = evaluate_world(self.ref, self.pred, self.audit)
+        self.assertEqual(result["recovered_references"], 1)
+        self.assertEqual(result["definite_confirmed_true_groups"], 0)
+        self.assertEqual(result["definite_supported_unverified_groups"], 1)
+
+    def test_compound_entry_is_scored_as_independently_partitioned_propositions(self):
+        atom1 = {"atom_id": "a1", "semantic_group_id": "g1", "verdict": "supported_true", "matched_reference_ids": ["r1"]}
+        atom2 = {"atom_id": "a2", "semantic_group_id": "g2", "verdict": "contradicted", "matched_reference_ids": []}
+        self.audit["claims"] = [{"claim_id": "c1", "atoms": [atom1, atom2]}]
+        result = evaluate_world(self.ref, self.pred, self.audit)
+        self.assertEqual(result["audited_atomic_propositions"], 2)
+        self.assertEqual(result["definite_precision"], .5)
+        self.assertEqual(result["recovered_references"], 1)
+
     def test_error_cannot_receive_reference_credit(self):
         self.audit["claims"][0]["verdict"] = "contradicted"
         with self.assertRaises(ValueError): evaluate_world(self.ref, self.pred, self.audit)

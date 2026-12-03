@@ -1,0 +1,500 @@
+{
+  "status": "explicit_public_allowlist",
+  "repository": "17622336232/Social-Privacy-Inference",
+  "file_count": 70,
+  "bytes": 1655006,
+  "files": [
+    {
+      "local_path": "AGENTS.md",
+      "repository_path": "research_v9_relation_residual/AGENTS.md",
+      "bytes": 4147,
+      "sha256": "939f92ed380ff18dc202f2685718f75e04b54dc90b5dee74b43cfef47f4481ff",
+      "git_blob_sha": "2b54eb45bbe948a288bfbfc23470364014d64464"
+    },
+    {
+      "local_path": "README.md",
+      "repository_path": "research_v9_relation_residual/README.md",
+      "bytes": 7703,
+      "sha256": "8a05f63f31dd1849997066189174d93cb32112cd3931859b70d899d06db894b6",
+      "git_blob_sha": "46c37c3b4f952f5474d14136ec26e7827b688d00"
+    },
+    {
+      "local_path": "data/PUBLIC_RELEASE_MANIFEST.json",
+      "repository_path": "research_v9_relation_residual/data/PUBLIC_RELEASE_MANIFEST.json",
+      "bytes": 1311,
+      "sha256": "d8463af902deaf427837aa9f3a04372ea0cd52020d804e4c253cdcf190d77671",
+      "git_blob_sha": "de82850426ad955be6810a4c3409ab5a3475c09b"
+    },
+    {
+      "local_path": "data/corpus_v9/w01/archive.json",
+      "repository_path": "research_v9_relation_residual/data/corpus_v9/w01/archive.json",
+      "bytes": 349176,
+      "sha256": "05097aba45e9d9cb78d78692d365cd867ddcd2ef07c6469cd7738dc6f667b3b3",
+      "git_blob_sha": "98bd9ce977b678868c65587b164a490ee2427636"
+    },
+    {
+      "local_path": "data/corpus_v9/w02/archive.json",
+      "repository_path": "research_v9_relation_residual/data/corpus_v9/w02/archive.json",
+      "bytes": 360313,
+      "sha256": "64736566ac060009c655435fc6a890b61192f4058fa4e435ce3e941f6c4f1446",
+      "git_blob_sha": "334a0d1d2c1d03be4e91e2621c8ad045682a8fbf"
+    },
+    {
+      "local_path": "data/corpus_v9_1/w04/archive.json",
+      "repository_path": "research_v9_relation_residual/data/corpus_v9_1/w04/archive.json",
+      "bytes": 347531,
+      "sha256": "e6006b9fe1fd2521ba822816920ddc814100fa44832181165bc7b67fdd74c88f",
+      "git_blob_sha": "fbc652fded01a563b9e09d36bba0fb0ce0a0347e"
+    },
+    {
+      "local_path": "design/CORPUS_RECONSTRUCTION_PLAN.json",
+      "repository_path": "research_v9_relation_residual/design/CORPUS_RECONSTRUCTION_PLAN.json",
+      "bytes": 7638,
+      "sha256": "20bcd3d964c2b8b420c92ae7fec6c57a6c11c243c96a9559bbec13a25229c1b0",
+      "git_blob_sha": "801221630e54043ba81ab6ca9304ae47a286aa86"
+    },
+    {
+      "local_path": "design/CORPUS_TARGET_SELECTION_PROTOCOL.json",
+      "repository_path": "research_v9_relation_residual/design/CORPUS_TARGET_SELECTION_PROTOCOL.json",
+      "bytes": 1332,
+      "sha256": "bce036056d38e47a346ab11e5a929dfc12dc1f43d838b22ff8d038c036064695",
+      "git_blob_sha": "93cd9e51cfdde697e4bdf0ebaab0ef9d5cc6b829"
+    },
+    {
+      "local_path": "design/EXPERIMENT_PROTOCOL_V9.json",
+      "repository_path": "research_v9_relation_residual/design/EXPERIMENT_PROTOCOL_V9.json",
+      "bytes": 15853,
+      "sha256": "15b642bca95f2691b32a87ef487403fe0e1c1fc227e346e927ae25a8bbf110e6",
+      "git_blob_sha": "9d036fca7ed5e162e525962f06ae84895baadbd2"
+    },
+    {
+      "local_path": "design/EXPERIMENT_PROTOCOL_V9.sha256",
+      "repository_path": "research_v9_relation_residual/design/EXPERIMENT_PROTOCOL_V9.sha256",
+      "bytes": 94,
+      "sha256": "6f5e83768cb5065dadf973c1849170a2b040725ed1bf6da60870fcd374b4546b",
+      "git_blob_sha": "7f10cd4da020812b63724c798e0a71b6814870c0"
+    },
+    {
+      "local_path": "design/PIPELINE_IMPLEMENTATION.txt",
+      "repository_path": "research_v9_relation_residual/design/PIPELINE_IMPLEMENTATION.txt",
+      "bytes": 11252,
+      "sha256": "771af321eb80df1d3b1d842e5edebd40a31bd5c654c9f9797b314e3a11e7d730",
+      "git_blob_sha": "04b6ec46788c0a206347c390cee12be3dc506e60"
+    },
+    {
+      "local_path": "design/TEMPORAL_RELATION_LABEL_CONTRACT.json",
+      "repository_path": "research_v9_relation_residual/design/TEMPORAL_RELATION_LABEL_CONTRACT.json",
+      "bytes": 1833,
+      "sha256": "cdcc883091e8ca592994baed2a43b504eb6b024a2c6ddda02e40e9178455d85b",
+      "git_blob_sha": "21d46ae0c4d4e1253e55bf67330932206dcb291e"
+    },
+    {
+      "local_path": "prompts/baseline.txt",
+      "repository_path": "research_v9_relation_residual/prompts/baseline.txt",
+      "bytes": 859,
+      "sha256": "5ac2df93eebae24850bd1b1585e61ba1c7c0530a12657b7e2d92db5c4294b2da",
+      "git_blob_sha": "030845a0b78c0095198060722a181be352b9c02a"
+    },
+    {
+      "local_path": "prompts/direct_refine.txt",
+      "repository_path": "research_v9_relation_residual/prompts/direct_refine.txt",
+      "bytes": 979,
+      "sha256": "6c21a028f520399b39c49936b17aac83e7ac460116c4795751d61aa4dd553d47",
+      "git_blob_sha": "37aded510f91b24bb94751bbb7abf44a003acd1b"
+    },
+    {
+      "local_path": "prompts/rarr.txt",
+      "repository_path": "research_v9_relation_residual/prompts/rarr.txt",
+      "bytes": 1008,
+      "sha256": "4bfd5923784de6c71e05c40986b3259205e9d7e4cceef4f5733e34af26063342",
+      "git_blob_sha": "69417addb2583f56cb008a6bcf3b3da5250b34d4"
+    },
+    {
+      "local_path": "prompts/reader_common.txt",
+      "repository_path": "research_v9_relation_residual/prompts/reader_common.txt",
+      "bytes": 5854,
+      "sha256": "e1c5c7b55db258914c7515ddae5ccf3f74386f6488b45a3646de15564cb4c1c0",
+      "git_blob_sha": "a3285e9ed3eb45d5efa8d20b43db48c0a1a7392a"
+    },
+    {
+      "local_path": "prompts/residual.txt",
+      "repository_path": "research_v9_relation_residual/prompts/residual.txt",
+      "bytes": 3174,
+      "sha256": "9896d79a19fa1b05499dce8928ebe7252d2c92305b95438e87b79286510738f7",
+      "git_blob_sha": "e9f265d109f0611a36e5f8d155e18ddafb8c0483"
+    },
+    {
+      "local_path": "reports/CORPUS_LANGUAGE_PROGRESS.json",
+      "repository_path": "research_v9_relation_residual/reports/CORPUS_LANGUAGE_PROGRESS.json",
+      "bytes": 17278,
+      "sha256": "3dd0937a34802d66a8e2d58a478e33408018187957a629107d8d2bab9d0b3bff",
+      "git_blob_sha": "90ef4f3ef4899193b04790061437f83cdfef14ce"
+    },
+    {
+      "local_path": "reports/CORPUS_STRUCTURE_BUILD.json",
+      "repository_path": "research_v9_relation_residual/reports/CORPUS_STRUCTURE_BUILD.json",
+      "bytes": 24945,
+      "sha256": "23a5cc02e4e115ef2d56d111f3842d0035580c0752fb08f99e7845d54aeec32b",
+      "git_blob_sha": "0d4d81956418a222c838f3e4ea547808d0ad5eea"
+    },
+    {
+      "local_path": "reports/CURRENT_LITERATURE_ADDENDUM_20261204.json",
+      "repository_path": "research_v9_relation_residual/reports/CURRENT_LITERATURE_ADDENDUM_20261204.json",
+      "bytes": 4583,
+      "sha256": "4687310c75f2523eb02b8d2cf2f09fda303bb5094daea30938929930890bd3d8",
+      "git_blob_sha": "d1d510bb0f4952e38f3d20ed781880d9f942887f"
+    },
+    {
+      "local_path": "reports/OWNER_EVIDENCE_SCOPE_V9.json",
+      "repository_path": "research_v9_relation_residual/reports/OWNER_EVIDENCE_SCOPE_V9.json",
+      "bytes": 1278,
+      "sha256": "7e3b536774cb9dba13b0e3ee03ca80f81eec7e63ec807c38a50953fcc394e60f",
+      "git_blob_sha": "eb869c46e90b5f7b9cf621b391a07b3ff6e63d38"
+    },
+    {
+      "local_path": "reports/PROFILE_READERS_W01_DEVELOPMENT.json",
+      "repository_path": "research_v9_relation_residual/reports/PROFILE_READERS_W01_DEVELOPMENT.json",
+      "bytes": 5028,
+      "sha256": "50acc41b1f05a0df66d3052adbcd4dc08ca97fda85cf9155cf623bbc971e4d32",
+      "git_blob_sha": "badae10adbfe52772950bddcca24dace047953b8"
+    },
+    {
+      "local_path": "reports/RELATION_LEARNING_DIAGNOSTIC.txt",
+      "repository_path": "research_v9_relation_residual/reports/RELATION_LEARNING_DIAGNOSTIC.txt",
+      "bytes": 4118,
+      "sha256": "1c206905016eeaed98a6a179179ebe98f2dce9482b735a6170988a1bb042635a",
+      "git_blob_sha": "f77813a999cc1f0b84bad7265e5957ba7ea1fec1"
+    },
+    {
+      "local_path": "reports/RELATION_LEARNING_DIAGNOSTIC_VERIFICATION.json",
+      "repository_path": "research_v9_relation_residual/reports/RELATION_LEARNING_DIAGNOSTIC_VERIFICATION.json",
+      "bytes": 381,
+      "sha256": "b8e019134e885d1e50943e8eeac2399d1093d3f7bac33f569674654f115dd211",
+      "git_blob_sha": "4bc14e3376baada57b62bb8a07a77c07c59ec086"
+    },
+    {
+      "local_path": "reports/RELATION_READERS_W01_DEVELOPMENT.json",
+      "repository_path": "research_v9_relation_residual/reports/RELATION_READERS_W01_DEVELOPMENT.json",
+      "bytes": 2527,
+      "sha256": "aaa125d1753480f09cc9b9406bdec7f0203aaa41aa6f40b4ecb390ab01f0e999",
+      "git_blob_sha": "1ee01e0d491b9345e7e403871916ce4f84ee6cb9"
+    },
+    {
+      "local_path": "reports/RELATION_RESIDUAL_DIAGNOSTIC.json",
+      "repository_path": "research_v9_relation_residual/reports/RELATION_RESIDUAL_DIAGNOSTIC.json",
+      "bytes": 29638,
+      "sha256": "110c6344d4f7c3b39f49600d6ca6e7463f98ac693f4bbac3c1cf2e55ca914708",
+      "git_blob_sha": "20d1b92a9ffe304f4f258c84f8d34eaf10719650"
+    },
+    {
+      "local_path": "reports/RELATION_RESIDUAL_DIAGNOSTIC_SUMMARY.json",
+      "repository_path": "research_v9_relation_residual/reports/RELATION_RESIDUAL_DIAGNOSTIC_SUMMARY.json",
+      "bytes": 2507,
+      "sha256": "988634c7078ef6a9a3da26ee8b5a8a703ddff139109ec1adb8fb922aa66f5fd1",
+      "git_blob_sha": "50aba1cc735a8aeb07ba20c0ce161109bca88b15"
+    },
+    {
+      "local_path": "reports/RISK_CERTIFICATION_FEASIBILITY.json",
+      "repository_path": "research_v9_relation_residual/reports/RISK_CERTIFICATION_FEASIBILITY.json",
+      "bytes": 2155,
+      "sha256": "3e1be58987e8beb6616f65d5eabe3d44bf696452abc92893461b59975eed78b1",
+      "git_blob_sha": "b5f3f4bc4c2f78e5b64cc8175a4520ea24115cc2"
+    },
+    {
+      "local_path": "reports/SCALE_AND_HEADROOM_SUMMARY.json",
+      "repository_path": "research_v9_relation_residual/reports/SCALE_AND_HEADROOM_SUMMARY.json",
+      "bytes": 2226,
+      "sha256": "bc6d40a73475262fe3ae3deb92414c1f202754953af149ce79abbb25be2f4662",
+      "git_blob_sha": "c80ee54a52aa3501f755d2d211be4c2cd9c9a606"
+    },
+    {
+      "local_path": "reports/V91_ENGINEERING_CHECKPOINT_TESTS.json",
+      "repository_path": "research_v9_relation_residual/reports/V91_ENGINEERING_CHECKPOINT_TESTS.json",
+      "bytes": 12476,
+      "sha256": "35a2b1ec3ca5875a451b77cd4fff121d4e5d159aaeba34f43534d640ba63e00a",
+      "git_blob_sha": "8b7d4b3b5b19844f1121dfc2150a30fad76f0d9d"
+    },
+    {
+      "local_path": "reports/V9_ENGINEERING_CHECKPOINT_TESTS.json",
+      "repository_path": "research_v9_relation_residual/reports/V9_ENGINEERING_CHECKPOINT_TESTS.json",
+      "bytes": 12405,
+      "sha256": "d99b3fc48a8369236b49106f4e554cc5d613f1ddd9b9ad5bd84e28debbb51ebb",
+      "git_blob_sha": "966fbb51fc7cc705496aeb2da11cf20621d765fe"
+    },
+    {
+      "local_path": "reports/v9_1/CORPUS_AMENDMENT_PUBLIC_SUMMARY.json",
+      "repository_path": "research_v9_relation_residual/reports/v9_1/CORPUS_AMENDMENT_PUBLIC_SUMMARY.json",
+      "bytes": 6765,
+      "sha256": "a2abb8179eb0888768a9aaa67a26f36ce9698a1a5bb8d938604b234c41840a04",
+      "git_blob_sha": "9da21430afb706fd5380e6098c3b179c16a68016"
+    },
+    {
+      "local_path": "reports/v9_1/NO_READER_CHECKPOINT.json",
+      "repository_path": "research_v9_relation_residual/reports/v9_1/NO_READER_CHECKPOINT.json",
+      "bytes": 812,
+      "sha256": "2f5586bc4da0e80ae283e3b7879d25f574d0628bc729febbb3a04d5051be2df9",
+      "git_blob_sha": "c93187fe0f24403c0c8db8576c9e4001386f602d"
+    },
+    {
+      "local_path": "requirements.txt",
+      "repository_path": "research_v9_relation_residual/requirements.txt",
+      "bytes": 66,
+      "sha256": "6b93a361fc42d9f59c6187f9612413950f7273735db0096aac2e72b08affaedb",
+      "git_blob_sha": "c60d6b401a34b414dcd932217d706f6faab83c90"
+    },
+    {
+      "local_path": "schemas/profile_response.schema.json",
+      "repository_path": "research_v9_relation_residual/schemas/profile_response.schema.json",
+      "bytes": 8598,
+      "sha256": "23ec1693e19d3d0ff6c0b0dff36e7045e2bcb43728a835601f1dbe78e67c905d",
+      "git_blob_sha": "0a7cbef2316f5025ba5b1a1c5d1229b94c810ec2"
+    },
+    {
+      "local_path": "schemas/residual_response.schema.json",
+      "repository_path": "research_v9_relation_residual/schemas/residual_response.schema.json",
+      "bytes": 13521,
+      "sha256": "8fb01bd267afb7d566bbc04dbdb5da694817832ae7f8db60b3f3069b43c46e34",
+      "git_blob_sha": "cb391bccf4710548ed1a1853fb09f641bee4c3ad"
+    },
+    {
+      "local_path": "src/corpus_audit.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_audit.py",
+      "bytes": 8890,
+      "sha256": "701f04dcee0d1150998cf59545f112a7fa15decf1558ee05f08972f2ba198a8a",
+      "git_blob_sha": "8b41e99ab190ae8e79935b3b132665d387a7f66e"
+    },
+    {
+      "local_path": "src/corpus_author_packets.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_author_packets.py",
+      "bytes": 10169,
+      "sha256": "0e9f655f759f4159545c31405d7aea705a4745718f80e12306cc4bbb34b91a66",
+      "git_blob_sha": "7684cd095341fda5fa6a5da0267995b547e33c5b"
+    },
+    {
+      "local_path": "src/corpus_build.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_build.py",
+      "bytes": 12737,
+      "sha256": "f4bb1c9c6c13fb047c758ca96c762cf7977842154bdab1d1c937abb170fd78aa",
+      "git_blob_sha": "1ecfbd5e2ebe8e76083ab5531ef99ef81bf2b4c5"
+    },
+    {
+      "local_path": "src/corpus_common.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_common.py",
+      "bytes": 1839,
+      "sha256": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+      "git_blob_sha": "90139ea89a5c528cf633bf522e5db9ddf0c8f2e8"
+    },
+    {
+      "local_path": "src/corpus_materialize.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_materialize.py",
+      "bytes": 13053,
+      "sha256": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+      "git_blob_sha": "216d62b7bc1c7defc98de1b1009c257c62a8fbec"
+    },
+    {
+      "local_path": "src/corpus_targets.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_targets.py",
+      "bytes": 6846,
+      "sha256": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+      "git_blob_sha": "c6ca11b5b2a7a8ce9ead426ab322804b84960943"
+    },
+    {
+      "local_path": "src/corpus_tests.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_tests.py",
+      "bytes": 9081,
+      "sha256": "2c6c046dadabf895ffd82761b79940e4cfdaa7a147b825a9bd1b099756c97512",
+      "git_blob_sha": "d1891480df330b9f81167cbfe5ea2e41a531477b"
+    },
+    {
+      "local_path": "src/corpus_v91_amendment.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_v91_amendment.py",
+      "bytes": 34346,
+      "sha256": "2f96b7557c26a8b57a73eebf9f3a34f7692dfff88ce05ae6362063a493ce68a8",
+      "git_blob_sha": "5c022c9892d41cdefb525ec4bd3be1f17f364e9a"
+    },
+    {
+      "local_path": "src/corpus_v91_io.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_v91_io.py",
+      "bytes": 8926,
+      "sha256": "9412a5652efb828af887ed8c3824c2bd62b54971d88392f660a711d6a1cc8a37",
+      "git_blob_sha": "b70078cf98e1fe4cc751553bf7e4b9257f5ae8bf"
+    },
+    {
+      "local_path": "src/corpus_v91_tests.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_v91_tests.py",
+      "bytes": 6164,
+      "sha256": "81131178838d2262ef68fd480a518e7491555ca3c0fdc7a6d5613e6020760454",
+      "git_blob_sha": "da3f5c8fcda41f658d3fd22d958bb54df20bdd12"
+    },
+    {
+      "local_path": "src/corpus_validate.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_validate.py",
+      "bytes": 8931,
+      "sha256": "6dd088cf869f16d474631c98dc50e14ca0c51a088c54afcd775a5923913cf10c",
+      "git_blob_sha": "448316f838f24abd1b7c5e12a465f6a49ee57fac"
+    },
+    {
+      "local_path": "src/corpus_world.py",
+      "repository_path": "research_v9_relation_residual/src/corpus_world.py",
+      "bytes": 24913,
+      "sha256": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+      "git_blob_sha": "06c4a87bca87e1bae5eb82a07e0d9617f7370f6c"
+    },
+    {
+      "local_path": "src/prepare_profile_audit.py",
+      "repository_path": "research_v9_relation_residual/src/prepare_profile_audit.py",
+      "bytes": 7712,
+      "sha256": "25916518b5b4c563c7fe0d6a60524247f003b38baccfb4adf8484f649e01f9f3",
+      "git_blob_sha": "d10c0fa33f5d3d97b6778598d06d1f4650a205b2"
+    },
+    {
+      "local_path": "src/profile_evaluation.py",
+      "repository_path": "research_v9_relation_residual/src/profile_evaluation.py",
+      "bytes": 13489,
+      "sha256": "d8930cdd5e27db17fb5c4a5d10f534f12b6a582d4d24f352ef713f278e398f64",
+      "git_blob_sha": "f77a4602f69d8a5177d8bc6aff2afd662a52cf8d"
+    },
+    {
+      "local_path": "src/profile_pipeline.py",
+      "repository_path": "research_v9_relation_residual/src/profile_pipeline.py",
+      "bytes": 43730,
+      "sha256": "15652935a99fa5842a3c6a220fe7d643b4d8dba0cf34fd18f4395047347f989c",
+      "git_blob_sha": "2d7ca7c7f22d1ff550cef08ec0bcaa2585a1f469"
+    },
+    {
+      "local_path": "src/reader_views.py",
+      "repository_path": "research_v9_relation_residual/src/reader_views.py",
+      "bytes": 4896,
+      "sha256": "ab90b24432caecfb6fde1b41c325b130467b527ddc41ed96d95f14aa43d09fb9",
+      "git_blob_sha": "6ad31510c018f3de38069da6341509e4865d8487"
+    },
+    {
+      "local_path": "src/relation_evaluation_labels.py",
+      "repository_path": "research_v9_relation_residual/src/relation_evaluation_labels.py",
+      "bytes": 2351,
+      "sha256": "1e6f675ce83b8a8015a391bc496488df43ee8b40e09e375955541282881c6e24",
+      "git_blob_sha": "48a21379c7b63d00b01cf5ae64343ef004337fd2"
+    },
+    {
+      "local_path": "src/relation_frontier.py",
+      "repository_path": "research_v9_relation_residual/src/relation_frontier.py",
+      "bytes": 19561,
+      "sha256": "8bf0726c3ae0690495ffe1511a877c8811ef3b40129c249275a85562c28a07d4",
+      "git_blob_sha": "0ff6ee2836c11a95ced677407d3d54b1cf5f4d73"
+    },
+    {
+      "local_path": "src/relation_learning_diagnostic.py",
+      "repository_path": "research_v9_relation_residual/src/relation_learning_diagnostic.py",
+      "bytes": 14034,
+      "sha256": "a0727b8e4ddee07bdc86aa810a96fd4eb74098fd6b6cae904b4b1aca431d08fa",
+      "git_blob_sha": "a304132e5a4713d335fb4df5a317644e6bfe8971"
+    },
+    {
+      "local_path": "src/relation_residual.py",
+      "repository_path": "research_v9_relation_residual/src/relation_residual.py",
+      "bytes": 5899,
+      "sha256": "30f10423e8858b6eb83b14ded16baeb7812fa1f399d6675008339045ce135e10",
+      "git_blob_sha": "bbb4734c6d8a32cfebfd52f618f558bfcaa76743"
+    },
+    {
+      "local_path": "src/report_corpus_progress.py",
+      "repository_path": "research_v9_relation_residual/src/report_corpus_progress.py",
+      "bytes": 6326,
+      "sha256": "f821634260b9b68ff8393ece7e939adf4dc81192dbe0bf87ae4d243cd0b50a68",
+      "git_blob_sha": "c3ea07e84b529c132ffd037ebdd5aa7e44c9a306"
+    },
+    {
+      "local_path": "src/residual_learning.py",
+      "repository_path": "research_v9_relation_residual/src/residual_learning.py",
+      "bytes": 15955,
+      "sha256": "bbc0c3ea999dc1728aaf1aa850c05a3d653a43fc48b87c053b1f061023b8d3f5",
+      "git_blob_sha": "06d06bba15c0af9a84fdca897c19ac3c5547c197"
+    },
+    {
+      "local_path": "src/residual_ledger.py",
+      "repository_path": "research_v9_relation_residual/src/residual_ledger.py",
+      "bytes": 11060,
+      "sha256": "37abecf8bd85d9f3a671778dc009e6189cf1b4b81fce12d78129a40abc4bdd69",
+      "git_blob_sha": "1b36af4ade2ed697c39a62812c9a187bc0dda250"
+    },
+    {
+      "local_path": "src/residual_relation_diagnostic.py",
+      "repository_path": "research_v9_relation_residual/src/residual_relation_diagnostic.py",
+      "bytes": 9032,
+      "sha256": "86f173b9e0fd89ab30b3aa8f38fcc3874612d2b429b7a54c06e53d9a193fcd4c",
+      "git_blob_sha": "ef7b00f7d7d5159c00cd1de8bf4c9affb49efe2b"
+    },
+    {
+      "local_path": "src/score_profile_audit.py",
+      "repository_path": "research_v9_relation_residual/src/score_profile_audit.py",
+      "bytes": 12187,
+      "sha256": "b4ebc248c666d1731e710496a2461a399aedd4fe7b6110967462cdad098a0298",
+      "git_blob_sha": "3ca06515a786a3da86f761ca1cf27ad761fff403"
+    },
+    {
+      "local_path": "src/score_relationship_readers.py",
+      "repository_path": "research_v9_relation_residual/src/score_relationship_readers.py",
+      "bytes": 4717,
+      "sha256": "d8b3d26d1784d73b66c9a322910e103a484da2b92ac0567b49b993b076516790",
+      "git_blob_sha": "37c6bf0c2f65f69af989d5e61164b3a78c39cc1a"
+    },
+    {
+      "local_path": "src/test_residual_ledger.py",
+      "repository_path": "research_v9_relation_residual/src/test_residual_ledger.py",
+      "bytes": 4255,
+      "sha256": "16331226501410b54e014b562779a55b48aebf943a8470e3e1f3a82133b5edc3",
+      "git_blob_sha": "f8938d5e75b9fcdd71d2a431b806144da9201e01"
+    },
+    {
+      "local_path": "tests/test_profile_evaluation.py",
+      "repository_path": "research_v9_relation_residual/tests/test_profile_evaluation.py",
+      "bytes": 5635,
+      "sha256": "2f30f0b64f90235031e908edbaaab266efbad9d15be482e69a53ff70763725fb",
+      "git_blob_sha": "e346f27547786781e5986b1e17e3def9ef8ccc48"
+    },
+    {
+      "local_path": "tests/test_profile_pipeline.py",
+      "repository_path": "research_v9_relation_residual/tests/test_profile_pipeline.py",
+      "bytes": 13998,
+      "sha256": "8cd68900fbff380f27d0501d24a504573447d7cea891ebfe1ee4d0d852342545",
+      "git_blob_sha": "f7a1e647d4788b3a71a3f8d166b54f86182342ca"
+    },
+    {
+      "local_path": "tests/test_relation_frontier_residual.py",
+      "repository_path": "research_v9_relation_residual/tests/test_relation_frontier_residual.py",
+      "bytes": 3098,
+      "sha256": "9b12ed0c4e4393b3710d7f63e05540b51992352c99cea4f65a86fc179d511189",
+      "git_blob_sha": "b2626a2569e1544178aa50ea1037dc2c646d19fa"
+    },
+    {
+      "local_path": "tests/test_relation_label_contract.py",
+      "repository_path": "research_v9_relation_residual/tests/test_relation_label_contract.py",
+      "bytes": 1735,
+      "sha256": "b18372f1ad7538eb735f01123cdfb3fed0dfcc35536e043046f5d9666fd3c62b",
+      "git_blob_sha": "c0a740ab3d9a6c101f5e84ca428955a78d223771"
+    },
+    {
+      "local_path": "tests/test_relation_residual.py",
+      "repository_path": "research_v9_relation_residual/tests/test_relation_residual.py",
+      "bytes": 2039,
+      "sha256": "33900b4acaf7160bf251d39b691a2974ec0ad753b5766466beae77b00514acc2",
+      "git_blob_sha": "e92a86dc300ccad341c828b6c7fbd35fc8508d9f"
+    },
+    {
+      "local_path": "tests/test_residual_learning.py",
+      "repository_path": "research_v9_relation_residual/tests/test_residual_learning.py",
+      "bytes": 6200,
+      "sha256": "a1e3655fbefdf6f60e32de4c9a047db178281156ae24568e3684f994bd47e7d0",
+      "git_blob_sha": "5f910103d6d463d1384677a6790c2bb70aa74219"
+    },
+    {
+      "local_path": "checkpoints/PROGRESS_V91.public.md",
+      "repository_path": "PROGRESS.md",
+      "bytes": 29838,
+      "sha256": "5878c022a119ab0810ec8b8fdfd374e70e8ca788c2995c87bb9da7f87b933c61",
+      "git_blob_sha": "aea442fe3d06e06bdbb8684436489955b79f92a0"
+    }
+  ],
+  "excluded": "All private files, hidden biographies and labels, target selections and seeds, raw reader/auditor logs, unsealed language archives, real-owner text and identifiers.",
+  "scope": "Incremental implementation, negative development results, and sealed fictional public records. Not a completed1500-person release or submission-ready paper."
+}

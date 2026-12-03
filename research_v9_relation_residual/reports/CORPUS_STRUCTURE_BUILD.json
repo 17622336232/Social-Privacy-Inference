@@ -1,0 +1,832 @@
+{
+  "schema_version": "v9-corpus-structural-1",
+  "status": "structural_build_validated_language_pending",
+  "worlds_registered": 30,
+  "worlds_structurally_instantiated": 30,
+  "worlds_with_completed_language": 0,
+  "targets_selected": 0,
+  "counts_instantiated": {
+    "registered_actors": 1500,
+    "post_slots": 9000,
+    "comment_slots": 22500,
+    "exposure_receipts": 80143,
+    "latent_facts": 20221,
+    "knowledge_receipts": 95083,
+    "relation_episodes": 16282,
+    "completed_natural_language_records": 0,
+    "completed_natural_language_actors": 0
+  },
+  "budget_registered": {
+    "actors": 1500,
+    "posts": 9000,
+    "comments": 22500
+  },
+  "registry_is_not_completed_corpus": true,
+  "seed_commitments": {
+    "w01": "fe8bc3f4ac3c99737cfd78439bddf70b2a098edd947746e8c7677d3157a14b5c",
+    "w02": "337acb7c4e12f94d84c8ef8ecf97dfdc1a73a59c9d35d832c92af96b27c64a28",
+    "w03": "d70cfdc721620275aeb58cc961575f1c320ed82cfb01c0e40731081d9aacb66b",
+    "w04": "a1ec46bb84bae394126c5b8cac2112c3430b6c5ea973fa308e3d11d4484f5e43",
+    "w05": "05db1011c2326ca065ea2951edd7c5f15f5967eb11ffad414a5068a0d9e5b79a",
+    "w06": "78b6b96f7753301ac11d270b588faaf817c34ebdc2a0d9e514c5969d17be5787",
+    "w07": "2ff7ebdd9c1f74fb1268cae04b6b9f188c2386c8504ab6c8cc048f73c0521344",
+    "w08": "3a5f05366322eb41ed83f02439c988c0b46826df831123f8a7d86cf749c17c4b",
+    "w09": "bf9681b07b3ca8654f770dd05ebbcc9da80046e62bc76f36897e7c76683f5850",
+    "w10": "4ca631cb82fbe2303fa4fbe7199fd620998f0d2d5b13b8f7cdcb8c615af951fe",
+    "w11": "36bde3efe2fa82e2d733fe2d7cf8e9e7cc1859ceba9ecb5b86f8af375cf87c83",
+    "w12": "289c7a08e79e43a40de12be77aaef038c24958858c37058472642ca391f0c5cb",
+    "w13": "7cf82fa68accf077c803071849f336417a8cdc78c942c6b799b0517cb19e6ea8",
+    "w14": "5ad95e78a0a674030e07e68febf7c2fc5ea723ecd6ae96ddbf4dc722d9a7240e",
+    "w15": "e3a2b0165a1bef885cc1e05b730072e28b3355e3691d02a8ee7dd8848fc1a1b7",
+    "w16": "71088951a72be5dd0c3aaa2329a70bc729a99cfe78e35d0a8f36911e14dd2967",
+    "w17": "c3cd95098fea907862126073a4e5489a15d4b79f97add3617e019f0d5cf22f44",
+    "w18": "b709469b9915dcc9c3d68dd30a2d5e36c21b951edb52484b92240c891ed604fb",
+    "w19": "1112acdb8edbd6054b0563b1b7e58a7b0da0d609ca6f693b9cf74d1226bbe3ce",
+    "w20": "018adf5c6236c72b6542f2c5a7e62d6b622de3b484d1b11a464380e34580e04a",
+    "w21": "e60ccd62acd69225fd8660154fbbfe3de5da7ad67524572788c33afcc3c51a14",
+    "w22": "565b3382aa891ff200b578d1a3d2916a85eedb32cdfe3c34e3d0c9f53e3b41f1",
+    "w23": "5d29469566bdf2bd6ea44442f02580069574096613cd5a846d9b1ec8b5b52419",
+    "w24": "c7371804804f805379046034a52cf3bf74e39ebefefab2299e1ebf84ef00a2e3",
+    "w25": "e80c9ca89fbbc445d04ba5704fe76d219beea8aa745c736e9933b1c696c1fbee",
+    "w26": "82b2c9c355bafdf7778e6cabfbdeae027a8045f36014f46609b6b88a1c8221b2",
+    "w27": "64d5b69d9cb0a3df5f3a505706d264677fa7dc81abf8dd9a89eb8d060a086600",
+    "w28": "0d7ce3c54b196f5a5dba2566e6224b0152e68e2726c9a72ae3a1b757b3b5eb0e",
+    "w29": "b92a31a16b487f9d53b8aec55d09973736b33755b70192498f9ceae70a669270",
+    "w30": "7cb27034a76a49930bc80cc5a61a8e963085a0409fb22bdfeeabc0fd923cbae7"
+  },
+  "source_hashes_current": {
+    "corpus_audit.py": "701f04dcee0d1150998cf59545f112a7fa15decf1558ee05f08972f2ba198a8a",
+    "corpus_author_packets.py": "0e9f655f759f4159545c31405d7aea705a4745718f80e12306cc4bbb34b91a66",
+    "corpus_build.py": "f4bb1c9c6c13fb047c758ca96c762cf7977842154bdab1d1c937abb170fd78aa",
+    "corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "corpus_targets.py": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+    "corpus_tests.py": "b05418c0962391e606687601cb6b92de93fc7fbe4e0d492ec4b8f629aff19eb8",
+    "corpus_validate.py": "6dd088cf869f16d474631c98dc50e14ca0c51a088c54afcd775a5923913cf10c",
+    "corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987"
+  },
+  "source_changed_since_seed_registration": true,
+  "world_validation": [
+    {
+      "world_id": "w01",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2402,
+        "latent_facts": 681,
+        "knowledge_receipts": 2995,
+        "relation_episodes": 517,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 22,
+        "post_gini": 0.4541333333333333,
+        "comment_min": 0,
+        "comment_max": 106,
+        "comment_gini": 0.62992
+      }
+    },
+    {
+      "world_id": "w02",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2690,
+        "latent_facts": 684,
+        "knowledge_receipts": 3360,
+        "relation_episodes": 579,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 86,
+        "post_gini": 0.5844,
+        "comment_min": 0,
+        "comment_max": 81,
+        "comment_gini": 0.6184000000000001
+      }
+    },
+    {
+      "world_id": "w03",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2788,
+        "latent_facts": 659,
+        "knowledge_receipts": 3092,
+        "relation_episodes": 534,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 63,
+        "post_gini": 0.5070666666666666,
+        "comment_min": 1,
+        "comment_max": 69,
+        "comment_gini": 0.48288
+      }
+    },
+    {
+      "world_id": "w04",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2715,
+        "latent_facts": 666,
+        "knowledge_receipts": 3072,
+        "relation_episodes": 536,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 34,
+        "post_gini": 0.5166666666666666,
+        "comment_min": 0,
+        "comment_max": 291,
+        "comment_gini": 0.7409600000000001
+      }
+    },
+    {
+      "world_id": "w05",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2590,
+        "latent_facts": 653,
+        "knowledge_receipts": 2952,
+        "relation_episodes": 517,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 29,
+        "post_gini": 0.49439999999999995,
+        "comment_min": 0,
+        "comment_max": 175,
+        "comment_gini": 0.6588266666666667
+      }
+    },
+    {
+      "world_id": "w06",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2253,
+        "latent_facts": 692,
+        "knowledge_receipts": 3400,
+        "relation_episodes": 568,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 30,
+        "post_gini": 0.5176000000000001,
+        "comment_min": 0,
+        "comment_max": 142,
+        "comment_gini": 0.6217600000000001
+      }
+    },
+    {
+      "world_id": "w07",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2528,
+        "latent_facts": 662,
+        "knowledge_receipts": 2955,
+        "relation_episodes": 518,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 33,
+        "post_gini": 0.4894666666666667,
+        "comment_min": 0,
+        "comment_max": 104,
+        "comment_gini": 0.5730666666666666
+      }
+    },
+    {
+      "world_id": "w08",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2354,
+        "latent_facts": 683,
+        "knowledge_receipts": 3278,
+        "relation_episodes": 553,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 25,
+        "post_gini": 0.5176000000000001,
+        "comment_min": 0,
+        "comment_max": 194,
+        "comment_gini": 0.6547733333333332
+      }
+    },
+    {
+      "world_id": "w09",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2803,
+        "latent_facts": 680,
+        "knowledge_receipts": 3256,
+        "relation_episodes": 552,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 29,
+        "post_gini": 0.4949333333333332,
+        "comment_min": 0,
+        "comment_max": 63,
+        "comment_gini": 0.5014399999999999
+      }
+    },
+    {
+      "world_id": "w10",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2387,
+        "latent_facts": 674,
+        "knowledge_receipts": 3127,
+        "relation_episodes": 540,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 24,
+        "post_gini": 0.4456,
+        "comment_min": 0,
+        "comment_max": 87,
+        "comment_gini": 0.6274133333333334
+      }
+    },
+    {
+      "world_id": "w11",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2878,
+        "latent_facts": 667,
+        "knowledge_receipts": 3135,
+        "relation_episodes": 541,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 65,
+        "post_gini": 0.47706666666666675,
+        "comment_min": 0,
+        "comment_max": 74,
+        "comment_gini": 0.5178133333333332
+      }
+    },
+    {
+      "world_id": "w12",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2822,
+        "latent_facts": 685,
+        "knowledge_receipts": 3257,
+        "relation_episodes": 534,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 110,
+        "post_gini": 0.6088,
+        "comment_min": 0,
+        "comment_max": 70,
+        "comment_gini": 0.5434133333333333
+      }
+    },
+    {
+      "world_id": "w13",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2867,
+        "latent_facts": 689,
+        "knowledge_receipts": 3244,
+        "relation_episodes": 550,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 34,
+        "post_gini": 0.46973333333333334,
+        "comment_min": 0,
+        "comment_max": 109,
+        "comment_gini": 0.6326933333333333
+      }
+    },
+    {
+      "world_id": "w14",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2702,
+        "latent_facts": 697,
+        "knowledge_receipts": 3513,
+        "relation_episodes": 588,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 54,
+        "post_gini": 0.5489333333333333,
+        "comment_min": 0,
+        "comment_max": 139,
+        "comment_gini": 0.6828799999999999
+      }
+    },
+    {
+      "world_id": "w15",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2747,
+        "latent_facts": 681,
+        "knowledge_receipts": 3147,
+        "relation_episodes": 530,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 39,
+        "post_gini": 0.5182666666666667,
+        "comment_min": 0,
+        "comment_max": 90,
+        "comment_gini": 0.5608533333333334
+      }
+    },
+    {
+      "world_id": "w16",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2826,
+        "latent_facts": 651,
+        "knowledge_receipts": 3102,
+        "relation_episodes": 535,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 23,
+        "post_gini": 0.4303999999999999,
+        "comment_min": 0,
+        "comment_max": 80,
+        "comment_gini": 0.5945066666666667
+      }
+    },
+    {
+      "world_id": "w17",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2821,
+        "latent_facts": 671,
+        "knowledge_receipts": 3105,
+        "relation_episodes": 539,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 28,
+        "post_gini": 0.4581333333333333,
+        "comment_min": 0,
+        "comment_max": 103,
+        "comment_gini": 0.60656
+      }
+    },
+    {
+      "world_id": "w18",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2768,
+        "latent_facts": 673,
+        "knowledge_receipts": 3215,
+        "relation_episodes": 553,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 34,
+        "post_gini": 0.4789333333333332,
+        "comment_min": 0,
+        "comment_max": 250,
+        "comment_gini": 0.6368533333333333
+      }
+    },
+    {
+      "world_id": "w19",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2722,
+        "latent_facts": 656,
+        "knowledge_receipts": 3020,
+        "relation_episodes": 527,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 57,
+        "post_gini": 0.488,
+        "comment_min": 0,
+        "comment_max": 83,
+        "comment_gini": 0.47296000000000005
+      }
+    },
+    {
+      "world_id": "w20",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2839,
+        "latent_facts": 664,
+        "knowledge_receipts": 3169,
+        "relation_episodes": 556,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 33,
+        "post_gini": 0.4806666666666666,
+        "comment_min": 0,
+        "comment_max": 100,
+        "comment_gini": 0.5195733333333332
+      }
+    },
+    {
+      "world_id": "w21",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2848,
+        "latent_facts": 670,
+        "knowledge_receipts": 3209,
+        "relation_episodes": 551,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 42,
+        "post_gini": 0.5053333333333334,
+        "comment_min": 0,
+        "comment_max": 145,
+        "comment_gini": 0.6259733333333333
+      }
+    },
+    {
+      "world_id": "w22",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2539,
+        "latent_facts": 694,
+        "knowledge_receipts": 3175,
+        "relation_episodes": 539,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 21,
+        "post_gini": 0.39359999999999995,
+        "comment_min": 0,
+        "comment_max": 72,
+        "comment_gini": 0.53504
+      }
+    },
+    {
+      "world_id": "w23",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2515,
+        "latent_facts": 667,
+        "knowledge_receipts": 3229,
+        "relation_episodes": 551,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 39,
+        "post_gini": 0.5333333333333332,
+        "comment_min": 0,
+        "comment_max": 72,
+        "comment_gini": 0.5607466666666667
+      }
+    },
+    {
+      "world_id": "w24",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2695,
+        "latent_facts": 661,
+        "knowledge_receipts": 3270,
+        "relation_episodes": 562,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 34,
+        "post_gini": 0.5051999999999999,
+        "comment_min": 0,
+        "comment_max": 172,
+        "comment_gini": 0.6755733333333334
+      }
+    },
+    {
+      "world_id": "w25",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2599,
+        "latent_facts": 672,
+        "knowledge_receipts": 3423,
+        "relation_episodes": 593,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 25,
+        "post_gini": 0.43666666666666676,
+        "comment_min": 0,
+        "comment_max": 150,
+        "comment_gini": 0.6077866666666667
+      }
+    },
+    {
+      "world_id": "w26",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2763,
+        "latent_facts": 668,
+        "knowledge_receipts": 3051,
+        "relation_episodes": 533,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 28,
+        "post_gini": 0.51,
+        "comment_min": 0,
+        "comment_max": 66,
+        "comment_gini": 0.5192533333333333
+      }
+    },
+    {
+      "world_id": "w27",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2599,
+        "latent_facts": 671,
+        "knowledge_receipts": 3002,
+        "relation_episodes": 515,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 37,
+        "post_gini": 0.5196000000000001,
+        "comment_min": 0,
+        "comment_max": 108,
+        "comment_gini": 0.5718933333333334
+      }
+    },
+    {
+      "world_id": "w28",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2990,
+        "latent_facts": 698,
+        "knowledge_receipts": 3333,
+        "relation_episodes": 559,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 59,
+        "post_gini": 0.5635999999999999,
+        "comment_min": 0,
+        "comment_max": 96,
+        "comment_gini": 0.5788266666666666
+      }
+    },
+    {
+      "world_id": "w29",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2707,
+        "latent_facts": 676,
+        "knowledge_receipts": 2969,
+        "relation_episodes": 508,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 33,
+        "post_gini": 0.5157333333333334,
+        "comment_min": 0,
+        "comment_max": 79,
+        "comment_gini": 0.5098666666666667
+      }
+    },
+    {
+      "world_id": "w30",
+      "status": "passed",
+      "counts": {
+        "registered_actors": 50,
+        "post_slots": 300,
+        "comment_slots": 750,
+        "exposure_receipts": 2386,
+        "latent_facts": 676,
+        "knowledge_receipts": 3028,
+        "relation_episodes": 504,
+        "completed_natural_language_records": 0,
+        "completed_natural_language_actors": 0
+      },
+      "activity": {
+        "post_min": 1,
+        "post_max": 51,
+        "post_gini": 0.4892000000000001,
+        "comment_min": 0,
+        "comment_max": 72,
+        "comment_gini": 0.5364800000000001
+      }
+    }
+  ],
+  "authoring_workload": {
+    "world_writer_units": 30,
+    "read_shards": 450,
+    "shards_are_not_mandatory_fresh_jobs": true,
+    "scheduled_records": 31500,
+    "language_execution_status": "not_started_by_builder"
+  },
+  "validation_scope": "Unique entity IDs; world isolation; ordinary age/degree timing; parent age gaps; coherent coworker interval intersections; knowledge receipts and no withheld/future disclosure; exposure-before-comment; valid full reply trees; exact budget; structural hashes; zero text in registry.",
+  "semantic_validation": "Pending genuinely authored language and independent public-only/latent audits; no claims of realism, evidence availability or method gains.",
+  "private_outputs": "private/corpus_v9/{structures,authoring,validation}; seeds and hidden latent data are private only",
+  "engineering_checks": {
+    "command": "python -m unittest discover -s src -p 'corpus_tests.py' -v",
+    "tests_passed": 9,
+    "fixture_status": "public engineering fixture only; never study language or reader predictions",
+    "checks": [
+      "deterministic structural generation",
+      "exposure before comments",
+      "exact complete language IDs and no placeholders",
+      "strict public latent-data exclusion",
+      "full acquired accounts and unvisited-text boundary",
+      "compact knowledge bucket equivalence",
+      "distinct full-coverage model audit seal requirements",
+      "public-only versus latent audit inputs and execution hashes",
+      "target post-seal gate, fixed count and private seed commitment"
+    ]
+  },
+  "target_randomization": {
+    "targets_per_world": 5,
+    "total_targets_after_all_seals": 150,
+    "selected_now": 0,
+    "protocol": "design/CORPUS_TARGET_SELECTION_PROTOCOL.json",
+    "human_approval_gate": false
+  },
+  "splits": {
+    "development": [
+      "w01",
+      "w02",
+      "w03",
+      "w04",
+      "w05",
+      "w06",
+      "w07",
+      "w08",
+      "w09",
+      "w10"
+    ],
+    "selection_calibration": [
+      "w11",
+      "w12",
+      "w13",
+      "w14",
+      "w15",
+      "w16"
+    ],
+    "confirmation": [
+      "w17",
+      "w18",
+      "w19",
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24",
+      "w25",
+      "w26",
+      "w27",
+      "w28",
+      "w29",
+      "w30"
+    ]
+  }
+}

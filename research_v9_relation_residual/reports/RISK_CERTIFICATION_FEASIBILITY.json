@@ -1,0 +1,66 @@
+{
+  "status": "analytical feasibility calculation, not empirical validation",
+  "paired_loss_range": [
+    -1,
+    1
+  ],
+  "registered_calibration_worlds": 6,
+  "rows": [
+    {
+      "policies_including_baseline": 2,
+      "constraints": 1,
+      "worlds": 6,
+      "delta": 0.05,
+      "hoeffding_radius": 1.1088852441549781,
+      "can_ever_certify_margin_0_02": false,
+      "worlds_for_radius_0_02": 18445
+    },
+    {
+      "policies_including_baseline": 2,
+      "constraints": 2,
+      "worlds": 6,
+      "delta": 0.05,
+      "hoeffding_radius": 1.208584107495748,
+      "can_ever_certify_margin_0_02": false,
+      "worlds_for_radius_0_02": 21911
+    },
+    {
+      "policies_including_baseline": 4,
+      "constraints": 1,
+      "worlds": 6,
+      "delta": 0.05,
+      "hoeffding_radius": 1.208584107495748,
+      "can_ever_certify_margin_0_02": false,
+      "worlds_for_radius_0_02": 21911
+    },
+    {
+      "policies_including_baseline": 4,
+      "constraints": 2,
+      "worlds": 6,
+      "delta": 0.05,
+      "hoeffding_radius": 1.3006631405086952,
+      "can_ever_certify_margin_0_02": false,
+      "worlds_for_radius_0_02": 25376
+    },
+    {
+      "policies_including_baseline": 12,
+      "constraints": 1,
+      "worlds": 6,
+      "delta": 0.05,
+      "hoeffding_radius": 1.351621115961865,
+      "can_ever_certify_margin_0_02": false,
+      "worlds_for_radius_0_02": 27404
+    },
+    {
+      "policies_including_baseline": 12,
+      "constraints": 2,
+      "worlds": 6,
+      "delta": 0.05,
+      "hoeffding_radius": 1.4345482568741441,
+      "can_ever_certify_margin_0_02": false,
+      "worlds_for_radius_0_02": 30869
+    }
+  ],
+  "decision": "Finite-policy distribution-free mode is retained as a separately labeled fallback demonstration. It cannot be sold as the empirical improving method on this corpus. The main fitted residual policy is empirically selected and uncertified; report observed precision/damage with held-out world uncertainty.",
+  "guarantee": "Exact no-edit identity is unconditional. True quality nonregression after an edit is conditional on valid outcome-risk assumptions, not implied by residual syntax."
+}

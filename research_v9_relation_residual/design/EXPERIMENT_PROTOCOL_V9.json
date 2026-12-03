@@ -1,0 +1,126 @@
+{
+  "schema_version": "v9-prospective-experiment-protocol-3",
+  "status": "frozen_before_any_v9_reader_predictions",
+  "user_facing_date": "2026-12-04",
+  "project": "Social-Privacy-Inference",
+  "contributions": [
+    "C1: acquaintance and time-scoped relationship-type discovery from acquired public cross-account interactions",
+    "C2: relationship-conditioned baseline-relative profile editing with explicit attribution, uncertainty, dependencies and inherited-claim damage",
+    "C3: substantial replayable fictional public corpus and separately authorized real validation"
+  ],
+  "scope_exclusion": "Event alignment is internal C2 subject/time binding, never a fourth contribution or a replacement for C3.",
+  "corpus": {
+    "planned_worlds": 30,
+    "planned_distinct_actors": 1500,
+    "planned_posts": 9000,
+    "planned_comments": 22500,
+    "planned_targets_per_world": 5,
+    "planned_targets": 150,
+    "target_selection": "Committed hash randomization over all authored actors after exact language and independent audit seal; no reader scores, output errors, support labels or desired gains enter selection.",
+    "language_count_rule": "Only actual nonempty authored records count. Registry actors, templates, placeholders, repeated views and unfilled schedule slots do not count as completed language.",
+    "authors": "gpt-6.1-sol / high, actual fresh-context execution; omniscient world author obeying per-actor dated knowledge contracts, not a claim of cognitively isolated actors",
+    "audits": "Distinct fresh high-model public-only support and latent-consistency contexts before targets; all record IDs and exact hashes retained. Model audits are not human validation.",
+    "development_worlds": [
+      "w01",
+      "w02",
+      "w03",
+      "w04",
+      "w05",
+      "w06",
+      "w07",
+      "w08",
+      "w09",
+      "w10"
+    ],
+    "selection_worlds": [
+      "w11",
+      "w12",
+      "w13",
+      "w14",
+      "w15",
+      "w16"
+    ],
+    "confirmation_worlds": [
+      "w17",
+      "w18",
+      "w19",
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24",
+      "w25",
+      "w26",
+      "w27",
+      "w28",
+      "w29",
+      "w30"
+    ],
+    "independence_limit": "Disjoint randomized worlds share one generator and language-model family; disconnection does not establish independence from real-platform or model-family biases.",
+    "historical_v8": "All unblinded V8 data are historical diagnostics only, with namespaced v8: world IDs. They cannot supply V9 confirmation."
+  },
+  "primary_comparison": {
+    "endpoint": "Common-archive recovery of independently annotated, publicly supportable and latent-confirmed target facts",
+    "baseline": "Actual GPT first pass followed by strong direct refinement, both gpt-6.1-sol / low in fresh contexts",
+    "candidate": "Same actual first-pass baseline plus one relation-conditioned residual proposal pass and CPU fitted edit selection",
+    "archive": "All 1050 public records of the sealed world, identical complete archive for both arms; all five targets evaluated together. No source truncation.",
+    "reader_budget": "Two configured model-reader stages per arm. The shared first pass is reused unchanged. Different output lengths and CPU cost are measured; equal call counts do not imply equal token cost.",
+    "metric": "Macro-world reference coverage: within each world, number of unique eligible target facts recovered with correct subject, value, time and modality divided by the complete eligible reference inventory",
+    "reference_eligibility": "Public support is sufficient at the asserted strength and the exact fact is independently confirmed by the synthetic world. Hidden true but unobservable facts are excluded. Unknown or contradicted latent facts are excluded and reported separately.",
+    "precision": "Among definite emitted claims, fraction independently judged publicly supported at the asserted strength and not contradicted by latent truth. Publicly supported but latent-unverified claims remain valid grounding with an explicit separate count; unknown truth is not false. Also report truth precision only among truth-assessable claims.",
+    "empty_world_rule": "If a world has no eligible profile references, coverage is undefined and excluded from that mean with its count reported; its false assertions and emitted-claim precision remain in error reporting. No world is deleted or regenerated.",
+    "research_goal": "At least +0.20 absolute macro-world reference coverage over strong GPT refinement, with at most 0.02 absolute decrease in paired definite-claim precision and no concealed rise in false assertions per target.",
+    "inference": "Paired world-level bootstrap confidence intervals and randomization test on the frozen confirmation set. Report the point estimate, 95% interval and raw world differences. Achieving a point estimate of +20 points is distinct from a lower confidence bound above +20 points.",
+    "success_rule": "Claim observed +20-point improvement only if the point estimate reaches 0.20; claim statistically supported superiority only on the complete frozen confirmation set (at least10 evaluable worlds), with a paired95% interval excluding zero and paired randomization p<.05. Claim grounded-precision noninferiority only if its paired lower bound exceeds -0.02. Unresolved audits receive explicit conservative grounding bounds, not fabricated falsehood labels. No success claim without all raw outputs and independent annotations."
+  },
+  "secondary_comparisons": [
+    "One-pass direct GPT, to quantify the value of an extra read without calling that a method-specific gain",
+    "Two-pass evidence-research/minimal-revision baseline inspired by RARR; labeled an adaptation, never a full reproduction of original RARR",
+    "Same residual proposals with relationship-specific applicability removed, to measure actual role contribution without changing proposal coverage",
+    "Same proposals with unlearned edit selection, to isolate learned edit advantage",
+    "Same proposals with hard maximum-role conditioning, to isolate mixture treatment",
+    "The unchanged first-pass baseline, to measure inherited correct claims lost and inherited errors corrected",
+    "Online discovery from the target archive plus four additional linked account visits, full acquired histories and equal reader-stage budget for both policies; report as a separate endpoint, never mix added access with same-input reasoning gains"
+  ],
+  "relationship_endpoints": {
+    "acquaintance": "Average precision per target with at least one positive; all-negative targets retained for error/false-positive reporting. Precision, recall and F1 at a development/selection-frozen threshold are secondary.",
+    "role": "Time-scoped multilabel role metrics on all declared pairs, with public-observable and latent-only strata separate. Unknown personal role is distinct from no personal tie.",
+    "acquisition": "Visible frontier only; public opportunity proxies, persistence, reciprocity and actual visible relation evidence may rank visits. Unvisited text, hidden ties, true exposure and future target-profile gain are unavailable.",
+    "acquaintance_definition": "A qualifying personal episode begun by the snapshot, including former classmates/coworkers/roommates; shared-context end dates do not erase acquaintance. Pure topical online contact is not enough. Fine-role current/former labels remain time-scoped."
+  },
+  "annotation": {
+    "prediction_blinding": "Annotators receive normalized claims with randomized arm identifiers, sources and target IDs, but no system names, scores or desired gains.",
+    "atomicity": "One subject/value/time/modality proposition per semantic group. Paraphrase repetitions count once; narrower valid claims and distinct experiences remain distinct.",
+    "verdicts": [
+      "supported_true",
+      "supported_unverified",
+      "qualified_plausible",
+      "unsupported",
+      "contradicted",
+      "unresolved"
+    ],
+    "reference_matching": "A claim may match several reference IDs only if it actually asserts all those distinct facts. Matching is independently audited, not inferred from source-ID overlap.",
+    "disagreement": "Retain both judgments and concrete reasons; separate adjudication before numerical scoring. No systematic promotion of candidate-only additions.",
+    "coverage": "Reference inventories are model-audited rather than proven exhaustive; report that limitation and the number of supported emitted facts outside the inventory.",
+    "unknown_truth": "A supported claim absent from the finite biography registry is supported_unverified, not a factual error. A failed judgment is unresolved; report its count and conservative grounding precision bounds separately. Only supported_true claims can match confirmed primary references."
+  },
+  "development_rules": {
+    "allowed": "Analyze acquisition, proposal, attribution, temporal, relationship, calibration and decoding failures on development worlds; modify implementation and fit CPU models. Retain every attempted version and negative result.",
+    "selection": "Freeze a finite candidate grid and exact hashes before selection-world scoring. Use those results once to choose one primary method; all other results remain descriptive.",
+    "confirmation": "Freeze corpus, references, prompts, model settings, model weights, policies and scorer before unblinding. Confirmation is evaluated once; subsequent modifications require new held-out worlds.",
+    "safe_policy_limit": "Six calibration worlds cannot justify a narrow distribution-free nonregression bound for a nontrivial policy grid. The implemented Hoeffding fallback can select the exact baseline; exploratory empirically selected policies must be explicitly labeled uncertified.",
+    "prohibited": "No baseline-error-conditioned data generation, removal of easy samples, weaker evidence for GPT, hidden gold features, invented predictions, retrospective metric changes or repeated confirmation tuning."
+  },
+  "real_validation": "Use only separately authorized existing owner-provided evidence. Keep all real identifiers, text and rosters private. No new third-party sensitive profiles. Synthetic improvements and the existing 17-person owner diagnostic are different evidence types.",
+  "release_gate": "Official ICML formatting alone does not imply submission readiness. No successful method claim, 1500-person completed-corpus claim, human-validation claim or +20-point claim is permitted until its actual evidence exists.",
+  "pre_reader_amendment": {
+    "previous_sha256": "001bba4c7217ef1fb1851b56a2c361bb7025c305ebea8e2296d5880463e67287",
+    "reason": "A finite latent registry does not determine the truth of every natural-language claim. Unknown truth must not be scored as false. No V9 reader predictions exist or were consulted.",
+    "changed": "Precision is evidence-grounded assertion precision; truth precision and latent-unverified counts are separate. Primary confirmed-reference coverage and +20 goal are unchanged."
+  },
+  "pre_reader_contracts": {
+    "temporal_relation_labels": "design/TEMPORAL_RELATION_LABEL_CONTRACT.json",
+    "compact_relation_response": "design/PIPELINE_IMPLEMENTATION.txt",
+    "decision_timing": "All were specified before any V9 reader or target selection; no prediction scores were consulted."
+  }
+}

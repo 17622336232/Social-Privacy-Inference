@@ -1,0 +1,21 @@
+{
+  "schema_version": "v9-corpus-structural-1",
+  "protocol_version": "v9-post-language-seal-target-randomization-1",
+  "registered_at": "2026-12-03T18:30:21.848865+00:00",
+  "targets_per_world": 5,
+  "target_seed_commitment_sha256": "f2acfccf198d8c89502b6bab82a02215c7412df21c13e46ed48d5cec43644a19",
+  "eligibility": "Every registered actor with at least one genuinely authored public record in the completely authored and independently audited world",
+  "selection_gate": "Exact public archive hash must have a full-coverage independent high-model public-support audit and latent-consistency audit, plus author execution receipt. No human approval or audit is required by this tool.",
+  "ranking": "ascending sha256(canonical JSON [protocol_version, private_target_seed, world_id, archive_sha256, actor_id]); actor_id breaks an impossible hash tie",
+  "forbidden_inputs": [
+    "reader predictions",
+    "baseline scores",
+    "true profile gains",
+    "public support labels",
+    "latent profile values",
+    "relation labels"
+  ],
+  "timing": "Randomization commitment before final language seal; target IDs selected only after that seal",
+  "counting": "Selected targets are separate from corpus actors and completed authored actors",
+  "protocol_sha256": "863ebe15f4590fc2537da21d1473cac4b5ae1cbc1b0e80f8f8841a5e9c75d001"
+}

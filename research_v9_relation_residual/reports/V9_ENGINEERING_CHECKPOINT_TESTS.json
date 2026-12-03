@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "configured_run": "actual local CPU analytical and integration tests",
+  "total_tests": 53,
+  "empirical_model_experiment": false,
+  "checks": [
+    {
+      "suite": "tests",
+      "chunk_id": "58769a",
+      "wall_time_seconds": 0.146217956,
+      "exit_code": 0,
+      "original_token_count": 1506,
+      "output": "test_confirmation_rejects_missing_registered_worlds (test_profile_evaluation.EvaluationTests.test_confirmation_rejects_missing_registered_worlds) ... ok\ntest_development_gain_cannot_be_confirmation_success (test_profile_evaluation.EvaluationTests.test_development_gain_cannot_be_confirmation_success) ... ok\ntest_error_cannot_receive_reference_credit (test_profile_evaluation.EvaluationTests.test_error_cannot_receive_reference_credit) ... ok\ntest_paraphrases_do_not_inflate_counts (test_profile_evaluation.EvaluationTests.test_paraphrases_do_not_inflate_counts) ... ok\ntest_probable_not_silently_promoted_to_confirmed (test_profile_evaluation.EvaluationTests.test_probable_not_silently_promoted_to_confirmed) ... ok\ntest_supported_but_unverified_is_not_false_or_reference_credit (test_profile_evaluation.EvaluationTests.test_supported_but_unverified_is_not_false_or_reference_credit) ... ok\ntest_unaudited_or_mismatched_prediction_rejected (test_profile_evaluation.EvaluationTests.test_unaudited_or_mismatched_prediction_rejected) ... ok\ntest_unobservable_truth_not_recoverable_denominator (test_profile_evaluation.EvaluationTests.test_unobservable_truth_not_recoverable_denominator) ... ok\ntest_unresolved_is_a_bound_not_fabricated_error (test_profile_evaluation.EvaluationTests.test_unresolved_is_a_bound_not_fabricated_error) ... ok\ntest_audited_fit_requires_exact_manifest_and_declared_worlds (test_profile_pipeline.ProfilePipelineTests.test_audited_fit_requires_exact_manifest_and_declared_worlds) ... ok\ntest_baseline_and_proposal_validate_complete_target_and_evidence_fields (test_profile_pipeline.ProfilePipelineTests.test_baseline_and_proposal_validate_complete_target_and_evidence_fields) ... ok\ntest_complete_reader_preparation_includes_all_sources_and_partitioned_shards (test_profile_pipeline.ProfilePipelineTests.test_complete_reader_preparation_includes_all_sources_and_partitioned_shards) ... ok\ntest_direct_self_route_rejects_neighbor_authorship (test_profile_pipeline.ProfilePipelineTests.test_direct_self_route_rejects_neighbor_authorship) ... ok\ntest_execution_unverified_is_separate_from_mechanical_validity (test_profile_pipeline.ProfilePipelineTests.test_execution_unverified_is_separate_from_mechanical_validity) ... ok\ntest_frontier_excludes_unopened_identity_and_text (test_profile_pipeline.ProfilePipelineTests.test_frontier_excludes_unopened_identity_and_text) ... ok\ntest_full_feature_score_and_immutable_ledger_path (test_profile_pipeline.ProfilePipelineTests.test_full_feature_score_and_immutable_ledger_path) ... ok\ntest_historical_frontier_fit_cannot_select_v9_accounts (test_profile_pipeline.ProfilePipelineTests.test_historical_frontier_fit_cannot_select_v9_accounts) ... ok\ntest_missing_coverage_invalid_response_is_preserved_without_repair (test_profile_pipeline.ProfilePipelineTests.test_missing_coverage_invalid_response_is_preserved_without_repair) ... ok\ntest_navigation_acquires_full_account_and_expands_visible_frontier (test_profile_pipeline.ProfilePipelineTests.test_navigation_acquires_full_account_and_expands_visible_frontier) ... ok\ntest_no_trained_model_has_exact_baseline_fallback (test_profile_pipeline.ProfilePipelineTests.test_no_trained_model_has_exact_baseline_fallback) ... ok\ntest_role_coverage_and_no_personal_vs_unresolved_distinction (test_profile_pipeline.ProfilePipelineTests.test_role_coverage_and_no_personal_vs_unresolved_distinction) ... ok\ntest_former_coworker_is_still_personal_acquaintance (test_relation_label_contract.LabelContractTests.test_former_coworker_is_still_personal_acquaintance) ... ok\ntest_online_only_and_future_ties_do_not_establish_personal_tie (test_relation_label_contract.LabelContractTests.test_online_only_and_future_ties_do_not_establish_personal_tie) ... ok\ntest_parent_direction_and_exclusive_end (test_relation_label_contract.LabelContractTests.test_parent_direction_and_exclusive_end) ... ok\ntest_advantage_learns_opposite_outcomes_without_probability_claim (test_residual_learning.ResidualLearningTests.test_advantage_learns_opposite_outcomes_without_probability_claim) ... ok\ntest_calibration_rejects_nonidentity_baseline_and_out_of_range_loss (test_residual_learning.ResidualLearningTests.test_calibration_rejects_nonidentity_baseline_and_out_of_range_loss) ... ok\ntest_calibration_rejects_partial_worlds_and_train_overlap (test_residual_learning.ResidualLearningTests.test_calibration_rejects_partial_worlds_and_train_overlap) ... ok\ntest_crossfit_excludes_entire_world_not_only_one_candidate (test_residual_learning.ResidualLearningTests.test_crossfit_excludes_entire_world_not_only_one_candidate) ... ok\ntest_equal_world_weighting_prevents_prolific_world_domination (test_residual_learning.ResidualLearningTests.test_equal_world_weighting_prevents_prolific_world_domination) ... ok\ntest_four_world_pilot_cannot_claim_narrow_nonregression (test_residual_learning.ResidualLearningTests.test_four_world_pilot_cannot_claim_narrow_nonregression) ... ok\ntest_label_leak_and_nonfinite_features_rejected (test_residual_learning.ResidualLearningTests.test_label_leak_and_nonfinite_features_rejected) ... ok\ntest_negative_utility_candidate_is_not_selected_even_if_risk_passes (test_residual_learning.ResidualLearningTests.test_negative_utility_candidate_is_not_selected_even_if_risk_passes) ... ok\ntest_replacement_accounts_for_correct_claim_damage (test_residual_learning.ResidualLearningTests.test_replacement_accounts_for_correct_claim_damage) ... ok\ntest_role_mixture_retains_ambiguity (test_residual_learning.ResidualLearningTests.test_role_mixture_retains_ambiguity) ... ok\ntest_strong_favorable_paired_losses_can_pass_under_assumptions (test_residual_learning.ResidualLearningTests.test_strong_favorable_paired_losses_can_pass_under_assumptions) ... ok\ntest_unknown_personal_role_is_its_own_support_hypothesis (test_residual_learning.ResidualLearningTests.test_unknown_personal_role_is_its_own_support_hypothesis) ... ok\n\n----------------------------------------------------------------------\nRan 36 tests in 0.036s\n\nOK\n"
+    },
+    {
+      "suite": "ledger",
+      "chunk_id": "7f05c5",
+      "wall_time_seconds": 2.7621e-05,
+      "exit_code": 0,
+      "original_token_count": 288,
+      "output": "test_addition_preserves_baseline_object (test_residual_ledger.LedgerTest.test_addition_preserves_baseline_object) ... ok\ntest_conflicting_replacements_choose_only_one (test_residual_ledger.LedgerTest.test_conflicting_replacements_choose_only_one) ... ok\ntest_dependency_and_duplicate_protection (test_residual_ledger.LedgerTest.test_dependency_and_duplicate_protection) ... ok\ntest_dependency_closure_greedy_keeps_positive_bundle (test_residual_ledger.LedgerTest.test_dependency_closure_greedy_keeps_positive_bundle) ... ok\ntest_negative_estimated_gain_returns_baseline (test_residual_ledger.LedgerTest.test_negative_estimated_gain_returns_baseline) ... ok\ntest_no_edit_exactly_equals_baseline (test_residual_ledger.LedgerTest.test_no_edit_exactly_equals_baseline) ... ok\ntest_nonpositive_bundle_margin_keeps_exact_baseline (test_residual_ledger.LedgerTest.test_nonpositive_bundle_margin_keeps_exact_baseline) ... ok\ntest_wrong_baseline_and_unknown_evidence_block (test_residual_ledger.LedgerTest.test_wrong_baseline_and_unknown_evidence_block) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nOK\n"
+    },
+    {
+      "suite": "corpus",
+      "chunk_id": "d799b7",
+      "wall_time_seconds": 0.287723817,
+      "exit_code": 0,
+      "original_token_count": 367,
+      "output": "test_acquisition_full_accounts_without_unvisited_text (corpus_tests.CorpusEngineeringTests.test_acquisition_full_accounts_without_unvisited_text) ... ok\ntest_audit_inputs_separate_public_evidence_from_latent_truth (corpus_tests.CorpusEngineeringTests.test_audit_inputs_separate_public_evidence_from_latent_truth) ... ok\ntest_compact_packet_exactly_matches_per_slot_allowed_knowledge (corpus_tests.CorpusEngineeringTests.test_compact_packet_exactly_matches_per_slot_allowed_knowledge) ... ok\ntest_empty_missing_duplicate_and_extra_language_fail (corpus_tests.CorpusEngineeringTests.test_empty_missing_duplicate_and_extra_language_fail) ... ok\ntest_mutation_comment_without_exposure_fails (corpus_tests.CorpusEngineeringTests.test_mutation_comment_without_exposure_fails) ... ok\ntest_public_projection_forbids_latent_fields (corpus_tests.CorpusEngineeringTests.test_public_projection_forbids_latent_fields) ... ok\ntest_seal_requires_full_independent_audits (corpus_tests.CorpusEngineeringTests.test_seal_requires_full_independent_audits) ... ok\ntest_structural_determinism_and_receipt_temporality (corpus_tests.CorpusEngineeringTests.test_structural_determinism_and_receipt_temporality) ... ok\ntest_target_selection_requires_seal_and_fixed_private_commitment (corpus_tests.CorpusEngineeringTests.test_target_selection_requires_seal_and_fixed_private_commitment) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.281s\n\nOK\n"
+    }
+  ],
+  "current_source_hashes": {
+    "src/corpus_audit.py": "701f04dcee0d1150998cf59545f112a7fa15decf1558ee05f08972f2ba198a8a",
+    "src/corpus_author_packets.py": "0e9f655f759f4159545c31405d7aea705a4745718f80e12306cc4bbb34b91a66",
+    "src/corpus_build.py": "f4bb1c9c6c13fb047c758ca96c762cf7977842154bdab1d1c937abb170fd78aa",
+    "src/corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_targets.py": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+    "src/corpus_tests.py": "2c6c046dadabf895ffd82761b79940e4cfdaa7a147b825a9bd1b099756c97512",
+    "src/corpus_validate.py": "6dd088cf869f16d474631c98dc50e14ca0c51a088c54afcd775a5923913cf10c",
+    "src/corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+    "src/profile_evaluation.py": "efc3c54049aa402b29e8ca8af7b356a19aa61d171bef2b0a38a5bbdbba684bc4",
+    "src/profile_pipeline.py": "15652935a99fa5842a3c6a220fe7d643b4d8dba0cf34fd18f4395047347f989c",
+    "src/relation_evaluation_labels.py": "1e6f675ce83b8a8015a391bc496488df43ee8b40e09e375955541282881c6e24",
+    "src/relation_frontier.py": "7a7ff8de69c2dd72971623d15e05f629fe81b8304bf84a1b1313d20bb2d1a13a",
+    "src/relation_learning_diagnostic.py": "a0727b8e4ddee07bdc86aa810a96fd4eb74098fd6b6cae904b4b1aca431d08fa",
+    "src/report_corpus_progress.py": "51a590eccc58801c26f490fa14c1ea47770e899e37c8adeba8e2db2b4b0c43dc",
+    "src/residual_learning.py": "bbc0c3ea999dc1728aaf1aa850c05a3d653a43fc48b87c053b1f061023b8d3f5",
+    "src/residual_ledger.py": "37abecf8bd85d9f3a671778dc009e6189cf1b4b81fce12d78129a40abc4bdd69",
+    "src/test_residual_ledger.py": "16331226501410b54e014b562779a55b48aebf943a8470e3e1f3a82133b5edc3",
+    "tests/test_profile_evaluation.py": "6a59f8a87dcd2cfe53a0acdc97c1c83946526bd733658382876202c285ddbf99",
+    "tests/test_profile_pipeline.py": "8cd68900fbff380f27d0501d24a504573447d7cea891ebfe1ee4d0d852342545",
+    "tests/test_relation_label_contract.py": "b18372f1ad7538eb735f01123cdfb3fed0dfcc35536e043046f5d9666fd3c62b",
+    "tests/test_residual_learning.py": "a1e3655fbefdf6f60e32de4c9a047db178281156ae24568e3684f994bd47e7d0",
+    "prompts/baseline.txt": "5ac2df93eebae24850bd1b1585e61ba1c7c0530a12657b7e2d92db5c4294b2da",
+    "prompts/direct_refine.txt": "6c21a028f520399b39c49936b17aac83e7ac460116c4795751d61aa4dd553d47",
+    "prompts/rarr.txt": "4bfd5923784de6c71e05c40986b3259205e9d7e4cceef4f5733e34af26063342",
+    "prompts/reader_common.txt": "e1c5c7b55db258914c7515ddae5ccf3f74386f6488b45a3646de15564cb4c1c0",
+    "prompts/residual.txt": "9896d79a19fa1b05499dce8928ebe7252d2c92305b95438e87b79286510738f7",
+    "schemas/profile_response.schema.json": "23ec1693e19d3d0ff6c0b0dff36e7045e2bcb43728a835601f1dbe78e67c905d",
+    "schemas/residual_response.schema.json": "8fb01bd267afb7d566bbc04dbdb5da694817832ae7f8db60b3f3069b43c46e34"
+  }
+}

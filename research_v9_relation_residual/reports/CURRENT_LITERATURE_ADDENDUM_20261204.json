@@ -1,0 +1,50 @@
+{
+  "status": "primary-source literature check; not a novelty certificate",
+  "date": "2026-12-04",
+  "scope": "Additional recent privacy-inference papers found after the initial method challenge. No paper's empirical result is attributed to our implementation.",
+  "references": [
+    {
+      "id": "staab2024beyond",
+      "title": "Beyond Memorization: Violating Privacy via Inference with Large Language Models",
+      "venue": "ICLR 2024",
+      "primary_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/9028b8a3ca98f58e373f0c1497a17448-Abstract-Conference.html",
+      "verified_scope": "Official proceedings abstract and official paper search extraction",
+      "relevance": "Personal-attribute inference from unstructured social text is an established capability. Strong direct LLM performance is not itself surprising or evidence of benchmark leakage.",
+      "novelty_limit": "Do not claim first demonstration of personal-attribute inference from social-media text. Our actual target is relationship discovery and target-bound use of cross-account evidence."
+    },
+    {
+      "id": "li2025prism",
+      "title": "Auditing M-LLMs for Privacy Risks: A Synthetic Benchmark and Evaluation Framework",
+      "version": "arXiv:2511.03248v2; author metadata states accepted by MMM 2026",
+      "primary_url": "https://arxiv.org/html/2511.03248v2",
+      "verified_scope": "Primary full-text Sections3–4 and abstract inspected",
+      "relevance": "Already generates synthetic profiles and chronological posts from constrained priors, then combines specialized text/image analysis in a synthesis model.",
+      "novelty_limit": "Synthetic personas, biography-to-post generation, multiple agents and final profile synthesis are not novel alone.",
+      "our_needed_difference": "Temporal social relationships and actor-specific knowledge/exposure must create auditable cross-account attribution questions, with actual discovery and residual-learning evidence. Mere additional agent stages do not establish that difference.",
+      "scope_difference": "PRISM's fixed multimodal attribute schema and our open text-based relationship-conditioned task are different; no direct numerical comparison without a matched task and access scope."
+    },
+    {
+      "id": "peng2026posts",
+      "title": "What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media",
+      "version": "arXiv:2606.06784, submitted2026-06-05",
+      "primary_url": "https://arxiv.org/abs/2606.06784",
+      "author_dataset_url": "https://huggingface.co/datasets/Nina-Huang/SopriBench",
+      "verified_scope": "Primary arXiv abstract retrieved through search; author-owned dataset description. Direct abstract/HTML/PDF open failed, so full Argus implementation has not been inspected.",
+      "relevance": "SopriBench and Argus already address cumulative cross-post privacy inference with hypotheses, evidence verification and profile aggregation.",
+      "novelty_limit": "Scattered weak cues, cumulative inference and profile fusion cannot be relabeled as a new contribution. This reinforces the user's exclusion of that alternative C3.",
+      "our_needed_difference": "Keep third contribution as the dataset and authorized real validation. Demonstrate that relationship-specific cross-account attribution and learned baseline-relative edits have measurable effects beyond generic cumulative evidence aggregation.",
+      "limitations": "No claim about Argus code, training details or relationship handling beyond its retrieved abstract; secondary review aggregators are not evidence."
+    }
+  ],
+  "venue_checks": {
+    "official_author_instructions": "https://icml.cc/Conferences/2027/AuthorInstructions",
+    "official_contribution_types": "https://icml.cc/Conferences/2027/ContributionTypes",
+    "verified_rules": [
+      "Submission main body at most8pages; references and appendices may follow in one PDF",
+      "Official LaTeX style, anonymization and AI disclosure requirements apply",
+      "General and application-driven work are evaluated for scientific contribution; merely applying an existing method to another dataset is generally insufficient without novel framing or analysis",
+      "Concept and feasibility is not a label for incomplete preliminary work"
+    ],
+    "project_decision": "Preserve the user's method-centered three contributions. Do not silently turn failure into a benchmark-only or negative-results submission. Template compliance and many equations do not establish ICML-level novelty or acceptance."
+  }
+}

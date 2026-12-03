@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "source_hashes_unchanged": 194,
+  "outer_folds": 408,
+  "held_out_world_absent_from_every_training_set": true,
+  "oof_predictions_unique": 12240,
+  "learned_prediction_values_independently_recomputed_from_saved_weights_or_trees": 7920,
+  "maximum_absolute_replay_error": 5.551115123125783e-17,
+  "no_new_fitting": true,
+  "no_new_predictor_calls": true
+}

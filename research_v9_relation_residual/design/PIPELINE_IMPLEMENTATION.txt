@@ -1,0 +1,154 @@
+V9 PUBLIC READER AND RESIDUAL PIPELINE — IMPLEMENTED PLUMBING, UNEXECUTED EXPERIMENT
+
+Governing empirical protocol: EXPERIMENT_PROTOCOL_V9.json v3, frozen before V9 readers,
+SHA256 a8d6d1d08eb2e7ed370632084e6ab406e91793a6615c55f0d946447fa51b76b7.
+Its 30-world/1,500-authored-actor plan, 10 development/6 selection/14 confirmation
+worlds, confirmed public reference coverage endpoint, 20-point goal and 2-point grounded
+precision margin govern actual experiments. Earlier 100-world examples in the method
+challenge are sample-size illustrations, not the adopted split. There is no guarantee
+of the target gain or narrow finite-sample nonregression certification.
+
+IMPLEMENTED FILES
+src/relation_frontier.py: observation firewall, complete visible frontier, public
+host/reply thread counts, activity-adjusted excess, reciprocity, persistence and lexical
+co-presence/role/reference flags; separate observed disclosure tie-break. These are
+descriptive public proxies already partly present in V8, not causal exposure estimates.
+Only acquire_account reveals unopened pages. Public lexical cues do not prove roles.
+Optional CPU logistic ranking accepts only declared-development personal-tie labels.
+Historical diagnostic models cannot select V9 acquisitions. No future profile-gain
+label, hidden role or true exposure is accepted by online ranking.
+
+src/profile_pipeline.py: prepare actual-reader jobs from the complete account API;
+validate/retain actual responses; extract public role-aware edit features; fit an audited
+CPU utility model through an explicit offline command; score and apply root residual
+ledger edits. No reader/model API is called automatically. No real execution is fabricated.
+
+prompts/reader_common.txt and baseline.txt/direct_refine.txt/rarr.txt/residual.txt:
+all complete public evidence and all five targets; one shared first pass, then one actual
+fresh low-reasoning reader per second-stage arm. Same evidence and same model-stage count;
+actual read bytes, output tokens/bytes, latency and CPU remain distinct resource measures.
+No high-reasoning reader supplies hidden prediction features. Independent high auditors
+are a separate evaluation/supervision cost and their labels never enter reader inputs.
+
+schemas/profile_response.schema.json and residual_response.schema.json: open-vocabulary
+attributes/assertions/time/modality; only three broad profile families. Evidence retains
+exact quote, asserted subject, target binding and explanation, time binding and explanation,
+route, contradiction and dependency group. Mechanical anchors are not semantic validation.
+There is no separate mandatory event-alignment output or fixed trait checklist.
+
+PROSPECTIVE COMPACT RELATION FORMAT (DECIDED BEFORE ANY V9 READER)
+Response acquaintance={source_order,target_order,scores}. source_order is every visible
+public_world.actors actor_id in its supplied order, target_order is public_world.targets
+in exact order, and scores is the full rectangular matrix. Each nonself pair requires
+its actual finite reader score in [0,1]; only self cells are null. No default acquaintance
+score or dropped hard pair is accepted. With 50 actors and five targets this gives 245
+actual scores and five null self cells.
+
+Detailed relations are sparse assessed role distributions with source/target IDs,
+evidence, joint-role hypotheses, weights and explicit known/unknown temporal intervals.
+role_default_status='not_assessed' is required. An omitted role is a typed-role abstention,
+never no-personal-tie or confirmed-personal, and counts as a failure where a typed answer
+is required. normalize_relation_output expands every score into a retained normalized
+relation row with role_status assessed/not_assessed. Unassessed rows have hypotheses=[];
+no prior is manufactured. A role-dependent edit needs an explicit assessed distribution
+and applicability for EVERY hypothesis. Direct-self edits need not invent a relation.
+Unknown personal role is distinct from no-personal-tie. Role weights and acquaintance
+scores are uncalibrated reader judgments; numerical score agreement is not proof of truth.
+All arms use this same compact format to avoid wasting output on 245 verbose role objects.
+
+COMMAND FLOW (EXAMPLES; NOT EXECUTED AS EXPERIMENTS)
+Run from the V9 directory. Replace angle-bracket placeholders with actual sealed public
+archive, committed target IDs, actual reader outputs and recorded execution metadata.
+
+python src/profile_pipeline.py prepare --archive <sealed-public-archive.json> \
+  --targets <t1> <t2> <t3> <t4> <t5> --endpoint common_archive \
+  --all-public-accounts --arm baseline --output-dir <new-baseline-job-dir>
+
+This writes input.json with every record, metadata.json without duplicate record bodies,
+complete source_shards partitioning the record list, acquired_packet.json, public_world.json,
+reader_prompt.txt and job.json. Shards are a full reading transport, never a selection cap.
+If a tool display truncates input.json, read metadata.json and EVERY shard. A reader unable
+to cover every source must return failed coverage, not pretend success. Actual tool reads
+and the self-reported coverage list are separate evidence; hashes are not provider attestation.
+
+Execute the prepared prompt in the actual fresh gpt-6.1-sol/low reader, retaining its raw
+JSON output and tool-read transcript. Its execution receipt must record execution_id,
+model='gpt-6.1-sol', reasoning_effort='low', fork_turns='none', exact input_sha256 from
+job.json and exact raw output_sha256. These are actual execution metadata, not values to
+invent. The pipeline does not independently attest the served provider model.
+
+python src/profile_pipeline.py ingest --job-dir <baseline-job> \
+  --response <actual-baseline-output.json> --execution-receipt <actual-receipt.json>
+
+For each second-stage arm direct_refine, rarr and residual, prepare a NEW job with exactly
+the same --archive/--targets/--endpoint/--all-public-accounts and --baseline-file pointing
+to the SAME actual B0 raw output. Then execute/ingest each actual fresh reader. RARR is a
+public-corpus research/minimal-revision adaptation with missing-claim search, not an exact
+reproduction of its original web-search system. No controls are evidence-deprived.
+
+Online secondary: omit --all-public-accounts, set --endpoint online, seed all targets and
+--auto-visits 4 with --account-budget 9 (five target pages plus four extra linked visits).
+The selector sees only acquired data. Explicit --accounts visits must already be visible
+in the frontier at that step. Whole pages are retained. Primary full-common-archive and
+online added-access results must remain separate. Byte budgets are not enforced by this
+version: account costs and actual record/input bytes are reported. Do not claim equal token
+cost or byte-constrained acquisition from the account-budget result.
+
+CPU TRAINING AND APPLICATION
+Prepare audited candidate rows: {world_id,candidate_id,features,utility_delta}; use
+namespaced old IDs such as v8:w01 to avoid collisions with new V9 worlds. The utility
+label counts correct added/lost and false added/removed from independent candidate audits,
+not anchor overlap or registry membership. Supported_unverified is not automatically false;
+confirmed public reference credit requires supported_true under the empirical protocol.
+An audit manifest records annotation_scope='audited_candidate_edit_deltas', raw_rows_sha256,
+exact world_ids and actual audit_execution_ids. Provenance fields do not prove semantics.
+
+python src/profile_pipeline.py fit --rows <audited-dev-rows.json> \
+  --audit-manifest <actual-audit-manifest.json> --declared-worlds <dev-world-ids...> \
+  --purpose development --folds <world-fold-count> --output-dir <new-fit-dir>
+
+This fits equal-world ridge edit utility and optional world-disjoint OOF predictions;
+it is explicitly fitted_not_validated. Historical_diagnostic fits cannot be represented
+as deployed V9 editors. Fit structure/penalties on development only; freeze policy hashes
+before independent selection/confirmation. Training calls are not silently prediction calls.
+
+python src/profile_pipeline.py apply --job-dir <ingested-residual-job> \
+  --model <fitted-dev-edit-model.json> --threshold <nonnegative-per-edit-margin> \
+  --output-dir <new-result-dir>
+
+The root ledger maximizes compatible bundle sum(predicted_delta - per-edit margin).
+Necessary negative-gain prerequisites remain eligible when they enable a beneficial bundle.
+Small components use exact selection; larger components use declared dependency-closure
+greedy without optimality claims. No-edit is feasible. Unchanged baseline claim objects and
+hashes remain exact; additions/replacements/withdrawals are explicit. Unknown semantic
+paraphrase duplicates and unsupported binding require independent audit, not string checks.
+
+No --model means exact baseline fallback. A fitted score/positive bundle is not a safety
+certificate. Finite-policy held-out paired-risk calibration is separately exposed in
+residual_learning.py; six selection worlds cannot certify a narrow .02 distribution-free
+margin. Application without actual execution metadata is blocked unless the explicit
+--allow-unverified-diagnostic switch is used; that output is marked diagnostic.
+
+OUTPUT AND FAILURE ACCOUNTING
+Ingest preserves raw output bytes before validation, including malformed JSON, missing
+coverage and invalid role/evidence rows. It writes a failure receipt and never silently
+repairs a measured reader. Valid outputs retain parsed JSON and normalized_relations.json.
+Prepared input, metadata, prompt, schema, all shards, world and baseline hashes are checked
+before ingestion/application. These checks establish local consistency, not provider
+attestation or actual semantic read coverage. Keep failed jobs and all retries in cost and
+performance denominators according to the frozen protocol.
+
+Normalized prediction objects retain target_ids including targets with no claims and
+are compatible with src/profile_evaluation.py. Do not mutate B0 merely to attach evaluator
+metadata. Independent arm-blind semantic audits and confirmed reference inventories are
+still required before profile evaluation. This implementation generates no audit verdicts.
+
+VERIFICATION STATUS
+12 frontier/pipeline analytical integration tests pass; 12 residual-learning tests pass.
+The combined tests directory additionally includes root's nine evaluation tests: 33 total
+passed at this handoff. Root's ledger tests are separate. Fixture fits/read responses are
+explicit analytical data and are NOT actual GPT jobs or empirical trained model evidence.
+No new V9 reader, corpus fit, performance result, private real-owner access or GitHub write
+was executed by this implementation task. Remaining work is actual sealed-language/audit
+completion, actual measured low-reader jobs, independent candidate supervision, fitted
+models, frozen-policy evaluation and private authorized real validation.

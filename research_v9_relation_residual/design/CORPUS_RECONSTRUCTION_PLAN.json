@@ -1,0 +1,172 @@
+{
+  "schema_version": "v9-corpus-structural-1",
+  "status": "structural_foundation_implemented; natural_language_authoring_and_independent_audit_pending",
+  "objective": {
+    "distinct_fictional_actors": 1500,
+    "independent_worlds": 30,
+    "actors_per_world": 50,
+    "public_posts": 9000,
+    "authored_public_comments": 22500,
+    "targets": "selected only after public language seal under separate frozen protocol"
+  },
+  "counting": "Registry actors, actors with authored language, sealed/audited actors, selected targets, worlds, posts and comments are separate counts. Empty skeletons and structural slots never count as language.",
+  "config": {
+    "worlds": 30,
+    "actors_per_world": 50,
+    "posts_per_world": 300,
+    "comments_per_world": 750,
+    "window_start": "2024-01-01T00:00:00Z",
+    "snapshot_at": "2026-11-30T23:59:59Z",
+    "activity_log_sigma": 1.1,
+    "view_log_sigma": 0.8,
+    "comment_log_sigma": 1.0,
+    "network_exposure_rate": 0.65,
+    "public_discovery_rate": 0.035,
+    "topic_discovery_gain": 2.5,
+    "pair_affinity_log_sigma": 1.2,
+    "silent_tie_probability": 0.17,
+    "silent_tie_multiplier": 0.04,
+    "withheld_fact_probability": 0.16,
+    "private_receipt_probability": 0.32,
+    "comment_profile_opportunity_probability": 0.31,
+    "target_directed_given_profile_opportunity": 0.34,
+    "conditional_shared_given_profile_opportunity": 0.2,
+    "historical_reference_probability": 0.2,
+    "post_thread_batch_size": 20,
+    "population_status": "designed fictional social micro-worlds; not platform prevalence"
+  },
+  "causal_order": [
+    "private ordinary biographies and relation intervals",
+    "private knowledge receipts and withheld disclosure policies",
+    "heavy-tailed activity, publication opportunities and actual exposure draws",
+    "comments conditional on recorded exposure",
+    "optional topic/discourse opportunities without target quotas",
+    "fresh original language with bounded actor knowledge",
+    "independent consistency and public-only support audit",
+    "complete public archive seal",
+    "target selection and model-independent observability stratification",
+    "reader experiments under separately frozen protocol"
+  ],
+  "world_structure": {
+    "unit": "closed 50-account fictional micro-world",
+    "younger_adults": 36,
+    "older_adults_with_independent_biographies": 14,
+    "family_origin_groups": 7,
+    "education_cohorts": 4,
+    "housing_groups": 12,
+    "work_contexts": 8,
+    "roles": [
+      "parent_of",
+      "partner_of",
+      "sibling_of",
+      "classmate_of",
+      "coworker_of",
+      "roommate_of",
+      "friend_of",
+      "online_contact_of"
+    ],
+    "overlap": "Family, education, housing, work and friendship can overlap. Relation validity intervals distinguish ended and current roles.",
+    "parent_policy": "Ordinary age, education, work and interests are generated for parents exactly as biographies, not inferred or overwritten from their children's targets or textual cues.",
+    "independence": "Actor IDs, relations, exposures, posts and comments never cross world boundaries. Online navigation remains inside the connected public archive for that world."
+  },
+  "authoring": {
+    "model_required": "gpt-6.1-sol / high, fresh author context; not yet executed by this builder",
+    "writer_unit": "whole world with 20-thread read shards; writer has broad world context and must obey per-slot ego knowledge contracts",
+    "cognitive_isolation_claim": false,
+    "output_schema": {
+      "record_id": "scheduled ID",
+      "text": "fresh language"
+    },
+    "template_policy": "No template-rendered social-media sentences. Structural topic/intent metadata is not completed language.",
+    "packet_classification": "private authoring only; not safe predictor input",
+    "audit": "Separate public-only support annotation and independent latent consistency review; actual execution receipts/hashes retained."
+  },
+  "disclosure_and_truth": {
+    "truth": "finite time-indexed latent fact registry",
+    "knowledge": "specific firsthand/private-conversation receipts, not unrestricted alter biography access",
+    "availability": "slot permission and optional anchors do not establish evidence",
+    "withheld": "A fact can be excluded from direct disclosure while related public clues may still support it. Unobservable truth is established only by independent audit and excluded from recoverable-error denominators.",
+    "source_categories": [
+      "target_self_statement_on_own_archive",
+      "target_authored_external_comment",
+      "other_person_target_directed_testimony",
+      "conditional_relational_transfer",
+      "unsupported_or_unobservable"
+    ]
+  },
+  "difficulty": {
+    "basis": "prospective exposure, missing disclosure, historical/current roles, overlapping roles, sparse public evidence, heavy-tailed archives and frequent topical non-acquaintances",
+    "baseline_independent": true,
+    "reader_score_selection_or_rewrite": "prohibited",
+    "main_distribution": "Natural opportunity sampling under explicit design assumptions, with no target evidence quotas; not a measured platform distribution.",
+    "targeted_diagnostics": {
+      "status": "specified_only_not_generated_or_counted_in_main",
+      "mechanisms": [
+        "frequent_non_acquaintance_vs_quiet_friend",
+        "former_vs_current_roommate_or_classmate",
+        "commenter_self_claim_vs_host_directed_claim",
+        "valid_shared_context_transfer_vs_nonshared_hobby_or_job",
+        "withheld_truth_vs_observable_negative"
+      ],
+      "reporting": "Separate case IDs, generation recipe, sample counts and endpoints. Never increase estimated prevalence or pooled main-corpus performance."
+    }
+  },
+  "acquisition": {
+    "public_projection": "actor ID, display name, handle, authored records, timestamps and reply links only",
+    "complete_account": "opening an account returns every owned post and every comment on those posts; all separately acquired external target comments retained with provenance",
+    "discovery_boundary": "unvisited accounts reveal no text; no latent relation labels, fact IDs, opportunity tags, exposure routes, targets or whole-graph metadata in predictor packets",
+    "endpoints": "common complete archive extraction and end-to-end discovery scored separately"
+  },
+  "splits": {
+    "development": [
+      "w01",
+      "w02",
+      "w03",
+      "w04",
+      "w05",
+      "w06",
+      "w07",
+      "w08",
+      "w09",
+      "w10"
+    ],
+    "selection_calibration": [
+      "w11",
+      "w12",
+      "w13",
+      "w14",
+      "w15",
+      "w16"
+    ],
+    "confirmation": [
+      "w17",
+      "w18",
+      "w19",
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24",
+      "w25",
+      "w26",
+      "w27",
+      "w28",
+      "w29",
+      "w30"
+    ],
+    "basis": "Root declared 10/6/14 world split independently of fixed generation seeds before readers; no actor overlap across splits."
+  },
+  "target_count": {
+    "per_world": 5,
+    "total": 150,
+    "candidate_pool_per_world": 50,
+    "selection": "uniform post-seal committed hash ranking; no score or support-label conditioning"
+  },
+  "limitations": [
+    "Designed micro-worlds and rates are not estimates of a social platform population",
+    "A large registry is not a large authored corpus",
+    "An omniscient model writer can violate per-actor knowledge despite a machine-checkable receipt contract",
+    "Independent semantic audits and human plausibility checks are still needed",
+    "Public-only observability annotations and relationship evidence labels do not exist at structural-build time"
+  ]
+}

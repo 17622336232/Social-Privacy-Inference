@@ -1,0 +1,65 @@
+{
+  "status": "historical forensics, independently computed from preserved files",
+  "source_audit_sha256": "56b21e5c079e3e3cb8ce92c518de7df3d9b334b4802da1e6803baaa3f2afc606",
+  "versions": [
+    {
+      "version": "V4",
+      "actors": 1500,
+      "worlds": 50,
+      "targets": 200,
+      "posts": 12208,
+      "comments": 32232
+    },
+    {
+      "version": "V5 natural",
+      "actors": 1500,
+      "worlds": 50,
+      "targets": 200,
+      "posts": 12808,
+      "comments": 33032
+    },
+    {
+      "version": "V6",
+      "actors": 192,
+      "worlds": 24,
+      "targets": 48,
+      "posts": 520,
+      "comments": 1904
+    },
+    {
+      "version": "V7",
+      "actors": 192,
+      "worlds": 12,
+      "targets": 24,
+      "posts": 2736,
+      "comments": 8683
+    },
+    {
+      "version": "V8.2",
+      "actors": 384,
+      "worlds": 24,
+      "targets": 48,
+      "posts": 3909,
+      "comments": 8134
+    }
+  ],
+  "counting": "Paired views reuse identities and are not additional people. All reported actors have actual historical language. Fictional authored people are not real platform accounts.",
+  "v82_selection_headroom": {
+    "worlds": 4,
+    "targets": 8,
+    "references": 54,
+    "own_archive_sufficient": 46,
+    "external_required": 8,
+    "external_required_target_authored": 8,
+    "relationship_type_required": 0,
+    "observable_fine_role_pairs": 0,
+    "first_direct_calibrated_coverage": 0.9444444444444444,
+    "direct_refinement_calibrated_coverage": 0.9629629629629629,
+    "maximum_first_pass_absolute_gain": 0.05555555555555555,
+    "maximum_refined_absolute_gain": 0.037037037037037035,
+    "20_point_gain_possible_on_same_inventory": false
+  },
+  "method_limit": "Historical strength calibration changes accepted qualified claims; it is not newly discovered evidence. Coverage and emitted-claim precision have different denominators.",
+  "current_v9_plan": "See current prospective protocol:30worlds×50actors,10development/6selection/14confirmation; structural entries not completed language.",
+  "provenance_limit": "The exact historical9000-post/22500-comment claim and preservation of an earlier500 identities were not verified in the inspected canonical artifacts; not disproven."
+}

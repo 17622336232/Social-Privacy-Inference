@@ -1,0 +1,13 @@
+{
+  "amendment": "V1-to-V2",
+  "utc": "2026-12-03T10:41:41.063582+00:00",
+  "v1_sha256": "a7d571a2f1035a24d4eb317da9264f3e0c71926cae2fc81576294da8bb4f498c",
+  "v2_sha256": "c9b22f5f0375b48ccd0869d37699e61ba33de28a36fcec384ef8d5b2027322d6",
+  "prediction_outputs_exist": false,
+  "public_annotations_exist": false,
+  "reasons": [
+    "Public annotators need chosen targets to create target reference atoms without reading every person as a target. Authors still never see selected targets.",
+    "Explicitly include previously registered ID/shift confirmation strata.",
+    "Isolate method mechanism against same-public-statistics prompt."
+  ]
+}

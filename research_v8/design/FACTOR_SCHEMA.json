@@ -1,0 +1,366 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public relation evidence factors v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "relations",
+    "claims",
+    "conflicts"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "relation-evidence-v1"
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "source_id",
+          "target_id",
+          "acquaintance_score",
+          "type_hypotheses",
+          "evidence_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "acquaintance_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "type_hypotheses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "types",
+                "weight"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "types": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "parent_of",
+                      "child_of",
+                      "sibling_of",
+                      "cousin_of",
+                      "relative_of",
+                      "roommate_of",
+                      "classmate_of",
+                      "coworker_of",
+                      "friend_of",
+                      "acquaintance_of",
+                      "unknown"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "weight": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "start_at": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "end_at": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "uniqueItems": true
+                }
+              }
+            },
+            "minItems": 1
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "target_id",
+          "family",
+          "attribute",
+          "value",
+          "assertion",
+          "modality",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "family": {
+            "enum": [
+              "basic_attribute",
+              "personal_characteristic",
+              "experience"
+            ]
+          },
+          "attribute": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {},
+          "assertion": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "end_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "temporal_kind": {
+            "enum": [
+              "at_time",
+              "interval",
+              "past_unspecified",
+              "unknown"
+            ]
+          },
+          "modality": {
+            "enum": [
+              "completed",
+              "current",
+              "ongoing",
+              "planned",
+              "conditional",
+              "cancelled",
+              "unknown"
+            ]
+          },
+          "epistemic_ceiling": {
+            "enum": [
+              "supported",
+              "probable"
+            ]
+          },
+          "conflict_key": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "source_ids",
+                "route",
+                "polarity",
+                "binding",
+                "content",
+                "time_match"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                },
+                "route": {
+                  "enum": [
+                    "direct_self",
+                    "target_testimony",
+                    "joint_event",
+                    "attribute_transfer",
+                    "domain_practice"
+                  ]
+                },
+                "polarity": {
+                  "enum": [
+                    "support",
+                    "contradict"
+                  ]
+                },
+                "binding": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "content": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "time_match": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "relation_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "applicability": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "array",
+                    "items": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                },
+                "nonpersonal_applicability": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "dependency_keys": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "uniqueItems": true
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim_ids",
+          "reason"
+        ],
+        "properties": {
+          "claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  "x-semantic-validation": [
+    "type weights sum to one",
+    "each interval lower <= upper",
+    "all referenced sources exist in acquired packet",
+    "relation_id and hypothesis_id links valid",
+    "claim target is an experimental target",
+    "never interpret source_id of relation as a document id"
+  ]
+}

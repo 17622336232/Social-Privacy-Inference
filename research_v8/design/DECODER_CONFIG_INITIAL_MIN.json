@@ -1,0 +1,10 @@
+{
+  "probable_threshold": 0.45,
+  "supported_threshold": 0.78,
+  "conjunction": "min",
+  "relation_marginalization": true,
+  "dependency_grouping": true,
+  "temporal_weighting": true,
+  "conflict_decoding": true,
+  "exact_component_limit": 24
+}

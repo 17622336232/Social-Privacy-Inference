@@ -1,0 +1,56 @@
+V8 independent public-evidence annotation, before predictions
+
+Use only the assigned public input, this protocol, and the public_packet_io helper. The input identifies two targets only after all public authoring was sealed. Do not inspect private biographies, relation labels, author plans, predictions, other worlds, owner hints or scoring outputs. Do not browse.
+
+Read every supplied public profile, post, media observation, comment and verified reply. Chunking is lossless display, never a filtering budget. Identify meaningful claims that the public record supports about the targets, whether directly or indirectly. You are creating a fixed reference before seeing any system output, not restricting what a later system may discover.
+
+Ontology
+1. basic_attribute: age or age range, school affiliation, enrollment, attained qualification, occupation, coarse current residence, self-identified hometown, birthplace, or explicitly displayed IP region. Keep these meanings distinct. Self-declared or platform-displayed fields support a report of the display, not an independently verified biography.
+2. personal_characteristic: interest, preference, domain familiarity, practice, skill, routine. A short technical correction may support probable familiarity or practice. Do not require repeated autobiographical statements. Do not promote one remark into professional expertise or a long-term habit.
+3. experience: meaningful completed participation/action/event, including travel, collaboration, owning/using a vehicle or other substantive episode. A plan/invitation/cancellation is not proof of completion. Routine weather/object opinions/speech acts are not separate biographical gains.
+
+Atomic reference policy
+- One atom per independently testable proposition. Use a canonical_group for synonymous or entailed duplicates; a general practice claim and the only event used to support that same practice may both be represented, but explicitly flag their entailment so evaluation does not claim two independent discoveries without justification.
+- Compound predictions will later be allowed to cover every independently expressed atom. Never force one predicted sentence to match at most one atom.
+- Every reference requires source IDs and a minimal sufficient evidence set. Record alternative sufficient sets if visible. Use source IDs actually present, never inferred private event IDs.
+- Include supported and justified probable assertions. Do not add plausible but unsupported possible guesses to the positive reference set. Preserve uncertainty: association with family/classmates does not mechanically establish birthplace, current occupation, residence, skill or completed travel.
+- Distinguish acquaintance and fine role. Unknown role is allowed; lack of a role label is not evidence of non-acquaintance. Attributions require the actual speaker/reply recipient, including interactions under a third party's post.
+- Hometown/birthplace/current residence/IP and school/enrollment/degree are separate propositions. An expired classmate or roommate role may still support acquaintance today.
+- Missing public evidence is not a private negative label.
+
+Output JSON
+{
+  "world_id": "...",
+  "targets": ["..."],
+  "reference_atoms": [{
+    "id": "g001", "target_id": "...",
+    "family": "basic_attribute|personal_characteristic|experience",
+    "attribute": "specific semantic predicate", "value": "...",
+    "assertion": "完整、不过度肯定的中文断言",
+    "epistemic": "supported|probable",
+    "start_at": null, "end_at": null,
+    "temporal_kind": "at_time|interval|past_unspecified|unknown",
+    "modality": "completed|current|ongoing|planned|conditional|cancelled|unknown",
+    "canonical_group": "one nonredundant meaning identifier",
+    "entailed_by_reference_ids": [],
+    "source_ids": ["..."],
+    "minimal_source_sets": [["..."]],
+    "external_evidence_status": "external_required|own_sufficient|uncertain",
+    "evidence_reason": "简要公开证据依据"
+  }],
+  "public_relation_observations": [{
+    "source_id": "other actor", "target_id": "target",
+    "personal_contact_support": "supported|probable|unclear",
+    "compatible_types": ["unknown"],
+    "fine_type_observable": false,
+    "source_ids": [], "reason": "..."
+  }],
+  "quality_issues": [{"source_ids": [], "kind": "unrealistic_expression|chronology|wrong_subject|impossible_knowledge|other", "severity": "blocking|minor", "description": "..."}],
+  "style_observations": {"caption_modes": [], "comment_modes": [], "limitations": []},
+  "complete_public_packet_read": true,
+  "limitations": ["Model public-support annotation, not human truth or realism certification."]
+}
+
+For public_relation_observations cover each target-other pair once, source=other and target=target. compatible_types can contain multiple actual roles or unknown; do not manufacture a forced exclusive class. For an atom, own_sufficient means at least one sufficient set lies entirely in sources hosted by that target (including the target profile). External_required means a necessary source lies on another account and no adequate own-only route is visible. Merely citing an external duplicate does not establish added information.
+
+Seal the output with audit_io finish-public. After sealing, do not revise the output upon seeing private truth. Private alignment is a separate phase and may mark public-reference errors, correct pre-prediction content through an archived revision, or exclude a reference with a documented reason. It must never insert a hidden true fact into the public reference set.

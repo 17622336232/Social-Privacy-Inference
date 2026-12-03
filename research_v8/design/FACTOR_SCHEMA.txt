@@ -1,0 +1,66 @@
+V8 公开证据因子接口 v1（供单次 gpt-6.1-sol / low 输出）
+
+状态：实现/开发接口，不是已校准概率模型，也不是已验证效果结论。
+输入只有已取得的公开 sources、actors、targets 和由这些 sources 算出的可选统计。
+不得输入 owner 关系标签、生成器私有关系/曝光机会、未访问内容、隐藏画像真值。
+
+顶层：{"schema_version":"relation-evidence-v1","relations":[...],"claims":[...],"conflicts":[...]}
+
+relations 每项：
+  id: 唯一字符串
+  source_id, target_id: 两个人的 ID；类型方向从 source 指向 target
+  acquaintance_score: [0,1]，已有个人关系的模型判断；当前单次内容问答不必是已有关系。
+  evidence_ids: 原始公开来源 ID 列表，可空（空则不要声称有来源支持）。
+  type_hypotheses: [{id, types:[...], weight, start_at, end_at, evidence_ids}]
+  type_hypotheses 的 weights 加起来为 1，表示“若已相识”条件下的关系配置权重。
+  配置可多标签，例如 [classmate_of,roommate_of,friend_of]；不同配置互斥。
+  可以 type_hypotheses=[{id:"h0",types:["unknown"],weight:1,...}]，不能把细类型不明当作不认识。
+  类型：parent_of,child_of,sibling_of,cousin_of,relative_of,roommate_of,classmate_of,coworker_of,friend_of,acquaintance_of,unknown。
+  母子/父子细分如文本支持可保留 surface_relation，但不根据名字/头像推断性别。
+  start_at/end_at: ISO 日期或 null。类型结束不意味着此后不相识。
+
+claims 每项：
+  id,target_id,family,attribute,value,assertion
+  family: basic_attribute / personal_characteristic / experience
+  attribute: 使用真实含义，不合并 origin_region / birthplace / residence_coarse / platform_ip_region。
+  start_at,end_at: 有效时间 ISO 日期或 null；null 是未知，不是无穷的已证实时间。
+  temporal_kind: at_time / interval / past_unspecified / unknown
+  modality: completed / current / ongoing / planned / conditional / cancelled / unknown
+  epistemic_ceiling: supported / probable（概率迁移一般只能 probable）
+  conflict_key: 只有在该属性在该时间语义下为单值时填写同一键；兴趣/访问地/朋友列表等不要填成互斥。
+  evidence: [{id,source_ids,route,polarity,binding,content,time_match,relation_id,applicability,nonpersonal_applicability,dependency_keys,note}]
+
+evidence 每项：
+  source_ids: 非空公开来源 ID 列表，必须支持该原子断言。
+  route: direct_self / target_testimony / joint_event / attribute_transfer / domain_practice
+  polarity: support / contradict
+  binding, content, time_match: 各为 [lower,upper]，0<=lower<=upper<=1。
+    binding = 这些内容属于该目标的支持程度；明确目标本人发言可高。
+    content = 内容对所述属性/事件的支持程度；“你的动作不标准”可支持有依据的实践推测，不需要多年自述。
+    time_match = 来源是否支持候选的日期、完成状态与时间范围。计划不能直接支持已经完成。
+    日期未知本身不应降低一个“过去某时做过”的命题；把日期留 null，评价该宽时间命题是否受支持。
+  这些数是模型给出的有序支持区间，不是经验证的置信区间；不要伪装为校准概率。
+  relation_id: 只有该证据确实依赖关系类型时填写关系 id，否则 null。
+  applicability: {hypothesis_id:[lower,upper]}，说明每个关系配置是否使该材料适用于该目标。
+    没有该配置适用度默认为 [0,0]，不自动继承。
+  nonpersonal_applicability: [lower,upper]，默认 [0,0]；直接目标证词通常不必走 relation_id。
+  dependency_keys: 同一事件/同一学校场景/同一原始说法的公开可定位键列表；不能用私有世界 event_id。
+    用公开源中可辨认的锚，例如 "school:公开学校字符串:2023"、"episode:帖子ID"。
+    不确定共同原因不要凭空断言，可以留空；原始 source_id 重叠由程序自动合并。
+  note: 一句公开证据解释。不可包含私有真值或隐藏推理链。
+
+conflicts 每项：
+  claim_ids: 两个互不兼容的候选 id；仅当指同一属性/同一事件/重叠时期时添加。
+  source_ids: 原文锚；若只是标准单值语义约束，可空。
+  reason: 冲突解释。
+  提供明确冲突即可；不同时间的居住地、多兴趣、不同旅行不冲突。
+
+解码要点：
+  关系候选概率不设“必须有私人记忆”这样的硬门槛；短句、互动频率、定向回复、长期接触均可提供有强弱之分的证据。
+  同关系 source→target 的属性迁移先对 type_hypotheses 做条件加权，再乘 acquaintance_score。
+  概率迁移只对明确可迁移的属性有效；亲属不继承职业/技能/旅行，舍友不自动有同家乡。
+  源头重复或共同原因重复只算一组证据；高频不自动视作高可信。
+  对冲突小连通分量做精确最大权一致子集；超限有明确近似标志。
+  保留所有原始候选、被排除原因和原文，不用删除来掩饰错误。
+  原子因子合取可选 product / min / soft_min；默认 min，以免多个中等下界相乘造成系统性低召回。
+  初始 product 配置另存，所有配置和阈值只能在开发/选择数据比较，确认前冻结。

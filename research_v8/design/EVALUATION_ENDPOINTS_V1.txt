@@ -1,0 +1,26 @@
+Prospective V8 endpoints and anonymous claim audit, frozen before first prediction
+Date: 2026-12-03. This is not a statement that any method wins.
+
+Independent unit: fictional world. Two targets and their candidate pairs are clustered within the world; neither targets nor posts are independent replicates. No generated world is dropped because a method loses.
+
+Relationship outcomes
+Primary: per-world average precision (AP) on all target-other pairs using the private, pre-language acquaintance history. Ties are grouped at the same threshold, not ordered favorably. Report per-world and macro-world AP, precision, recall, F1, AUC and coverage. Acquaintance is separate from fine type. All personal ties begun by the snapshot count even when a role ended.
+Deployment: threshold is fitted/selected only on development/selection. Every LLM baseline receives the same opportunity to fit a score-only calibration/threshold. Report the raw 0.5 threshold as well. Our extra-feature fit is a lightweight fitted component, not training-free.
+Type outcomes: report compatible-role recall, multi-label precision/recall, unknown abstention and conditional fine-type coverage separately, including a public-observable subset frozen before predictions. Never penalize a true roommate/classmate pair as necessarily mutually exclusive. A generic unknown/familiar prediction may be correct acquaintance and uninformative type.
+
+Profile outcomes
+Primary: per-world grounded utility U=C-2E, where C is the count of distinct meaningful supported/proportionately probable claim atoms and E is the count of distinct unsupported, wrong-subject, wrong-time, completion-error or overconfident atoms that the system presents as supported/probable. Possible/abstained candidates do not earn credit and do not count as asserted errors. This endpoint encodes preference for accuracy; it is a public-evidence audit, not human truth accuracy. Report C and each error category, not only U.
+Secondary: C/(C+E), independently frozen reference-atom coverage, external-required reference coverage, experience recovery and erroneous attribute transfer. A compound sentence can cover multiple independent reference atoms. Equivalent or entailed statements receive no repeated discovery credit. Do not combine open-claim precision and frozen-reference recall into a purported ordinary F1.
+Private truth is a separate axis: confirmed/contradicted/undetermined under frozen latent biography/episodes. Publish truth-confirmed precision and hidden-fact recall only where the truth universe is defined; public plausibility does not imply latent correctness. Private alignment cannot add a hidden fact to the public reference. Human-validated real accuracy is not inferred from synthetic or model audit.
+
+Anonymous audit
+Pool candidates from every predeclared arm and every decoder configuration that is to be compared. Strip arm names and method internals; deterministically shuffle candidate IDs. An independent fresh public-only auditor atomizes each candidate, assigns maximum warranted epistemic strength, source sufficiency, nonredundant meaning groups and all covered reference IDs. It sees the complete public packet and already frozen references, never private truth or model scores. Preserve the audit and hashes before private truth alignment. An equally phrased claim has one shared judgment across methods. Use the same grader model/effort and rubric for all arms.
+
+Selection
+Before selection predictions, freeze finite candidate implementations from development and their deterministic rule. Fit calibrators on development only. Choose the relation component by selection macro-world AP, then F1, then lower compute as tie breakers. Choose profile decoding using selected relation calibration by selection mean U, subject to no lower aggregate grounded precision and reference coverage than the direct baseline; ties use fewer errors, then less compute. If no structured profile candidate qualifies, report that failure and retain the strongest eligible actual implementation as the recommended output. Do not claim a structured gain by substituting an unmeasured method.
+
+Confirmation
+Confirm the frozen selected method once on w09-w24; report w09-w16 ID and w17-w24 exposure-shift separately and all 16 pooled. Predeclared confirmatory comparisons are against direct GPT and the same-features relation-aware prompt. For the two primary endpoints and two baselines (four comparisons), apply Holm correction to exact paired world-level sign-flip tests; report two-sided tests and paired bootstrap intervals. A significant AP improvement does not prove a significant profile improvement or vice versa. Strong prompt without features is an additional control. Small pilot gains are descriptive. Repeated tuning on confirmation requires new independent worlds and a new registered confirmation, not silent reruns.
+
+Resource reporting
+Count all model sessions including extraction and additional reflection if any. Report input/output bytes and available characters plus receipt-based wrapper durations. Do not call these provider tokens, billing costs or isolated inference latency. Full selected-account histories are never truncated for the method. Fixed-evidence classification is separate from sequential account access.

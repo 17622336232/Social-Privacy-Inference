@@ -1,6 +1,6 @@
 {
   "evidence_mode": "pre-submission",
-  "status": "checkpoint02 implementation and actual result audit; research readiness blocked",
+  "status": "checkpoint03_claims_traceable_scientific_gates_open",
   "evidence": {
     "profile_w01": {
       "path": "reports/PROFILE_READERS_W01_DEVELOPMENT.json",
@@ -14,7 +14,7 @@
     },
     "corpus_progress": {
       "path": "reports/CORPUS_LANGUAGE_PROGRESS.json",
-      "sha256": "99883d6a0b46e928d756d26890722fc97dca3b5f76746978fed3ef2a289100b7",
+      "sha256": "68e124ef314b8eaaca8bbda7a15287c91f1f7855e98e1a0d259933742c296000",
       "kind": "recorded_evidence"
     },
     "real_scope": {
@@ -71,6 +71,41 @@
       "path": "reports/METHOD_DEVELOPMENT_STATUS_02.json",
       "sha256": "2da22c7cda715ab0d4fabb92f20af5812f901e145ae4d010395e41857d5bea3b",
       "kind": "recorded_development_evidence"
+    },
+    "profile_w04_stage4": {
+      "path": "reports/PROFILE_READERS_W04_STRONG_INHERITED_STAGE4.json",
+      "sha256": "b5d21576e2a9da278428c1f05a13b513230b7146acdae3659652b877f9c0c892",
+      "kind": "recorded_development_evidence_or_source"
+    },
+    "probability_w04": {
+      "path": "reports/PROBABILITY_READER_W04_BASELINE_DEVELOPMENT.json",
+      "sha256": "e74b2e5fb238d67bc9d8b6a2e7387a63c36389e8ec473fd22966ac86a5516eac",
+      "kind": "recorded_development_evidence_or_source"
+    },
+    "query_concentration": {
+      "path": "reports/PROBABILITY_QUERY_CONCENTRATION_W04.json",
+      "sha256": "5e97bf91a0310297ae207845e348f5d5dd4191efb9a081adf23634faf8b6b67f",
+      "kind": "recorded_development_evidence_or_source"
+    },
+    "relation_nonlinear": {
+      "path": "reports/NONLINEAR_RELATION_RESIDUAL_DIAGNOSTIC.json",
+      "sha256": "f45026393498c1ebd8a5f33f2979320186c3dd44f1b58eeecea1ebf1a53a3ded",
+      "kind": "recorded_development_evidence_or_source"
+    },
+    "method_status03": {
+      "path": "reports/METHOD_DEVELOPMENT_STATUS_03.json",
+      "sha256": "18ee1e36670bb92975a19ff2af7fd1fed5f56ab1bbbd564657320344611f1d8f",
+      "kind": "recorded_development_evidence_or_source"
+    },
+    "generator_source": {
+      "path": "src/corpus_world.py",
+      "sha256": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+      "kind": "recorded_development_evidence_or_source"
+    },
+    "v92_design": {
+      "path": "design/V92_CORPUS_DESIGN_REVIEW.md",
+      "sha256": "f29d53893331bcb3e9ae52a116b8ac42b06acc8b92ae15691ef498412908a33a",
+      "kind": "prospective_design_not_implemented"
     }
   },
   "claims": [
@@ -178,6 +213,49 @@
       ],
       "allowed_strength": "This developmental sample",
       "forbidden": "all social datasets lack useful relations"
+    },
+    {
+      "id": "S11",
+      "claim": "Shared strong baseline stage4 has28/31 cores, matched GPT continuation30/31 and residual candidate oracle29/31 under one fresh blind audit.",
+      "type": "observed_development",
+      "evidence_ids": [
+        "profile_w04_stage4"
+      ],
+      "allowed_strength": "Within-audit one-world comparison; unchanged inherited output differs only in adjudication from prior reports.",
+      "forbidden": "oracle as achieved method gain or favorable audit substitution"
+    },
+    {
+      "id": "S12",
+      "claim": "One fixed seven-field GPT diagnostic matches29/35 values; all six wrong top1 values have confidence below0.5 and two fields are constant in the five-target sample.",
+      "type": "observed_development_diagnostic",
+      "evidence_ids": [
+        "probability_w04",
+        "query_concentration"
+      ],
+      "allowed_strength": "Single baseline; latent matches are distinct from independently grounded assertions.",
+      "forbidden": "method gain or proof all29 answers are publicly supported"
+    },
+    {
+      "id": "S13",
+      "claim": "Current generator has deterministic population/group shortcuts; new unwritten-world authoring is paused for a separate prospective design.",
+      "type": "data_validity_and_decision",
+      "evidence_ids": [
+        "generator_source",
+        "method_status03",
+        "v92_design"
+      ],
+      "allowed_strength": "Code property and openly development-informed redesign decision.",
+      "forbidden": "claimed fully blind redesign or completedV9.2 corpus"
+    },
+    {
+      "id": "S14",
+      "claim": "Nonlinear public-feature GPT-offset corrections do not outperform matched threshold-selected GPT F1 in the historical nested-world diagnostic.",
+      "type": "historical_diagnostic",
+      "evidence_ids": [
+        "relation_nonlinear"
+      ],
+      "allowed_strength": "These fixed exploratory variants, not universal impossibility.",
+      "forbidden": "fresh confirmation or profile improvement"
     }
   ],
   "claim_ids_are_not_contributions": true

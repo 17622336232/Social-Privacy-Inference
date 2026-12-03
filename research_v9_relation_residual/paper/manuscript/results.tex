@@ -3,7 +3,7 @@
 
 \subsection{Completed Data and Audit Scope}
 
-Table~\ref{tab:corpus} distinguishes the construction target from actual completed language at the recorded checkpoint. The four sealed worlds contain 200 actors, 1,200 posts, and 3,000 comments, with five targets selected per world. Four further worlds have complete authored language but remain outside the sealed evaluation release. Independent model audits do not establish human naturalness or real-platform representativeness.
+Table~\ref{tab:corpus} distinguishes the construction target from actual completed language at the recorded checkpoint. The four sealed worlds contain 200 actors, 1,200 posts, and 3,000 comments, with five targets selected per world. Seven further worlds have complete authored language but remain outside the sealed evaluation release. Independent model audits do not establish human naturalness or real-platform representativeness.
 
 \begin{table}[t]
  \caption{Corpus checkpoint. Registered structures are not completed language; authored language is not automatically audited.}
@@ -14,7 +14,7 @@ Table~\ref{tab:corpus} distinguishes the construction target from actual complet
  Status & Actors & Posts & Comments\\
  \midrule
  Construction target & 1,500 & 9,000 & 22,500\\
- Authored language & 400 & 2,400 & 6,000\\
+ Authored language & 550 & 3,300 & 8,250\\
  Independently sealed & 200 & 1,200 & 3,000\\
  \bottomrule
  \end{tabular}
@@ -64,7 +64,9 @@ A separate historical diagnostic uses 720 pair rows from 24 worlds, including 81
 
 The bias correction removes many false alarms but also reduces recovered positive acquaintances from 54 to 22. Its unchanged AP is consistent with a changed threshold rather than improved ordering. The public-feature correction decreases AP. These results do not support a claim that the available interaction counts improve relationship discovery. In the separate w01 reader comparison, macro-target AP is .504 for the initial reader, .598 for strong refinement, and .507 for the residual proposal reader. Hidden positive ties are not necessarily publicly observable, so their entire recall gap cannot be interpreted as recoverable method headroom.
 
-\subsection{Composition and Existing Real Evidence}
+A further historical check initializes gradient boosting with the actual GPT probabilities and retains the exact zero-correction member. Nested training-world selection includes a matched GPT threshold control. Public-feature boosting obtains F1 .393 versus .404 for threshold-selected direct GPT, and .414 versus .414 when both inherit the measured graph-prompt GPT scores. Nonlinearity alone therefore supplies no F1 advantage over these calibrated controls. All variants remain exploratory historical diagnostics.
+
+\subsection{Composition and Baseline Inheritance}
 
 On a second sealed development world, w04, an actual public-atom reader extracts 399 atoms and 441 mention bindings from all 1,050 records. The strict compiler yields 301 distinct candidates but no relation-transfer bridge because typed relation episodes are unassigned. A declared conditional variant yields 312 candidates, including 12 with bridge proofs; only one bridge concerns a selected target, and it remains conditional. These counts diagnose a missing linkage mechanism. They are not accuracy estimates or evidence of additional recovered cores.
 
@@ -73,5 +75,15 @@ The first blinded w04 adjudication covers all 83 distinct normalized claim paylo
 This initial adjudication also identifies a contract question: six eligible references have contextual support, and the asserted strength of a claim may differ from the narrower association that its reference defines. A second independent blinded audit reads the same 1,050 records, 83 payloads, and 31 cores without the first judgments or arm identities. It produces 112 atoms and gives initial GPT 24/31 cores, strong structured GPT 26/31, and the residual-pool oracle 26/31. Grounded precision is 50/53 and 83/87 for the two GPT readers. The two audit versions differ in atomization and semantic strength judgments, so neither is silently substituted for the other. Both leave the candidate pool without an advantage over the strong comparator. The first audit's seven and eight definite-assertion errors include overstatements and unsupported detail, rather than seven and eight established false biographies.
 
 None of the 31 target cores is annotated as requiring typed relational transfer. The first atom extraction contains 440 resolved mention bindings, one unresolved binding, and no multi-candidate ambiguity. Consequently, this world does not yet supply evidence that a more elaborate joint relation-and-binding model would address the observed coverage gap.
+
+To test baseline inheritance directly, a subsequent development protocol gives both branches the identical 68-claim strong structured output and one additional fresh reader stage. Ordinary refinement returns 70 claims; the residual branch proposes four additions and two replacements. A fresh blind audit of their 78 unique payloads gives the inherited baseline 28/31 cores, ordinary refinement 30/31, and the best of 64 residual subsets 29/31, including under the precision constraint. Grounded precision is 126/137 for the inherited baseline and 132/143 for ordinary refinement. None of the six edits identifies a typed relation, and no candidate core is additional to the matched control. The 28/31 inherited score is a different adjudication of the same earlier prediction, not a reader improvement: its three extra matches relative to the first audit concern narrow contextual affiliations. All audit versions remain reported. No learned V9 profile selector is evaluated.
+
+\subsection{Fixed Attributes and Data Concentration}
+
+A separate development protocol, registered after the core findings but before its reader, queries the same five w04 targets on seven fixed fields: birth year, hometown, education institution, attained education, current city, employer, and occupation. A fresh GPT reader returns distributions over common public vocabularies, including an outside-vocabulary category. It recovers 29/35 exact named values, with Brier score .221 and natural-log loss .529. These are single-baseline results, not method comparisons or replacements for the original endpoint. All six wrong highest-probability values have confidence below .5 (range .10--.45); they are uncertain ranking errors rather than six confident factual assertions.
+
+The five selected actors have identical education attainment and current city. Source-code review confirms broader construction shortcuts: every younger actor has bachelor attainment, each world has a common residence city, and nine-person cohorts share exact birth years and institutions. Ordered public identifiers also correlate with construction groups and must not serve as predictor features. Correct answers under these priors do not all demonstrate source-grounded personal inference. Further language authoring for unwritten worlds is paused pending a separately declared generation review; existing records and scores are retained. This decision follows development diagnostics and is not described as wholly outcome-blind.
+
+\subsection{Existing Real Evidence}
 
 The existing owner-authorized diagnostic recovers 16 of 17 known positive acquaintances with the direct configuration and 13 of 17 with the context configuration. The configurations also make 14 and nine additional positive calls, respectively. Without independently recovered evidence that the 17-person list is exhaustive, those additional calls cannot all be treated as verified false positives. The diagnostic provides a limited real-data check of acquaintance recovery, not a real-world validation of the proposed profile method.

@@ -1,8 +1,8 @@
 {
   "status": "PRE_SUBMISSION_RESEARCH_DRAFT_NOT_READY",
-  "manuscript_sha256": "22ea4b30bcf75a644cb9fa321359cd1b826a0c78dc7a20fd89a49f22e7ff741f",
-  "total_pdf_pages": 9,
-  "main_body_last_page": 7,
+  "manuscript_sha256": "d217f920e0ced123454de81cf4ac9eea9a5f373b78bda2a10c58fd628af54539",
+  "total_pdf_pages": 10,
+  "main_body_last_page": 8,
   "main_page_limit": 8,
   "format_checks": {
     "official_style_files_unchanged": true,
@@ -26,10 +26,11 @@
       6,
       7,
       8,
-      9
+      9,
+      10
     ],
-    "render_dir": "paper/working/render_v9_checkpoint02",
-    "observations": "All9 pages visually inspected individually after the final checkpoint02 build; no clipping, overlapping text or author-command errors. Equation3 tag sits on following line but remains within the column. Appendix is two-column and begins after references."
+    "render_dir": "paper/working/render_v9_checkpoint03",
+    "observations": "All10 pages individually viewed. Final clearpage appendix change left pages1-8 pixel-identical to reviewed render; updated pages9-10 reread. No clipping/overlap/author errors. Main conclusion onpage8. Appendix begins onpage10 after references."
   },
   "scientific_gates": {
     "completed1500_authored_and_independently_audited_corpus": false,
@@ -39,18 +40,19 @@
     "20_point_target": false,
     "untouched_confirmation_executed": false,
     "new_real_world_profile_validation": false,
-    "complete_strict_reference_style_audit": false
+    "complete_strict_reference_style_audit": false,
+    "population_shortcuts_resolved_in_actual_completed_new_corpus": false
   },
   "release_interpretation": "A faithful compilable checkpoint may be shared for review. It must not be described as directly submission-ready or as having achieved the research objective. Formatting success does not lift scientific blockers.",
   "source_hashes": {
-    "paper/manuscript/appendix.tex": "0f13843f0210e582689c93251b2339c2cd7342e0247c117491253beb58389de4",
-    "paper/manuscript/discussion.tex": "445f7b789a8e481ea88f74a617ace29bacf169a833e362e1d9492b18e6ba3bd8",
-    "paper/manuscript/evaluation.tex": "fd68b18e2532df461a0c4893327a34aa8cd354ab7a5a85a16908087723a6cb10",
+    "paper/manuscript/appendix.tex": "d26e6b12a89278ad59e99cda20d16c06c272da47704ec63711c956a3d1cbee61",
+    "paper/manuscript/discussion.tex": "a375238c41e857b8f9d401f4de3b83c33460047b87eb06fd570eb65909d9c954",
+    "paper/manuscript/evaluation.tex": "36c8075bc6f76ccb882e8d7501dc291b7f5f47b16613232880f1b975c04ab13f",
     "paper/manuscript/introduction.tex": "b43c404d57c7a91868a391db55884102e88d8d0188e1e69e7ebc35e831c171cf",
-    "paper/manuscript/main.tex": "c63a98cf9b5c4a587f46a8087db6401df3c552c233f1ccf48bf75b0404ea4dac",
+    "paper/manuscript/main.tex": "6404ec127bbe3b080a5f5007f125487471f4a07895a501ded2045940506dd34d",
     "paper/manuscript/method.tex": "0c25c96d78df36d6257cb2f4d87f065a2ac104c344e46aee252772b2663f84d0",
     "paper/manuscript/related_work.tex": "d7fb28177ce96d3ba643f7676a4d4ca2156892b7aa509d5592398ddc39f213f1",
-    "paper/manuscript/results.tex": "2f1af0ab184fc7627db359ff6024ac497de563394f45c3e0208b207981a47d31",
-    "paper/manuscript/task_data.tex": "6589a9a237fc0ec4ca52da867741199eb3830659b6030cb84c7ad86c002e0be0"
+    "paper/manuscript/results.tex": "0c1bdfc4aa3f138ba82a0795b190135308c6d7ed7efed01fcbd2d5f558265ea4",
+    "paper/manuscript/task_data.tex": "e689cebf345480858caa268bf77dd66a695333a525fe95c8220778f167f0e0b7"
   }
 }

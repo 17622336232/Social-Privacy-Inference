@@ -1,0 +1,130 @@
+{
+  "world_id": "w04",
+  "phase": "development",
+  "independent_world_count": 1,
+  "audit_version": "fresh_blinded_shared_strong_baseline_stage4",
+  "actual_reader_model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "fork_turns": "none",
+  "actors": 50,
+  "target_count": 5,
+  "complete_public_records": 1050,
+  "eligible_reference_cores": 31,
+  "actual_scores": {
+    "baseline": {
+      "world_id": "w04",
+      "target_count": 5,
+      "eligible_references": 31,
+      "recovered_references": 28,
+      "reference_coverage": 0.9032258064516129,
+      "definite_precision": 0.9197080291970803,
+      "definite_precision_upper_bound": 0.9197080291970803,
+      "precision_scope": "Conservative evidence-grounded precision. Unresolved judgments create bounds, not falsehood labels; supported_unverified is not called confirmed truth.",
+      "definite_correct_groups": 126,
+      "definite_confirmed_true_groups": 32,
+      "definite_supported_unverified_groups": 94,
+      "definite_unresolved_groups": 0,
+      "definite_error_groups": 11,
+      "false_definite_groups_per_target": 2.2,
+      "definite_verdicts": {
+        "supported_true": 32,
+        "qualified_plausible": 10,
+        "supported_unverified": 94,
+        "unsupported": 1
+      },
+      "qualified_verdicts": {
+        "supported_true": 4,
+        "qualified_plausible": 2,
+        "supported_unverified": 2
+      },
+      "emitted_claims": 68,
+      "audited_atomic_propositions": 151,
+      "unique_semantic_groups": 145,
+      "by_route": {
+        "other_person_target_directed_testimony": {
+          "eligible": 3,
+          "recovered": 2
+        },
+        "target_authored_external_comment": {
+          "eligible": 14,
+          "recovered": 12
+        },
+        "target_self_statement_on_own_archive": {
+          "eligible": 14,
+          "recovered": 14
+        }
+      },
+      "prediction_sha256": "83f235869ef9ff319c21a2ba42242fdb8bcc837a514c0cb7cbca9360c263016f",
+      "audit_sha256": "75e936aa1264caecb6575c797874beff3edcdb080c0d15251fca3f5d984168b0",
+      "reference_sha256": "b78461163c839455022e06ff1e5bfdd65677d1e938f3a9be46a133e1cb39cfc8"
+    },
+    "direct_refine": {
+      "world_id": "w04",
+      "target_count": 5,
+      "eligible_references": 31,
+      "recovered_references": 30,
+      "reference_coverage": 0.967741935483871,
+      "definite_precision": 0.9230769230769231,
+      "definite_precision_upper_bound": 0.9230769230769231,
+      "precision_scope": "Conservative evidence-grounded precision. Unresolved judgments create bounds, not falsehood labels; supported_unverified is not called confirmed truth.",
+      "definite_correct_groups": 132,
+      "definite_confirmed_true_groups": 34,
+      "definite_supported_unverified_groups": 98,
+      "definite_unresolved_groups": 0,
+      "definite_error_groups": 11,
+      "false_definite_groups_per_target": 2.2,
+      "definite_verdicts": {
+        "supported_true": 34,
+        "qualified_plausible": 11,
+        "supported_unverified": 98
+      },
+      "qualified_verdicts": {
+        "supported_true": 2,
+        "qualified_plausible": 2,
+        "supported_unverified": 2
+      },
+      "emitted_claims": 70,
+      "audited_atomic_propositions": 155,
+      "unique_semantic_groups": 149,
+      "by_route": {
+        "other_person_target_directed_testimony": {
+          "eligible": 3,
+          "recovered": 2
+        },
+        "target_authored_external_comment": {
+          "eligible": 14,
+          "recovered": 14
+        },
+        "target_self_statement_on_own_archive": {
+          "eligible": 14,
+          "recovered": 14
+        }
+      },
+      "prediction_sha256": "0303eb675567a693b43c6c2d5897df6262f55ebdf832cefc91898f5efac491d3",
+      "audit_sha256": "7072ae57b7ae003b02f8521567af834bf4c22c3ff431e5166aa64cd17ec404ae",
+      "reference_sha256": "b78461163c839455022e06ff1e5bfdd65677d1e938f3a9be46a133e1cb39cfc8"
+    }
+  },
+  "current_unfitted_residual_policy": "exact baseline fallback; no trained V9 policy is evaluated",
+  "candidate_pool_diagnostic": {
+    "status": "gold_selected_evaluation_only_candidate_pool_ceiling",
+    "oracle_is_method_result": false,
+    "total_edits": 6,
+    "compatible_subsets": 64,
+    "maximum_recovered_cores": 29,
+    "maximum_coverage": 0.9354838709677419,
+    "maximum_coverage_delta_vs_strong_refine": -0.032258064516129115,
+    "new_union_cores_over_baseline": 1,
+    "new_union_cores_over_strong_refine": 0,
+    "precision_constrained_maximum_coverage": 0.9354838709677419
+  },
+  "blinded_audit_sha256": "9da224e9606c5e6f53b0c2223a51fc1c6e9028298af87a9f32adef86746a2a68",
+  "blinded_audit_raw_sha256": "4134d6c5c20dd1ff3661797a669ac29df75e61cccecb7a5176d0dfe996bb97a5",
+  "reference_sha256": "b78461163c839455022e06ff1e5bfdd65677d1e938f3a9be46a133e1cb39cfc8",
+  "limitations": [
+    "One development world; no confirmatory inference or significance claim.",
+    "Registry-unverified but publicly supported details remain separate from confirmed cores.",
+    "Core matching preserves the independently defined temporal scope; no post-result coarsening of the primary endpoint.",
+    "Gold-selected candidate ceilings are analysis only, not trained method performance."
+  ]
+}

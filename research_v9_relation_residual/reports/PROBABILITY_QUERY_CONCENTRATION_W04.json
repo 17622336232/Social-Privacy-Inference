@@ -1,0 +1,107 @@
+{
+  "status": "POSTHOC_DEVELOPMENT_DIAGNOSTIC_NOT_METHOD_RESULT",
+  "world_id": "w04",
+  "queries": 35,
+  "targets": 5,
+  "correct_named_values": 29,
+  "wrong_top1_values": 6,
+  "wrong_top1_confidences": [
+    0.1,
+    0.1,
+    0.13,
+    0.24,
+    0.42,
+    0.45
+  ],
+  "wrong_top1_below_half_probability": 6,
+  "fields": {
+    "birth_year": {
+      "known_labels": 5,
+      "distinct_values": 3,
+      "sorted_value_counts_without_names": [
+        2,
+        2,
+        1
+      ],
+      "sample_entropy_bits": 1.5219280948873621,
+      "hindsight_majority_share_not_a_baseline": 0.4
+    },
+    "hometown": {
+      "known_labels": 5,
+      "distinct_values": 2,
+      "sorted_value_counts_without_names": [
+        3,
+        2
+      ],
+      "sample_entropy_bits": 0.9709505944546686,
+      "hindsight_majority_share_not_a_baseline": 0.6
+    },
+    "education_institution": {
+      "known_labels": 5,
+      "distinct_values": 3,
+      "sorted_value_counts_without_names": [
+        2,
+        2,
+        1
+      ],
+      "sample_entropy_bits": 1.5219280948873621,
+      "hindsight_majority_share_not_a_baseline": 0.4
+    },
+    "attained_education": {
+      "known_labels": 5,
+      "distinct_values": 1,
+      "sorted_value_counts_without_names": [
+        5
+      ],
+      "sample_entropy_bits": -0.0,
+      "hindsight_majority_share_not_a_baseline": 1.0
+    },
+    "current_city": {
+      "known_labels": 5,
+      "distinct_values": 1,
+      "sorted_value_counts_without_names": [
+        5
+      ],
+      "sample_entropy_bits": -0.0,
+      "hindsight_majority_share_not_a_baseline": 1.0
+    },
+    "employer": {
+      "known_labels": 5,
+      "distinct_values": 3,
+      "sorted_value_counts_without_names": [
+        2,
+        2,
+        1
+      ],
+      "sample_entropy_bits": 1.5219280948873621,
+      "hindsight_majority_share_not_a_baseline": 0.4
+    },
+    "occupation": {
+      "known_labels": 5,
+      "distinct_values": 3,
+      "sorted_value_counts_without_names": [
+        2,
+        2,
+        1
+      ],
+      "sample_entropy_bits": 1.5219280948873621,
+      "hindsight_majority_share_not_a_baseline": 0.4
+    }
+  },
+  "constant_fields_in_this_five_target_sample": [
+    "attained_education",
+    "current_city"
+  ],
+  "limitations": [
+    "Five committed targets in one development world; empirical concentration is not the population distribution.",
+    "Hindsight majority shares use evaluation labels and are never reported as an actual trained/deployable baseline.",
+    "A correct latent value need not be publicly entailed; a wrong highest-probability value need not be a confident factual claim.",
+    "No cases, fields, denominators, labels or future corpus records are selected, removed or rewritten by this diagnostic.",
+    "Public recoverability requires separate semantic adjudication; missing public-core annotations do not prove impossibility."
+  ],
+  "input_raw_sha256": {
+    "queries": "163de19e55e5d014b6ebb4d2ff5c28123c6675ad1861836084db117b16097545",
+    "labels_private": "2f082a2201a3258f21f8335d020f8c23759c1100d74244d4d2b9dffdb59f6be6",
+    "score_private": "7e1cb6c35c4e96dff620bf0c276711b46bfe2a942e8e9dc6b670b5090ca19f40"
+  }
+}

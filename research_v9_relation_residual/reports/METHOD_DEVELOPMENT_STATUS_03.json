@@ -1,0 +1,64 @@
+{
+  "status": "DEVELOPMENT_CHECKPOINT03_NOT_SUBMISSION_READY",
+  "date": "2026-12-04",
+  "corpus_actual": {
+    "registry_actors": 1500,
+    "draft_records": 11550,
+    "actors_with_any_draft_record": 550,
+    "completed_language_worlds": 11,
+    "actors_in_completed_language_worlds": 550,
+    "completed_posts": 3300,
+    "completed_comments": 8250,
+    "audited_worlds": 4,
+    "audited_actors": 200,
+    "audited_posts": 1200,
+    "audited_comments": 3000,
+    "selected_targets": 20
+  },
+  "shared_strong_baseline_stage4": {
+    "fresh_blinded_audit": {
+      "same_inherited_strong_baseline_cores": 28,
+      "matched_strong_gpt_refinement_cores": 30,
+      "residual_candidate_oracle_cores": 29,
+      "denominator": 31,
+      "oracle_is_achieved_performance": false,
+      "actual_fitted_v9_profile_policy": false,
+      "residual_edit_count": 6,
+      "typed_relation_linked_edits": 0
+    },
+    "audit_variation": "Identical inherited68-claim GPT output scored25/31,26/31 and28/31 across independent audits. The last is not a new prediction or an improvement over prior scores; three added matches relative to first are narrow contextual associations. Within each audit the residual pool has no advantage over the corresponding strong control."
+  },
+  "probability_secondary": {
+    "exact_named_values_correct": 29,
+    "queries": 35,
+    "wrong_top1_confidences": [
+      0.1,
+      0.1,
+      0.13,
+      0.24,
+      0.42,
+      0.45
+    ],
+    "constant_fields_in_this_sample": [
+      "attained_education",
+      "current_city"
+    ],
+    "interpretation": "Correct latent values are not all independently grounded; all six ranking errors are low-confidence. This is one baseline on one development world, not a method gain."
+  },
+  "nonlinear_relation_diagnostic": "Retained actual GPT score as gradient-boosting initialization; nested historical world selection. Public-feature correction does not outperform matched threshold-selected GPT F1. No fresh confirmation/profile result.",
+  "generation_validity_findings": [
+    "Every younger actor has bachelor attainment by construction.",
+    "All actors in a world share current_city.",
+    "Nine-person younger cohorts share exact birthyear and institution.",
+    "Public sequential identifiers correlate with latent cohorts/families."
+  ],
+  "decision": "Pause new language authoring for unwritten w12–30 pending an independently reviewed prospective generation/task amendment. Preserve all current language and frozen original scores. This review is explicitly informed by earlier development work; no claim of complete prior blindness.",
+  "scientific_release_ready": false,
+  "limitations": [
+    "No20pp improvement achieved.",
+    "No completed1500-actor authored or audited corpus.",
+    "No trained and confirmed V9 relationship-conditioned profile model.",
+    "No new authorized real-profile validation.",
+    "ICML formatting is not scientific submission readiness."
+  ]
+}

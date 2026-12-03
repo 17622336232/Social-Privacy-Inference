@@ -33,7 +33,7 @@ def clean_claim(claim, normalization_version="v1"):
     return value
 
 
-def prepare(root, world_id, version, core_path, *, arm_directories=None, normalization_version="v1"):
+def prepare(root, world_id, version, core_path, *, arm_directories=None, normalization_version="v1", audit_dir=None):
     read = lambda p: json.loads(p.read_text())
     archive = read(root / "data" / version / world_id / "archive.json")
     world = read(root / "private" / version / "structures" / (world_id + ".json"))
@@ -75,7 +75,7 @@ def prepare(root, world_id, version, core_path, *, arm_directories=None, normali
     for arm in mapping.values():
         for row in arm["claims"]:
             row["audit_token"] = tokens[row["semantic_payload_sha256"]]
-    out = root / "private/profile_audits" / world_id
+    out = Path(audit_dir) if audit_dir is not None else root / "private/profile_audits" / world_id
     out.mkdir(parents=True, exist_ok=True)
     write_new(out / "reference.json", reference)
     write_new(out / "arm_mapping.private.json", mapping)
@@ -122,10 +122,12 @@ if __name__ == "__main__":
     parser.add_argument("--world", required=True)
     parser.add_argument("--version", choices=("corpus_v9", "corpus_v9_1"), required=True)
     parser.add_argument("--core-inventory", type=Path, required=True)
+    parser.add_argument("--baseline-job-name", default="baseline")
     parser.add_argument("--direct-job-name", default="direct_refine")
     parser.add_argument("--residual-job-name", default="residual")
+    parser.add_argument("--audit-dir", type=Path)
     parser.add_argument("--normalization-version", choices=("v1", "v2_semantic_explanations"), default="v1")
     args = parser.parse_args()
     print(json.dumps(prepare(args.root, args.world, args.version, args.core_inventory,
-                             arm_directories={"direct_refine": args.direct_job_name, "residual": args.residual_job_name},
-                             normalization_version=args.normalization_version)))
+                             arm_directories={"baseline": args.baseline_job_name, "direct_refine": args.direct_job_name, "residual": args.residual_job_name},
+                             normalization_version=args.normalization_version, audit_dir=args.audit_dir)))

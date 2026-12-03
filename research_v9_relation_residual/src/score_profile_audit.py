@@ -22,8 +22,8 @@ def read(path):
     return json.loads(Path(path).read_text())
 
 
-def score(root, world_id, *, audit_path=None, output_dir=None, report_path=None, audit_version="original_frozen"):
-    directory = root / "private/profile_audits" / world_id
+def score(root, world_id, *, audit_path=None, output_dir=None, report_path=None, audit_version="original_frozen", audit_dir=None):
+    directory = Path(audit_dir) if audit_dir is not None else root / "private/profile_audits" / world_id
     reference = read(directory / "reference.json")
     manifest = read(directory / "audit_manifest.json")
     mapping = read(directory / "arm_mapping.private.json")
@@ -196,10 +196,11 @@ if __name__ == "__main__":
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--world", required=True)
     parser.add_argument("--audit-path", type=Path)
+    parser.add_argument("--audit-dir", type=Path)
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--report-path", type=Path)
     parser.add_argument("--audit-version", default="original_frozen")
     args = parser.parse_args()
     print(json.dumps(score(args.root, args.world, audit_path=args.audit_path,
                            output_dir=args.output_dir, report_path=args.report_path,
-                           audit_version=args.audit_version), ensure_ascii=False, indent=2))
+                           audit_version=args.audit_version, audit_dir=args.audit_dir), ensure_ascii=False, indent=2))

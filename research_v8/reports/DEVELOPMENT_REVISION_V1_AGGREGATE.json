@@ -1,0 +1,167 @@
+{
+  "phase": "development",
+  "independent_worlds": 4,
+  "results": {
+    "first_direct__native": {
+      "C": 67,
+      "E": 31,
+      "mean_utility": 1.25,
+      "precision": 0.6836734693877551,
+      "refs": 56,
+      "refs_total": 81,
+      "external": 17,
+      "external_total": 27
+    },
+    "first_direct__supported_to_probable": {
+      "C": 91,
+      "E": 7,
+      "mean_utility": 19.25,
+      "precision": 0.9285714285714286,
+      "refs": 72,
+      "refs_total": 81,
+      "external": 22,
+      "external_total": 27
+    },
+    "first_graph_prompt__native": {
+      "C": 68,
+      "E": 17,
+      "mean_utility": 8.5,
+      "precision": 0.8,
+      "refs": 66,
+      "refs_total": 81,
+      "external": 20,
+      "external_total": 27
+    },
+    "first_graph_prompt__supported_to_probable": {
+      "C": 79,
+      "E": 6,
+      "mean_utility": 16.75,
+      "precision": 0.9294117647058824,
+      "refs": 73,
+      "refs_total": 81,
+      "external": 24,
+      "external_total": 27
+    },
+    "first_source_v3_semantic_overlap__native": {
+      "C": 66,
+      "E": 9,
+      "mean_utility": 12.0,
+      "precision": 0.88,
+      "refs": 64,
+      "refs_total": 81,
+      "external": 20,
+      "external_total": 27
+    },
+    "first_source_v3_semantic_overlap__supported_to_probable": {
+      "C": 68,
+      "E": 7,
+      "mean_utility": 13.5,
+      "precision": 0.9066666666666666,
+      "refs": 65,
+      "refs_total": 81,
+      "external": 21,
+      "external_total": 27
+    },
+    "graph_repair_strict_v1__native": {
+      "C": 70,
+      "E": 5,
+      "mean_utility": 15.0,
+      "precision": 0.9333333333333333,
+      "refs": 67,
+      "refs_total": 81,
+      "external": 21,
+      "external_total": 27
+    },
+    "graph_repair_strict_v1__supported_to_probable": {
+      "C": 72,
+      "E": 3,
+      "mean_utility": 16.5,
+      "precision": 0.96,
+      "refs": 68,
+      "refs_total": 81,
+      "external": 22,
+      "external_total": 27
+    },
+    "graph_repair_semantic_overlap__native": {
+      "C": 70,
+      "E": 5,
+      "mean_utility": 15.0,
+      "precision": 0.9333333333333333,
+      "refs": 67,
+      "refs_total": 81,
+      "external": 21,
+      "external_total": 27
+    },
+    "graph_repair_semantic_overlap__supported_to_probable": {
+      "C": 72,
+      "E": 3,
+      "mean_utility": 16.5,
+      "precision": 0.96,
+      "refs": 68,
+      "refs_total": 81,
+      "external": 22,
+      "external_total": 27
+    },
+    "graph_repair_family_prior__native": {
+      "C": 70,
+      "E": 5,
+      "mean_utility": 15.0,
+      "precision": 0.9333333333333333,
+      "refs": 67,
+      "refs_total": 81,
+      "external": 21,
+      "external_total": 27
+    },
+    "graph_repair_family_prior__supported_to_probable": {
+      "C": 72,
+      "E": 3,
+      "mean_utility": 16.5,
+      "precision": 0.96,
+      "refs": 68,
+      "refs_total": 81,
+      "external": 22,
+      "external_total": 27
+    },
+    "graph_refinement__native": {
+      "C": 71,
+      "E": 13,
+      "mean_utility": 11.25,
+      "precision": 0.8452380952380952,
+      "refs": 66,
+      "refs_total": 81,
+      "external": 20,
+      "external_total": 27
+    },
+    "graph_refinement__supported_to_probable": {
+      "C": 79,
+      "E": 5,
+      "mean_utility": 17.25,
+      "precision": 0.9404761904761905,
+      "refs": 72,
+      "refs_total": 81,
+      "external": 24,
+      "external_total": 27
+    },
+    "direct_refinement__native": {
+      "C": 79,
+      "E": 15,
+      "mean_utility": 12.25,
+      "precision": 0.8404255319148937,
+      "refs": 63,
+      "refs_total": 81,
+      "external": 18,
+      "external_total": 27
+    },
+    "direct_refinement__supported_to_probable": {
+      "C": 91,
+      "E": 3,
+      "mean_utility": 21.25,
+      "precision": 0.9680851063829787,
+      "refs": 71,
+      "refs_total": 81,
+      "external": 23,
+      "external_total": 27
+    }
+  },
+  "scope": "Same-round anonymous public-support audit, not private truth or human accuracy. Different audit rounds not deterministic effect estimates."
+}

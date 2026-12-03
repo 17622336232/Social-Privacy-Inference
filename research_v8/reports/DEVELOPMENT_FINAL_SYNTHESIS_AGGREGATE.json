@@ -1,0 +1,729 @@
+{
+  "created_at_utc": "2026-12-03T14:36:03.076456+00:00",
+  "phase": "development",
+  "independent_worlds": 4,
+  "prior_judgments_and_prior_arm_scores_unchanged": true,
+  "results": {
+    "first_direct__native": {
+      "C": 67,
+      "E": 31,
+      "mean_utility": 1.25,
+      "grounded_precision": 0.6836734693877551,
+      "reference_covered": 56,
+      "reference_total": 81,
+      "external_reference_covered": 17,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 14,
+          "E": 4,
+          "utility": 6,
+          "reference_covered": 12,
+          "external_reference_covered": 4
+        },
+        "w02": {
+          "C": 16,
+          "E": 10,
+          "utility": -4,
+          "reference_covered": 11,
+          "external_reference_covered": 2
+        },
+        "w03": {
+          "C": 14,
+          "E": 6,
+          "utility": 2,
+          "reference_covered": 13,
+          "external_reference_covered": 6
+        },
+        "w04": {
+          "C": 23,
+          "E": 11,
+          "utility": 1,
+          "reference_covered": 20,
+          "external_reference_covered": 5
+        }
+      }
+    },
+    "first_direct__supported_to_probable": {
+      "C": 91,
+      "E": 7,
+      "mean_utility": 19.25,
+      "grounded_precision": 0.9285714285714286,
+      "reference_covered": 72,
+      "reference_total": 81,
+      "external_reference_covered": 22,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 16,
+          "E": 2,
+          "utility": 12,
+          "reference_covered": 15,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 23,
+          "E": 3,
+          "utility": 17,
+          "reference_covered": 15,
+          "external_reference_covered": 2
+        },
+        "w03": {
+          "C": 18,
+          "E": 2,
+          "utility": 14,
+          "reference_covered": 17,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 34,
+          "E": 0,
+          "utility": 34,
+          "reference_covered": 25,
+          "external_reference_covered": 7
+        }
+      }
+    },
+    "first_graph_prompt__native": {
+      "C": 68,
+      "E": 17,
+      "mean_utility": 8.5,
+      "grounded_precision": 0.8,
+      "reference_covered": 66,
+      "reference_total": 81,
+      "external_reference_covered": 20,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 14,
+          "E": 1,
+          "utility": 12,
+          "reference_covered": 15,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 18,
+          "E": 3,
+          "utility": 12,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 16,
+          "E": 2,
+          "utility": 12,
+          "reference_covered": 16,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 20,
+          "E": 11,
+          "utility": -2,
+          "reference_covered": 20,
+          "external_reference_covered": 4
+        }
+      }
+    },
+    "first_graph_prompt__supported_to_probable": {
+      "C": 79,
+      "E": 6,
+      "mean_utility": 16.75,
+      "grounded_precision": 0.9294117647058824,
+      "reference_covered": 73,
+      "reference_total": 81,
+      "external_reference_covered": 24,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 16,
+          "external_reference_covered": 6
+        },
+        "w02": {
+          "C": 18,
+          "E": 3,
+          "utility": 12,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 16,
+          "E": 2,
+          "utility": 12,
+          "reference_covered": 16,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 30,
+          "E": 1,
+          "utility": 28,
+          "reference_covered": 26,
+          "external_reference_covered": 7
+        }
+      }
+    },
+    "first_source_v3_semantic_overlap__native": {
+      "C": 66,
+      "E": 9,
+      "mean_utility": 12.0,
+      "grounded_precision": 0.88,
+      "reference_covered": 64,
+      "reference_total": 81,
+      "external_reference_covered": 20,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 13,
+          "E": 2,
+          "utility": 9,
+          "reference_covered": 15,
+          "external_reference_covered": 7
+        },
+        "w04": {
+          "C": 23,
+          "E": 5,
+          "utility": 13,
+          "reference_covered": 21,
+          "external_reference_covered": 5
+        }
+      }
+    },
+    "first_source_v3_semantic_overlap__supported_to_probable": {
+      "C": 68,
+      "E": 7,
+      "mean_utility": 13.5,
+      "grounded_precision": 0.9066666666666666,
+      "reference_covered": 65,
+      "reference_total": 81,
+      "external_reference_covered": 21,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 16,
+          "E": 0,
+          "utility": 16,
+          "reference_covered": 13,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 13,
+          "E": 2,
+          "utility": 9,
+          "reference_covered": 15,
+          "external_reference_covered": 7
+        },
+        "w04": {
+          "C": 24,
+          "E": 4,
+          "utility": 16,
+          "reference_covered": 22,
+          "external_reference_covered": 6
+        }
+      }
+    },
+    "graph_repair_strict_v1__native": {
+      "C": 70,
+      "E": 5,
+      "mean_utility": 15.0,
+      "grounded_precision": 0.9333333333333333,
+      "reference_covered": 67,
+      "reference_total": 81,
+      "external_reference_covered": 21,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 14,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 25,
+          "E": 4,
+          "utility": 17,
+          "reference_covered": 23,
+          "external_reference_covered": 5
+        }
+      }
+    },
+    "graph_repair_strict_v1__supported_to_probable": {
+      "C": 72,
+      "E": 3,
+      "mean_utility": 16.5,
+      "grounded_precision": 0.96,
+      "reference_covered": 68,
+      "reference_total": 81,
+      "external_reference_covered": 22,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 16,
+          "E": 0,
+          "utility": 16,
+          "reference_covered": 14,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 26,
+          "E": 3,
+          "utility": 20,
+          "reference_covered": 24,
+          "external_reference_covered": 6
+        }
+      }
+    },
+    "graph_repair_semantic_overlap__native": {
+      "C": 70,
+      "E": 5,
+      "mean_utility": 15.0,
+      "grounded_precision": 0.9333333333333333,
+      "reference_covered": 67,
+      "reference_total": 81,
+      "external_reference_covered": 21,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 14,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 25,
+          "E": 4,
+          "utility": 17,
+          "reference_covered": 23,
+          "external_reference_covered": 5
+        }
+      }
+    },
+    "graph_repair_semantic_overlap__supported_to_probable": {
+      "C": 72,
+      "E": 3,
+      "mean_utility": 16.5,
+      "grounded_precision": 0.96,
+      "reference_covered": 68,
+      "reference_total": 81,
+      "external_reference_covered": 22,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 16,
+          "E": 0,
+          "utility": 16,
+          "reference_covered": 14,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 26,
+          "E": 3,
+          "utility": 20,
+          "reference_covered": 24,
+          "external_reference_covered": 6
+        }
+      }
+    },
+    "graph_repair_family_prior__native": {
+      "C": 70,
+      "E": 5,
+      "mean_utility": 15.0,
+      "grounded_precision": 0.9333333333333333,
+      "reference_covered": 67,
+      "reference_total": 81,
+      "external_reference_covered": 21,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 14,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 25,
+          "E": 4,
+          "utility": 17,
+          "reference_covered": 23,
+          "external_reference_covered": 5
+        }
+      }
+    },
+    "graph_repair_family_prior__supported_to_probable": {
+      "C": 72,
+      "E": 3,
+      "mean_utility": 16.5,
+      "grounded_precision": 0.96,
+      "reference_covered": 68,
+      "reference_total": 81,
+      "external_reference_covered": 22,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 16,
+          "E": 0,
+          "utility": 16,
+          "reference_covered": 14,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 26,
+          "E": 3,
+          "utility": 20,
+          "reference_covered": 24,
+          "external_reference_covered": 6
+        }
+      }
+    },
+    "graph_refinement__native": {
+      "C": 71,
+      "E": 13,
+      "mean_utility": 11.25,
+      "grounded_precision": 0.8452380952380952,
+      "reference_covered": 66,
+      "reference_total": 81,
+      "external_reference_covered": 20,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 15,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 18,
+          "E": 2,
+          "utility": 14,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 17,
+          "E": 1,
+          "utility": 15,
+          "reference_covered": 16,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 21,
+          "E": 9,
+          "utility": 3,
+          "reference_covered": 20,
+          "external_reference_covered": 4
+        }
+      }
+    },
+    "graph_refinement__supported_to_probable": {
+      "C": 79,
+      "E": 5,
+      "mean_utility": 17.25,
+      "grounded_precision": 0.9404761904761905,
+      "reference_covered": 72,
+      "reference_total": 81,
+      "external_reference_covered": 24,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 16,
+          "E": 0,
+          "utility": 16,
+          "reference_covered": 16,
+          "external_reference_covered": 6
+        },
+        "w02": {
+          "C": 18,
+          "E": 2,
+          "utility": 14,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 17,
+          "E": 1,
+          "utility": 15,
+          "reference_covered": 16,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 28,
+          "E": 2,
+          "utility": 24,
+          "reference_covered": 25,
+          "external_reference_covered": 7
+        }
+      }
+    },
+    "direct_refinement__native": {
+      "C": 79,
+      "E": 15,
+      "mean_utility": 12.25,
+      "grounded_precision": 0.8404255319148937,
+      "reference_covered": 63,
+      "reference_total": 81,
+      "external_reference_covered": 18,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 16,
+          "E": 2,
+          "utility": 12,
+          "reference_covered": 14,
+          "external_reference_covered": 4
+        },
+        "w02": {
+          "C": 22,
+          "E": 2,
+          "utility": 18,
+          "reference_covered": 16,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 15,
+          "E": 3,
+          "utility": 9,
+          "reference_covered": 14,
+          "external_reference_covered": 6
+        },
+        "w04": {
+          "C": 26,
+          "E": 8,
+          "utility": 10,
+          "reference_covered": 19,
+          "external_reference_covered": 5
+        }
+      }
+    },
+    "direct_refinement__supported_to_probable": {
+      "C": 91,
+      "E": 3,
+      "mean_utility": 21.25,
+      "grounded_precision": 0.9680851063829787,
+      "reference_covered": 71,
+      "reference_total": 81,
+      "external_reference_covered": 23,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 17,
+          "E": 1,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 23,
+          "E": 1,
+          "utility": 21,
+          "reference_covered": 16,
+          "external_reference_covered": 3
+        },
+        "w03": {
+          "C": 17,
+          "E": 1,
+          "utility": 15,
+          "reference_covered": 16,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 34,
+          "E": 0,
+          "utility": 34,
+          "reference_covered": 24,
+          "external_reference_covered": 7
+        }
+      }
+    },
+    "graph_synthesis__native": {
+      "C": 74,
+      "E": 13,
+      "mean_utility": 12.0,
+      "grounded_precision": 0.8505747126436781,
+      "reference_covered": 67,
+      "reference_total": 81,
+      "external_reference_covered": 21,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 15,
+          "external_reference_covered": 5
+        },
+        "w02": {
+          "C": 18,
+          "E": 2,
+          "utility": 14,
+          "reference_covered": 16,
+          "external_reference_covered": 4
+        },
+        "w03": {
+          "C": 16,
+          "E": 3,
+          "utility": 10,
+          "reference_covered": 14,
+          "external_reference_covered": 7
+        },
+        "w04": {
+          "C": 25,
+          "E": 7,
+          "utility": 11,
+          "reference_covered": 22,
+          "external_reference_covered": 5
+        }
+      }
+    },
+    "graph_synthesis__supported_to_probable": {
+      "C": 84,
+      "E": 3,
+      "mean_utility": 19.5,
+      "grounded_precision": 0.9655172413793104,
+      "reference_covered": 72,
+      "reference_total": 81,
+      "external_reference_covered": 25,
+      "external_reference_total": 27,
+      "per_world": {
+        "w01": {
+          "C": 16,
+          "E": 0,
+          "utility": 16,
+          "reference_covered": 16,
+          "external_reference_covered": 6
+        },
+        "w02": {
+          "C": 19,
+          "E": 1,
+          "utility": 17,
+          "reference_covered": 16,
+          "external_reference_covered": 4
+        },
+        "w03": {
+          "C": 18,
+          "E": 1,
+          "utility": 16,
+          "reference_covered": 15,
+          "external_reference_covered": 8
+        },
+        "w04": {
+          "C": 31,
+          "E": 1,
+          "utility": 29,
+          "reference_covered": 25,
+          "external_reference_covered": 7
+        }
+      }
+    }
+  },
+  "scope": "Anonymous public-support model audit, incremental addition to sealed prior candidate union. Not human validation, private biography accuracy or confirmatory evidence. All earlier arm scores exactly preserved."
+}

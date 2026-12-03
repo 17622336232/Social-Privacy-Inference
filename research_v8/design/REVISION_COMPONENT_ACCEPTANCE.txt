@@ -1,0 +1,46 @@
+Development implementation amendment, 2026-12-03; before revised output audits.
+
+Observed execution defects: V1 rejects the whole patch if one source actor is
+misbound. It also rejects literal date anchors inside posting_only time metadata,
+despite those anchors describing observed publication metadata rather than event
+time. These failures are preserved in the original finish receipts. The frozen
+V1 implementation, raw predictions and original outputs are unchanged.
+
+V2 accepts a date anchor only inside time.anchors when basis=posting_only and the
+complete literal quote equals the named public source date. It checks that
+metadata separately, validates all remaining primitive content under V1, restores
+the same original dates, and validates the resulting graph. It does not infer an
+event date, actor, completion state, or attribute from publication metadata.
+
+Review correction: scope is checked before stripping a date anchor from the V1
+content-validation view. An episode's posting date must name a source in the
+episode's originating public thread. A fact's posting date must name a source
+already cited by its primary content anchors or subject-binding anchors. A date
+from an unrelated source is rejected even when its literal value happens to be
+identical. The compatibility rule does not relax content, subject, action, role,
+state, qualifier or event-time provenance. It applies only to facts and episodes.
+
+Edits whose old or proposed records refer to one another's IDs are joined into
+dependency components. Duplicate addressed IDs are also in one component. In
+original operation order, a component is accepted only if the cumulative patch
+passes the same validator; otherwise its original graph records are retained.
+No prediction wording, field values, quotes, actor assignments or scores are
+rewritten by a human or another model. This is deterministic error containment,
+not semantic repair, a calibrated confidence procedure or a new theorem.
+
+The component tests reuse V1 fixture builders without inheriting V1 test methods,
+so inherited duplicates are not counted as distinct amendment checks. A connected
+component regression verifies that an individually valid fact replacement rolls
+back together with an invalid replacement of its referenced context, while an
+unrelated valid cue replacement is retained. Date-scope regressions cover both
+episode thread locality and fact content/subject-binding provenance.
+
+All components, accepted and rejected, are recorded. Every development world
+receives this same rule, including the world whose V1 patch was already valid.
+The three previously declared projection modes and both shared assertion policies
+are retained for diagnostic comparison. No public reference, audit judgment,
+private label or comparative score is consulted to accept a component.
+
+This is a development change motivated by execution failures, not a retrospectively
+preregistered treatment. The original strict transaction results remain reported.
+Selection and confirmation may use it only after a separate candidate freeze.

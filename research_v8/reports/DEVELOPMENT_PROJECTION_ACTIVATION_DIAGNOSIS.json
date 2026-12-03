@@ -1,0 +1,124 @@
+{
+  "created_at_utc": "2026-12-03T14:29:09.341499+00:00",
+  "worlds": [
+    {
+      "world_id": "w01",
+      "facts_extracted": 28,
+      "projectable_fact_count": 0,
+      "origin_region_facts": 0,
+      "fact_attributes": {
+        "platform_ip_region": 13,
+        "age": 4,
+        "occupation": 1,
+        "interest": 4,
+        "food_preference": 3,
+        "listening_preference": 2,
+        "photo_editing_preference": 1
+      },
+      "eligible_routes_before_time_checks": []
+    },
+    {
+      "world_id": "w02",
+      "facts_extracted": 30,
+      "projectable_fact_count": 0,
+      "origin_region_facts": 0,
+      "fact_attributes": {
+        "platform_ip_region": 12,
+        "age": 5,
+        "occupation": 2,
+        "likes": 1,
+        "sweetness_preference": 1,
+        "visual_style_preference": 1,
+        "composition_preference": 2,
+        "photo_brightness_preference": 1,
+        "music_playback_preference": 1,
+        "listening_preference": 1,
+        "gameplay_preference": 1,
+        "sound_preference": 1,
+        "rain_cycling_preference": 1
+      },
+      "eligible_routes_before_time_checks": []
+    },
+    {
+      "world_id": "w03",
+      "facts_extracted": 25,
+      "projectable_fact_count": 1,
+      "origin_region_facts": 0,
+      "fact_attributes": {
+        "platform_ip_region": 13,
+        "school_association": 1,
+        "age": 1,
+        "preference": 9,
+        "vehicle_equipment_use": 1
+      },
+      "eligible_routes_before_time_checks": [
+        {
+          "fact_id": "f5",
+          "relation_id": "r_a05_a09",
+          "attribute": "school_association",
+          "predicted_eligible_type_mass": 0,
+          "raw_acquaintance_score": 0.05,
+          "raw_weight_product": 0.0,
+          "synthetic_oracle_type_eligible": false,
+          "fact_has_absolute_time": false
+        },
+        {
+          "fact_id": "f5",
+          "relation_id": "r_a05_a12",
+          "attribute": "school_association",
+          "predicted_eligible_type_mass": 0,
+          "raw_acquaintance_score": 0.05,
+          "raw_weight_product": 0.0,
+          "synthetic_oracle_type_eligible": false,
+          "fact_has_absolute_time": false
+        }
+      ]
+    },
+    {
+      "world_id": "w04",
+      "facts_extracted": 13,
+      "projectable_fact_count": 1,
+      "origin_region_facts": 0,
+      "fact_attributes": {
+        "school_association": 1,
+        "education_attained": 1,
+        "activity": 1,
+        "current_education_status": 2,
+        "game_preference": 2,
+        "walking_preference": 2,
+        "food_preference": 1,
+        "music_preference": 2,
+        "music_listening": 1
+      },
+      "eligible_routes_before_time_checks": [
+        {
+          "fact_id": "f1",
+          "relation_id": "r_a06_a11",
+          "attribute": "school_association",
+          "predicted_eligible_type_mass": 0.95,
+          "raw_acquaintance_score": 0.97,
+          "raw_weight_product": 0.9215,
+          "synthetic_oracle_type_eligible": true,
+          "fact_has_absolute_time": false
+        },
+        {
+          "fact_id": "f1",
+          "relation_id": "r_a06_a13",
+          "attribute": "school_association",
+          "predicted_eligible_type_mass": 0.15,
+          "raw_acquaintance_score": 0.95,
+          "raw_weight_product": 0.1425,
+          "synthetic_oracle_type_eligible": true,
+          "fact_has_absolute_time": false
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "No origin_region fact was extracted in any of the four original source graphs. A family-origin transfer requires such an external premise; these runs cannot estimate its benefit.",
+    "Only two school_association facts were extracted, in w03 and w04. The report separates missing premises, relation-type mass and unknown times; no labels were added to any predictor.",
+    "Synthetic oracle type eligibility is an unexecuted-route diagnostic, not an oracle model score or a proof that a claim is supported by the public archive.",
+    "This diagnosis did not alter public wording, references, predictor outputs or the frozen selection candidates."
+  ],
+  "scope": "Post-development diagnosis; private synthetic roles used only to identify a missing stage, never as blind predictor input."
+}

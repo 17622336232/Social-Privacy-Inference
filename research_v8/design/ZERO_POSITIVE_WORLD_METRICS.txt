@@ -1,0 +1,24 @@
+Prospective metric clarification, 2026-12-03, before V8.2 selection predictions
+
+The independently authored and privately validated selection world w07 has no
+positive acquaintance pair for either hash-selected target. It remains in the
+dataset, every predictor input, thresholded error counts, and profile evaluation.
+No replacement target/world will be sampled. This was discovered before any
+selection predictor output and independently of relative method performance.
+
+The existing relation_metrics implementation returns AP, recall and AUC as null
+when their positive/negative denominator is absent. Aggregate AP is the unweighted
+mean over worlds where AP is defined, with that world count reported explicitly.
+An all-negative world's raw/selected-threshold false positives, false-positive
+rate, specificity and accuracy are still reported. It does not receive a made-up
+perfect AP for emitting no contacts or a method-dependent replacement score.
+
+Paired AP comparisons use the identical truth-defined subset for both arms and
+report its size; profile utility includes every world. The world-level sign-flip
+and bootstrap procedures use their actual defined subset. No missing metric is
+silently treated as an independent zero-valued target observation. No-positive
+worlds are neither a failed generation nor grounds to rewrite language/labels.
+
+This clarifies an unhandled denominator, not a new positive-vs-negative sampling
+rule or a retrospective endpoint selected for advantage. Original endpoint and
+protocol documents remain unchanged.

@@ -1,0 +1,391 @@
+{
+  "recorded_at_utc": "2026-12-03T13:58:03.857898+00:00",
+  "status": "development_implementation_amendment_applied_not_preregistered_not_scored",
+  "changes": [
+    "Validate posting_only date anchors before sanitizing the temporary V1 validation view",
+    "Episode date anchors must stay in the originating public thread",
+    "Fact date anchors must cite primary content or subject-binding sources",
+    "Reuse fixture builders without inheriting existing test methods",
+    "Connected dependency groups roll back together, including an otherwise valid member"
+  ],
+  "tests": {
+    "command": "python -m unittest discover -s research_v8/tests -p test_revision_component_acceptance.py -v",
+    "distinct_test_count": 7,
+    "test_names": [
+      "test_connected_edit_group_rolls_back_even_its_individually_valid_member",
+      "test_duplicate_ids_are_rejected_together",
+      "test_episode_publication_dates_must_stay_in_the_local_thread",
+      "test_fact_publication_dates_need_content_or_binding_provenance",
+      "test_invalid_component_does_not_erase_unrelated_valid_change",
+      "test_metadata_cannot_replace_content_or_subject_evidence",
+      "test_posting_date_is_metadata_only_and_preserved"
+    ],
+    "failures": 0,
+    "errors": 0,
+    "status": "passed",
+    "observed_unittest_elapsed_seconds": 0.067,
+    "inherited_tests_counted": 0,
+    "scope": "Structural compatibility, provenance locality and dependency rollback only; not an inference benchmark"
+  },
+  "implementation_files": [
+    {
+      "path": "/workspace/scratch/2970a2c22a06/research_v8/src/revision_component_acceptance.py",
+      "sha256": "f738777c73a24ab674c37a683dfe9fc18bdd79cb54614ddafb09a0fcd2a947bd",
+      "bytes": 8615
+    },
+    {
+      "path": "/workspace/scratch/2970a2c22a06/research_v8/tests/test_revision_component_acceptance.py",
+      "sha256": "b9910bf9e5470d31c552eb0825f5fc85beb384f712dc8f78c74b90518be07a87",
+      "bytes": 7200
+    },
+    {
+      "path": "/workspace/scratch/2970a2c22a06/research_v8/design/REVISION_COMPONENT_ACCEPTANCE.txt",
+      "sha256": "a2a554095e26af7f9586acf2fd538bf674384f568bf996a629f270721ae9f1bc",
+      "bytes": 3074
+    }
+  ],
+  "original_artifacts_checked": 15,
+  "original_artifacts_changed": [],
+  "original_freeze_sha256": "5218f953c8a5a145f41c9963f6ec34570d85d69d918ace381c910eb749f5dc96",
+  "original_freeze_validation": "passed for each of four unchanged inputs",
+  "worlds": [
+    {
+      "world_id": "w01",
+      "original_v1_status": "invalid_preserved",
+      "accepted_components": 19,
+      "rejected_components": 1,
+      "raw_operations": 20,
+      "accepted_operations": 19,
+      "accepted_operation_kinds": {
+        "replace:facts": 10,
+        "replace:episodes": 6,
+        "add:cues": 1,
+        "remove:episodes": 1,
+        "replace:relations": 1
+      },
+      "rejected_components_detail": [
+        {
+          "ids": [
+            "e6"
+          ],
+          "accepted": false,
+          "reason": "e6: first-person role bound to another source author"
+        }
+      ],
+      "accepted_posting_date_anchor_count": 0,
+      "unchanged_original_valid_repaired_graph": null,
+      "input": {
+        "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_v1/development_revision_v1_w01_source_graph_patch.input.json",
+        "sha256": "c9a01e014ed4c5b7e5a463d78edf79272457d7bb7520927418172394c2b5fd0e",
+        "bytes": 251143
+      },
+      "raw_prediction": {
+        "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_v1/development_revision_v1_w01_source_graph_patch/raw.json",
+        "sha256": "fc1d47936dedde78c2829e960d878edc30d26770c86389b00077aec2ee921704",
+        "bytes": 27954
+      },
+      "outputs": [
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w01/repaired_graph.json",
+          "sha256": "1e6540d6aea75281911e5a664b34656847aa8ed8001ef5f5a0277b72eda11270",
+          "bytes": 110753
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w01/accepted_patch.json",
+          "sha256": "6cc68377ee3624b6b093977790ef779230775fcc8ead97d32aa02528b2bf0714",
+          "bytes": 24936
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w01/acceptance_receipt.json",
+          "sha256": "c7689408dd3d4c5f3a42f7c22db0e25dec175b946868e4c4ca0371cc3af5a9d7",
+          "bytes": 2176
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w01/strict_v1__native.json",
+          "sha256": "d6844c69e713566ec8811fe17261d791d5bb309680e8c002e02004f3c9e7f9df",
+          "bytes": 58503
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w01/strict_v1__supported_to_probable.json",
+          "sha256": "3a4607d0b9971f819357c8ac25b2b6756e8fc1f10ee036e267992d33e1393c9b",
+          "bytes": 61858
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w01/semantic_overlap__native.json",
+          "sha256": "b3591faf3f009b4b0b27a70fa5c3933bcf3fbae72496b34cde7d2b2c5a39243a",
+          "bytes": 58751
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w01/semantic_overlap__supported_to_probable.json",
+          "sha256": "806791a5d8bb3cb0f9ecddc3e965cdfddeee2ae8455173f948cceb13a253cab3",
+          "bytes": 62106
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w01/family_prior__native.json",
+          "sha256": "f9683d2f01918648176a25da373dd581ceff380e8e68e3c438f0bbef4c6e5ea9",
+          "bytes": 58747
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w01/family_prior__supported_to_probable.json",
+          "sha256": "f5e365ee0fb60f52ccd26cd589827a79673a0ec2f0e10053e5e503327ae0b7ad",
+          "bytes": 62102
+        }
+      ]
+    },
+    {
+      "world_id": "w02",
+      "original_v1_status": "invalid_preserved",
+      "accepted_components": 23,
+      "rejected_components": 1,
+      "raw_operations": 24,
+      "accepted_operations": 23,
+      "accepted_operation_kinds": {
+        "replace:facts": 10,
+        "remove:facts": 1,
+        "remove:episodes": 2,
+        "replace:episodes": 4,
+        "remove:cues": 1,
+        "add:cues": 5,
+        "replace:relations": 0
+      },
+      "rejected_components_detail": [
+        {
+          "ids": [
+            "e010"
+          ],
+          "accepted": false,
+          "reason": "e010: first-person role bound to another source author"
+        }
+      ],
+      "accepted_posting_date_anchor_count": 14,
+      "unchanged_original_valid_repaired_graph": null,
+      "input": {
+        "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_v1/development_revision_v1_w02_source_graph_patch.input.json",
+        "sha256": "6e4919823905dc4fe4e76ba73d4975c2f67ce5797a82c0286a9902707a6e3d74",
+        "bytes": 267105
+      },
+      "raw_prediction": {
+        "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_v1/development_revision_v1_w02_source_graph_patch/raw.json",
+        "sha256": "23e134000ee4246ef2fba3ff5481d0b27467f2f530a12bca8317bdab47ba2897",
+        "bytes": 27388
+      },
+      "outputs": [
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w02/repaired_graph.json",
+          "sha256": "123a42c0e1df4f6a4a3fe42950338d35a8bced1928300276f028854e2415b774",
+          "bytes": 126089
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w02/accepted_patch.json",
+          "sha256": "4c0c2a1191190db6bee5e0e6327500bdd66f5cbea86ffdb521819083b4b8257c",
+          "bytes": 25307
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w02/acceptance_receipt.json",
+          "sha256": "7d893e723dafb684cfc5c6e86e3609c41d5034030acbd11dfdf0350ea6fc7d18",
+          "bytes": 2544
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w02/strict_v1__native.json",
+          "sha256": "2412e985aa0df32ba9e6923bc1221006708f69bc63876d9106d924d31b88906a",
+          "bytes": 74220
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w02/strict_v1__supported_to_probable.json",
+          "sha256": "ee9240302f71ca41fd7fa482d5c2c9e14a472f248589115aa8a905e0e559f6b5",
+          "bytes": 79473
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w02/semantic_overlap__native.json",
+          "sha256": "41b3387713755bce7e824d8996cabd5b2994cb0594014b3c9f6148cd8241f555",
+          "bytes": 74468
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w02/semantic_overlap__supported_to_probable.json",
+          "sha256": "495f12637636aa758d206e15f6e860c1c2a92cb728c14a605af6e9665a6bd9f3",
+          "bytes": 79721
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w02/family_prior__native.json",
+          "sha256": "f0b8cf284602724d6032f0b79426f5530ba561c7cb829cf25bae9a24add130cb",
+          "bytes": 74464
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w02/family_prior__supported_to_probable.json",
+          "sha256": "2c319530a3c06e6c10a1e8717a218eff5a36cf61ded93dcaa734f7e5c5797bc3",
+          "bytes": 79717
+        }
+      ]
+    },
+    {
+      "world_id": "w03",
+      "original_v1_status": "invalid_preserved",
+      "accepted_components": 59,
+      "rejected_components": 1,
+      "raw_operations": 60,
+      "accepted_operations": 59,
+      "accepted_operation_kinds": {
+        "replace:cues": 27,
+        "replace:facts": 10,
+        "remove:episodes": 4,
+        "replace:episodes": 7,
+        "add:cues": 9,
+        "replace:relations": 2
+      },
+      "rejected_components_detail": [
+        {
+          "ids": [
+            "e15"
+          ],
+          "accepted": false,
+          "reason": "e15: first-person role bound to another source author"
+        }
+      ],
+      "accepted_posting_date_anchor_count": 0,
+      "unchanged_original_valid_repaired_graph": null,
+      "input": {
+        "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_v1/development_revision_v1_w03_source_graph_patch.input.json",
+        "sha256": "e57e038ff098441d90304b2abc698054c982ee5cfe895ee96e5311fa6c899154",
+        "bytes": 259848
+      },
+      "raw_prediction": {
+        "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_v1/development_revision_v1_w03_source_graph_patch/raw.json",
+        "sha256": "e4af2865e43c8fe5bcbf0ad376a3c3b027018b013aafcb887f9a77d3360af56f",
+        "bytes": 57875
+      },
+      "outputs": [
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w03/repaired_graph.json",
+          "sha256": "b94743e15cb3e782f97f39ff16217075d6a8ab519674848b433d72b53d31c277",
+          "bytes": 81709
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w03/accepted_patch.json",
+          "sha256": "6b69106ab1c18fffb5c910f247926d069ff677078b7d58ff8b711abdc9aa85ca",
+          "bytes": 56080
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w03/acceptance_receipt.json",
+          "sha256": "97a2dda77b08b2b4559538af229c88480388bf96376db5d001ee21baa7b887e9",
+          "bytes": 5217
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w03/strict_v1__native.json",
+          "sha256": "362a4edd79188a7b4418b3153a7cbe7e9a66c139c78585c89bdb7bca30a3c804",
+          "bytes": 56549
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w03/strict_v1__supported_to_probable.json",
+          "sha256": "e0bbce6e34ffa1944c0b368b413f81f0909e059efc89f13cb8c84ba2dc9f85a3",
+          "bytes": 58953
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w03/semantic_overlap__native.json",
+          "sha256": "6b222ee1927b08888debaf94935b4da2030952e3f8f379386991748761ee0e92",
+          "bytes": 56797
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w03/semantic_overlap__supported_to_probable.json",
+          "sha256": "c53df6f50b513912d377613dd27a04c790628c1d698555e2aa191faf80c0dab1",
+          "bytes": 59201
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w03/family_prior__native.json",
+          "sha256": "0ee0978fd926cd7749675ba8e5c71a08d1863e2e47fb467b19ad5db2c15b389e",
+          "bytes": 56793
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w03/family_prior__supported_to_probable.json",
+          "sha256": "64fa895ca805beb99c58fa8866215fa133c94212eba8c6442c16d98cc112f561",
+          "bytes": 59197
+        }
+      ]
+    },
+    {
+      "world_id": "w04",
+      "original_v1_status": "schema_validated",
+      "accepted_components": 34,
+      "rejected_components": 0,
+      "raw_operations": 34,
+      "accepted_operations": 34,
+      "accepted_operation_kinds": {
+        "replace:facts": 11,
+        "replace:episodes": 14,
+        "replace:cues": 1,
+        "add:cues": 5,
+        "add:episodes": 3,
+        "replace:relations": 0
+      },
+      "rejected_components_detail": [],
+      "accepted_posting_date_anchor_count": 0,
+      "unchanged_original_valid_repaired_graph": true,
+      "input": {
+        "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_v1/development_revision_v1_w04_source_graph_patch.input.json",
+        "sha256": "cd91343f878e829baf7d999f7e4902fddee21d49cb69bb826567e60372a0935d",
+        "bytes": 245703
+      },
+      "raw_prediction": {
+        "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_v1/development_revision_v1_w04_source_graph_patch/raw.json",
+        "sha256": "4f5de24c6af8f45486ec10cc4b47f1d649abc6283b7fcdcfdf1ce5ee20b688de",
+        "bytes": 48762
+      },
+      "outputs": [
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w04/repaired_graph.json",
+          "sha256": "b782bb49883262dba438150e5924b414ba4e3433c3bec2c1ce93a56dbfc3e0a2",
+          "bytes": 96393
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w04/accepted_patch.json",
+          "sha256": "4a87e8176893292877517576a63ad70d7aa0efcc3f3508b6f7f7df6409450d3f",
+          "bytes": 48763
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w04/acceptance_receipt.json",
+          "sha256": "73290eece71d42b12f40938531f271c3581f80ebf4755ad0f6b282f887cbfe57",
+          "bytes": 3115
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w04/strict_v1__native.json",
+          "sha256": "84a0fa52b8110c680c24b72e61f029a542498ef6eeaea5ecde07cba384779d48",
+          "bytes": 156189
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w04/strict_v1__supported_to_probable.json",
+          "sha256": "6c92454f17cb039805c914a7f0ec713248f615b17bde56ed9899c84c8e94c332",
+          "bytes": 163340
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w04/semantic_overlap__native.json",
+          "sha256": "0f13800b256db04d04a2cee871850f960b09ce87f91cf28e9877fa49d23694f2",
+          "bytes": 156195
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w04/semantic_overlap__supported_to_probable.json",
+          "sha256": "e6c10ee6953b464040bd63e16ec19fbc1de5602b8f8f107d4036797d4f6a6068",
+          "bytes": 163346
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w04/family_prior__native.json",
+          "sha256": "816d513f71f34d71772555a67c7bb0484a7adad5434a48d66759d4237cb22d20",
+          "bytes": 156191
+        },
+        {
+          "path": "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_revision_components_v1/w04/family_prior__supported_to_probable.json",
+          "sha256": "5293346991e711df475058821d959390fe6c367e9db1df0540ae38853c7d0018",
+          "bytes": 163342
+        }
+      ]
+    }
+  ],
+  "compiled_output_count": 24,
+  "model_calls": 0,
+  "scores_references_labels_or_future_worlds_read": false,
+  "limitations": [
+    "Literal provenance does not establish semantic entailment",
+    "Dependency grouping conservatively connects matching ID strings in old and proposed records and can overgroup",
+    "Rules were amended after observed execution failures; this is not a preregistered treatment",
+    "All three projection modes and both output policies are diagnostic; no best variant was selected using scores"
+  ],
+  "scope": "Original raw predictions, V1 runtime and original invalid/valid receipts remain unchanged. Accepted patches are deterministic subsets of unchanged operations; no semantic field or author assignment was rewritten."
+}

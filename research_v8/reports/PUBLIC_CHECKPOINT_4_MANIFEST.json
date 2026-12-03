@@ -1,0 +1,85 @@
+{
+  "scope": "Source and non-sensitive fictional development aggregates; no real account content, owner labels, seeds or confirmation answers.",
+  "files": [
+    {
+      "path": "research_v8/README.md",
+      "sha256": "cad0d850df7f115aa85a4b30fe44d001ab2ac6b1ff13f815f49a1e2d3648f3cf",
+      "bytes": 8793
+    },
+    {
+      "path": "research_v8/src/revision_component_acceptance.py",
+      "sha256": "f738777c73a24ab674c37a683dfe9fc18bdd79cb54614ddafb09a0fcd2a947bd",
+      "bytes": 8615
+    },
+    {
+      "path": "research_v8/tests/test_revision_component_acceptance.py",
+      "sha256": "b9910bf9e5470d31c552eb0825f5fc85beb384f712dc8f78c74b90518be07a87",
+      "bytes": 7200
+    },
+    {
+      "path": "research_v8/src/claim_audit_extension.py",
+      "sha256": "a80d0883105a70b40627af95c87b28db923769506509d2121a76bc5b51a40a37",
+      "bytes": 7439
+    },
+    {
+      "path": "research_v8/src/prepare_graph_guided_synthesis.py",
+      "sha256": "b7206835e39459170f6f74406148eb29203c15dba0e21ae995adb580c4dcd7a9",
+      "bytes": 7168
+    },
+    {
+      "path": "research_v8/src/frozen_pipeline.py",
+      "sha256": "732a031d90a8e05c7b41798ea884b655d03ee3a33de431833120f45a62dffe50",
+      "bytes": 8724
+    },
+    {
+      "path": "research_v8/design/REVISION_COMPONENT_ACCEPTANCE.txt",
+      "sha256": "a2a554095e26af7f9586acf2fd538bf674384f568bf996a629f270721ae9f1bc",
+      "bytes": 3074
+    },
+    {
+      "path": "research_v8/design/FINITE_SELECTION_CANDIDATES_V1.json",
+      "sha256": "518dadc425e8c290606bce11d195c19edbae17bfe263c8c8f7c001832284dfca",
+      "bytes": 6864
+    },
+    {
+      "path": "research_v8/design/ZERO_POSITIVE_WORLD_METRICS.txt",
+      "sha256": "e4e4fefe4df84c95c78e66c07c58070e8ba95c716c12ab543f1a2ffe4c806a83",
+      "bytes": 1550
+    },
+    {
+      "path": "research_v8/reports/REVISION_COMPONENT_ACCEPTANCE_REVIEW.json",
+      "sha256": "a6136b87ba8aef966b2c9164690dad59be6f0c3f093264c9f7bc90bbe6281f3f",
+      "bytes": 18564
+    },
+    {
+      "path": "research_v8/reports/DEVELOPMENT_REVISION_RELATION_RESULTS.json",
+      "sha256": "379d6be50ef421ec2fb2d672b8a4b35825734f21c30abd2674a2400db82ecc13",
+      "bytes": 6763
+    },
+    {
+      "path": "research_v8/reports/DEVELOPMENT_REVISION_V1_AGGREGATE.json",
+      "sha256": "78a40c02fc04d7e3ee80d4f849943594b40d4f4e612d1881abed026db23370f7",
+      "bytes": 4020
+    },
+    {
+      "path": "research_v8/reports/DEVELOPMENT_FINAL_SYNTHESIS_AGGREGATE.json",
+      "sha256": "80fa246351f4f8ab7c6527ef67df47c2185d510bf5e6cacf9cd521ff75e6ee42",
+      "bytes": 18206
+    },
+    {
+      "path": "research_v8/reports/DEVELOPMENT_PROJECTION_ACTIVATION_DIAGNOSIS.json",
+      "sha256": "1a87b90d7bdad1cf5b81472305af97f614b831dc87eebe241f54bfe7f53588f3",
+      "bytes": 4226
+    },
+    {
+      "path": "research_v8/experiments/v82_selection/freeze_receipt.json",
+      "sha256": "7285f0828c6780cfd986b389c9da830ecd0596b1b9d1ba2a62ab3667caaa30c4",
+      "bytes": 12479
+    },
+    {
+      "path": "research_v8/experiments/v82_selection/protocol.json",
+      "sha256": "518dadc425e8c290606bce11d195c19edbae17bfe263c8c8f7c001832284dfca",
+      "bytes": 6864
+    }
+  ]
+}

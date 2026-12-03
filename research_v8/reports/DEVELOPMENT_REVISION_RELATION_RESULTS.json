@@ -1,0 +1,293 @@
+{
+  "scope": "Development only; fixed raw .5 threshold; no held-out claim",
+  "rows": [
+    {
+      "world": "w01",
+      "arm": "graph_repair",
+      "ap": 1.0,
+      "counts": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "tn": 26
+      },
+      "type": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "unknown_positive": 0,
+        "true_positive_pairs": 2,
+        "typed_positive_pairs": 2,
+        "compatible_positive_pairs": 2,
+        "micro_precision": 1.0,
+        "micro_recall": 0.6666666666666666,
+        "micro_f1": 0.8,
+        "compatibility_given_typed": 1.0
+      }
+    },
+    {
+      "world": "w01",
+      "arm": "graph_refinement",
+      "ap": 1.0,
+      "counts": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 0,
+        "tn": 22
+      },
+      "type": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "unknown_positive": 0,
+        "true_positive_pairs": 2,
+        "typed_positive_pairs": 2,
+        "compatible_positive_pairs": 2,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "compatibility_given_typed": 1.0
+      }
+    },
+    {
+      "world": "w01",
+      "arm": "direct_refinement",
+      "ap": 1.0,
+      "counts": {
+        "tp": 2,
+        "fp": 7,
+        "fn": 0,
+        "tn": 21
+      },
+      "type": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "unknown_positive": 0,
+        "true_positive_pairs": 2,
+        "typed_positive_pairs": 2,
+        "compatible_positive_pairs": 2,
+        "micro_precision": 1.0,
+        "micro_recall": 0.6666666666666666,
+        "micro_f1": 0.8,
+        "compatibility_given_typed": 1.0
+      }
+    },
+    {
+      "world": "w02",
+      "arm": "graph_repair",
+      "ap": 0.7916666666666666,
+      "counts": {
+        "tp": 3,
+        "fp": 6,
+        "fn": 0,
+        "tn": 21
+      },
+      "type": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "unknown_positive": 2,
+        "true_positive_pairs": 3,
+        "typed_positive_pairs": 1,
+        "compatible_positive_pairs": 1,
+        "micro_precision": 1.0,
+        "micro_recall": 0.3333333333333333,
+        "micro_f1": 0.5,
+        "compatibility_given_typed": 1.0
+      }
+    },
+    {
+      "world": "w02",
+      "arm": "graph_refinement",
+      "ap": 0.6555555555555556,
+      "counts": {
+        "tp": 2,
+        "fp": 7,
+        "fn": 1,
+        "tn": 20
+      },
+      "type": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "unknown_positive": 1,
+        "true_positive_pairs": 3,
+        "typed_positive_pairs": 2,
+        "compatible_positive_pairs": 2,
+        "micro_precision": 1.0,
+        "micro_recall": 0.6666666666666666,
+        "micro_f1": 0.8,
+        "compatibility_given_typed": 1.0
+      }
+    },
+    {
+      "world": "w02",
+      "arm": "direct_refinement",
+      "ap": 0.638888888888889,
+      "counts": {
+        "tp": 3,
+        "fp": 9,
+        "fn": 0,
+        "tn": 18
+      },
+      "type": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 2,
+        "unknown_positive": 0,
+        "true_positive_pairs": 3,
+        "typed_positive_pairs": 3,
+        "compatible_positive_pairs": 1,
+        "micro_precision": 0.3333333333333333,
+        "micro_recall": 0.3333333333333333,
+        "micro_f1": 0.3333333333333333,
+        "compatibility_given_typed": 0.3333333333333333
+      }
+    },
+    {
+      "world": "w03",
+      "arm": "graph_repair",
+      "ap": 0.6333333333333333,
+      "counts": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 3,
+        "tn": 22
+      },
+      "type": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 5,
+        "unknown_positive": 3,
+        "true_positive_pairs": 6,
+        "typed_positive_pairs": 3,
+        "compatible_positive_pairs": 3,
+        "micro_precision": 1.0,
+        "micro_recall": 0.375,
+        "micro_f1": 0.5454545454545454,
+        "compatibility_given_typed": 1.0
+      }
+    },
+    {
+      "world": "w03",
+      "arm": "graph_refinement",
+      "ap": 0.6272727272727272,
+      "counts": {
+        "tp": 3,
+        "fp": 7,
+        "fn": 3,
+        "tn": 17
+      },
+      "type": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 5,
+        "unknown_positive": 3,
+        "true_positive_pairs": 6,
+        "typed_positive_pairs": 3,
+        "compatible_positive_pairs": 3,
+        "micro_precision": 0.75,
+        "micro_recall": 0.375,
+        "micro_f1": 0.5,
+        "compatibility_given_typed": 1.0
+      }
+    },
+    {
+      "world": "w03",
+      "arm": "direct_refinement",
+      "ap": 0.6272727272727272,
+      "counts": {
+        "tp": 4,
+        "fp": 7,
+        "fn": 2,
+        "tn": 17
+      },
+      "type": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 5,
+        "unknown_positive": 3,
+        "true_positive_pairs": 6,
+        "typed_positive_pairs": 3,
+        "compatible_positive_pairs": 3,
+        "micro_precision": 1.0,
+        "micro_recall": 0.375,
+        "micro_f1": 0.5454545454545454,
+        "compatibility_given_typed": 1.0
+      }
+    },
+    {
+      "world": "w04",
+      "arm": "graph_repair",
+      "ap": 0.8963945005611672,
+      "counts": {
+        "tp": 7,
+        "fp": 2,
+        "fn": 2,
+        "tn": 19
+      },
+      "type": {
+        "tp": 1,
+        "fp": 7,
+        "fn": 8,
+        "unknown_positive": 2,
+        "true_positive_pairs": 9,
+        "typed_positive_pairs": 7,
+        "compatible_positive_pairs": 1,
+        "micro_precision": 0.125,
+        "micro_recall": 0.1111111111111111,
+        "micro_f1": 0.11764705882352941,
+        "compatibility_given_typed": 0.14285714285714285
+      }
+    },
+    {
+      "world": "w04",
+      "arm": "graph_refinement",
+      "ap": 0.8739478114478115,
+      "counts": {
+        "tp": 8,
+        "fp": 5,
+        "fn": 1,
+        "tn": 16
+      },
+      "type": {
+        "tp": 2,
+        "fp": 8,
+        "fn": 7,
+        "unknown_positive": 1,
+        "true_positive_pairs": 9,
+        "typed_positive_pairs": 8,
+        "compatible_positive_pairs": 2,
+        "micro_precision": 0.2,
+        "micro_recall": 0.2222222222222222,
+        "micro_f1": 0.21052631578947367,
+        "compatibility_given_typed": 0.25
+      }
+    },
+    {
+      "world": "w04",
+      "arm": "direct_refinement",
+      "ap": 0.8771783771783772,
+      "counts": {
+        "tp": 9,
+        "fp": 5,
+        "fn": 0,
+        "tn": 16
+      },
+      "type": {
+        "tp": 2,
+        "fp": 9,
+        "fn": 7,
+        "unknown_positive": 0,
+        "true_positive_pairs": 9,
+        "typed_positive_pairs": 9,
+        "compatible_positive_pairs": 2,
+        "micro_precision": 0.18181818181818182,
+        "micro_recall": 0.2222222222222222,
+        "micro_f1": 0.2,
+        "compatibility_given_typed": 0.2222222222222222
+      }
+    }
+  ]
+}

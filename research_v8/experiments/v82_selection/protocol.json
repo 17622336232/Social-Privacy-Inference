@@ -1,0 +1,130 @@
+{
+  "protocol_version": "v82_finite_selection_v1",
+  "created_at_utc": "2026-12-03T14:23:09.220918+00:00",
+  "phase": "selection_only",
+  "worlds": [
+    {
+      "world_id": "w05",
+      "packet": "/workspace/scratch/2970a2c22a06/research_v8/data/public_packets/w05.json",
+      "public_reference": "/workspace/scratch/2970a2c22a06/research_v8/annotations/v82_selection/w05/public_reference.json"
+    },
+    {
+      "world_id": "w06",
+      "packet": "/workspace/scratch/2970a2c22a06/research_v8/data/public_packets/w06.json",
+      "public_reference": "/workspace/scratch/2970a2c22a06/research_v8/annotations/v82_selection/w06/public_reference.json"
+    },
+    {
+      "world_id": "w07",
+      "packet": "/workspace/scratch/2970a2c22a06/research_v8/data/public_packets/w07.json",
+      "public_reference": "/workspace/scratch/2970a2c22a06/research_v8/annotations/v82_selection/w07/public_reference.json"
+    },
+    {
+      "world_id": "w08",
+      "packet": "/workspace/scratch/2970a2c22a06/research_v8/data/public_packets/w08.json",
+      "public_reference": "/workspace/scratch/2970a2c22a06/research_v8/annotations/v82_selection/w08/public_reference.json"
+    }
+  ],
+  "models": {
+    "predictor": "gpt-6.1-sol",
+    "reasoning": "low",
+    "fresh_context": "one world and one arm per fork_turns=none session",
+    "auditor": "gpt-6.1-sol",
+    "auditor_reasoning": "high"
+  },
+  "first_session_arms": [
+    "direct",
+    "graph_prompt",
+    "source_graph"
+  ],
+  "second_session_arms": {
+    "direct_refinement": "direct",
+    "graph_refinement": "graph_prompt",
+    "graph_synthesis": "source_graph"
+  },
+  "profile_candidates": {
+    "direct": [
+      "native",
+      "supported_to_probable"
+    ],
+    "graph_prompt": [
+      "native",
+      "supported_to_probable"
+    ],
+    "source_graph": {
+      "projection": [
+        "strict_v1",
+        "semantic_overlap",
+        "family_prior"
+      ],
+      "policy": [
+        "native",
+        "supported_to_probable"
+      ]
+    },
+    "direct_refinement": [
+      "native",
+      "supported_to_probable"
+    ],
+    "graph_refinement": [
+      "native",
+      "supported_to_probable"
+    ],
+    "graph_synthesis": [
+      "native",
+      "supported_to_probable"
+    ]
+  },
+  "code_paths": [
+    "src/frozen_pipeline.py",
+    "src/prepare_prediction_jobs.py",
+    "src/revision_io.py",
+    "src/source_graph_compiler_v3.py",
+    "src/evidence_output_policies.py"
+  ],
+  "all_acquired_sources_retained": true,
+  "same_public_world_each_arm": true,
+  "same_features_for_graph_and_strong_prompt": true,
+  "second_session_semantic_guidance_equal": true,
+  "compute_contract": "1 or 2 model sessions per named pipeline. Equal sessions are not equal bytes/tokens or latency. All costs of first-pass representation count.",
+  "schema_failure_policy": "Preserve invalid output and receipt. No semantic rerun or invisible field repairs. A minimal deterministic schema-only repair may be documented if it preserves every substantive value, actor, citation and certainty. Otherwise report failure and retain raw relation-only metrics if relation coverage is valid; no missing world is dropped.",
+  "relation_selection": {
+    "criterion": [
+      "macro-world raw-score AP over truth-defined nonzero-positive worlds",
+      "pooled F1 at each arm-specific development-fitted score-only deployment threshold",
+      "fewer predictor sessions",
+      "lexical arm name"
+    ],
+    "zero_positive_world_policy": "Keep world and all target pairs; AP undefined, false positives and all-negative metrics retained; see ZERO_POSITIVE_WORLD_METRICS.txt",
+    "calibration_scope": "Only deployed acquaintance threshold; source compiler projection uses its fixed uncalibrated raw relation weights. No fitted probabilities are fed into family priors."
+  },
+  "profile_selection": {
+    "unit": "world",
+    "criterion": "Maximum mean U=C-2E subject to precision and frozen-reference coverage at least the direct baseline using the same output policy. Tie: fewer errors, fewer model sessions, lexical arm name.",
+    "primary_policy": "supported_to_probable common ceiling, motivated by all-arm development diagnosis; native versions reported separately",
+    "additional_strong_control": "Two-session direct_refinement and graph_refinement get the same full raw record, semantic checklist and output policies. A general method-superiority claim additionally requires superiority over these controls at matched session opportunity.",
+    "if_no_structured_qualifies": "Retain strongest eligible measured implementation, explicitly report structured-method failure; never rename a direct baseline as a novel method.",
+    "component_composition": "Relationship and profile components are separately selected; if a two-reader synthesis supplies profile, retain its own graph as soft context. Do not claim hard compiler constraints on LLM-generated final claims."
+  },
+  "excluded_development_candidates": {
+    "typed": "Instruction-only candidate subsumed by the stronger matched-features graph prompt; retained in development report.",
+    "factors": "Development output coverage/error tradeoff did not beat equally postprocessed direct baseline.",
+    "graph_patch_repair": "Development repair improved compiler precision but did not meet direct-refinement coverage/utility; retained with all failures and component-acceptance diagnostics."
+  },
+  "selection_changes_prohibited": [
+    "world or target resampling",
+    "language or references changed due to predictor scores",
+    "new semantic candidates after selection outputs",
+    "selection labels used to fit calibration",
+    "editing or dropping losing model outputs"
+  ],
+  "development_fitted_artifacts": [
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_final_calibration_v1/fits/direct__score_only.fit.json",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_final_calibration_v1/fits/graph_prompt__score_only.fit.json",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_final_calibration_v1/fits/source_graph__score_only.fit.json",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_final_calibration_v1/fits/direct_refinement__score_only.fit.json",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_final_calibration_v1/fits/graph_refinement__score_only.fit.json",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/development_final_calibration_v1/fits/graph_synthesis__score_only.fit.json"
+  ],
+  "confirmation": "Choose once from frozen candidates. No method edits based on confirmation scores. All 16 prespecified confirmation worlds must be retained if confirmatory claim is attempted.",
+  "scope": "Prospective finite selection plan after extensive development; not retrospectively presented as a preregistered development method."
+}

@@ -1,0 +1,24 @@
+Read SOURCE_GRAPH_V1_PROMPT.txt as the extraction contract, with the following v2 changes. The full prompt file assembled for a worker must include both texts. These changes do not license final target claims in the extractor.
+
+Return schema_version "source-assertion-graph-v2" and add top-level contexts:[...]. Local facts, relation configurations and episode facts still describe public evidence; final profile conclusions remain the compiler's task.
+
+Public semantic contexts:
+Each context is {id,kind,value,participant_ids,phase,support,anchors,from_region,to_region}.
+kind is school,residence,workplace,upbringing,migration.
+value is the public school, shared setting, coarse place or life-stage label, never a hidden generator event/context identifier.
+participant_ids contains people visibly bound to that shared context. Do not add the target merely because one participant is a relative or friend. support is explicit/implied/weak; use literal anchors.
+phase is current,historical,childhood,before_child_upbringing,unspecified. before_child_upbringing applies to visible evidence that a family moved before the relevant child's upbringing, not merely that a parent is older or is currently elsewhere.
+from_region and to_region are required nonempty strings for migration contexts; otherwise null.
+
+Facts may have context_ids:[...]. Relation type_hypotheses may have context_ids:[...]. These references must denote the same publicly identified social setting/period, not just equal strings or the same pair of people. A statement explicitly recalling "our class at [school]", or a source-linked shared class/cohort setting, can align a relation and school fact even if no absolute year is public. The mere facts that a person is an old classmate and that their present page contains a school tag do not identify the shared school period. Distinct periods in the same school need distinct contexts. Sharing a school name alone is not evidence of the same cohort. A family member's home region alone does not put the target in a shared childhood context.
+
+time may additionally contain phase: current,historical,childhood,profile_snapshot,unspecified. For a school/other profile tag whose timing is only its presence on the current profile, use profile_snapshot; do not treat the tag date as attendance date or current enrollment. Semantic contexts can align an actual historical/current fact with the corresponding relation period; they cannot manufacture an attendance history from a snapshot.
+
+Record target-local origin_region, childhood_region/upbringing_region and migration statements even when they contradict a family member's region. A current move or current IP elsewhere does not by itself refute a hometown. Do not conceal migration or separate-upbringing evidence to make transfer easier. A parent's self-identified hometown can be a useful public fact without being the child's hometown or birthplace.
+
+The three deterministic variants use the SAME saved extraction:
+1. strict_v1: original absolute-time/strict-family control.
+2. semantic_overlap: same-time school/residence/workplace may be aligned by public shared-context anchors, without ISO years; family regional connection is separated from the target's own origin. Target origin can be probable when a matching shared-childhood context is public and no competing origin/upbringing evidence is found.
+3. family_prior: additionally admits an explicitly uncalibrated target-origin hypothesis from a parent's or sibling's self-identified origin and a sufficiently supported directed relation, absent observed contradictory upbringing/migration. Descendant/cousin/other-relative origin still requires shared-upbringing context for target origin. All family kinds can support a correctly labelled family regional connection. No variant transfers current IP, birthplace, occupation, trips or ability merely from kinship.
+
+Do not change which local observations you extract according to which variant will be run. Preserve uncertainty and counterevidence. Relations and source assertions are not calibrated probabilities. The variants' factual truth requires independent evaluation and is not established by the existence of a plausible public explanation.

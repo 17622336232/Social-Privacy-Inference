@@ -1,0 +1,10 @@
+{
+  "reason": "Explicit seed interface preserves exact legacy development world objects. No new seed/world had been generated during this check.",
+  "worlds": [
+    "w01",
+    "w02",
+    "w03",
+    "w04"
+  ],
+  "latent_schedule_exposure_exact_reconstruction": true
+}

@@ -75,6 +75,7 @@ class DecoderConfig:
     relation_marginalization: bool = True
     dependency_grouping: bool = True
     temporal_weighting: bool = True
+    subject_weighting: bool = True
     conflict_decoding: bool = True
     exact_component_limit: int = 24
 
@@ -159,7 +160,7 @@ def evaluate_atom(evidence, relations, source_ids, config):
     missing = set(ids) - source_ids
     if missing:
         raise ValueError(f"Unobserved source ids: {sorted(missing)}")
-    binding = interval(evidence["binding"], "binding")
+    binding = interval(evidence["binding"], "binding") if config.subject_weighting else (1.0, 1.0)
     content = interval(evidence["content"], "content")
     time = interval(evidence["time_match"], "time_match") if config.temporal_weighting else (1.0, 1.0)
     applicable, trace = relation_applicability(evidence, relations, config)
@@ -375,7 +376,7 @@ def decode(worker_output, packet, config=None):
         if not result["selected"]:
             result["exclusion_reason"] = "incompatible_subset" if claim["id"] in eligible else "insufficient_lower_support"
         outputs.append(result)
-    return {"schema_version": "decoded-relation-evidence-v1", "config": asdict(config),
+    return {"schema_version": "decoded-relation-evidence-v1", "world_id": packet.get("world_id",worker_output.get("world_id")), "config": asdict(config),
             "score_semantics": "Bounded model-derived support indices; no calibration or causal validity is implied.",
             "relations": copy.deepcopy(worker_output["relations"]), "claims": outputs,
             "conflicts": conflict_records, "conflict_components": search_records,

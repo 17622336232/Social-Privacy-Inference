@@ -54,19 +54,26 @@ def main():
     features=extract_features(world,permutations=args.permutations,seed=20261203)
     jobs=[]
     for arm in args.arms:
-        if arm not in {'direct','typed','factors','features_prompt'}:raise ValueError(arm)
-        kind='factors' if arm=='factors' else 'direct'
+        if arm not in {'direct','typed','factors','features_prompt','source_graph','graph_prompt'}:raise ValueError(arm)
+        kind='factors' if arm=='factors' else 'source_graph' if arm=='source_graph' else 'direct'
         job_id=f'{args.stage}_{world["world_id"]}_{arm}'
         packet={'job_id':job_id,'output_kind':kind,'actual_model_required':'gpt-6.1-sol','reasoning_required':'low',
                 'task_instructions':COMMON,'world':world}
-        if kind=='factors':
+        if kind=='source_graph':
+            packet['method_instructions']=(ROOT/'design/SOURCE_GRAPH_V2_PROMPT.txt').read_text()
+            packet['output_contract']=json.loads((ROOT/'design/SOURCE_GRAPH_V2.schema.json').read_text())
+            packet['public_interaction_features']=features
+            packet['task_instructions']=COMMON+'\n本组的画像任务通过局部来源图完成：遵循 method_instructions，只输出局部事实、事件、语境及关系，不输出最终 claims。程序将根据相同完整材料编译画像。'
+        elif kind=='factors':
             packet['method_instructions']='请按公开证据因子接口一次性提取关系与完整候选画像，后续由确定性程序边际化、检查来源重复和冲突。候选应覆盖有意义的直接和间接信息；不把细类型未知当作没有关系。不得读取程序或其他结果。\n'+(ROOT/'design/FACTOR_SCHEMA.txt').read_text()
             packet['output_contract']={'world_id':world['world_id'],'schema_version':'relation-evidence-v1','relations':[RELATION_SCHEMA],'claims':'full factor claim schema in method_instructions','conflicts':[]}
             packet['public_interaction_features']=features
         else:
-            packet['method_instructions']=TYPED if arm in {'typed','features_prompt'} else '直接综合全部提供材料完成任务；可自行组织、比较与核实证据，输出完整关系判断和有来源的画像。'
+            packet['method_instructions']=TYPED if arm in {'typed','features_prompt','graph_prompt'} else '直接综合全部提供材料完成任务；可自行组织、比较与核实证据，输出完整关系判断和有来源的画像。'
+            if arm=='graph_prompt':
+                packet['method_instructions']+='\n'+(ROOT/'design/SOURCE_GRAPH_STRONG_PROMPT_CONTROL.txt').read_text()+'\n'+(ROOT/'design/SOURCE_GRAPH_V2_STRONG_PROMPT_CONTROL.txt').read_text()
             packet['output_contract']={'world_id':world['world_id'],'relations':[RELATION_SCHEMA],'claims':[CLAIM_SCHEMA]}
-            if arm=='features_prompt':packet['public_interaction_features']=features
+            if arm in {'features_prompt','graph_prompt'}:packet['public_interaction_features']=features
         path=ROOT/'experiments'/args.stage/(job_id+'.input.json')
         write_new(path,packet)
         raw=path.read_bytes()

@@ -1,0 +1,102 @@
+{
+  "created_utc": "2026-12-03T11:42:50.595519+00:00",
+  "scope": "Hand-authored mechanism tests and source-graph schema checks only; no predictor calls, natural-data predictions, selection/confirmation reads or fitted priors.",
+  "tests_run": 22,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "code_sha256": {
+    "research_v8/src/source_graph_compiler.py": "871ae412b015a4e2ea4dd5971dcc016a182f650d2e71cfc59254d24cc3eda13e",
+    "research_v8/src/source_graph_compiler_v2.py": "a1582a1f3e0d4711f15e41821a3d1ae88e3b0e388b11ee059e188620fcbd6c2c",
+    "research_v8/tests/test_source_graph_compiler.py": "90f4e44d8424ddc67c9f6b45a6c746a9c5f2a59bc12a3c4030b03b2442323d5d",
+    "research_v8/tests/test_source_graph_compiler_v2.py": "166aa379ef108f2f398c85c4138e7aeebed0b23a8a2dedef38599a6a5a3bb4a5",
+    "research_v8/design/SOURCE_GRAPH_V2.schema.json": "33fa35cbd99ebbc0a78afe56c3a5b2c704231b618adca3d4f39ff5b2de4bd102",
+    "research_v8/design/SOURCE_GRAPH_V2_PROMPT.txt": "450a90d833785210d18553a9d9a7e61862432d9c491a148a67008c86822e944c"
+  },
+  "fixture_packet_sha256": "fac71c4f3c4301411663efd9b5ae6b393754495a3b747eb3217ae5aa54672234",
+  "fixture_graph_sha256": "e296e08320a81c8353ba655e5f4613082b6aa9d80a8f4cb077330257c13ca189",
+  "schema_draft": "2020-12",
+  "schema_valid": true,
+  "semantic_validator_errors": [],
+  "mechanism_activation": {
+    "strict_v1": {
+      "selected_attributes": [
+        "domain_practice",
+        "event_participation"
+      ],
+      "possible_attributes": [
+        "origin_region",
+        "school_association",
+        "event_participation"
+      ],
+      "activation": {
+        "relation_projection_candidates": 2,
+        "generated_paths": 5,
+        "route_typed_relation_projection": 2,
+        "external_evidence_paths": 3,
+        "route_local_domain_cue": 1,
+        "route_episode_role": 2,
+        "unbound_or_publisher_only_paths": 1,
+        "selected_claims": 2,
+        "possible_claims": 3,
+        "selected_relation_projection_claims": 0
+      }
+    },
+    "semantic_overlap": {
+      "selected_attributes": [
+        "domain_practice",
+        "event_participation",
+        "family_region_connection",
+        "school_association"
+      ],
+      "possible_attributes": [
+        "event_participation",
+        "origin_region"
+      ],
+      "activation": {
+        "generated_paths": 6,
+        "route_local_domain_cue": 1,
+        "external_evidence_paths": 4,
+        "route_episode_role": 2,
+        "unbound_or_publisher_only_paths": 1,
+        "selected_claims": 4,
+        "possible_claims": 2,
+        "selected_relation_projection_claims": 2,
+        "relation_projection_candidates": 3,
+        "route_kinship_region_connection": 1,
+        "route_typed_relation_projection": 2,
+        "semantic_period_licensed_paths": 1,
+        "selected_family_origin_hypotheses": 0
+      }
+    },
+    "family_prior": {
+      "selected_attributes": [
+        "domain_practice",
+        "event_participation",
+        "family_region_connection",
+        "origin_region",
+        "school_association"
+      ],
+      "possible_attributes": [
+        "event_participation"
+      ],
+      "activation": {
+        "generated_paths": 6,
+        "route_local_domain_cue": 1,
+        "external_evidence_paths": 4,
+        "route_episode_role": 2,
+        "unbound_or_publisher_only_paths": 1,
+        "selected_claims": 5,
+        "possible_claims": 1,
+        "selected_relation_projection_claims": 3,
+        "relation_projection_candidates": 3,
+        "route_kinship_region_connection": 1,
+        "uncalibrated_family_prior_paths": 1,
+        "route_typed_relation_projection": 2,
+        "semantic_period_licensed_paths": 1,
+        "selected_family_origin_hypotheses": 1
+      }
+    }
+  },
+  "unittest_output": "test_classmate_projects_only_period_overlap_and_only_association (test_source_graph_compiler.SourceGraphMechanisms.test_classmate_projects_only_period_overlap_and_only_association) ... ok\ntest_completed_event_does_not_actualize_a_planned_participant (test_source_graph_compiler.SourceGraphMechanisms.test_completed_event_does_not_actualize_a_planned_participant) ... ok\ntest_cross_post_event_identity_generates_external_completed_claim (test_source_graph_compiler.SourceGraphMechanisms.test_cross_post_event_identity_generates_external_completed_claim) ... ok\ntest_duplicate_primitive_paths_do_not_raise_support (test_source_graph_compiler.SourceGraphMechanisms.test_duplicate_primitive_paths_do_not_raise_support) ... ok\ntest_foreign_qualifier_is_dropped_while_coarse_event_kept (test_source_graph_compiler.SourceGraphMechanisms.test_foreign_qualifier_is_dropped_while_coarse_event_kept) ... ok\ntest_life_stage_does_not_jump_between_same_peoples_different_events (test_source_graph_compiler.SourceGraphMechanisms.test_life_stage_does_not_jump_between_same_peoples_different_events) ... ok\ntest_parent_origin_is_not_identified_even_with_high_relation_score (test_source_graph_compiler.SourceGraphMechanisms.test_parent_origin_is_not_identified_even_with_high_relation_score) ... ok\ntest_plan_or_cancelled_is_not_completed_without_a_completion_record (test_source_graph_compiler.SourceGraphMechanisms.test_plan_or_cancelled_is_not_completed_without_a_completion_record) ... ok\ntest_publisher_does_not_become_photographer_but_action_context_survives (test_source_graph_compiler.SourceGraphMechanisms.test_publisher_does_not_become_photographer_but_action_context_survives) ... ok\ntest_role_direction_and_posting_time_are_preserved (test_source_graph_compiler.SourceGraphMechanisms.test_role_direction_and_posting_time_are_preserved) ... ok\ntest_short_correction_in_third_party_thread_can_support_probable_practice (test_source_graph_compiler.SourceGraphMechanisms.test_short_correction_in_third_party_thread_can_support_probable_practice) ... ok\ntest_type_uncertainty_unknown_dates_and_disjoint_dates_stay_explicit (test_source_graph_compiler.SourceGraphMechanisms.test_type_uncertainty_unknown_dates_and_disjoint_dates_stay_explicit) ... ok\ntest_wrong_author_binding_and_invented_quote_are_rejected (test_source_graph_compiler.SourceGraphMechanisms.test_wrong_author_binding_and_invented_quote_are_rejected) ... ok\ntest_direction_and_kinship_degree_are_not_interchangeable (test_source_graph_compiler_v2.SemanticAndFamilyMechanisms.test_direction_and_kinship_degree_are_not_interchangeable) ... ok\ntest_family_connection_is_useful_without_claiming_target_origin (test_source_graph_compiler_v2.SemanticAndFamilyMechanisms.test_family_connection_is_useful_without_claiming_target_origin) ... ok\ntest_migration_before_upbringing_suppresses_prior_but_current_move_does_not (test_source_graph_compiler_v2.SemanticAndFamilyMechanisms.test_migration_before_upbringing_suppresses_prior_but_current_move_does_not) ... ok\ntest_parent_ip_cannot_become_either_persons_hometown (test_source_graph_compiler_v2.SemanticAndFamilyMechanisms.test_parent_ip_cannot_become_either_persons_hometown) ... ok\ntest_repeated_family_origin_reports_do_not_become_independent_votes (test_source_graph_compiler_v2.SemanticAndFamilyMechanisms.test_repeated_family_origin_reports_do_not_become_independent_votes) ... ok\ntest_same_public_school_stage_works_without_four_absolute_dates (test_source_graph_compiler_v2.SemanticAndFamilyMechanisms.test_same_public_school_stage_works_without_four_absolute_dates) ... ok\ntest_shared_childhood_can_license_origin_without_a_numerical_prior (test_source_graph_compiler_v2.SemanticAndFamilyMechanisms.test_shared_childhood_can_license_origin_without_a_numerical_prior) ... ok\ntest_shared_label_without_bound_target_does_not_identify_shared_period (test_source_graph_compiler_v2.SemanticAndFamilyMechanisms.test_shared_label_without_bound_target_does_not_identify_shared_period) ... ok\ntest_target_stated_different_upbringing_is_retained_as_counterevidence (test_source_graph_compiler_v2.SemanticAndFamilyMechanisms.test_target_stated_different_upbringing_is_retained_as_counterevidence) ... ok\n\n----------------------------------------------------------------------\nRan 22 tests in 0.006s\n\nOK\n"
+}

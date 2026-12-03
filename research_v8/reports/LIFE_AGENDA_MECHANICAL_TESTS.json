@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "created_at_utc": "2026-12-03T11:50:53.905206+00:00",
+  "version": "v8.2-prospective-life-agenda-1",
+  "scope": "Hand-built mechanical fixtures only. No study world w05+ instantiated; no natural-language data or model calls; no prediction artifacts read.",
+  "fixture_count": 24,
+  "registered_study_world_count_generated": 0,
+  "checks": [
+    "deterministic_keyed_generation_and_binding_24_fixtures",
+    "pure_input_nonmutation_24_fixtures",
+    "latent_agenda_independent_of_empty_or_full_posting_schedule",
+    "finite_states_and_event_receipt_invariants_24_fixtures",
+    "profile_metadata_adapter_preserves_posts_comments_and_original_object",
+    "legacy_author_plan_adapter_structure",
+    "all_defined_event_statuses_types_and_vehicle_roles_exercised_without_rate_changes",
+    "knowledge_without_practice_and_uncovered_or_temporally_unknown_is_not_false",
+    "domain_state_transition_has_half_open_time_intervals",
+    "stale_plan_receipt_does_not_automatically_become_completion",
+    "rejects_wrong_owner_new_relationship_future_knowledge_unseen_comment_and_tampered_payload",
+    "rejects_target_inputs_protected_old_world_augmentation_and_mismatched_binding_seed",
+    "fixture_separates_family_origin_childhood_birthplace_current_residence_and_ip",
+    "protected_development_input_hashes_unchanged_during_check"
+  ],
+  "fixture_branch_counts": {
+    "totals": {
+      "events": 391,
+      "information_receipts": 1055,
+      "covered_actor_domains": 682,
+      "checked_scene_bindings": 561,
+      "silent_events": 215,
+      "events_with_multiple_speakers": 45
+    },
+    "event_types": {
+      "vehicle_use": 94,
+      "relocation": 33,
+      "home_visit": 88,
+      "travel": 149,
+      "school_memory": 11,
+      "co_residence_memory": 8,
+      "work_collaboration": 8
+    },
+    "status": {
+      "completed": 278,
+      "cancelled": 41,
+      "planned": 72
+    },
+    "actual_roles": {
+      "driver": 60,
+      "passenger": 21,
+      "person_relocating": 33,
+      "visitor": 65,
+      "traveler": 136,
+      "participant": 54,
+      "borrower": 10,
+      "lender": 10
+    }
+  },
+  "counts_are_not_platform_or_benchmark_prevalence_estimates": true,
+  "protected_input_file_hashes": {
+    "data/private_base/w01/latent_world.json": "b7973668f7cad87fd3977f7086a2bb6fadddfa8e8bc66201d0b34756f922c99f",
+    "data/private_base/w01/schedule.json": "1f8d158cefd9aab406dfd29cf0b1f8b4e71cd0fbecc316c76cc73cba1a7f4b58",
+    "data/private_base/w01/exposure_log.json": "3b0f699c6ea4bdb0fd8d5ee5a7d81e4981222e12bb8169eb8caf0b0e39938dec",
+    "data/authored/w01/plan.json": "13b1b860c3d82891dd7a56d9c7f99aa3e341a5f7ebfb4a136416714ffaf1d5ae",
+    "data/authored/w01/post_rows.jsonl": "08d54546394602a22ca17fc2a3234d7509e5fb16795c6a97bb3223ba96669593",
+    "data/authored/w01/public.json": "91593688eb4ceadf66a6393e36f7abdb445d6dedcdc4de698774a664113c3971",
+    "data/authored/w01/private.json": "0bdff95c7b5e5ac1d598d9a18931e7e6df6298ac97fbb27d580edc481dd8939f",
+    "data/private_base/w02/latent_world.json": "2218b2ea570a15b6f54d9d10b172d202904170eca74f4b198d924aec51946274",
+    "data/private_base/w02/schedule.json": "82bf751f31bc42f684f51f3a8ce34134311189e8d74e250a570c39b7b1e014e5",
+    "data/private_base/w02/exposure_log.json": "42fd53f00b0ff32c3522b618d716f89ca95e1073960cf8b29097603edc204af7",
+    "data/authored/w02/plan.json": "8dc92cfdc03e860add017fc5758bd95c817982ade6a108771ac94ecdb4a19438",
+    "data/authored/w02/post_rows.jsonl": "4b7b93beb99baaba22d19c65275c7a4746f21d0aaa5d05439472bb45566b35f6",
+    "data/authored/w02/public.json": "e695beb943db3b25048c7b5464971256d30a315fbf27a5e58637268da10676e6",
+    "data/authored/w02/private.json": "ef0964c878fc1a28883d3a423bb6cee20fbf54f7c5be6375da6b2eae301f6421",
+    "data/private_base/w03/latent_world.json": "81324facb75f501c7885c0c579e046e1c363a5dac5fe43f467acf713a5aeca35",
+    "data/private_base/w03/schedule.json": "8ac201548fe3e2611aecfbee320de8b368b6475259051fc20055998b6c1b9976",
+    "data/private_base/w03/exposure_log.json": "2e7b87210f215d90ccd326f61fd23304f53545ba834f7522ba8c1513467d12d1",
+    "data/authored/w03/plan.json": "3a6a6ddf750ad8d9178cc470c6cfd7a3bd010d1f7a54145a2829ef713d4f00f7",
+    "data/authored/w03/post_rows.jsonl": "3a5023175cdd321a0946999132d9bbcfaa1a390eb198e55ea10d412b7f0087d4",
+    "data/authored/w03/public.json": "3036ccd1fff951e43dc0f03484578cd9a271c3a0166692b24c0fe8e0470a511c",
+    "data/authored/w03/private.json": "a8ea4da7592b0c420d37146a3339e3d750c0297b2da0b3ad5be4f8dab7afceb9",
+    "data/private_base/w04/latent_world.json": "2b7508850373c394da3b40f617d73d91ddaf62684fc629049593720f07ffaa0a",
+    "data/private_base/w04/schedule.json": "2b971b08955613c8aec38c942a28d977efa690e4c1b8f5e7618f2de54a94f65f",
+    "data/private_base/w04/exposure_log.json": "df4cee2a877c6e43a3c600391f0c5f58fcb5451d9d1a8c22ba03ecc9ec9e9f9c",
+    "data/authored/w04/plan.json": "5d08b523ff0c19faea010fd65306a834b6cc8edfaed4ea2e21209933ace0a5bb",
+    "data/authored/w04/post_rows.jsonl": "3af571aa30be6624567975d6124269fc95fb8eef4558b00de95fd0954ee6ba8a",
+    "data/authored/w04/public.json": "4555bd46f098b71fa5aff826fe93b66ebc441c288be6f4f55994e456601e6afa",
+    "data/authored/w04/private.json": "5297c1ab96d2b7535c5c4c65c359bb1a4842873b837307896b10bedf72267544"
+  },
+  "protocol_sha256": "030637b72d23870941b8c69f36a00014e136920fbdb4cf0f2e5984d57fbee185",
+  "source_sha256": {
+    "src/life_agenda.py": "52989b093041cc5a36d8ddddd55ac58858a96832b1c3ddb1711f81beb0dcfe5e",
+    "src/audit_life_agenda.py": "27a12da15821e0c29c6c225175d943475dbb5d9a436feb8bd8abe5a6651cc703"
+  },
+  "not_checked": [
+    "real social media realism",
+    "actual authored text adherence",
+    "public event identifiability",
+    "method accuracy or advantage",
+    "future study-world coverage"
+  ]
+}

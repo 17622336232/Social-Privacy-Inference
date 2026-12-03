@@ -1,0 +1,93 @@
+{
+  "version": "v8.2-prospective-life-agenda-1",
+  "seed_policy": "Explicit private seed injection; public source contains no study seed; use high-entropy private per-world registry and publish only commitments until release",
+  "parameters": {
+    "travel_events_per_actor_per_window": 0.7,
+    "vehicle_use_events_per_actor_per_window": 0.55,
+    "home_visit_events_per_actor_per_window": 0.45,
+    "relocation_opportunity_probability": 0.18,
+    "shared_context_episode_probability": 0.38,
+    "vehicle_ownership_probability": 0.25,
+    "private_driving_eligibility_probability": 0.72,
+    "companions_probability": 0.48,
+    "additional_companion_poisson_mean": 0.6,
+    "private_report_probability": 0.28,
+    "origin_profile_disclosure_probability": 0.16,
+    "additional_domain_coverage_probability": 0.35,
+    "post_scene_probability_given_eligible_memory": 0.22,
+    "comment_memory_probability_given_known_event": 0.28,
+    "spontaneous_comment_memory_probability": 0.025,
+    "memory_lag_half_life_days": 240.0,
+    "event_status_weights": {
+      "completed": 0.7,
+      "planned": 0.2,
+      "cancelled": 0.1
+    },
+    "disclosure_weights": {
+      "attitude_only": 0.55,
+      "one_fragment": 0.35,
+      "substantive_fragment": 0.1
+    }
+  },
+  "amendment_basis": "Coverage gap discovered during V8.1 development. Existing authored/predicted w01-w04 remain unchanged; this is prospective only for unopened worlds.",
+  "distribution_status": "A new documented generating distribution, not the original V8.1 preregistration.",
+  "chronological_order": [
+    "unchanged base biographies/typed histories/exposure opportunities",
+    "independent latent life events and finite domain states",
+    "specific knowledge receipts",
+    "probabilistic scene-to-opportunity binding",
+    "freeze sidecars before language",
+    "natural-language authoring without targets or scores and language seal",
+    "hash-based target selection under the existing protocol",
+    "public-only support annotation and independent latent-truth alignment",
+    "prediction under the separately frozen experiment protocol"
+  ],
+  "main_vs_diagnostic": {
+    "main": "Natural opportunity process; no minimum event/relation-route recovery quota and no rejection sampling by targets/scores.",
+    "diagnostic": "Separately labelled controlled mechanism cases may guarantee role/time/ownership contrasts; never pool them into the main natural-language score."
+  },
+  "non_interference": [
+    "No edits to base role/network/age/exposure parameters",
+    "No edits to base post/comment counts, authors, reply parents or timestamps",
+    "No reopening w01-w04",
+    "No metadata copied between relatives",
+    "No generated targets/gold/predictions"
+  ],
+  "scope": "Mechanism implementation and mechanical fixture checks only until future world sidecars and their language are actually instantiated/audited.",
+  "truth_query_facets": [
+    "familiarity",
+    "practice",
+    "competence",
+    "interest",
+    "habit"
+  ],
+  "domain_operational_scope": {
+    "摄影": "实际尝试拍摄并选择参数或构图；不要求专业设备",
+    "健身": "亲自尝试力量或体能练习；不要求长期训练",
+    "烘焙": "实际制作烘焙食品；不等于观看制作视频",
+    "骑行": "实际骑乘自行车；不要求竞技或长途",
+    "游戏": "实际参与游戏；不等于仅观看直播",
+    "园艺": "实际照料植物；不等于仅欣赏照片",
+    "音乐": "主动演奏、演唱或节奏练习；单纯听歌另计兴趣",
+    "篮球": "实际打球或练习基本动作；不等于仅观赛",
+    "手工": "实际使用材料完成手工步骤；不要求成品熟练",
+    "徒步": "有目的地进行徒步活动；不等于所有日常步行",
+    "日常饮食": "亲自准备或烹饪食物；不等于仅吃过某食物",
+    "工作学习": "实际组织、整理或协作完成任务；不指定学历和职业",
+    "车辆使用": "实际驾驶机动车；拥有车辆、乘车或看驾驶视频不等同"
+  },
+  "limitations": [
+    "Rates are explicit design assumptions, not estimated platform prevalence",
+    "Binding a scene is not proof of public identifiability",
+    "No full-biography truth guarantee outside the predeclared coverage",
+    "Knowledge payloads constrain author output but do not isolate an LLM author's cognition",
+    "Keeping current slots means this supplement tests memory disclosure, not event-caused changes to posting activity"
+  ],
+  "implementation_sha256": "52989b093041cc5a36d8ddddd55ac58858a96832b1c3ddb1711f81beb0dcfe5e",
+  "status": "Prospective implementation checked on fixtures only; no unopened study world or natural language instantiated",
+  "author_adapter_status": "Pure helper API supplied; existing author_io intentionally unmodified",
+  "private_history_do_not_publish": [
+    "design/private/LIFE_AGENDA_SEED_HISTORY_V1.json",
+    "reports/private_life_agenda_history/"
+  ]
+}

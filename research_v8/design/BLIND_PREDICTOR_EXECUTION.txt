@@ -1,0 +1,17 @@
+Fresh blind prediction execution protocol
+
+Your spawn configuration must be gpt-6.1-sol / low. This is a configured agent session, not a provider API receipt. Only read the one input assigned by root, this protocol, and research_v8/src/public_packet_io.py and experiment_io.py or their CLI help. Do not inspect any other input, method implementation, outputs, annotations, references, truth, author files, owner hints or previous runs. Do not browse or delegate. The input is the entire task and output contract; infer from its public sources, not from filenames or inaccessible truth.
+
+1. Record start with:
+python research_v8/src/experiment_io.py start --input INPUT --run-dir RUN_DIR --worker-id YOUR_AGENT_PATH --model gpt-6.1-sol --reasoning low
+RUN_DIR is the same input directory and basename with .input.json removed.
+
+2. Call public_packet_io.py info --input INPUT. Read every chunk in order using chunk --input INPUT --index N --maxchars 10000. Give tool output enough room (about 12000 tokens per chunk). If any output truncates, reread the missing part; never pretend omitted material was read. All profile fields, complete acquired posts and comments/replies must be read. Chunking is lossless display, not evidence filtering. The first chunk includes task instructions/output contract/statistics if present; all sources follow.
+
+3. Produce the full JSON required by the input, including every target-other relation and all meaningful supported/probable profile claims you infer. Preserve short practice/familiarity evidence when justified; do not turn plans into completed events or ordinary banter into separate life episodes. Fine relation type may be unknown even when acquaintance is likely. Cite only given source IDs. Structured factors, if requested, require complete fields and type-configuration applicability; do not read the decoder code.
+
+4. Write RUN_DIR/raw.json, then call:
+python research_v8/src/experiment_io.py finish --run-dir RUN_DIR --output RUN_DIR/raw.json
+Do not overwrite a recorded failed finish receipt. Schema-only repairs go in a named file with the original preserved and an explanation; report the actual failure. No output may be changed using evaluation results or another method's predictions.
+
+5. Record read coverage (all chunk indices, all source counts), actual assigned model/effort and the output path. Send root a concise completion with finish status. Do not invent token counts, billing or isolated model latency.

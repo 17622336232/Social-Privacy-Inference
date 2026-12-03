@@ -1,0 +1,662 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:social-privacy:source-assertion-graph-v1",
+  "title": "Source-first public assertion extraction; no final target claims",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "source-assertion-graph-v1"
+    },
+    "world_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relation"
+      }
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fact"
+      }
+    },
+    "episodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/episode"
+      }
+    },
+    "cues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/cue"
+      }
+    },
+    "event_links": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event_link"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "world_id",
+    "relations",
+    "facts",
+    "episodes",
+    "cues",
+    "event_links"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "anchor": {
+      "type": "object",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "field",
+        "quote"
+      ],
+      "additionalProperties": false
+    },
+    "time": {
+      "type": "object",
+      "properties": {
+        "start_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "end_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "explicit",
+            "relative_public",
+            "posting_only",
+            "unknown"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        }
+      },
+      "required": [
+        "start_at",
+        "end_at",
+        "label",
+        "basis",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "episode_time": {
+      "type": "object",
+      "properties": {
+        "start_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "end_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "explicit",
+            "relative_public",
+            "posting_only",
+            "unknown"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        },
+        "scope_episode_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "start_at",
+        "end_at",
+        "label",
+        "basis",
+        "anchors",
+        "scope_episode_id"
+      ],
+      "additionalProperties": false
+    },
+    "binding": {
+      "type": "object",
+      "properties": {
+        "basis": {
+          "enum": [
+            "first_person",
+            "named",
+            "reply_addressee",
+            "collective_self",
+            "contextual",
+            "publisher_only",
+            "unresolved"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        }
+      },
+      "required": [
+        "basis",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "fact": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "attribute",
+            "preference"
+          ]
+        },
+        "subject_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribute": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "oneOf": [
+            {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ]
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": [
+                  "string",
+                  "number",
+                  "boolean"
+                ]
+              }
+            }
+          ]
+        },
+        "support": {
+          "enum": [
+            "explicit",
+            "implied",
+            "weak"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        },
+        "binding": {
+          "$ref": "#/$defs/binding"
+        },
+        "time": {
+          "$ref": "#/$defs/time"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "subject_id",
+        "attribute",
+        "value",
+        "support",
+        "anchors",
+        "binding",
+        "time"
+      ],
+      "additionalProperties": false
+    },
+    "role": {
+      "type": "object",
+      "properties": {
+        "actor_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "action": {
+          "type": "string",
+          "minLength": 1
+        },
+        "basis": {
+          "enum": [
+            "first_person",
+            "named",
+            "reply_addressee",
+            "collective_self",
+            "contextual",
+            "publisher_only",
+            "unresolved"
+          ]
+        },
+        "participation": {
+          "enum": [
+            "actual",
+            "intended",
+            "unresolved"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        }
+      },
+      "required": [
+        "actor_id",
+        "role",
+        "action",
+        "basis",
+        "participation",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "state": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "enum": [
+            "completed",
+            "ongoing",
+            "planned",
+            "conditional",
+            "cancelled",
+            "unknown"
+          ]
+        },
+        "support": {
+          "enum": [
+            "explicit",
+            "implied",
+            "weak"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        }
+      },
+      "required": [
+        "value",
+        "support",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "qualifier": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope_episode_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "value",
+        "scope_episode_id",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "episode": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "support": {
+          "enum": [
+            "explicit",
+            "implied",
+            "weak"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/role"
+          }
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "time": {
+          "$ref": "#/$defs/episode_time"
+        },
+        "qualifiers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/qualifier"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "source_id",
+        "label",
+        "support",
+        "anchors",
+        "roles",
+        "state",
+        "time",
+        "qualifiers"
+      ],
+      "additionalProperties": false
+    },
+    "cue": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "speaker_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "detail": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cue_type": {
+          "enum": [
+            "technical_advice",
+            "technical_correction",
+            "practical_report",
+            "preference"
+          ]
+        },
+        "support": {
+          "enum": [
+            "explicit",
+            "implied",
+            "weak"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "source_id",
+        "speaker_id",
+        "domain",
+        "detail",
+        "cue_type",
+        "support",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "event_link": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "left_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "right_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "basis": {
+          "enum": [
+            "explicit_reference",
+            "distinctive_event_match"
+          ]
+        },
+        "support": {
+          "enum": [
+            "explicit",
+            "implied",
+            "weak"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "left_id",
+        "right_id",
+        "basis",
+        "support",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "type_hypothesis": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "parent_of",
+              "child_of",
+              "sibling_of",
+              "cousin_of",
+              "relative_of",
+              "roommate_of",
+              "classmate_of",
+              "coworker_of",
+              "friend_of",
+              "acquaintance_of",
+              "unknown"
+            ]
+          }
+        },
+        "weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "start_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "end_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "id",
+        "types",
+        "weight",
+        "start_at",
+        "end_at",
+        "evidence_ids"
+      ],
+      "additionalProperties": true
+    },
+    "relation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "acquaintance_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "type_hypotheses": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/type_hypothesis"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "source_id",
+        "target_id",
+        "acquaintance_score",
+        "evidence_ids",
+        "type_hypotheses"
+      ],
+      "additionalProperties": true
+    }
+  }
+}

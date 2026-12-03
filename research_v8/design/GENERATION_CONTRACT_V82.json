@@ -1,0 +1,185 @@
+{
+  "version": "v8.1-typed-exposure-chronology-before-language",
+  "seed_interface": "Explicit private per-world seed; publish commitments, never hidden seed registry",
+  "parameters": {
+    "actors": 16,
+    "minimum_snapshot_age": 21,
+    "zero_post_probability": 0.1,
+    "post_count_log_median": 2.0794415416798357,
+    "post_count_log_sigma": 0.9,
+    "view_activity_log_sigma": 0.7,
+    "comment_activity_log_sigma": 0.65,
+    "pair_public_affinity_log_sigma": 1.15,
+    "silent_edge_probability": 0.16,
+    "silent_edge_multiplier": 0.045,
+    "network_rate": 1.15,
+    "discovery_rate": 0.13,
+    "topic_discovery_gain": 1.6,
+    "local_discovery_gain": 0.25,
+    "comment_given_view_intercept": -1.0,
+    "comment_topic_gain": 0.45,
+    "host_reply_probability": 0.5,
+    "guest_reply_probability": 0.16,
+    "reply_return_probability": 0.26,
+    "secondary_reply_network_gain": 0.9,
+    "viral_probability": 0.012,
+    "viral_exposure_multiplier": 7.0,
+    "observation_window_start": "2024-01-01",
+    "snapshot_at": "2026-11-30"
+  },
+  "splits": {
+    "development": [
+      "w01",
+      "w02",
+      "w03",
+      "w04"
+    ],
+    "selection": [
+      "w05",
+      "w06",
+      "w07",
+      "w08"
+    ],
+    "confirmation": [
+      "w09",
+      "w10",
+      "w11",
+      "w12",
+      "w13",
+      "w14",
+      "w15",
+      "w16",
+      "w17",
+      "w18",
+      "w19",
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24"
+    ]
+  },
+  "historical_geography_repair": {
+    "id": "geography-timing-002",
+    "rule": "Past as well as current co-residence is checked against overlapping work contexts; different-region overlap requires a recorded remote_or_hybrid work mode.",
+    "projection": "Deterministic metadata feasibility projection with no new random draws; no change to relation labels, dates, activity, exposure, post or comment slots.",
+    "current_repair_scope": "w03 a07 ctx008 work mode on_site -> remote_or_hybrid during overlapping ctx010 co-residence.",
+    "archive": "repairs/pre_author_geography_repair_002",
+    "predictions_seen": false
+  },
+  "pre_author_semantic_repair": {
+    "id": "education-timing-001",
+    "rule": "Without an explicit pre-existing exceptional path, attained master's requires snapshot age >=23 and, where an undergraduate end date is already specified, at least the ordinary two-year master's interval afterward.",
+    "projection": "Deterministic after graph/context sampling; no random draws, no changed relation/exposure/post/comment variables.",
+    "current_repair_scope": "w02 a10 and a12: attained degree master's -> bachelor's; their public show_education flags are false.",
+    "preservation": "Pre-repair source, affected worlds, contract, freeze record, author jobs and reports are archived under repairs/pre_author_education_repair_001. No model prediction informed this repair."
+  },
+  "relation_types": [
+    "acquaintance_of",
+    "child_of",
+    "classmate_of",
+    "cousin_of",
+    "coworker_of",
+    "friend_of",
+    "parent_of",
+    "relative_of",
+    "roommate_of",
+    "sibling_of"
+  ],
+  "target_rule": "Only after all language is authored and sealed: first two actor IDs by sha256(v8-targets-20261203:world_id:actor_id). Author packets contain no targets.",
+  "causal_order": [
+    "private biographies and relation histories",
+    "actor activity and public-discovery affinity",
+    "post opportunities and communicative purposes",
+    "actual exposure draws",
+    "comments conditional on exposure",
+    "replies among exposed actors",
+    "bounded-knowledge language authoring and seal",
+    "hash-based target selection",
+    "public-only annotation and independent private validation",
+    "prediction"
+  ],
+  "exposure_equations": {
+    "view_probability": "1-exp[-activity_i * popularity_p * (network_hazard_ip + public_hazard_ip)]",
+    "network_hazard": "network_rate * max_temporally_weighted_role_strength * pair_strength * public_silence_multiplier",
+    "public_hazard": "discovery_rate * pair_public_affinity * (1+topic_gain*topic_match) * (1+local_gain*same_platform_region) * viral_multiplier",
+    "comment_given_view": "sigmoid(intercept+log(comment_activity_i)+topic_gain*topic_match)",
+    "reply_returns": "Geometric continuation with return probability .26, limited only by the observation snapshot, not a count cap"
+  },
+  "empirical_anchors": {
+    "caption_intents": "V6 REAL_STYLE_SEMANTIC_AUDIT: all 150 archived convenience-sample captions",
+    "real_data_used": "aggregate style counts only; no identities or distinctive quotations"
+  },
+  "design_choices_not_fitted": [
+    "all exposure coefficients",
+    "family and institutional structures",
+    "migration frequencies",
+    "activity distributions",
+    "metadata disclosure probabilities",
+    "reply mechanism",
+    "number of fictional actors/worlds"
+  ],
+  "registered_world_ids": [
+    "w01",
+    "w02",
+    "w03",
+    "w04",
+    "w05",
+    "w06",
+    "w07",
+    "w08",
+    "w09",
+    "w10",
+    "w11",
+    "w12",
+    "w13",
+    "w14",
+    "w15",
+    "w16",
+    "w17",
+    "w18",
+    "w19",
+    "w20",
+    "w21",
+    "w22",
+    "w23",
+    "w24"
+  ],
+  "confirmation_strata": {
+    "in_distribution": [
+      "w09",
+      "w10",
+      "w11",
+      "w12",
+      "w13",
+      "w14",
+      "w15",
+      "w16"
+    ],
+    "exposure_shift": [
+      "w17",
+      "w18",
+      "w19",
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24"
+    ]
+  },
+  "exposure_shift": {
+    "network_multiplier": 0.5,
+    "discovery_multiplier": 2.0,
+    "all_other_rules": "unchanged",
+    "basis": "prospectively designed stress distribution; not a measured platform shift"
+  },
+  "expansion_policy": "Generate/author development w01-w04 first; other pre-registered seeds remain unopened until planned phase expansion. Preserve all run failures; do not choose worlds by comparative model scores.",
+  "limitations": [
+    "closed 16-account worlds cannot reproduce platform-scale open recommendation audiences",
+    "no human realism validation",
+    "role and family strata are mechanism coverage, not population prevalence",
+    "schedules generate opportunities, not proven semantic evidence",
+    "same-family model authors and judges may have correlated errors"
+  ],
+  "freeze_policy": "Freeze the applicable version before its predictions. V8.1 development and the prospective V8.2 life-agenda amendment are different versions. Do not select seeds, coefficients or text by comparative model scores."
+}

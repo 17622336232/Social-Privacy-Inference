@@ -71,7 +71,21 @@ def validate(packet, result):
                     errors.append('unknown type source id')
         except (KeyError, TypeError, ValueError):
             errors.append('invalid type hypothesis schema')
-    claims = result.get('claims', [])
+    if packet['output_kind'] == 'source_graph':
+        from source_graph_compiler_v2 import validate_graph
+        from jsonschema import Draft202012Validator
+        schema=packet['output_contract']
+        errors.extend('source_graph schema '+'.'.join(map(str,e.absolute_path))+': '+e.message
+                      for e in Draft202012Validator(schema).iter_errors(result))
+        try:
+            errors.extend(validate_graph(result, world, require_relation_coverage=True))
+        except (KeyError, TypeError, ValueError) as exc:
+            errors.append('source_graph validation exception: '+str(exc))
+        return sorted(set(errors))
+    if not isinstance(result.get('claims'), list):
+        errors.append('claims must be an array')
+        return errors
+    claims = result['claims']
     claim_ids = [c.get('id') for c in claims]
     if len(set(claim_ids)) != len(claim_ids) or None in claim_ids:
         errors.append('missing or duplicate claim id')
@@ -115,7 +129,11 @@ def finish(args):
         'errors': errors,
         'validation_scope': 'Schema/source existence/coverage only; not semantic correctness, calibrated probability or human validation.'
     }
-    write_new(run / 'finish.json', record)
+    revision=getattr(args,'revision',None)
+    if revision and (Path(revision).name != revision or revision in {'.','..'}):
+        raise ValueError('revision must be a simple name')
+    record['schema_revision']=revision
+    write_new(run / (f'finish.{revision}.json' if revision else 'finish.json'), record)
     print(json.dumps(record, ensure_ascii=False))
 
 
@@ -131,6 +149,7 @@ def main():
     b = commands.add_parser('finish')
     b.add_argument('--run-dir', required=True)
     b.add_argument('--output', required=True)
+    b.add_argument('--revision', help='Preserve original failed receipt and write finish.NAME.json for a documented schema-only repair')
     args = parser.parse_args()
     start(args) if args.command == 'start' else finish(args)
 

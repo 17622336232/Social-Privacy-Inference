@@ -31,6 +31,7 @@ def main()->None:
     parser.add_argument("--revision",help="Named pre-prediction repair; preserves all earlier author output")
     parser.add_argument("--plan-revision",help="Read/freeze a preserved named plan under plan_revisions/NAME; never overwrite the original plan")
     parser.add_argument("--rows",type=Path)
+    parser.add_argument("--agenda-dir",type=Path,help="Prospectively frozen V8.2 private agenda supplement; never apply to existing authored development worlds")
     args=parser.parse_args()
     source=ROOT/"data/private_base"/args.world
     sp=source/"schedule.json";wp=source/"latent_world.json"
@@ -52,6 +53,27 @@ def main()->None:
         raise ValueError('plan revision must be a simple name')
     plan_root=out/'plan_revisions'/args.plan_revision if args.plan_revision else out
     pp=plan_root/"plan.json";plan=json.loads(pp.read_text())
+    agenda=None;agenda_provenance={}
+    if args.agenda_dir:
+        from life_agenda import canonical_hash,attach_public_profile_additions,validate_imported_receipt_uses
+        ap=args.agenda_dir/'private_life_agenda.json'
+        bp=args.agenda_dir/'private_scene_bindings.json'
+        up=args.agenda_dir/'private_author_supplement.json'
+        fp=args.agenda_dir/'agenda_freeze.json'
+        agenda=json.loads(ap.read_text());bindings=json.loads(bp.read_text())
+        supplement=json.loads(up.read_text());agenda_freeze=json.loads(fp.read_text())
+        assert agenda['world_id']==bindings['world_id']==supplement['world_id']==args.world
+        assert canonical_hash(agenda)==agenda_freeze['agenda_sha256']==bindings['agenda_sha256']
+        assert canonical_hash(bindings)==agenda_freeze['bindings_sha256']
+        assert canonical_hash(schedule)==bindings['schedule_sha256']
+        assert canonical_hash(world)==agenda['base_world_canonical_sha256']
+        for key in ['episodes','information_receipts']:
+            imported={v['id']:v for v in supplement['plan_fragments'][key]}
+            planned={v['id']:v for v in plan[key]}
+            assert all(planned.get(k)==v for k,v in imported.items()),'Frozen agenda fragments changed or omitted'
+        agenda_provenance={name:{'path':str(path.resolve()),'sha256':sha(path)} for name,path in [('agenda',ap),('bindings',bp),('supplement',up),('freeze',fp)]}
+    elif plan.get('agenda_version') or any(e.get('generated_agenda_version') for e in plan.get('episodes',[])):
+        raise ValueError('Agenda-backed plan requires the same --agenda-dir at freeze and compile')
     actors={a["actor_id"] for a in schedule["actors_private_seed"]}
     assert plan["world_id"]==args.world
     assert {a["id"] for a in plan["actors"]}==actors and len(plan["actors"])==len(actors)
@@ -85,10 +107,12 @@ def main()->None:
         new(plan_root/"plan.receipt.json",{"world_id":args.world,"frozen_at_utc":datetime.now(timezone.utc).isoformat(),
             "plan_sha256":sha(pp),"schedule_sha256":sha(sp),"latent_world_sha256":sha(wp),
             "episodes":len(episodes),"information_receipts":len(receipts),
+            "life_agenda":agenda_provenance,
             "scope":"Mechanical consistency; not proof of semantic realism or author cognitive isolation"})
         print(json.dumps({"status":"plan_frozen","world":args.world}));return
     frozen=json.loads((plan_root/"plan.receipt.json").read_text())
     assert frozen["plan_sha256"]==sha(pp) and frozen["schedule_sha256"]==sha(sp) and frozen["latent_world_sha256"]==sha(wp)
+    assert frozen.get('life_agenda',{})==agenda_provenance,'Agenda supplement changed after plan freeze'
     rp=args.rows.resolve() if args.rows else out/"post_rows.jsonl"
     rows=[json.loads(line) for line in rp.read_text().splitlines() if line.strip()]
     rm={r["id"]:r for r in rows};assert len(rm)==len(rows)
@@ -134,10 +158,16 @@ def main()->None:
             assert receipt["receiver_id"]==u["author_id"]
             assert receipt["received_at"]<=source_dates[u["source_id"]],f'{u["source_id"]}: knowledge arrives later'
     public={"world_id":args.world,"synthetic":True,"snapshot_at":schedule["reference_date"],"actors":public_actors,"posts":posts,"comments":comments}
+    agenda_use_validation=None
+    if agenda is not None:
+        agenda_use_validation=validate_imported_receipt_uses(rows,agenda,schedule)
+        public=attach_public_profile_additions(public,agenda)
     private={"world_id":args.world,"schedule_sha256":sha(sp),"latent_world_sha256":sha(wp),"plan_sha256":sha(pp),"post_rows_sha256":sha(rp),
         "private_seed_profiles":schedule["actors_private_seed"],"initial_relation_history":schedule["initial_relation_history"],
         "typed_relations":schedule["typed_relations"],"private_contexts":schedule["private_contexts"],
-        "plan":plan,"utterance_information_receipts":usage,"author_notes":plan.get("limitations",[])}
+        "plan":plan,"utterance_information_receipts":usage,"author_notes":plan.get("limitations",[]),
+        **({'life_agenda':agenda_provenance,'agenda_use_validation':agenda_use_validation,
+            'actual_event_truth_rule':'Use sidecar status==completed and actual_roles; compatibility participant_roles are intended_roles.'} if agenda is not None else {})}
     target=out/"revisions"/args.revision if args.revision else out
     if args.revision:
         assert args.revision.replace("_","").isalnum() and args.rows,"Named revisions require explicit alternate rows"
@@ -145,6 +175,7 @@ def main()->None:
     result={"world_id":args.world,"actors":len(public_actors),"posts":len(posts),"comments":len(comments),
         "public_sha256":sha(target/"public.json"),"private_sha256":sha(target/"private.json"),"rows_sha256":sha(rp),
         "compiled_at_utc":datetime.now(timezone.utc).isoformat(),"revision":args.revision,
+        "life_agenda":agenda_provenance,
         "validation":"Complete opportunity preservation, fixed speakers/replies, typed access receipts and chronology; independent semantic audit still required"}
     new(target/"compile.receipt.json",result)
     print(json.dumps(result,ensure_ascii=False,indent=2))

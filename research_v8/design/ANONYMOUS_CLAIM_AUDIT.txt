@@ -1,0 +1,37 @@
+Independent anonymous claim audit
+
+Read all public sources, the frozen reference atoms, and every anonymous candidate. The candidate IDs and order contain no method identity. Do not read private truth, prediction files, other runs or methods. Do not browse. This is a public-evidence evaluation, not a claim to human biography truth.
+
+For each candidate, split genuinely compound propositions into separately assessable atoms. Preserve the intended subject, time and modality; do not silently repair a wrong subject or a planned event presented as completed. Do not split trivial wording into extra biographical discoveries. One sentence can cover every independently expressed reference atom. A general practice claim and its sole supporting episode should not earn multiple independent discovery credits merely because they are phrased in different categories.
+
+Judge each atom against the sources actually cited in the candidate. Record whether those citations suffice. If the complete record supports the assertion elsewhere but its citations do not, record support elsewhere separately; do not mislabel the underlying biography as definitely false. Different methods' synonymous claims must receive the same meaning_group. Distinct dates or independently meaningful events can be different groups; interests, visit locations and event lists are not inherently single-valued.
+
+Maximum warranted epistemic strength:
+- supported: direct or sufficiently unambiguous public evidence supports the proposition with its stated subject/time/completion meaning.
+- probable: a proportionate, evidence-based inference. A concise technical remark can support domain familiarity or likely practice; repeated long autobiography is not required. Parent/child similarity and classmates' shared context can provide limited indirect support when the actual predicate and time make the transfer reasonable.
+- possible: weak conjecture or information too ambiguous for the main asserted profile.
+- unsupported: no adequate evidence, incompatible source, wrong person/time, invented completed activity, or false inheritance of another person's attribute.
+
+Do not equate a parent's current IP with the target's hometown, school affiliation with attained degree or current enrollment, or a friend's trip/occupation/skill with the target's. Distinguish displayed metadata from verified biography. Unknown date can support an undated past experience; it is not a reason to reject a real experience entirely. Ordinary advice, object appearance, weather and posting a sentence usually do not independently constitute substantive personal history. Meaningful preference, familiarity, practice and actual substantive actions remain eligible.
+
+Output:
+{
+ "world_id":"...",
+ "candidates":[{
+  "candidate_id":"...",
+  "atoms":[{
+   "id":"local atom id", "assertion":"specific atom",
+   "target_id":"...", "family":"basic_attribute|personal_characteristic|experience",
+   "meaningful":true, "meaning_group":"stable shared semantic ID across all candidates",
+   "maximum_warranted_epistemic":"supported|probable|possible|unsupported",
+   "citation_sufficient":true, "support_elsewhere_source_ids":[],
+   "error_categories":[],
+   "covered_reference_ids":[],
+   "reason":"brief source-based justification"
+  }]
+ }],
+ "complete_public_packet_read":true,
+ "limitations":["Model public-support audit, not human truth accuracy."]
+}
+
+Allowed error categories: insufficient_evidence, wrong_subject, wrong_time, completion_error, inherited_attribute, citation_error, trivial_or_redundant, other. Overconfidence is computed later by comparing the saved predicted status against your maximum warranted strength; do not guess an arm's status. Reference matching requires the actually expressed proposition; don't give a broad interest statement credit for a specific completed episode it does not express. Do not cap atoms/candidates or omit hard cases. Preserve audit outputs and receipts; any later correction needs an explicit reason and a new version.

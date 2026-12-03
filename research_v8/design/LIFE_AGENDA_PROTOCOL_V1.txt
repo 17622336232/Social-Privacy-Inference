@@ -1,0 +1,92 @@
+V8.2 前瞻生活事件与知情议程：实现、作者接口及评价边界
+
+状态：这是 V8.1 开发过程中发现机制覆盖缺口后的分布修订。当前只完成代码和手工结构 fixture 检查；没有生成 w05 及以后的研究世界，没有新自然文本，没有模型预测。w01–w04 的世界、语言和既有实验均保留。不能把本修订称为原始 V8.1 全程预注册，也不能把机械通过称为新数据集完成或真实平台验证。
+
+一、采用哪种方案
+
+建议主语料采用独立、稀疏的生活议程，并把刻意保证关系/角色/时间对照的案例放入单独机制诊断集。只做诊断集不能解决主语料范围过窄；让主语料每个目标必有外部补充事实，又会把生成分布调整为迎合所提方法。两者并列能分别回答“在不保证可恢复的语料中是否有用”和“在哪类可控条件下机制成立”。诊断集现在仅提出设计，不声称已生成。
+
+主语料不设置每个目标的事件数、关系依赖因子数或外部事实数下限，不删去沉默事件，不按任何 GPT 分数挑选世界，不因一个世界没有关系迁移线索就丢弃。记录事件是否有发言机会，不把此项自动当作公开可恢复性。只有语言生成后的独立公开证据审计才能判断归属是否可识别、两个帖子是否有公开共指依据、事件是否真的泄露。不能使用私有事件 ID 把公开上无法连接的两条帖子强行合并。
+
+当前修订冻结旧人物年龄/教育/学校工作历史、方向与多标签关系、发帖数量、评论作者、回复父节点、时间和曝光；新事件是既有机会中的记忆与表达背景。因此本机制不声称模拟了“事件引发更多发帖”的完整平台因果过程。今后若研究这种过程，需要另一个显式版本，而非回写这次保留的 slots。
+
+二、私有生成顺序与信息边界
+
+1. 接收未作者化的固定 base world；不接受 targets、gold、预测或方法分数输入。
+2. 用私有注入 seed 定义有限领域状态、车辆对象、稀疏旅行/车辆使用/返乡/迁居/学校/共居/工作事件，以及稀疏主页自报家乡字段。
+3. 先固定事件状态和实际角色，再固定谁何时知道哪些片段、通过自身参与还是私下转述知道。之后才连接到固定 post/comment slots。
+4. 冻结 agenda、bindings、作者 supplement 及源码/输入哈希；作者不能看目标或模型输出。
+5. 作者先把生成的 episode/receipt fragments 合并到 plan 并冻结 plan，再写短标题、感受、问题、回复与可见媒体。写完全部现有 slots 后 seal 语言。
+6. 沿用既有流程：语言封存后 hash 选目标，公开证据注释与私有真值独立对齐，然后执行另行冻结的预测实验。
+
+生成概率是公开可审计的设计假设，未声称由平台频率估计。主参数在 LIFE_AGENDA_PROTOCOL_V1.json；剩余离散选择、日期范围和排除规则由源码哈希固定。在任何新分布模型成绩之前冻结最终参数与代码。不能在看到新分数后重新抽一套“更合适”的 seed 或增加信息量。
+
+三、事件、角色与地理语义
+
+事件包含 event_type、decision_at、planned_start/end、actual_start/end、cancelled_at、intended_roles、actual_roles、facts、basis_context_ids。
+
+completed 才有 actual_roles 和实际时段；planned/cancelled 的 actual_roles 必须为空。旧 author_io 的 participant_roles 为接口兼容，保留的是 intended_roles；它绝不是私有审计判断“已经做过”的依据。私有审计必须读取 sidecar 的 status + actual_roles。planned 的旅行不能算去过，取消的借车不能算开过；旧的计划消息即使发帖时已过期，也只证明曾计划，不能自动证明完成或仍未完成。
+
+车辆对象的 owner_id 与每次事件的 driver/passenger/lender/borrower 分开。拥有车不推出驾驶；乘车、借用和经常驾驶互不等同。只有一次真实驾驶事件时，真值是那次驾驶和至少有过驾驶经历，不是“平时开这辆车”。未管理车辆的所有权不能从 absence 判为 false。出借人只知道借还与相应协调，不自动知道乘客和目的地。出行同伴必须原本已认识；新共同事件不能暗中改变已冻结熟人标签。
+
+家乡字段 self_declared_hometown 来源于本人的 origin_region（自认家乡/主要成长地区）；家庭源地、出生地、曾就读学校地区、旧共居地、当前常住地和平台 IP 各自独立。父母有自己的家乡，不替子女复制。返乡可回本人主要成长地，也可回家庭源地，二者保留不同私有语义。迁居的目的地取固定常住地，绝不取 IP；如果没有可兼容的旧住地，就保留 from_region=null。学校/共居/实地工作约束用于检查时间相容性；远程工作机构地区不是当事人的实际所在。特殊历史不可通过作者临时加一段高信息传记解释。
+
+日期是粗粒度的。完成知识保守地从实际结束后的下一日才可用于公开表达；这避免在同一天早于实际完成就写“已经做完”。计划和取消接收时间另计。私下转述只传递发送者实际持有的片段，并保存 source_receipt_ids；接收一个帖子只获得真实公开文本，不获得整个私有事件。
+
+四、有限领域真值，防止从已经写出的文本回填标签
+
+每人覆盖原有 interest/practice/skill/habit 涉及的少数领域，加一个概率性的额外领域。预先区分 familiarity（unfamiliar/basic/informed）、practice（none/some/repeated）和 competence（已设基本能力/undetermined）。兴趣与习惯仅在已经定义时计真值。知道训练动作常识的人可以没实际练过；亲自练过的人也不一定有高技能。这是世界生成中存在的不同路径，并不是要求公开推断必须有长篇自述才承认经历。
+
+每个覆盖领域只设少量知识类别，例如健身的动作姿势、负重稳定或热身休息。类别允许自然技术短句，不是预写评论模板，也不声称穷举每个技术命题。作者写具体纠错时应有该时点有效的知识类别，或明确可见公共来源；普通疑问、感受、谨慎建议、转述不要求亲身实践。作者不能因为想写一个好评论，就临时补一个原本不存在的私有技能/经历。真实技术点是否落在类别中仍需要语义审计，机械代码不能证明这一点。
+
+query_domain_truth 只回答已声明的 familiarity/practice/competence/interest/habit，并检查有效时段。未覆盖领域、未定义细分能力、未管理的生活小事和额外车辆均为 undetermined，不是 false。由前瞻 completed 驾驶事件导致的 practice 变化在语言前发生，并保留 prior_state；不由未来文本反向改标签。driving_event_eligibility 只是本次生成可安排谁驾驶的条件，不是“此人从没开过”的负标签。
+
+独立真实 accuracy 仅能计算于这个事先界定的真值空间：已有基本属性、覆盖领域粗状态、具体已管理事件的状态/实际参与、具体已管理车辆的所有权与使用角色。没有穷尽所有人生经历，不能把“事件表中没出现过北京”当作“没去过北京”。公开支持评分保持开放，评价文本是否支持目标断言；未知私有真值单列，不混入错误分母。公开可观察性、事实实际成立与推断置信度分别报告。不要把 V8.1 到 V8.2 的分数变化解释为方法提升；方法比较必须在相同修订语料内进行。
+
+五、精确 API 与作者接口（尚未改动旧 author_io）
+
+新增文件：src/life_agenda.py、src/audit_life_agenda.py。
+
+Python：
+  agenda = build_private_agenda(world, seed=private_world_seed)
+  bindings = bind_agenda_to_schedule(agenda, schedule, exposures, seed=private_world_seed)
+  validate_agenda(world, agenda, schedule, bindings)
+  supplement = author_packet(agenda, bindings, schedule)
+
+未来某个 base world 已获准作者化后，命令格式如下；本次没有执行：
+  python research_v8/src/life_agenda.py \
+    --base-world /PRIVATE_BASE/wXX/latent_world.json \
+    --schedule /PRIVATE_BASE/wXX/schedule.json \
+    --exposures /PRIVATE_BASE/wXX/exposure_log.json \
+    --seed-file /PRIVATE_SEEDS/wXX.life_agenda.seed \
+    --outdir /PRIVATE_AGENDA/wXX
+
+输出全部为私有：private_life_agenda.json、private_scene_bindings.json、private_author_supplement.json、mechanical_validation.json、agenda_freeze.json。独占新建，不覆盖已有文件。旧 w01–w04 会直接拒绝。
+
+作者读取 supplement 中 domain_states、public_profile_additions、post_scene_bindings、comment_memory_bindings、plan_fragments。plan_fragments 的 episodes/information_receipts 可直接合并到旧作者 plan；演员昵称/bio 仍由作者依照旧元数据公开开关填写。le/lk/ld 前缀 ID 保留，不能改归属、状态和时间，不能新增当前研究范围内的私有事件来解释后来写出的句子。允许有些已抽事件完全不被语言提及；一个 scene 只是允许的表达场景，不要求把 knowledge_payload 全部说出。attitude_only 可以没有任何可恢复画像事实。未绑定的无信息日常内容不应被删减。
+
+根 agent 后续接入 author_io 的位置：
+  A. freeze-plan 前验证/固定导入 fragments 的 agenda_sha256，并在作者冻结 receipt 中记录 agenda/bindings/supplement 哈希。
+  B. compile 时继续检查所有旧 slots 完整覆盖，再调用 validate_imported_receipt_uses(rows, agenda, schedule)。它检查已有 receipt 的接收者和接收时点；过期领域状态的后来使用会产生历史语义审计项，因为“过去不会”可合法，“现在不会”可能错误。
+  C. 在 public/private 输出和 compile.receipt 哈希写入之前，调用 attach_public_profile_additions(public, agenda)。它只追加预定 self_declared_hometown 字段，保持所有帖子、评论和旧 metadata。不能先封存 public 再静默追加字段。
+  D. private 输出记录 sidecar 路径/哈希和版本。独立私有审计按 private_life_agenda 的 actual_roles 判经历，按 intended_roles 判意向，按收到的信息判作者是否有权说某片段，按 DOMAIN_OPERATIONAL_SCOPE 判粗领域；不要从旧 plan 的兼容 participant_roles 直接计“已发生”。
+  E. 输出语义审计仍检查主体、完成状态、时间、媒体是否偷带背景、来源是否实际存在。通过后再封存语言及选目标。
+
+此模块只提供接口，尚未自动改变现有 author_io 的写入流程，也未声称任何未来作者数据已按该接口编译。
+
+六、私有 seed 与公开仓库
+
+公开-capable 源码没有固定研究 SEED。build/bind 要求显式 seed，CLI 要求私有 seed 文件；输入不能默默落回默认研究 seed。agenda 仅保存 seed_commitment=sha256(canonical_json([version,seed]))。冻结输入/代码哈希用于审计，使用高熵私有每世界 seed 可避免从公开承诺恢复隐藏确认标签。根 agent 保管私有 seed registry，预登记各世界的 commitment；后续确认开始前固定 registry，不因成绩更换。
+
+公开仓库可以发布源码、参数协议、机械 fixture 的专用公开测试 seed 和公开后的开发样本 seed；不得发布未公开 selection/confirmation 的 registry、真实 seed、私有 sidecar 或可从公共 master seed 推导它们的规则。旧 base generator 的研究 seed 也需要同等隔离；仅移除此新模块的常量并不能保护旧生成器的确认世界。
+
+原新模块的固定字符串在未生成任何研究世界前被移出，历史仅保存在 design/private/LIFE_AGENDA_SEED_HISTORY_V1.json，必须排除公开同步。旧机械报告若保存在 reports/private_life_agenda_history，也属于历史审计文件。本次不建立或抽取任何未来研究世界的随机种子。
+
+七、验证与待做的真实工作
+
+机械命令：
+  python research_v8/src/audit_life_agenda.py --report research_v8/reports/LIFE_AGENDA_MECHANICAL_TESTS.json
+
+测试使用独立手写的 8 人结构与 24 个 fixture 标识，不调用 base generator，也不对应预登记的 24 个研究世界。检查确定性、输入不变、空日程下仍有同一潜在议程、各状态与角色、知情来源与时间、已知关系不被新增、所有权和驾驶分离、未知不计假、过期计划不变完成、未知地域不复制、seed 不匹配拒绝，以及检查期间旧开发输入的哈希不变。fixture 数量与分支次数只用于覆盖机械代码，不能解释为平台频率、数据集统计或模型优势。
+
+后续必要工作由根 agent 接续：确定本修订最终冻结及私有 seed registry；接入未来作者编译与独立私有对齐；仅在未打开世界上生成 sidecar 和自然语言；审计可观察性与真实表达；方法选择/确认阶段按既有研究约束运行。若未来主语料仍缺乏某类公开信息，应如实报告稀疏性；不能为了方法赢而把诊断集或新增显眼关系词混回主语料。

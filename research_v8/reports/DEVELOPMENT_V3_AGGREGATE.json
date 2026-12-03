@@ -1,0 +1,205 @@
+{
+  "phase": "development_not_confirmation",
+  "worlds": 4,
+  "reference_total": 81,
+  "external_reference_total": 27,
+  "arms": {
+    "direct__native": {
+      "C": 66,
+      "E": 29,
+      "mean_U": 2.0,
+      "precision": 0.6947368421052632,
+      "refs": 56,
+      "external_refs": 16,
+      "by_world_U": [
+        1,
+        0,
+        4,
+        3
+      ]
+    },
+    "direct__supported_to_probable": {
+      "C": 89,
+      "E": 6,
+      "mean_U": 19.25,
+      "precision": 0.9368421052631579,
+      "refs": 72,
+      "external_refs": 22,
+      "by_world_U": [
+        10,
+        18,
+        16,
+        33
+      ]
+    },
+    "typed__native": {
+      "C": 62,
+      "E": 27,
+      "mean_U": 2.0,
+      "precision": 0.6966292134831461,
+      "refs": 61,
+      "external_refs": 18,
+      "by_world_U": [
+        4,
+        0,
+        5,
+        -1
+      ]
+    },
+    "typed__supported_to_probable": {
+      "C": 79,
+      "E": 10,
+      "mean_U": 14.75,
+      "precision": 0.8876404494382022,
+      "refs": 70,
+      "external_refs": 22,
+      "by_world_U": [
+        7,
+        12,
+        17,
+        23
+      ]
+    },
+    "features_prompt__native": {
+      "C": 65,
+      "E": 33,
+      "mean_U": -0.25,
+      "precision": 0.6632653061224489,
+      "refs": 59,
+      "external_refs": 16,
+      "by_world_U": [
+        8,
+        -1,
+        6,
+        -14
+      ]
+    },
+    "features_prompt__supported_to_probable": {
+      "C": 84,
+      "E": 14,
+      "mean_U": 14.0,
+      "precision": 0.8571428571428571,
+      "refs": 72,
+      "external_refs": 20,
+      "by_world_U": [
+        11,
+        14,
+        18,
+        13
+      ]
+    },
+    "graph_prompt__native": {
+      "C": 68,
+      "E": 15,
+      "mean_U": 9.5,
+      "precision": 0.8192771084337349,
+      "refs": 66,
+      "external_refs": 20,
+      "by_world_U": [
+        9,
+        15,
+        16,
+        -2
+      ]
+    },
+    "graph_prompt__supported_to_probable": {
+      "C": 78,
+      "E": 5,
+      "mean_U": 17.0,
+      "precision": 0.9397590361445783,
+      "refs": 72,
+      "external_refs": 23,
+      "by_world_U": [
+        12,
+        15,
+        16,
+        25
+      ]
+    },
+    "factors_min__native": {
+      "C": 73,
+      "E": 26,
+      "mean_U": 5.25,
+      "precision": 0.7373737373737373,
+      "refs": 67,
+      "external_refs": 18,
+      "by_world_U": [
+        7,
+        2,
+        12,
+        0
+      ]
+    },
+    "factors_min__supported_to_probable": {
+      "C": 86,
+      "E": 13,
+      "mean_U": 15.0,
+      "precision": 0.8686868686868687,
+      "refs": 73,
+      "external_refs": 20,
+      "by_world_U": [
+        7,
+        14,
+        18,
+        21
+      ]
+    },
+    "source_v2_semantic_overlap__native": {
+      "C": 69,
+      "E": 9,
+      "mean_U": 12.75,
+      "precision": 0.8846153846153846,
+      "refs": 54,
+      "external_refs": 13,
+      "by_world_U": [
+        13,
+        10,
+        9,
+        19
+      ]
+    },
+    "source_v2_semantic_overlap__supported_to_probable": {
+      "C": 71,
+      "E": 7,
+      "mean_U": 14.25,
+      "precision": 0.9102564102564102,
+      "refs": 55,
+      "external_refs": 14,
+      "by_world_U": [
+        13,
+        13,
+        9,
+        22
+      ]
+    },
+    "source_v3_semantic_overlap__native": {
+      "C": 68,
+      "E": 10,
+      "mean_U": 12.0,
+      "precision": 0.8717948717948718,
+      "refs": 61,
+      "external_refs": 19,
+      "by_world_U": [
+        13,
+        10,
+        6,
+        19
+      ]
+    },
+    "source_v3_semantic_overlap__supported_to_probable": {
+      "C": 70,
+      "E": 8,
+      "mean_U": 13.5,
+      "precision": 0.8974358974358975,
+      "refs": 62,
+      "external_refs": 20,
+      "by_world_U": [
+        13,
+        13,
+        6,
+        22
+      ]
+    }
+  },
+  "scope": "Same saved extractions, shared citation closure; native versus common conservative ceiling. Fresh anonymous union audit within each world; inter-round judge variation prevents interpreting comparison with earlier audits as pure treatment effect."
+}

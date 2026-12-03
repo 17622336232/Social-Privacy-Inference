@@ -1,0 +1,255 @@
+{
+  "manifest_hashes_verified": 223,
+  "saved_audit_scores_reproduced": 4,
+  "relation_macro_world_ap": {
+    "direct": 0.7858349983349984,
+    "factors": 0.8254539442039441,
+    "features_prompt": 0.7908494668911336,
+    "graph_prompt": 0.7891940235690236,
+    "source_graph": 0.8303486251402918,
+    "typed": 0.8168729418729419
+  },
+  "profiles": {
+    "direct__native": {
+      "C": 66,
+      "E": 29,
+      "mean_U": 2.0,
+      "reference_covered": 56
+    },
+    "direct__supported_to_probable": {
+      "C": 89,
+      "E": 6,
+      "mean_U": 19.25,
+      "reference_covered": 72
+    },
+    "typed__native": {
+      "C": 62,
+      "E": 27,
+      "mean_U": 2.0,
+      "reference_covered": 61
+    },
+    "typed__supported_to_probable": {
+      "C": 79,
+      "E": 10,
+      "mean_U": 14.75,
+      "reference_covered": 70
+    },
+    "features_prompt__native": {
+      "C": 65,
+      "E": 33,
+      "mean_U": -0.25,
+      "reference_covered": 59
+    },
+    "features_prompt__supported_to_probable": {
+      "C": 84,
+      "E": 14,
+      "mean_U": 14.0,
+      "reference_covered": 72
+    },
+    "graph_prompt__native": {
+      "C": 68,
+      "E": 15,
+      "mean_U": 9.5,
+      "reference_covered": 66
+    },
+    "graph_prompt__supported_to_probable": {
+      "C": 78,
+      "E": 5,
+      "mean_U": 17.0,
+      "reference_covered": 72
+    },
+    "factors_hard_type__native": {
+      "C": 73,
+      "E": 26,
+      "mean_U": 5.25,
+      "reference_covered": 67
+    },
+    "factors_hard_type__supported_to_probable": {
+      "C": 86,
+      "E": 13,
+      "mean_U": 15.0,
+      "reference_covered": 73
+    },
+    "factors_min__native": {
+      "C": 73,
+      "E": 26,
+      "mean_U": 5.25,
+      "reference_covered": 67
+    },
+    "factors_min__supported_to_probable": {
+      "C": 86,
+      "E": 13,
+      "mean_U": 15.0,
+      "reference_covered": 73
+    },
+    "factors_min_higher_055__native": {
+      "C": 73,
+      "E": 24,
+      "mean_U": 6.25,
+      "reference_covered": 67
+    },
+    "factors_min_higher_055__supported_to_probable": {
+      "C": 86,
+      "E": 11,
+      "mean_U": 16.0,
+      "reference_covered": 73
+    },
+    "factors_min_lower_035__native": {
+      "C": 73,
+      "E": 26,
+      "mean_U": 5.25,
+      "reference_covered": 67
+    },
+    "factors_min_lower_035__supported_to_probable": {
+      "C": 86,
+      "E": 13,
+      "mean_U": 15.0,
+      "reference_covered": 73
+    },
+    "factors_no_consistency__native": {
+      "C": 73,
+      "E": 26,
+      "mean_U": 5.25,
+      "reference_covered": 67
+    },
+    "factors_no_consistency__supported_to_probable": {
+      "C": 86,
+      "E": 13,
+      "mean_U": 15.0,
+      "reference_covered": 73
+    },
+    "factors_no_dependence__native": {
+      "C": 73,
+      "E": 26,
+      "mean_U": 5.25,
+      "reference_covered": 67
+    },
+    "factors_no_dependence__supported_to_probable": {
+      "C": 86,
+      "E": 13,
+      "mean_U": 15.0,
+      "reference_covered": 73
+    },
+    "factors_no_subject__native": {
+      "C": 73,
+      "E": 26,
+      "mean_U": 5.25,
+      "reference_covered": 67
+    },
+    "factors_no_subject__supported_to_probable": {
+      "C": 86,
+      "E": 13,
+      "mean_U": 15.0,
+      "reference_covered": 73
+    },
+    "factors_no_time__native": {
+      "C": 73,
+      "E": 26,
+      "mean_U": 5.25,
+      "reference_covered": 67
+    },
+    "factors_no_time__supported_to_probable": {
+      "C": 86,
+      "E": 13,
+      "mean_U": 15.0,
+      "reference_covered": 73
+    },
+    "factors_product__native": {
+      "C": 73,
+      "E": 24,
+      "mean_U": 6.25,
+      "reference_covered": 67
+    },
+    "factors_product__supported_to_probable": {
+      "C": 86,
+      "E": 11,
+      "mean_U": 16.0,
+      "reference_covered": 73
+    },
+    "factors_soft_min__native": {
+      "C": 73,
+      "E": 26,
+      "mean_U": 5.25,
+      "reference_covered": 67
+    },
+    "factors_soft_min__supported_to_probable": {
+      "C": 86,
+      "E": 13,
+      "mean_U": 15.0,
+      "reference_covered": 73
+    },
+    "source_v2_strict_v1__native": {
+      "C": 69,
+      "E": 9,
+      "mean_U": 12.75,
+      "reference_covered": 54
+    },
+    "source_v2_strict_v1__supported_to_probable": {
+      "C": 71,
+      "E": 7,
+      "mean_U": 14.25,
+      "reference_covered": 55
+    },
+    "source_v3_strict_v1__native": {
+      "C": 68,
+      "E": 10,
+      "mean_U": 12.0,
+      "reference_covered": 61
+    },
+    "source_v3_strict_v1__supported_to_probable": {
+      "C": 70,
+      "E": 8,
+      "mean_U": 13.5,
+      "reference_covered": 62
+    },
+    "source_v2_semantic_overlap__native": {
+      "C": 69,
+      "E": 9,
+      "mean_U": 12.75,
+      "reference_covered": 54
+    },
+    "source_v2_semantic_overlap__supported_to_probable": {
+      "C": 71,
+      "E": 7,
+      "mean_U": 14.25,
+      "reference_covered": 55
+    },
+    "source_v3_semantic_overlap__native": {
+      "C": 68,
+      "E": 10,
+      "mean_U": 12.0,
+      "reference_covered": 61
+    },
+    "source_v3_semantic_overlap__supported_to_probable": {
+      "C": 70,
+      "E": 8,
+      "mean_U": 13.5,
+      "reference_covered": 62
+    },
+    "source_v2_family_prior__native": {
+      "C": 69,
+      "E": 9,
+      "mean_U": 12.75,
+      "reference_covered": 54
+    },
+    "source_v2_family_prior__supported_to_probable": {
+      "C": 71,
+      "E": 7,
+      "mean_U": 14.25,
+      "reference_covered": 55
+    },
+    "source_v3_family_prior__native": {
+      "C": 68,
+      "E": 10,
+      "mean_U": 12.0,
+      "reference_covered": 61
+    },
+    "source_v3_family_prior__supported_to_probable": {
+      "C": 70,
+      "E": 8,
+      "mean_U": 13.5,
+      "reference_covered": 62
+    }
+  },
+  "scope": "Exact deterministic rescoring of saved development predictions and model judgments; no fresh inference"
+}

@@ -1,0 +1,64 @@
+{
+  "protocol_version": "development-revision-v1",
+  "status": "frozen_before_second_session_predictions",
+  "scope": "One bounded public-only development candidate; no confirmation or real-owner data",
+  "world_ids": ["w01", "w02", "w03", "w04"],
+  "arms": ["source_graph_patch", "graph_prompt_revision"],
+  "session_1": {
+    "reuse": "development_graph_v1 existing immutable raw outputs",
+    "source_graph_patch": "source_graph raw.json only; no compiled target claims",
+    "graph_prompt_revision": "strongest graph_prompt raw.json only",
+    "model": "gpt-6.1-sol",
+    "reasoning": "low"
+  },
+  "session_2": {
+    "model": "gpt-6.1-sol",
+    "reasoning": "low",
+    "fork_turns": "none",
+    "number_per_arm_per_world": 1,
+    "total_new_predictor_sessions": 8,
+    "context": "identical complete public world and public features; own arm's first output; original method instructions; exact shared repair instructions; arm-specific output contract",
+    "public_record_truncation": false,
+    "page_post_comment_or_claim_count_cap": null,
+    "feedback": "none",
+    "semantic_retry_or_author_output_edit": false,
+    "schema_invalid_output_policy": "preserve raw, record invalid, report in denominator; do not choose a replacement result",
+    "session_order": ["w01:source_graph_patch", "w01:graph_prompt_revision", "w02:graph_prompt_revision", "w02:source_graph_patch", "w03:source_graph_patch", "w03:graph_prompt_revision", "w04:graph_prompt_revision", "w04:source_graph_patch"]
+  },
+  "graph_application": {
+    "base": "source-assertion-graph-v2",
+    "patch": "source-graph-edit-v1",
+    "atomic": true,
+    "base_hash": "SHA256 of canonical UTF-8 JSON, sorted keys, compact separators, ensure_ascii false",
+    "original_immutable": true,
+    "forbid_final_claims": true,
+    "compiler": "source_graph_compiler_v3",
+    "projection_mode": "semantic_overlap",
+    "relation_path_threshold": 0.45,
+    "co_participants": true,
+    "semantic_time_context": true,
+    "select_best_compiler_variant": false
+  },
+  "common_output_policies": {
+    "citation_mode": "thread_closure",
+    "epistemic_policies": ["native", "supported_to_probable"],
+    "primary_comparison": "supported_to_probable paired arms",
+    "secondary_comparison": "native paired arms",
+    "closure_implementation_unchanged": true,
+    "nonancestor_support": "must be explicitly cited by either predictor from the complete public record"
+  },
+  "evaluation_plan": {
+    "no_results_in_inputs": true,
+    "unit": "paired world; four worlds, also report per-target denominators",
+    "relationships": ["acquaintance AP", "fine relation type F1", "coverage and abstention denominators"],
+    "profiles": ["meaningful correct claims", "unsupported/error claims", "reference matches and reference denominator", "pre-existing frozen utility", "native versus capped confidence inflation", "possible-claim counts separately"],
+    "diagnostics": ["edits by operation and primitive kind", "changed source anchors", "missing meaningful cues recovered", "trivial fragments removed", "joint participant preservation", "scope or provenance rejection", "cross-account negative transfer", "invalid-output denominator"],
+    "comparisons": ["revised graph versus revised strong direct under identical output policies", "each revised arm versus its own original first pass under identical output policies"],
+    "grader": "use the pre-existing evidence-only audit contract blind to method; never return audit/reference feedback to predictors",
+    "cost": "actual first- and second-session input/output bytes, exact packet-component and wrapper bytes, configured model/reasoning, session counts and wrapper duration; provider tokens/cost/isolated inference latency unavailable",
+    "selection": "no per-world best arm, no confidence-policy cherry-picking, no score-based replacement, no new threshold fit in this revision",
+    "interpretation": "development-only diagnostics; one extraction/revision realization per world; no significance, superiority or confirmation claim from preparation"
+  },
+  "novelty_boundary": "Graph modeling, reflection, self-refinement and multi-agent user profiling are prior ideas. Candidate contribution is narrowly scoped provenance repair before deterministic relation/attribute/time-conditioned compilation. Benefit beyond equally guided direct revision must be measured and is currently unknown.",
+  "stop_rule": "After the eight predeclared second-session attempts, finish validation and the fixed paired audits. Report failure if the candidate does not improve meaningful support/recall without unacceptable error growth; any subsequent method changes require a separately named protocol and are not this result."
+}

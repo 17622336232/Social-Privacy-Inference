@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-12-03T12:30:27.706465+00:00",
+  "scope": "Mechanical preservation/policy tests; no new model calls or scored predictions. No w05+ or real owner labels read.",
+  "tests_run": 15,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "code_sha256": {
+    "research_v8/src/source_graph_compiler_v3.py": "11fbc3aa30141ac143122518612ed26d0abf49338d4370de06809ac7802561ff",
+    "research_v8/src/evidence_output_policies.py": "0652dbad773bb93cfe8a74594473cab137059bc0ab316928777bb8c2009b5051",
+    "research_v8/tests/test_source_graph_compiler_v3.py": "e320e558686c2eda4bd1dc7a5f3880701cdc676fbf407098143f41fc2cc5dbee"
+  },
+  "strict_v1_v2_unchanged_since_previous_method_receipt": {
+    "research_v8/src/source_graph_compiler.py": true,
+    "research_v8/src/source_graph_compiler_v2.py": true
+  },
+  "w03_input_sha256": {
+    "raw": "8d49a7c92e1828a75da844ee53d447146c25f1e9b938f1a181a2f66b97be8545",
+    "previous_compiled_semantic_overlap": "c7173916fd40080812c6d8006079a62ec33408e5e2aae350b7950cf45ac43bc5"
+  },
+  "observed_w03_flat_smoke": {
+    "execution_scope": "Observed before nested-factor wrapper fix; that follow-up fix concerns the nested representation, while w03 source graph claims are flat. No repeated smoke requested.",
+    "main_claims": 17,
+    "possible_claims": 1,
+    "claims_with_co_participants_restored": 2,
+    "semantic_time_labels_restored": 2,
+    "claims_with_citation_context": 9,
+    "context_references": 11,
+    "citation_metadata_issues": 0,
+    "model_calls": 0,
+    "accuracy_or_reference_coverage_gain": null
+  },
+  "nested_factor_policy_regression_test": true,
+  "unittest_output": "test_actual_local_other_roles_are_preserved_without_copying_their_actions (test_source_graph_compiler_v3.LocalInformationPreservation.test_actual_local_other_roles_are_preserved_without_copying_their_actions) ... ok\ntest_known_profile_origin_remains_unchanged_and_inputs_are_not_mutated (test_source_graph_compiler_v3.LocalInformationPreservation.test_known_profile_origin_remains_unchanged_and_inputs_are_not_mutated) ... ok\ntest_literal_unknown_origin_is_display_not_self_report (test_source_graph_compiler_v3.LocalInformationPreservation.test_literal_unknown_origin_is_display_not_self_report) ... ok\ntest_new_coparticipant_source_is_added_as_an_anchor (test_source_graph_compiler_v3.LocalInformationPreservation.test_new_coparticipant_source_is_added_as_an_anchor) ... ok\ntest_other_local_episode_participants_are_not_imported (test_source_graph_compiler_v3.LocalInformationPreservation.test_other_local_episode_participants_are_not_imported) ... ok\ntest_semantic_period_survives_unknown_calendar_without_fabricating_dates (test_source_graph_compiler_v3.LocalInformationPreservation.test_semantic_period_survives_unknown_calendar_without_fabricating_dates) ... ok\ntest_wrong_scope_foreign_thread_and_unanchored_paraphrase_are_not_restored (test_source_graph_compiler_v3.LocalInformationPreservation.test_wrong_scope_foreign_thread_and_unanchored_paraphrase_are_not_restored) ... ok\ntest_ceiling_never_promotes_or_changes_assertions_selection_or_scores (test_source_graph_compiler_v3.MethodIndependentOutputPolicies.test_ceiling_never_promotes_or_changes_assertions_selection_or_scores) ... ok\ntest_closure_has_post_and_true_parent_chain_but_no_siblings_or_other_posts (test_source_graph_compiler_v3.MethodIndependentOutputPolicies.test_closure_has_post_and_true_parent_chain_but_no_siblings_or_other_posts) ... ok\ntest_direct_typed_features_factors_and_graph_receive_same_context (test_source_graph_compiler_v3.MethodIndependentOutputPolicies.test_direct_typed_features_factors_and_graph_receive_same_context) ... ok\ntest_missing_cross_thread_cycle_and_author_mismatch_are_bounded (test_source_graph_compiler_v3.MethodIndependentOutputPolicies.test_missing_cross_thread_cycle_and_author_mismatch_are_bounded) ... ok\ntest_multiple_anchors_are_not_relabelled_as_context (test_source_graph_compiler_v3.MethodIndependentOutputPolicies.test_multiple_anchors_are_not_relabelled_as_context) ... ok\ntest_nested_decoded_factor_payload_and_outer_status_receive_equal_policies (test_source_graph_compiler_v3.MethodIndependentOutputPolicies.test_nested_decoded_factor_payload_and_outer_status_receive_equal_policies) ... ok\ntest_no_parent_is_guessed_from_author_alone (test_source_graph_compiler_v3.MethodIndependentOutputPolicies.test_no_parent_is_guessed_from_author_alone) ... ok\ntest_raw_factor_ceiling_supported_can_only_be_lowered (test_source_graph_compiler_v3.MethodIndependentOutputPolicies.test_raw_factor_ceiling_supported_can_only_be_lowered) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.005s\n\nOK\n"
+}

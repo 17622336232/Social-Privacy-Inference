@@ -1,0 +1,50 @@
+Source graph v3：保存已经提取到的信息（开发修复，非新预测模型）
+
+范围
+保留 source_graph_compiler.py、source_graph_compiler_v2.py 和所有既有 raw/compiled/audit 输出。新增 v3 复用 v2，再从保存的公开局部图恢复被旧输出丢弃的内容。没有新模型调用、提示改版或 cue schema；不读取新测试世界、真实 owner 标签或确认标签。自然数据效果必须由新的独立审计评估，不能将机械恢复的条数称为正确率提升。
+
+已修复的信息损失
+1. 同一个 local episode 中，实际 participation=actual、非未知主体且 binding 至少 implied 的其他角色进入目标经历的 co_participants；保留其各自 role、action、anchors。目标是司机、别人是乘客时，目标 action 仍是驾驶，另一角色单独描述为乘车。intended、unresolved 和仅 publisher_only 的人物不会被加为实际参与者。复合断言支持等级不得高于其中最弱的新增绑定，因此只可能不变或降低。
+2. time.label 即使 basis=unknown，若 scope_episode_id 正确、anchor 在同一局部线程且 label 逐字出现在所引 quote 中，保留为 semantic_time_context。原 start_at/end_at 不变，不把发帖日期转为事件日期。不同 local episode 的人物或时期不会借“熟人/同人物”合并。纯 posting_only 标签、跨帖时段、未锚定的改写不自动恢复。
+3. 原 episode.label 也保存在 local_event_context 元数据中，供复核，但不把模型生成的整体事件标签自动追加为新事实。这样避免为了补信息，把标签中尚未逐项支持的地点、角色或生活阶段一起写入断言。
+4. literal_profile 的 source_type 只有明确 self_declared 才写“公开自报”，platform_displayed 写“平台显示”；缺失或未知来源类型改成“公开主页显示”。未知字段来源的 attribute 标为 public_profile_display:<field>。当前已有明确来源类型的合成主页字段不受影响。
+
+方法无关的引用语境补全
+evidence_output_policies.py 提供 citation_closure(anchor_ids, packet) 及 apply_citation_closure(document, packet, mode)。只沿所引评论的 post_id 和真实 reply_to_comment_id 逐级追溯。不会根据 reply_to_author_id 猜一条父评论，不加入同帖兄弟评论，更不会加入同账号其他作品。缺失、跨帖、循环或作者元数据矛盾会记录 issue；不会伪造缺失内容。
+
+claim.anchor_source_ids 保留原始支持锚；claim.context_source_ids 是补上的原帖/父链语境；claim.source_ids 是二者并集，方便现有审计读取。citation_context 保存每条补链路径。proofs/evidence 内的原始 source_ids 不因 closure 而扩张，因此上下文不会偷偷变成额外独立 witness 或改变因子去重权重。v3 新恢复的角色/时期引用则属于新增明确内容的真实 anchor，在做 closure 之前加入。
+
+该补全必须作为共同输出策略同时应用于 direct、typed、features、decoded factors、graph_prompt 和 source graph。它没有让模型多读任何材料；只是将已经在完整公开 packet 中的原帖/父链写入引用。不能拿 v3+closure 与未补全引用的旧 baseline 直接比较后声称方法改进。单独关系引用也可以把 evidence_ids 传给 citation_closure，但本文件的批处理只处理画像 claim 容器，不改关系分数/类型。
+
+方法无关的 epistemic ceiling
+apply_epistemic_ceiling(document, policy) 支持 native 与 supported_to_probable。后者只将 supported 降为 probable，probable 和 possible 保持原样，不提高任何候选、不改变选择集合、不修改断言、不修改数值支持分数或 decoder 的原生诊断。原变化保存在 epistemic_policy_trace。它是开发诊断用的统一保守输出策略，不是校准概率或新的证据判断器。即使是明确主页字段也会受此全局策略影响，所以必须同时报告 native 结果；不能只根据某个世界的分数选择策略。
+
+两项策略都支持 claims、possible_claims、candidates 数组，也支持嵌套 decoded factor 的 {claim:{...},status:...} 形式：引用补全跟随内层 claim，与 claim_audit_io 读取语义内容的方式一致；降级同时检查外层 status 与内层 epistemic/epistemic_ceiling，不改 selection、数值或 evidence atoms。对于原始 factor 接口，epistemic_ceiling 也可向下限制，但正式跨方法比较应优先在解码后统一执行。native 表示不改变当前输出，不会撤销此前已做的降级或引用补全；比较各策略时应分别从同一原始输出新建。
+
+调用方式
+v3 编译（默认 thread_closure，默认 native epistemic）：
+python research_v8/src/source_graph_compiler_v3.py --graph RAW.json --packet PUBLIC_PACKET.json --mode semantic_overlap --citation-mode thread_closure --epistemic-policy native --output NEW_V3.json
+
+所有 baseline 的统一后处理（必须新文件）：
+python research_v8/src/evidence_output_policies.py --input BASELINE_OR_DECODED.json --packet PUBLIC_PACKET.json --citation-mode thread_closure --epistemic-policy native --output NEW_BASELINE.json
+
+把 --epistemic-policy 改为 supported_to_probable 即生成另一个明确标注的诊断变体。--citation-mode native 可保留原引用。所有 CLI 使用 x 模式新建，拒绝覆盖旧输出。
+
+Python：
+from source_graph_compiler_v3 import compile_graph, PreservationConfig
+from source_graph_compiler_v2 import ProjectionConfig
+result = compile_graph(raw_graph, public_packet, ProjectionConfig(mode="semantic_overlap"), PreservationConfig(citation_mode="thread_closure", epistemic_policy="native"))
+
+from evidence_output_policies import postprocess_prediction
+baseline = postprocess_prediction(raw_or_decoded_baseline, public_packet, citation_mode="thread_closure", epistemic_policy="supported_to_probable")
+
+v3 不改变原 claim ID，便于追踪同一保存提取中的信息恢复；compiler_v3_preservation 保存原断言和原支持等级。新结果 schema_version 为 compiled-source-graph-v3。
+
+已验证的具体影响与边界
+w03 原 e7/e8 的两名实际参与者及“咱宿舍听歌那会儿”“合租装架子”均已存在于 raw。v3 机械检查恢复 2 条共同参与者、2 条时期语境，主要候选仍为 17 条、possible 仍为 1 条；两条 ISO 日期仍为 null，epistemic 仍为 probable。共同 citation closure 为 9 条候选补上 11 个上下文引用，元数据 issue 为 0。这些数是保存原始提取后的机械差异，不是审计得分。
+
+当前图仍不能凭语法产生遗漏的语义：局部提取漏掉的人物、未建立的跨帖事件身份、未抽取的有效画像、未支持的技能强度，均不能靠该版本补回。局部 label 中未被拆成可验证角色/时期的信息仅保留为元数据，不冒充新断言。恢复共同主体不代表识别了新的熟人，也不改善关系类型排名。引用补全可能同时帮助所有基线；降级可能减少过强表述，但不会修复一个事实本身错误或证据不足的命题。
+
+针对性测试命令：
+python -m unittest discover -s research_v8/tests -p 'test_source_graph_compiler_v3.py' -v
+覆盖同事件角色方向与最弱绑定、计划参与排除、语义时间原文锚/作用域、引用父链边界、不同方法一致应用、factor/proof 原始来源不变、possible 不升格、原输入不变及未知主页来源措辞。

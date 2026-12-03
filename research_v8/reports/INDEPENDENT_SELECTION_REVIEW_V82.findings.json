@@ -1,0 +1,227 @@
+{
+  "review_version": "v82_independent_selection_review_v1",
+  "review_date": "2026-12-03",
+  "scope": {
+    "read_only": true,
+    "owner_records_inspected": false,
+    "confirmation_worlds_inspected": false,
+    "new_predictors_or_graders": false,
+    "frozen_artifacts_modified": false
+  },
+  "verdict": {
+    "selection_decision_correct": true,
+    "selected_relation_component": "source_graph",
+    "selected_profile_component": "graph_refinement__supported_to_probable",
+    "eligible_structured_profile_candidates": [],
+    "structured_profile_superiority_confirmation": "NO_GO",
+    "acquaintance_only_confirmation": "CONDITIONAL_GO_FOR_NARROW_FROZEN_TEST",
+    "icml_readiness_supported": false
+  },
+  "denominators": {
+    "worlds": 4,
+    "relation_pairs": 120,
+    "positives": 11,
+    "ap_defined_world_ids": [
+      "w05",
+      "w06",
+      "w08"
+    ],
+    "ap_undefined_world_ids": [
+      "w07"
+    ],
+    "reference_atoms": 54,
+    "external_required_reference_atoms": 8
+  },
+  "hybrid_unique_sessions": [
+    "source_graph",
+    "graph_prompt",
+    "graph_refinement"
+  ],
+  "hybrid_session_count": 3,
+  "second_session_common_fields_exactly_equal": [
+    "world",
+    "public_interaction_features",
+    "shared_repair_instructions",
+    "output_contract",
+    "task_instructions",
+    "method_instructions"
+  ],
+  "profile_rows": {
+    "first_direct__supported_to_probable": {
+      "C": 66,
+      "E": 7,
+      "mean_utility": 13,
+      "reference_covered": 51,
+      "eligible": true
+    },
+    "first_source_strict_v1__supported_to_probable": {
+      "C": 51,
+      "E": 5,
+      "mean_utility": 10.25,
+      "reference_covered": 43,
+      "eligible": false,
+      "failure": "coverage"
+    },
+    "first_source_semantic_overlap__supported_to_probable": {
+      "C": 51,
+      "E": 5,
+      "mean_utility": 10.25,
+      "reference_covered": 43,
+      "eligible": false,
+      "failure": "coverage"
+    },
+    "first_source_family_prior__supported_to_probable": {
+      "C": 51,
+      "E": 5,
+      "mean_utility": 10.25,
+      "reference_covered": 43,
+      "eligible": false,
+      "failure": "coverage"
+    },
+    "graph_synthesis__supported_to_probable": {
+      "C": 62,
+      "E": 2,
+      "mean_utility": 14.5,
+      "reference_covered": 50,
+      "eligible": false,
+      "failure": "coverage"
+    },
+    "graph_refinement__supported_to_probable": {
+      "C": 65,
+      "E": 1,
+      "mean_utility": 15.75,
+      "reference_covered": 52,
+      "eligible": true
+    }
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "medium",
+      "kind": "report_robustness_bug",
+      "location": "src/report_selection.py:72,85",
+      "description": "Intersection can silently remove missing declared arms; suffix matching can admit undeclared arms.",
+      "current_winner_affected": false
+    },
+    {
+      "id": "F2",
+      "severity": "low",
+      "kind": "aggregation_convention_ambiguity",
+      "location": "src/claim_audit_io.py:91,94",
+      "description": "Good members can earn reference coverage although their meaning group counts as E due to another bad member.",
+      "example": {
+        "world": "w05",
+        "arm": "first_source_strict_v1__native",
+        "meaning_group": "a07_basketball_viewing_interest",
+        "reference_id": "g009"
+      },
+      "current_primary_eligibility_affected": false
+    },
+    {
+      "id": "F3",
+      "severity": "high",
+      "kind": "manuscript_reporting_gap_at_review_time",
+      "location": "paper/manuscript/experiments_revised.tex",
+      "description": "Optional selection_results.tex include has no target file; completed selection absent from manuscript."
+    },
+    {
+      "id": "F4",
+      "severity": "high",
+      "kind": "claim_limit",
+      "description": "No selected relation-projection claims; no observed family-prior/soft-type-mixture advantage."
+    },
+    {
+      "id": "F5",
+      "severity": "high",
+      "kind": "claim_limit",
+      "description": "Selected combined relation/profile outputs need three distinct sessions; graph refinement is a strong prompt control."
+    }
+  ],
+  "mechanism_activation": {
+    "changed_selected_output_cases": 3,
+    "total_world_condition_cases": 28,
+    "changed": [
+      {
+        "world_id": "w06",
+        "condition": "no_completion_check",
+        "utility_delta": 0
+      },
+      {
+        "world_id": "w08",
+        "condition": "no_completion_check",
+        "utility_delta": 0
+      },
+      {
+        "world_id": "w08",
+        "condition": "no_episode_scope",
+        "utility_delta": -5
+      }
+    ],
+    "no_selected_semantic_change": [
+      "no_relation_type_gate",
+      "no_required_time_overlap",
+      "publisher_is_actor",
+      "no_path_deduplication",
+      "hard_relation_type"
+    ],
+    "no_relation_type_gate_generated_projection_paths": {
+      "w05": 4,
+      "w06": 10,
+      "w07": 8,
+      "w08": 8
+    },
+    "selected_relation_projection_claims_all_worlds": 0
+  },
+  "failure_examples": [
+    {
+      "world": "w05",
+      "stage": "citation_sufficiency",
+      "primitive_id": "f24",
+      "claim_id": "sgc_d8111a4e423b1d",
+      "reference_id": "g012"
+    },
+    {
+      "world": "w05",
+      "stage": "semantic_representation",
+      "primitive_ids": [
+        "c9",
+        "c12"
+      ],
+      "reference_id": "g015"
+    },
+    {
+      "world": "w07",
+      "stage": "extraction_missing",
+      "reference_id": "g007"
+    },
+    {
+      "world": "w08",
+      "stage": "extraction_missing",
+      "reference_ids": [
+        "g005",
+        "g008"
+      ]
+    },
+    {
+      "world": "w08",
+      "stage": "low_value_episode_substitution",
+      "primitive_id": "e3",
+      "claim_id": "sgc_d47765b12f9cff",
+      "missed_reference_id": "g003"
+    },
+    {
+      "world": "w08",
+      "stage": "episode_scope_ablation_wrong_time",
+      "claim_ids": [
+        "sgc_95f16ee8cf804d",
+        "sgc_9e12e851e16eca"
+      ]
+    },
+    {
+      "world": "w06",
+      "stage": "completion_ablation",
+      "claim_id": "sgc_77bc0c435831a2",
+      "error_category": "completion_error"
+    }
+  ]
+}

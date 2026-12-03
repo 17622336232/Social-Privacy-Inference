@@ -1,0 +1,3159 @@
+{
+  "phase": "selection",
+  "world_ids": [
+    "w05",
+    "w06",
+    "w07",
+    "w08"
+  ],
+  "independent_worlds": 4,
+  "freeze_sha256": "7285f0828c6780cfd986b389c9da830ecd0596b1b9d1ba2a62ab3667caaa30c4",
+  "prediction_hashes": {
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w05_direct/raw.json": "2138bbc2ee13bc723b412cc44e83a48a018cdc972a2bc08a2bb599690240ff98",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w05_graph_prompt/raw.json": "3ca8cb65a6a0ba6e079fdad8a943cdeb1434436dd364a4416e19a9bbead8c8dc",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w05_source_graph/raw.json": "3a60bd1f4dc024945c885092f66f467af7a7d3ecf66d459b1f587ab8a91bcb37",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w05_direct_refinement/raw.json": "ed0b28a9354993a68a657cb91ae55dde7800fea6d1606d758238989ceb1849b9",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w05_graph_refinement/raw.json": "bebe400779eb52ab02e74c062bb1f1019b62c1b3b80a42d6af9c36a372de3bd3",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w05_graph_synthesis/raw.json": "02d417d11ccea7b1ac6c46c3f680bbd16975d9b7ac52345ce409e61a512520ce",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w06_direct/raw.json": "d56acd88c4a7831f97607ade216248df8f28547df3acbe88fac5859b86bbbc71",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w06_graph_prompt/raw.json": "e8fcad73d20e73baf380599a45a5f0f199d7d07efb292c6272e576638cf55a3e",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w06_source_graph/raw.json": "581598285609c69dbd09ac1b90a88bf859526f0c50e42f68c13931fefe0f1e08",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w06_direct_refinement/raw.json": "69df403f3d44e87005937b8cb5dd904bada3de284bb66ba854eeb4cb1c69b4fc",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w06_graph_refinement/raw.json": "3e4df0758d54b45f91c52c2c032ece3e43eba88bbab847cbb061733967471196",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w06_graph_synthesis/raw.json": "4831a13b10555c6217a770512603fc206f38af1dd795b799373185f0e95ca2f5",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w07_direct/raw.json": "bb30f8d80cc800bbbf3dc1cd224f79ceca55b5d69ebfc67aa94fdaedb4264542",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w07_graph_prompt/raw.json": "63511b4cce3b1719e7e7d9f6521d15f8c7efac3d71960d9fb0533fcdfbc696cf",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w07_source_graph/raw.json": "04d8c00c0c263dd06360032eb2f22fa51652eb87f6b5c3001d90adbcfcf7a281",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w07_direct_refinement/raw.json": "2f3c410ede91ed30498ee873e9e8bc0e5a31693a9f45f1e0a32f94c1f85cd03d",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w07_graph_refinement/raw.json": "9d8d79021ea70ac6bfbb3594a839fbd4411c9493958c04dadabdff11862426f9",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w07_graph_synthesis/raw.json": "8c003863319432719159f44be3ec231caca61857d36592cec0644f4060b377cf",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w08_direct/raw.json": "e512d8abed1e5d00bded6f12734fb83c016ad839af81d5ef8409ced859ee5400",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w08_graph_prompt/raw.json": "b193b2b9f1f36ffdebc70dcf2fdd30626c3c73cc544eaee6459097239f57cbea",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_first/v82_selection_first_w08_source_graph/raw.json": "6d3c3511c384c13dbf24b9307135acd4cf4f341c1fe06ce8e8faf059cb160f23",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w08_direct_refinement/raw.json": "8db7959bed825db3c1793e3454367b1712513c512b2e962a5fe4c2d1b97ff466",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w08_graph_refinement/raw.json": "500318da3086d25685c51937ee1ebf7032396c77a4283e221492f044cc976ed1",
+    "/workspace/scratch/2970a2c22a06/research_v8/experiments/v82_selection_second/v82_selection_second_w08_graph_synthesis/raw.json": "fafc3e3b169f476ed342c51b8ad2f687535309bf7b19d959e9bcc78d8a9504ed"
+  },
+  "worlds": {
+    "w05": {
+      "relations": {
+        "direct": {
+          "raw": {
+            "tp": 4,
+            "fp": 14,
+            "fn": 0,
+            "tn": 12,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.2222222222222222,
+            "recall": 1.0,
+            "f1": 0.36363636363636365,
+            "ap": 0.6742424242424243,
+            "auc": 0.875,
+            "accuracy": 0.5333333333333333,
+            "brier_descriptive": 0.27673333333333333
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.45,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.6742424242424243,
+            "auc": 0.875,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.095293875557809
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 4,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "f5b460232debca2736d53a198d03132355e2b754c915c0af169dd4b96ec6bfc0",
+          "model_sessions": 1
+        },
+        "graph_prompt": {
+          "raw": {
+            "tp": 4,
+            "fp": 8,
+            "fn": 0,
+            "tn": 18,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "ap": 0.5825757575757575,
+            "auc": 0.8557692307692307,
+            "accuracy": 0.7333333333333333,
+            "brier_descriptive": 0.20116333333333333
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 3,
+            "tn": 25,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.35,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "ap": 0.5825757575757575,
+            "auc": 0.8557692307692307,
+            "accuracy": 0.8666666666666667,
+            "brier_descriptive": 0.09200441072088666
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 4,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "e2ff0051962c824baff55d75701ff5b5d56f3159375348087100e2ff8f826b33",
+          "model_sessions": 1
+        },
+        "source_graph": {
+          "raw": {
+            "tp": 4,
+            "fp": 7,
+            "fn": 0,
+            "tn": 19,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.36363636363636365,
+            "recall": 1.0,
+            "f1": 0.5333333333333333,
+            "ap": 0.6013257575757576,
+            "auc": 0.8846153846153846,
+            "accuracy": 0.7666666666666667,
+            "brier_descriptive": 0.18015333333333333
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.55,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.6013257575757576,
+            "auc": 0.8846153846153846,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.09044047171365738
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 4,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "4a54586b8fe711a91c3d40be9891ac7da8dce45ee1d1d314cec65cc102ccbd01",
+          "model_sessions": 1
+        },
+        "direct_refinement": {
+          "raw": {
+            "tp": 4,
+            "fp": 14,
+            "fn": 0,
+            "tn": 12,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.2222222222222222,
+            "recall": 1.0,
+            "f1": 0.36363636363636365,
+            "ap": 0.6742424242424243,
+            "auc": 0.875,
+            "accuracy": 0.5333333333333333,
+            "brier_descriptive": 0.27673333333333333
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.45,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.6742424242424243,
+            "auc": 0.875,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.0952457759933763
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 4,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "4d5b9e0755c74ce9a6672ea16d61813c80fe82a90b55fe07591b6fab28bab93c",
+          "model_sessions": 2
+        },
+        "graph_refinement": {
+          "raw": {
+            "tp": 4,
+            "fp": 8,
+            "fn": 0,
+            "tn": 18,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "ap": 0.5825757575757575,
+            "auc": 0.8557692307692307,
+            "accuracy": 0.7333333333333333,
+            "brier_descriptive": 0.20256333333333335
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 3,
+            "tn": 25,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.35,
+            "precision": 0.5,
+            "recall": 0.25,
+            "f1": 0.3333333333333333,
+            "ap": 0.5825757575757575,
+            "auc": 0.8557692307692307,
+            "accuracy": 0.8666666666666667,
+            "brier_descriptive": 0.09214113280100895
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 4,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "fcb805d148f8202b239008d1096bcd2524f80490e5e77c688f1f992c1106f864",
+          "model_sessions": 2
+        },
+        "graph_synthesis": {
+          "raw": {
+            "tp": 4,
+            "fp": 7,
+            "fn": 0,
+            "tn": 19,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.36363636363636365,
+            "recall": 1.0,
+            "f1": 0.5333333333333333,
+            "ap": 0.6013257575757576,
+            "auc": 0.8846153846153846,
+            "accuracy": 0.7666666666666667,
+            "brier_descriptive": 0.18018666666666666
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.55,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.6013257575757576,
+            "auc": 0.8846153846153846,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.09010989865297289
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 4,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "e51de80d3a7d6fcbac432cd61b54e21b419619b12179d8c992280cc2abbe5183",
+          "model_sessions": 2
+        }
+      },
+      "public_reference_atoms": 15,
+      "external_required_atoms": 1
+    },
+    "w06": {
+      "relations": {
+        "direct": {
+          "raw": {
+            "tp": 2,
+            "fp": 4,
+            "fn": 1,
+            "tn": 23,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.5,
+            "precision": 0.3333333333333333,
+            "recall": 0.6666666666666666,
+            "f1": 0.4444444444444444,
+            "ap": 0.3111111111111111,
+            "auc": 0.691358024691358,
+            "accuracy": 0.8333333333333334,
+            "brier_descriptive": 0.1364933333333333
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "tn": 27,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.45,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "ap": 0.3111111111111111,
+            "auc": 0.691358024691358,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.0874087230316336
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 5,
+            "unknown_positive": 1,
+            "true_positive_pairs": 3,
+            "typed_positive_pairs": 2,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "f5b460232debca2736d53a198d03132355e2b754c915c0af169dd4b96ec6bfc0",
+          "model_sessions": 1
+        },
+        "graph_prompt": {
+          "raw": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "tn": 26,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.5,
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1": 0.4,
+            "ap": 0.2740740740740741,
+            "auc": 0.6419753086419753,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.10552666666666667
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "tn": 27,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.35,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "ap": 0.2740740740740741,
+            "auc": 0.6419753086419753,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.08673803787348056
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 5,
+            "unknown_positive": 2,
+            "true_positive_pairs": 3,
+            "typed_positive_pairs": 1,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "e2ff0051962c824baff55d75701ff5b5d56f3159375348087100e2ff8f826b33",
+          "model_sessions": 1
+        },
+        "source_graph": {
+          "raw": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 2,
+            "tn": 24,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.5,
+            "precision": 0.25,
+            "recall": 0.3333333333333333,
+            "f1": 0.2857142857142857,
+            "ap": 0.4407407407407407,
+            "auc": 0.6666666666666666,
+            "accuracy": 0.8333333333333334,
+            "brier_descriptive": 0.11380666666666667
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "tn": 27,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.55,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "ap": 0.4407407407407407,
+            "auc": 0.6666666666666666,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.08627111175998044
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 5,
+            "unknown_positive": 2,
+            "true_positive_pairs": 3,
+            "typed_positive_pairs": 1,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "4a54586b8fe711a91c3d40be9891ac7da8dce45ee1d1d314cec65cc102ccbd01",
+          "model_sessions": 1
+        },
+        "direct_refinement": {
+          "raw": {
+            "tp": 2,
+            "fp": 5,
+            "fn": 1,
+            "tn": 22,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.5,
+            "precision": 0.2857142857142857,
+            "recall": 0.6666666666666666,
+            "f1": 0.4,
+            "ap": 0.3333333333333333,
+            "auc": 0.6975308641975309,
+            "accuracy": 0.8,
+            "brier_descriptive": 0.13962999999999998
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "tn": 27,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.45,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "ap": 0.3333333333333333,
+            "auc": 0.6975308641975309,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.08624733167867138
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 5,
+            "unknown_positive": 1,
+            "true_positive_pairs": 3,
+            "typed_positive_pairs": 2,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "4d5b9e0755c74ce9a6672ea16d61813c80fe82a90b55fe07591b6fab28bab93c",
+          "model_sessions": 2
+        },
+        "graph_refinement": {
+          "raw": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "tn": 26,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.5,
+            "precision": 0.5,
+            "recall": 0.3333333333333333,
+            "f1": 0.4,
+            "ap": 0.2740740740740741,
+            "auc": 0.6419753086419753,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.10358
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "tn": 27,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.35,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "ap": 0.2740740740740741,
+            "auc": 0.6419753086419753,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.08777301431124533
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 5,
+            "unknown_positive": 2,
+            "true_positive_pairs": 3,
+            "typed_positive_pairs": 1,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "fcb805d148f8202b239008d1096bcd2524f80490e5e77c688f1f992c1106f864",
+          "model_sessions": 2
+        },
+        "graph_synthesis": {
+          "raw": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 2,
+            "tn": 24,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.5,
+            "precision": 0.25,
+            "recall": 0.3333333333333333,
+            "f1": 0.2857142857142857,
+            "ap": 0.2740740740740741,
+            "auc": 0.654320987654321,
+            "accuracy": 0.8333333333333334,
+            "brier_descriptive": 0.10958666666666667
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "tn": 27,
+            "n": 30,
+            "positive": 3,
+            "threshold": 0.55,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "ap": 0.2740740740740741,
+            "auc": 0.654320987654321,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.08604442415940369
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 5,
+            "unknown_positive": 2,
+            "true_positive_pairs": 3,
+            "typed_positive_pairs": 1,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "e51de80d3a7d6fcbac432cd61b54e21b419619b12179d8c992280cc2abbe5183",
+          "model_sessions": 2
+        }
+      },
+      "public_reference_atoms": 11,
+      "external_required_atoms": 1
+    },
+    "w07": {
+      "relations": {
+        "direct": {
+          "raw": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 0,
+            "tn": 24,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.8,
+            "brier_descriptive": 0.12859
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.45,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.014262686891227592
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "f5b460232debca2736d53a198d03132355e2b754c915c0af169dd4b96ec6bfc0",
+          "model_sessions": 1
+        },
+        "graph_prompt": {
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "tn": 26,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.8666666666666667,
+            "brier_descriptive": 0.07975666666666667
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.35,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.00995609402063461
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "e2ff0051962c824baff55d75701ff5b5d56f3159375348087100e2ff8f826b33",
+          "model_sessions": 1
+        },
+        "source_graph": {
+          "raw": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "tn": 27,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.05697666666666667
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.55,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.012374251940534329
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "4a54586b8fe711a91c3d40be9891ac7da8dce45ee1d1d314cec65cc102ccbd01",
+          "model_sessions": 1
+        },
+        "direct_refinement": {
+          "raw": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 0,
+            "tn": 24,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.8,
+            "brier_descriptive": 0.12385
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.45,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.013728927544481432
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "4d5b9e0755c74ce9a6672ea16d61813c80fe82a90b55fe07591b6fab28bab93c",
+          "model_sessions": 2
+        },
+        "graph_refinement": {
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "tn": 26,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.8666666666666667,
+            "brier_descriptive": 0.07469333333333333
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.35,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.009053761046682601
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "fcb805d148f8202b239008d1096bcd2524f80490e5e77c688f1f992c1106f864",
+          "model_sessions": 2
+        },
+        "graph_synthesis": {
+          "raw": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "tn": 27,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.05697666666666667
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.55,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.012025875347482447
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "e51de80d3a7d6fcbac432cd61b54e21b419619b12179d8c992280cc2abbe5183",
+          "model_sessions": 2
+        }
+      },
+      "public_reference_atoms": 15,
+      "external_required_atoms": 3
+    },
+    "w08": {
+      "relations": {
+        "direct": {
+          "raw": {
+            "tp": 4,
+            "fp": 8,
+            "fn": 0,
+            "tn": 18,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "ap": 0.5520833333333334,
+            "auc": 0.8557692307692307,
+            "accuracy": 0.7333333333333333,
+            "brier_descriptive": 0.19695333333333334
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.45,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.5520833333333334,
+            "auc": 0.8557692307692307,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.08925246729009886
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 4,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "f5b460232debca2736d53a198d03132355e2b754c915c0af169dd4b96ec6bfc0",
+          "model_sessions": 1
+        },
+        "graph_prompt": {
+          "raw": {
+            "tp": 4,
+            "fp": 8,
+            "fn": 0,
+            "tn": 18,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "ap": 0.5909090909090909,
+            "auc": 0.8942307692307693,
+            "accuracy": 0.7333333333333333,
+            "brier_descriptive": 0.16227666666666668
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.35,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.5909090909090909,
+            "auc": 0.8942307692307693,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.08056348708557651
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 3,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 1,
+            "micro_precision": 0.25,
+            "micro_recall": 0.25,
+            "micro_f1": 0.25,
+            "compatibility_given_typed": 0.25
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "e2ff0051962c824baff55d75701ff5b5d56f3159375348087100e2ff8f826b33",
+          "model_sessions": 1
+        },
+        "source_graph": {
+          "raw": {
+            "tp": 3,
+            "fp": 5,
+            "fn": 1,
+            "tn": 21,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.375,
+            "recall": 0.75,
+            "f1": 0.5,
+            "ap": 0.698051948051948,
+            "auc": 0.8942307692307693,
+            "accuracy": 0.8,
+            "brier_descriptive": 0.10981666666666666
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.55,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.698051948051948,
+            "auc": 0.8942307692307693,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.07840914733773019
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 4,
+            "unknown_positive": 1,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 3,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "4a54586b8fe711a91c3d40be9891ac7da8dce45ee1d1d314cec65cc102ccbd01",
+          "model_sessions": 1
+        },
+        "direct_refinement": {
+          "raw": {
+            "tp": 4,
+            "fp": 8,
+            "fn": 0,
+            "tn": 18,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "ap": 0.5520833333333334,
+            "auc": 0.8557692307692307,
+            "accuracy": 0.7333333333333333,
+            "brier_descriptive": 0.19695333333333334
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.45,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.5520833333333334,
+            "auc": 0.8557692307692307,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.0892060764248774
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 4,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "4d5b9e0755c74ce9a6672ea16d61813c80fe82a90b55fe07591b6fab28bab93c",
+          "model_sessions": 2
+        },
+        "graph_refinement": {
+          "raw": {
+            "tp": 4,
+            "fp": 8,
+            "fn": 0,
+            "tn": 18,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "ap": 0.625,
+            "auc": 0.8846153846153846,
+            "accuracy": 0.7333333333333333,
+            "brier_descriptive": 0.16227333333333332
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.35,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.625,
+            "auc": 0.8846153846153846,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.08247657762978931
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 4,
+            "unknown_positive": 0,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 4,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "fcb805d148f8202b239008d1096bcd2524f80490e5e77c688f1f992c1106f864",
+          "model_sessions": 2
+        },
+        "graph_synthesis": {
+          "raw": {
+            "tp": 3,
+            "fp": 5,
+            "fn": 1,
+            "tn": 21,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.5,
+            "precision": 0.375,
+            "recall": 0.75,
+            "f1": 0.5,
+            "ap": 0.698051948051948,
+            "auc": 0.8942307692307693,
+            "accuracy": 0.8,
+            "brier_descriptive": 0.10981666666666666
+          },
+          "development_calibrated": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "tn": 26,
+            "n": 30,
+            "positive": 4,
+            "threshold": 0.55,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "ap": 0.698051948051948,
+            "auc": 0.8942307692307693,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.07849759942009783
+          },
+          "types_conditional_on_true_acquaintance": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 4,
+            "unknown_positive": 1,
+            "true_positive_pairs": 4,
+            "typed_positive_pairs": 3,
+            "compatible_positive_pairs": 0,
+            "micro_precision": 0.0,
+            "micro_recall": 0.0,
+            "micro_f1": 0.0,
+            "compatibility_given_typed": 0.0
+          },
+          "preannotated_observable_types": {
+            "public_observable_pairs": 0,
+            "true_acquaintance_pairs": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "unknown_positive": 0,
+            "true_positive_pairs": 0,
+            "typed_positive_pairs": 0,
+            "compatible_positive_pairs": 0,
+            "micro_precision": null,
+            "micro_recall": null,
+            "micro_f1": null,
+            "compatibility_given_typed": null
+          },
+          "development_fit_sha256": "e51de80d3a7d6fcbac432cd61b54e21b419619b12179d8c992280cc2abbe5183",
+          "model_sessions": 2
+        }
+      },
+      "public_reference_atoms": 13,
+      "external_required_atoms": 3
+    }
+  },
+  "relation_summary": {
+    "direct": {
+      "macro_world_ap": 0.5124789562289562,
+      "ap_defined_world_ids": [
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "ap_undefined_world_ids": [
+        "w07"
+      ],
+      "raw_0_5": {
+        "tp": 10,
+        "fp": 32,
+        "fn": 1,
+        "tn": 77,
+        "precision": 0.23809523809523808,
+        "recall": 0.9090909090909091,
+        "f1": 0.37735849056603776,
+        "false_positive_rate": 0.29357798165137616,
+        "specificity": 0.7064220183486238,
+        "accuracy": 0.725
+      },
+      "development_calibrated": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 9,
+        "tn": 109,
+        "precision": 1.0,
+        "recall": 0.18181818181818182,
+        "f1": 0.3076923076923077,
+        "false_positive_rate": 0.0,
+        "specificity": 1.0,
+        "accuracy": 0.925
+      },
+      "all_negative_worlds": {
+        "w07": {
+          "raw": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 0,
+            "tn": 24,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.8,
+            "brier_descriptive": 0.12859
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.45,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.014262686891227592
+          }
+        }
+      },
+      "model_sessions": 1
+    },
+    "graph_prompt": {
+      "macro_world_ap": 0.48251964085297416,
+      "ap_defined_world_ids": [
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "ap_undefined_world_ids": [
+        "w07"
+      ],
+      "raw_0_5": {
+        "tp": 9,
+        "fp": 21,
+        "fn": 2,
+        "tn": 88,
+        "precision": 0.3,
+        "recall": 0.8181818181818182,
+        "f1": 0.43902439024390244,
+        "false_positive_rate": 0.1926605504587156,
+        "specificity": 0.8073394495412844,
+        "accuracy": 0.8083333333333333
+      },
+      "development_calibrated": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 9,
+        "tn": 108,
+        "precision": 0.6666666666666666,
+        "recall": 0.18181818181818182,
+        "f1": 0.2857142857142857,
+        "false_positive_rate": 0.009174311926605505,
+        "specificity": 0.9908256880733946,
+        "accuracy": 0.9166666666666666
+      },
+      "all_negative_worlds": {
+        "w07": {
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "tn": 26,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.8666666666666667,
+            "brier_descriptive": 0.07975666666666667
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.35,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.00995609402063461
+          }
+        }
+      },
+      "model_sessions": 1
+    },
+    "source_graph": {
+      "macro_world_ap": 0.5800394821228154,
+      "ap_defined_world_ids": [
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "ap_undefined_world_ids": [
+        "w07"
+      ],
+      "raw_0_5": {
+        "tp": 8,
+        "fp": 18,
+        "fn": 3,
+        "tn": 91,
+        "precision": 0.3076923076923077,
+        "recall": 0.7272727272727273,
+        "f1": 0.43243243243243246,
+        "false_positive_rate": 0.1651376146788991,
+        "specificity": 0.8348623853211009,
+        "accuracy": 0.825
+      },
+      "development_calibrated": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 9,
+        "tn": 109,
+        "precision": 1.0,
+        "recall": 0.18181818181818182,
+        "f1": 0.3076923076923077,
+        "false_positive_rate": 0.0,
+        "specificity": 1.0,
+        "accuracy": 0.925
+      },
+      "all_negative_worlds": {
+        "w07": {
+          "raw": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "tn": 27,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.05697666666666667
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.55,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.012374251940534329
+          }
+        }
+      },
+      "model_sessions": 1
+    },
+    "direct_refinement": {
+      "macro_world_ap": 0.5198863636363636,
+      "ap_defined_world_ids": [
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "ap_undefined_world_ids": [
+        "w07"
+      ],
+      "raw_0_5": {
+        "tp": 10,
+        "fp": 33,
+        "fn": 1,
+        "tn": 76,
+        "precision": 0.23255813953488372,
+        "recall": 0.9090909090909091,
+        "f1": 0.37037037037037035,
+        "false_positive_rate": 0.30275229357798167,
+        "specificity": 0.6972477064220184,
+        "accuracy": 0.7166666666666667
+      },
+      "development_calibrated": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 9,
+        "tn": 109,
+        "precision": 1.0,
+        "recall": 0.18181818181818182,
+        "f1": 0.3076923076923077,
+        "false_positive_rate": 0.0,
+        "specificity": 1.0,
+        "accuracy": 0.925
+      },
+      "all_negative_worlds": {
+        "w07": {
+          "raw": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 0,
+            "tn": 24,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.8,
+            "brier_descriptive": 0.12385
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.45,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.013728927544481432
+          }
+        }
+      },
+      "model_sessions": 2
+    },
+    "graph_refinement": {
+      "macro_world_ap": 0.49388327721661057,
+      "ap_defined_world_ids": [
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "ap_undefined_world_ids": [
+        "w07"
+      ],
+      "raw_0_5": {
+        "tp": 9,
+        "fp": 21,
+        "fn": 2,
+        "tn": 88,
+        "precision": 0.3,
+        "recall": 0.8181818181818182,
+        "f1": 0.43902439024390244,
+        "false_positive_rate": 0.1926605504587156,
+        "specificity": 0.8073394495412844,
+        "accuracy": 0.8083333333333333
+      },
+      "development_calibrated": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 9,
+        "tn": 108,
+        "precision": 0.6666666666666666,
+        "recall": 0.18181818181818182,
+        "f1": 0.2857142857142857,
+        "false_positive_rate": 0.009174311926605505,
+        "specificity": 0.9908256880733946,
+        "accuracy": 0.9166666666666666
+      },
+      "all_negative_worlds": {
+        "w07": {
+          "raw": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "tn": 26,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.8666666666666667,
+            "brier_descriptive": 0.07469333333333333
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.35,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.009053761046682601
+          }
+        }
+      },
+      "model_sessions": 2
+    },
+    "graph_synthesis": {
+      "macro_world_ap": 0.52448392656726,
+      "ap_defined_world_ids": [
+        "w05",
+        "w06",
+        "w08"
+      ],
+      "ap_undefined_world_ids": [
+        "w07"
+      ],
+      "raw_0_5": {
+        "tp": 8,
+        "fp": 18,
+        "fn": 3,
+        "tn": 91,
+        "precision": 0.3076923076923077,
+        "recall": 0.7272727272727273,
+        "f1": 0.43243243243243246,
+        "false_positive_rate": 0.1651376146788991,
+        "specificity": 0.8348623853211009,
+        "accuracy": 0.825
+      },
+      "development_calibrated": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 9,
+        "tn": 109,
+        "precision": 1.0,
+        "recall": 0.18181818181818182,
+        "f1": 0.3076923076923077,
+        "false_positive_rate": 0.0,
+        "specificity": 1.0,
+        "accuracy": 0.925
+      },
+      "all_negative_worlds": {
+        "w07": {
+          "raw": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "tn": 27,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.5,
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "ap": null,
+            "auc": null,
+            "accuracy": 0.9,
+            "brier_descriptive": 0.05697666666666667
+          },
+          "development_calibrated": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30,
+            "n": 30,
+            "positive": 0,
+            "threshold": 0.55,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "ap": null,
+            "auc": null,
+            "accuracy": 1.0,
+            "brier_descriptive": 0.012025875347482447
+          }
+        }
+      },
+      "model_sessions": 2
+    }
+  },
+  "relation_ranking": [
+    "source_graph",
+    "graph_synthesis",
+    "direct_refinement",
+    "direct",
+    "graph_refinement",
+    "graph_prompt"
+  ],
+  "selected_relation_component": "source_graph",
+  "scope": "Independent selection after development, not once-only confirmation. AP excludes only truth-defined undefined worlds; all other outcomes retain all four worlds.",
+  "profile_summary": {
+    "ablation_hard_relation_type": {
+      "C": 51,
+      "E": 5,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 10.25,
+      "grounded_precision": 0.9107142857142857,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 2,
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "ablation_no_completion_check": {
+      "C": 51,
+      "E": 5,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 10.25,
+      "grounded_precision": 0.9107142857142857,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 2,
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 4,
+        "completion_error": 1
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "ablation_no_episode_scope": {
+      "C": 50,
+      "E": 7,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 9.0,
+      "grounded_precision": 0.8771929824561403,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 4,
+        "insufficient_evidence": 3,
+        "overconfident": 3,
+        "trivial_or_redundant": 4,
+        "wrong_time": 2
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 12,
+          "E": 3,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "ablation_no_path_deduplication": {
+      "C": 51,
+      "E": 5,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 10.25,
+      "grounded_precision": 0.9107142857142857,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 2,
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "ablation_no_relation_type_gate": {
+      "C": 51,
+      "E": 5,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 10.25,
+      "grounded_precision": 0.9107142857142857,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 2,
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "ablation_no_required_time_overlap": {
+      "C": 51,
+      "E": 5,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 10.25,
+      "grounded_precision": 0.9107142857142857,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 2,
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "ablation_publisher_is_actor": {
+      "C": 51,
+      "E": 5,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 10.25,
+      "grounded_precision": 0.9107142857142857,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 2,
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "direct_refinement__native": {
+      "C": 61,
+      "E": 15,
+      "reference_covered": 48,
+      "reference_total": 54,
+      "external_reference_covered": 7,
+      "external_reference_total": 8,
+      "mean_utility": 7.75,
+      "grounded_precision": 0.8026315789473685,
+      "reference_coverage": 0.8888888888888888,
+      "external_reference_coverage": 0.875,
+      "error_categories": {
+        "overconfident": 9,
+        "trivial_or_redundant": 6,
+        "citation_error": 1,
+        "insufficient_evidence": 1
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 3,
+          "utility": 9,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 12,
+          "E": 2,
+          "utility": 8,
+          "reference_covered": 10,
+          "external_reference_covered": 0
+        },
+        "w07": {
+          "C": 16,
+          "E": 7,
+          "utility": 2,
+          "reference_covered": 14,
+          "external_reference_covered": 3
+        },
+        "w08": {
+          "C": 18,
+          "E": 3,
+          "utility": 12,
+          "reference_covered": 11,
+          "external_reference_covered": 3
+        }
+      }
+    },
+    "direct_refinement__supported_to_probable": {
+      "C": 69,
+      "E": 7,
+      "reference_covered": 52,
+      "reference_total": 54,
+      "external_reference_covered": 7,
+      "external_reference_total": 8,
+      "mean_utility": 13.75,
+      "grounded_precision": 0.9078947368421053,
+      "reference_coverage": 0.9629629629629629,
+      "external_reference_coverage": 0.875,
+      "error_categories": {
+        "trivial_or_redundant": 6,
+        "citation_error": 1,
+        "insufficient_evidence": 1,
+        "overconfident": 1
+      },
+      "per_world": {
+        "w05": {
+          "C": 17,
+          "E": 1,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 14,
+          "E": 0,
+          "utility": 14,
+          "reference_covered": 10,
+          "external_reference_covered": 0
+        },
+        "w07": {
+          "C": 18,
+          "E": 5,
+          "utility": 8,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w08": {
+          "C": 20,
+          "E": 1,
+          "utility": 18,
+          "reference_covered": 12,
+          "external_reference_covered": 3
+        }
+      }
+    },
+    "first_direct__native": {
+      "C": 58,
+      "E": 15,
+      "reference_covered": 47,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 7.0,
+      "grounded_precision": 0.7945205479452054,
+      "reference_coverage": 0.8703703703703703,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "overconfident": 9,
+        "trivial_or_redundant": 6,
+        "citation_error": 1,
+        "insufficient_evidence": 1
+      },
+      "per_world": {
+        "w05": {
+          "C": 14,
+          "E": 3,
+          "utility": 8,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 12,
+          "E": 2,
+          "utility": 8,
+          "reference_covered": 10,
+          "external_reference_covered": 0
+        },
+        "w07": {
+          "C": 15,
+          "E": 7,
+          "utility": 1,
+          "reference_covered": 13,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 17,
+          "E": 3,
+          "utility": 11,
+          "reference_covered": 11,
+          "external_reference_covered": 3
+        }
+      }
+    },
+    "first_direct__supported_to_probable": {
+      "C": 66,
+      "E": 7,
+      "reference_covered": 51,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 13.0,
+      "grounded_precision": 0.9041095890410958,
+      "reference_coverage": 0.9444444444444444,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "trivial_or_redundant": 6,
+        "citation_error": 1,
+        "insufficient_evidence": 1,
+        "overconfident": 1
+      },
+      "per_world": {
+        "w05": {
+          "C": 16,
+          "E": 1,
+          "utility": 14,
+          "reference_covered": 15,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 14,
+          "E": 0,
+          "utility": 14,
+          "reference_covered": 10,
+          "external_reference_covered": 0
+        },
+        "w07": {
+          "C": 17,
+          "E": 5,
+          "utility": 7,
+          "reference_covered": 14,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 19,
+          "E": 1,
+          "utility": 17,
+          "reference_covered": 12,
+          "external_reference_covered": 3
+        }
+      }
+    },
+    "first_graph_prompt__native": {
+      "C": 58,
+      "E": 5,
+      "reference_covered": 48,
+      "reference_total": 54,
+      "external_reference_covered": 7,
+      "external_reference_total": 8,
+      "mean_utility": 12.0,
+      "grounded_precision": 0.9206349206349206,
+      "reference_coverage": 0.8888888888888888,
+      "external_reference_coverage": 0.875,
+      "error_categories": {
+        "overconfident": 3,
+        "trivial_or_redundant": 2
+      },
+      "per_world": {
+        "w05": {
+          "C": 14,
+          "E": 1,
+          "utility": 12,
+          "reference_covered": 14,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 0,
+          "utility": 10,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 16,
+          "E": 3,
+          "utility": 10,
+          "reference_covered": 13,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 18,
+          "E": 1,
+          "utility": 16,
+          "reference_covered": 11,
+          "external_reference_covered": 3
+        }
+      }
+    },
+    "first_graph_prompt__supported_to_probable": {
+      "C": 61,
+      "E": 2,
+      "reference_covered": 51,
+      "reference_total": 54,
+      "external_reference_covered": 7,
+      "external_reference_total": 8,
+      "mean_utility": 14.25,
+      "grounded_precision": 0.9682539682539683,
+      "reference_coverage": 0.9444444444444444,
+      "external_reference_coverage": 0.875,
+      "error_categories": {
+        "trivial_or_redundant": 2
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 0,
+          "utility": 15,
+          "reference_covered": 15,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 0,
+          "utility": 10,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 17,
+          "E": 2,
+          "utility": 13,
+          "reference_covered": 14,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 19,
+          "E": 0,
+          "utility": 19,
+          "reference_covered": 12,
+          "external_reference_covered": 3
+        }
+      }
+    },
+    "first_source_family_prior__native": {
+      "C": 47,
+      "E": 9,
+      "reference_covered": 41,
+      "reference_total": 54,
+      "external_reference_covered": 5,
+      "external_reference_total": 8,
+      "mean_utility": 7.25,
+      "grounded_precision": 0.8392857142857143,
+      "reference_coverage": 0.7592592592592593,
+      "external_reference_coverage": 0.625,
+      "error_categories": {
+        "citation_error": 2,
+        "overconfident": 5,
+        "insufficient_evidence": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 14,
+          "E": 2,
+          "utility": 10,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 10,
+          "E": 4,
+          "utility": 2,
+          "reference_covered": 8,
+          "external_reference_covered": 1
+        }
+      }
+    },
+    "first_source_family_prior__supported_to_probable": {
+      "C": 51,
+      "E": 5,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 10.25,
+      "grounded_precision": 0.9107142857142857,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 2,
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "first_source_semantic_overlap__native": {
+      "C": 47,
+      "E": 9,
+      "reference_covered": 41,
+      "reference_total": 54,
+      "external_reference_covered": 5,
+      "external_reference_total": 8,
+      "mean_utility": 7.25,
+      "grounded_precision": 0.8392857142857143,
+      "reference_coverage": 0.7592592592592593,
+      "external_reference_coverage": 0.625,
+      "error_categories": {
+        "citation_error": 2,
+        "overconfident": 5,
+        "insufficient_evidence": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 14,
+          "E": 2,
+          "utility": 10,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 10,
+          "E": 4,
+          "utility": 2,
+          "reference_covered": 8,
+          "external_reference_covered": 1
+        }
+      }
+    },
+    "first_source_semantic_overlap__supported_to_probable": {
+      "C": 51,
+      "E": 5,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 10.25,
+      "grounded_precision": 0.9107142857142857,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 2,
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "first_source_strict_v1__native": {
+      "C": 47,
+      "E": 9,
+      "reference_covered": 41,
+      "reference_total": 54,
+      "external_reference_covered": 5,
+      "external_reference_total": 8,
+      "mean_utility": 7.25,
+      "grounded_precision": 0.8392857142857143,
+      "reference_coverage": 0.7592592592592593,
+      "external_reference_coverage": 0.625,
+      "error_categories": {
+        "citation_error": 2,
+        "overconfident": 5,
+        "insufficient_evidence": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 14,
+          "E": 2,
+          "utility": 10,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 10,
+          "E": 4,
+          "utility": 2,
+          "reference_covered": 8,
+          "external_reference_covered": 1
+        }
+      }
+    },
+    "first_source_strict_v1__supported_to_probable": {
+      "C": 51,
+      "E": 5,
+      "reference_covered": 43,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 10.25,
+      "grounded_precision": 0.9107142857142857,
+      "reference_coverage": 0.7962962962962963,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "citation_error": 2,
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 4
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 1,
+          "utility": 13,
+          "reference_covered": 13,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 2,
+          "utility": 6,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        },
+        "w08": {
+          "C": 13,
+          "E": 1,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "graph_refinement__native": {
+      "C": 62,
+      "E": 4,
+      "reference_covered": 49,
+      "reference_total": 54,
+      "external_reference_covered": 8,
+      "external_reference_total": 8,
+      "mean_utility": 13.5,
+      "grounded_precision": 0.9393939393939394,
+      "reference_coverage": 0.9074074074074074,
+      "external_reference_coverage": 1.0,
+      "error_categories": {
+        "overconfident": 3,
+        "trivial_or_redundant": 1
+      },
+      "per_world": {
+        "w05": {
+          "C": 16,
+          "E": 1,
+          "utility": 14,
+          "reference_covered": 14,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 0,
+          "utility": 10,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 18,
+          "E": 2,
+          "utility": 14,
+          "reference_covered": 14,
+          "external_reference_covered": 3
+        },
+        "w08": {
+          "C": 18,
+          "E": 1,
+          "utility": 16,
+          "reference_covered": 11,
+          "external_reference_covered": 3
+        }
+      }
+    },
+    "graph_refinement__supported_to_probable": {
+      "C": 65,
+      "E": 1,
+      "reference_covered": 52,
+      "reference_total": 54,
+      "external_reference_covered": 8,
+      "external_reference_total": 8,
+      "mean_utility": 15.75,
+      "grounded_precision": 0.9848484848484849,
+      "reference_coverage": 0.9629629629629629,
+      "external_reference_coverage": 1.0,
+      "error_categories": {
+        "trivial_or_redundant": 1
+      },
+      "per_world": {
+        "w05": {
+          "C": 17,
+          "E": 0,
+          "utility": 17,
+          "reference_covered": 15,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 10,
+          "E": 0,
+          "utility": 10,
+          "reference_covered": 10,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 19,
+          "E": 1,
+          "utility": 17,
+          "reference_covered": 15,
+          "external_reference_covered": 3
+        },
+        "w08": {
+          "C": 19,
+          "E": 0,
+          "utility": 19,
+          "reference_covered": 12,
+          "external_reference_covered": 3
+        }
+      }
+    },
+    "graph_synthesis__native": {
+      "C": 56,
+      "E": 8,
+      "reference_covered": 44,
+      "reference_total": 54,
+      "external_reference_covered": 5,
+      "external_reference_total": 8,
+      "mean_utility": 10.0,
+      "grounded_precision": 0.875,
+      "reference_coverage": 0.8148148148148148,
+      "external_reference_coverage": 0.625,
+      "error_categories": {
+        "overconfident": 7,
+        "insufficient_evidence": 1,
+        "trivial_or_redundant": 2,
+        "citation_error": 1
+      },
+      "per_world": {
+        "w05": {
+          "C": 15,
+          "E": 3,
+          "utility": 9,
+          "reference_covered": 12,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 11,
+          "E": 1,
+          "utility": 9,
+          "reference_covered": 11,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 15,
+          "E": 2,
+          "utility": 11,
+          "reference_covered": 11,
+          "external_reference_covered": 1
+        },
+        "w08": {
+          "C": 15,
+          "E": 2,
+          "utility": 11,
+          "reference_covered": 10,
+          "external_reference_covered": 2
+        }
+      }
+    },
+    "graph_synthesis__supported_to_probable": {
+      "C": 62,
+      "E": 2,
+      "reference_covered": 50,
+      "reference_total": 54,
+      "external_reference_covered": 6,
+      "external_reference_total": 8,
+      "mean_utility": 14.5,
+      "grounded_precision": 0.96875,
+      "reference_coverage": 0.9259259259259259,
+      "external_reference_coverage": 0.75,
+      "error_categories": {
+        "insufficient_evidence": 1,
+        "overconfident": 1,
+        "trivial_or_redundant": 2,
+        "citation_error": 1
+      },
+      "per_world": {
+        "w05": {
+          "C": 18,
+          "E": 0,
+          "utility": 18,
+          "reference_covered": 15,
+          "external_reference_covered": 1
+        },
+        "w06": {
+          "C": 11,
+          "E": 1,
+          "utility": 9,
+          "reference_covered": 11,
+          "external_reference_covered": 1
+        },
+        "w07": {
+          "C": 16,
+          "E": 1,
+          "utility": 14,
+          "reference_covered": 12,
+          "external_reference_covered": 1
+        },
+        "w08": {
+          "C": 17,
+          "E": 0,
+          "utility": 17,
+          "reference_covered": 12,
+          "external_reference_covered": 3
+        }
+      }
+    }
+  },
+  "profile_baseline": "first_direct__supported_to_probable",
+  "eligible_profile_candidates": [
+    "direct_refinement__supported_to_probable",
+    "first_direct__supported_to_probable",
+    "first_graph_prompt__supported_to_probable",
+    "graph_refinement__supported_to_probable"
+  ],
+  "eligible_structured_profile_candidates": [],
+  "profile_ranking": [
+    "graph_refinement__supported_to_probable",
+    "first_graph_prompt__supported_to_probable",
+    "direct_refinement__supported_to_probable",
+    "first_direct__supported_to_probable"
+  ],
+  "selected_profile_component": "graph_refinement__supported_to_probable",
+  "structured_profile_comparisons": [],
+  "profile_scope": "Anonymous model public-support audit, not latent biography or human accuracy. Separate open-claim and frozen-reference denominators.",
+  "compute_composition_warning": "Independent best relation and profile components may require the union of their distinct model sessions. Never call a three-session hybrid a two-session method."
+}

@@ -1,0 +1,126 @@
+{
+  "created_at_utc": "2026-12-03T16:06:14.401725+00:00",
+  "scope": "Reviewed selection and authored-corpus status checkpoint; no hidden labels, seeds or owner annotations. Paper/binary release follows separately.",
+  "files": [
+    {
+      "path": "research_v8/README.md",
+      "sha256": "8c8956193fbf7cad44afa9a034149e657eea7ad48219aa0524cfeabb5bb07729",
+      "bytes": 11071
+    },
+    {
+      "path": "research_v8/src/report_selection.py",
+      "sha256": "d991dbac89ee3e31f66a9ddc652a0b38742831d0f5786b348b321996524997cf",
+      "bytes": 9238
+    },
+    {
+      "path": "research_v8/src/prepare_selection_audit.py",
+      "sha256": "1b18cc10d08b5a6cf2f24feae951554b4636d2d7d67ea03bdcc750322324f2f8",
+      "bytes": 2291
+    },
+    {
+      "path": "research_v8/src/prepare_selection_ablations.py",
+      "sha256": "18c02d79363e80762306dd1633bd867ea67b7091db6ad5ab6e5cd93e3ecec9da",
+      "bytes": 4621
+    },
+    {
+      "path": "research_v8/src/report_complete_corpus.py",
+      "sha256": "b2c537404991a1bea83a35f9bf0b654e49cdbb4b7b58d5aa413d9156bc331faf",
+      "bytes": 4270
+    },
+    {
+      "path": "research_v8/src/export_v82_public_histories.py",
+      "sha256": "e05ec6a63ba0ef316559112b64aaf2316c2bb1d813146228192f568f1c8de644",
+      "bytes": 4348
+    },
+    {
+      "path": "research_v8/src/export_selection_release.py",
+      "sha256": "6630a0d06cc3328b3cb4ab814052cf538cbb0eca424dbf0dcccf6705866f4d5e",
+      "bytes": 5705
+    },
+    {
+      "path": "research_v8/src/score_released_selection.py",
+      "sha256": "4517cad6f8851252279173edb046cdc0c0508ddcaae39d48d69a82adb31cd9c4",
+      "bytes": 2124
+    },
+    {
+      "path": "research_v8/src/private_alignment_io.py",
+      "sha256": "d43736ea16f39027fb6847f39b37d251e23ce4c98699c4dab40f3adda5c66640",
+      "bytes": 4569
+    },
+    {
+      "path": "research_v8/src/prepare_confirmation_v82.py",
+      "sha256": "f37cd1121c9091a4ff6cc9099f9c5d716eb357e2df47de91f6af2fe09a1e64d4",
+      "bytes": 5343
+    },
+    {
+      "path": "research_v8/src/report_confirmation_v82.py",
+      "sha256": "065198d88e137809f8549f7d6fe7efe682cec9cf1b4a8b30c662731c64cf76b4",
+      "bytes": 6400
+    },
+    {
+      "path": "research_v8/design/PRIVATE_ALIGNMENT_PROTOCOL_V82.txt",
+      "sha256": "80b832810be706d513d6d869e27db998b0996116c1a711156f4027ebbc619d22",
+      "bytes": 3397
+    },
+    {
+      "path": "research_v8/design/CONFIRMATION_SCOPE_DECISION_V82.txt",
+      "sha256": "5003f0f0c025a170225374f202433599deed3e2860a81e9dfb079cbc94c41777",
+      "bytes": 3373
+    },
+    {
+      "path": "research_v8/reports/V82_SELECTION_RESULTS.json",
+      "sha256": "e2bd0d7e117ae22cdd5d0d2f01a96dc97d9e0abe0b961c02e66898ac6409322c",
+      "bytes": 94251
+    },
+    {
+      "path": "research_v8/reports/INDEPENDENT_SELECTION_REVIEW_V82.txt",
+      "sha256": "90205ebd1a2e755749cd4c90213651de38dca18cd193032c4e3d87f488f580ba",
+      "bytes": 9775
+    },
+    {
+      "path": "research_v8/reports/INDEPENDENT_SELECTION_REVIEW_V82.findings.json",
+      "sha256": "9933829d6ad11b76224e8098404ae7e29df9e140b40a1644396cb734b90f4dd3",
+      "bytes": 6082
+    },
+    {
+      "path": "research_v8/reports/SELECTION_REPORT_HARDENING_VERIFICATION.json",
+      "sha256": "c21ab2113718cc048b214f37cb3b44c19a896a7e77ce959bafe24565fc62c00a",
+      "bytes": 480
+    },
+    {
+      "path": "research_v8/reports/COMPLETE_CORPUS_V82_INVENTORY.json",
+      "sha256": "08c705b9e31dc5f61718fdcc11ebb8d842b4e648a19c882795140bfbb04c345c",
+      "bytes": 27230
+    },
+    {
+      "path": "research_v8/reports/COMPLETE_PUBLIC_REFERENCE_INVENTORY_V82.json",
+      "sha256": "1fc137312a86550fd31af9339b8d26ff4c66fa9ffdaa6caa78746bcb9a1cb0d7",
+      "bytes": 9648
+    },
+    {
+      "path": "research_v8/reports/SELECTION_UTILITY_SENSITIVITY_V82.json",
+      "sha256": "9db96b928a8b73a9838afe5b4760b08ba8f94e6f3373099cd5c8d9c026a2a251",
+      "bytes": 1459
+    },
+    {
+      "path": "research_v8/reports/SELECTION_RELEASE_VERIFICATION.json",
+      "sha256": "2946dfe2c3b6cc4c6739fed3728437011215e4a68d80a6414cd28e7b93e5c51b",
+      "bytes": 466
+    },
+    {
+      "path": "research_v8/experiments/v82_confirmation/decision_receipt.json",
+      "sha256": "eeb790f44144f356604a22e99bf5b17c13428055736bc6bf102022064cdb3282",
+      "bytes": 884
+    },
+    {
+      "path": "research_v8/src/export_development_release.py",
+      "sha256": "390909dd523959fbbdc1be1f10c7f77b15b18f5658ebef55f684110a7da9cb1e",
+      "bytes": 6964
+    },
+    {
+      "path": "research_v8/reports/PUBLIC_EXPORT_PRIVACY_TRANSFORMS.json",
+      "sha256": "e51c37ca9cb1173b549ec875dd5ee9d1321ba4a7a366130a8141fce6055614d0",
+      "bytes": 669
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "recorded_at_utc": "2026-12-03T15:35:31.960967+00:00",
+  "confirmation_predictions_so_far": 0,
+  "selected_component": "source_graph",
+  "actual_primary_endpoint": "acquaintance_AP",
+  "profile_confirmation": "not advanced: no eligible structured profile candidate",
+  "artifacts": {
+    "design/CONFIRMATION_SCOPE_DECISION_V82.txt": "5003f0f0c025a170225374f202433599deed3e2860a81e9dfb079cbc94c41777",
+    "reports/V82_SELECTION_RESULTS.json": "e2bd0d7e117ae22cdd5d0d2f01a96dc97d9e0abe0b961c02e66898ac6409322c",
+    "reports/INDEPENDENT_SELECTION_REVIEW_V82.txt": "90205ebd1a2e755749cd4c90213651de38dca18cd193032c4e3d87f488f580ba",
+    "experiments/v82_selection/freeze_receipt.json": "7285f0828c6780cfd986b389c9da830ecd0596b1b9d1ba2a62ab3667caaa30c4"
+  },
+  "scope": "Narrowed confirmation decision recorded before any held-out predictions; not evidence of a positive result."
+}

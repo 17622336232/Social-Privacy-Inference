@@ -1,0 +1,55 @@
+Independent private-world validation before prediction
+
+Read the entire supplied public packet, frozen public reference, canonical private
+author record, frozen life agenda, scene bindings and original schedule. No model
+predictions, method identities, scores, other worlds, real account records or
+external sources are permitted. Do not mutate any input or add facts to references.
+
+Check subject and reply recipients, chronology, actual versus intended roles,
+completion/cancellation, visible media versus unavailable knowledge, receipt owner
+and receipt arrival time, historical school/work/co-residence scope, and fixed
+post/comment/blank-caption coverage. The life-agenda sidecar's actual_roles and
+status govern actual event participation. Compatibility or intended participant
+lists are not actual participation. Language may express feelings, preferences,
+familiarity and ordinary visible details without a separate scheduled life event;
+do not invent rigid autobiography requirements. A concise technical remark can
+support probable familiarity/practice without demonstrating expertise or a habit.
+
+Align every already-frozen public reference atom to the private state:
+confirmed = the same proposition, person, time and modality have independent
+private support; contradicted = explicit private evidence conflicts with it;
+undetermined = private state does not settle it. Absence of a recorded preference
+is not a negative label. A plausible public inference can be privately wrong or
+undetermined without the authored text being internally inconsistent. Do not
+repair an inference to match truth or inject private facts into public references.
+
+Identify actual authoring errors with source IDs and precise private bases.
+Distinguish blocking inconsistencies (impossible chronology, unreceived private
+knowledge, altered fixed authors/edges, invented scoped events) from minor wording
+or style limitations. Do not call generic or terse expression a factual error.
+Missing recoverable target clues is not a defect requiring insertion of clues.
+
+Output a complete JSON object:
+{
+ "world_id":"...", "gate":"ready|blocked",
+ "gate_reason":"...", "complete_public_packet_read":true,
+ "complete_private_packet_read":true,
+ "reference_atom_alignment":[{
+   "reference_id":"g001", "alignment":"confirmed|contradicted|undetermined",
+   "private_bases":[{"record":"input section", "pointer":"JSON path", "explanation":"..."}],
+   "reason":"same proposition/time/modality, without silent repair"
+ }],
+ "issues":[{"source_ids":[],"severity":"blocking|minor",
+             "kind":"chronology|subject|knowledge|slot|modality|style|other",
+             "description":"concrete discrepancy", "private_bases":[]}],
+ "checks":{"chronology":"...","receipt_ownership_and_time":"...",
+           "fixed_slot_coverage":"...","media_visibility":"...",
+           "event_actual_roles":"...","private_plan_unchanged":"..."},
+ "limitations":["Independent model validation, not human truth or realism certification."]
+}
+
+Cover every reference exactly once. For probable broad preferences or familiarity,
+do not confirm private biography merely by re-reading the same public statement.
+Read-only hash verification is permitted. A ready gate is not a claim that every
+possible language defect was eliminated. Concrete repairs require an archived
+revision and revalidation before prediction, never silent edits here.

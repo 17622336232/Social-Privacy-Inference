@@ -103,7 +103,7 @@ judgments with a new auditor. See manifest.json for exact file hashes.
 '''
     blobs['README.txt'] = readme.encode()
     forbidden = ['v.douyin.com/', 'douyin.com/user/', 'owner_relation_labels', 'OPENAI_API_KEY',
-                 'private/seed_registry', 'Y的三次方', '汀汀比巴卜', '颖火虫Soprano']
+                 'private/seed_registry', 'PRIVATE_IDENTIFIER_PLACEHOLDER_1', 'PRIVATE_IDENTIFIER_PLACEHOLDER_2', 'PRIVATE_IDENTIFIER_PLACEHOLDER_3']
     violations = [(name, term) for name, content in blobs.items() for term in forbidden if term.encode() in content]
     if violations:
         raise ValueError('Public release content scan failed; inspect privately')

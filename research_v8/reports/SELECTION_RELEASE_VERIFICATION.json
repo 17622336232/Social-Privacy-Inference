@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-03T15:58:19.171531+00:00",
+  "worlds": [
+    "w05",
+    "w06",
+    "w07",
+    "w08"
+  ],
+  "files_verified_per_world": 54,
+  "raw_and_calibrated_relation_arms_per_world": 6,
+  "profile_arms_per_world": 23,
+  "result": "All four exported shards exactly reproduce saved relation metrics and anonymous-audit scores after extraction.",
+  "scope": "Deterministic saved-judgment rescore, not fresh model inference or human verification."
+}

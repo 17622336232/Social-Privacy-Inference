@@ -1,0 +1,11 @@
+{
+  "scope": "Public source redaction only; not a change to frozen execution inputs or metrics. Standalone rescoring does not depend on this export-only helper.",
+  "transformations": [
+    {
+      "path": "research_v8/src/export_development_release.py",
+      "original_private_execution_sha256": "13e1b8de9097f1210962cd8e8246480f28c2df3e60404ee1304f0f06cf349a6b",
+      "public_sha256": "390909dd523959fbbdc1be1f10c7f77b15b18f5658ebef55f684110a7da9cb1e",
+      "change": "Export-only deny-list literal identifiers replaced by neutral placeholders. Original local frozen file remains unchanged; no predictor/grade/numeric behavior or dataset is modified."
+    }
+  ]
+}

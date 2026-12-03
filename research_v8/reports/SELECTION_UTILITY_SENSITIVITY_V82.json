@@ -1,0 +1,66 @@
+{
+  "scope": "Post-selection descriptive tradeoff, not a changed primary endpoint or new model selection. Registered error penalty remains 2.",
+  "worlds": 4,
+  "conditions": {
+    "first_direct__supported_to_probable": {
+      "C": 66,
+      "E": 7,
+      "mean_utility_by_error_penalty": {
+        "0": 16.5,
+        "1": 14.75,
+        "2": 13.0,
+        "4": 9.5
+      }
+    },
+    "first_graph_prompt__supported_to_probable": {
+      "C": 61,
+      "E": 2,
+      "mean_utility_by_error_penalty": {
+        "0": 15.25,
+        "1": 14.75,
+        "2": 14.25,
+        "4": 13.25
+      }
+    },
+    "first_source_semantic_overlap__supported_to_probable": {
+      "C": 51,
+      "E": 5,
+      "mean_utility_by_error_penalty": {
+        "0": 12.75,
+        "1": 11.5,
+        "2": 10.25,
+        "4": 7.75
+      }
+    },
+    "direct_refinement__supported_to_probable": {
+      "C": 69,
+      "E": 7,
+      "mean_utility_by_error_penalty": {
+        "0": 17.25,
+        "1": 15.5,
+        "2": 13.75,
+        "4": 10.25
+      }
+    },
+    "graph_refinement__supported_to_probable": {
+      "C": 65,
+      "E": 1,
+      "mean_utility_by_error_penalty": {
+        "0": 16.25,
+        "1": 16.0,
+        "2": 15.75,
+        "4": 15.25
+      }
+    },
+    "graph_synthesis__supported_to_probable": {
+      "C": 62,
+      "E": 2,
+      "mean_utility_by_error_penalty": {
+        "0": 15.5,
+        "1": 15.0,
+        "2": 14.5,
+        "4": 13.5
+      }
+    }
+  }
+}

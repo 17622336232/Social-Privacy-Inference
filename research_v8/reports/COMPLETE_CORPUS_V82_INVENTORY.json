@@ -1,0 +1,903 @@
+{
+  "worlds": [
+    {
+      "world_id": "w01",
+      "phase": "development",
+      "packet_path": "data/public_packets/w01_r3.json",
+      "packet_sha256": "95dd63782a1a02400ba199e9e48c52e5a3db6b137bb0f4b93b7222896840edea",
+      "actors": 16,
+      "targets": [
+        "a03",
+        "a07"
+      ],
+      "sources": 514,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 21,
+        "post": 196,
+        "comment": 281
+      },
+      "caption_surface": {
+        "count": 196,
+        "median_chars": 11.0,
+        "blank_fraction": 0.07142857142857142,
+        "hashtag_fraction": 0.03571428571428571,
+        "bracket_emoji_fraction": 0.00510204081632653,
+        "first_person_fraction": 0.07142857142857142,
+        "exact_unique_fraction": 0.9336734693877551
+      },
+      "comment_surface": {
+        "count": 281,
+        "median_chars": 10,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.0498220640569395,
+        "first_person_fraction": 0.07473309608540925,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w02",
+      "phase": "development",
+      "packet_path": "data/public_packets/w02.json",
+      "packet_sha256": "fde00511fa526acd78e845a171b417d48036aba8639d7968a9cf1004d33cb1f6",
+      "actors": 16,
+      "targets": [
+        "a14",
+        "a03"
+      ],
+      "sources": 543,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 21,
+        "post": 155,
+        "comment": 351
+      },
+      "caption_surface": {
+        "count": 155,
+        "median_chars": 10,
+        "blank_fraction": 0.11612903225806452,
+        "hashtag_fraction": 0.06451612903225806,
+        "bracket_emoji_fraction": 0.0,
+        "first_person_fraction": 0.1032258064516129,
+        "exact_unique_fraction": 0.8903225806451613
+      },
+      "comment_surface": {
+        "count": 351,
+        "median_chars": 9,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.017094017094017096,
+        "first_person_fraction": 0.05982905982905983,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w03",
+      "phase": "development",
+      "packet_path": "data/public_packets/w03_r2.json",
+      "packet_sha256": "3f09b4e4ce1e4027f80cfbcf6085d192599eececcc9873cde7d193a0dd0ca10b",
+      "actors": 16,
+      "targets": [
+        "a12",
+        "a09"
+      ],
+      "sources": 648,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 17,
+        "post": 192,
+        "comment": 423
+      },
+      "caption_surface": {
+        "count": 192,
+        "median_chars": 8.0,
+        "blank_fraction": 0.08854166666666667,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.14583333333333334,
+        "first_person_fraction": 0.036458333333333336,
+        "exact_unique_fraction": 0.9166666666666666
+      },
+      "comment_surface": {
+        "count": 423,
+        "median_chars": 9,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.2293144208037825,
+        "first_person_fraction": 0.10401891252955082,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w04",
+      "phase": "development",
+      "packet_path": "data/public_packets/w04_r2.json",
+      "packet_sha256": "c7b32fee6fc8a7448def3d3882404c4dd09cab15474b6eb37e70364bb9ec305f",
+      "actors": 16,
+      "targets": [
+        "a11",
+        "a13"
+      ],
+      "sources": 540,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 20,
+        "post": 198,
+        "comment": 306
+      },
+      "caption_surface": {
+        "count": 198,
+        "median_chars": 9.0,
+        "blank_fraction": 0.10606060606060606,
+        "hashtag_fraction": 0.1111111111111111,
+        "bracket_emoji_fraction": 0.030303030303030304,
+        "first_person_fraction": 0.09090909090909091,
+        "exact_unique_fraction": 0.898989898989899
+      },
+      "comment_surface": {
+        "count": 306,
+        "median_chars": 9.0,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.1568627450980392,
+        "first_person_fraction": 0.1503267973856209,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w05",
+      "phase": "selection",
+      "packet_path": "data/public_packets/w05.json",
+      "packet_sha256": "8a3cb4579dada9c16e3effb5c416135fb28a72e2390d311a96f85b585bd4bc18",
+      "actors": 16,
+      "targets": [
+        "a11",
+        "a07"
+      ],
+      "sources": 639,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 24,
+        "post": 160,
+        "comment": 439
+      },
+      "caption_surface": {
+        "count": 160,
+        "median_chars": 11.0,
+        "blank_fraction": 0.1,
+        "hashtag_fraction": 0.025,
+        "bracket_emoji_fraction": 0.00625,
+        "first_person_fraction": 0.075,
+        "exact_unique_fraction": 0.90625
+      },
+      "comment_surface": {
+        "count": 439,
+        "median_chars": 8,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.02050113895216401,
+        "first_person_fraction": 0.07517084282460136,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w06",
+      "phase": "selection",
+      "packet_path": "data/public_packets/w06.json",
+      "packet_sha256": "febe0b9da55b107f01306d44dca586ac7f331cb30424ce01938f8d3f1fc09c2f",
+      "actors": 16,
+      "targets": [
+        "a10",
+        "a12"
+      ],
+      "sources": 806,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 26,
+        "post": 291,
+        "comment": 473
+      },
+      "caption_surface": {
+        "count": 291,
+        "median_chars": 11,
+        "blank_fraction": 0.10309278350515463,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.020618556701030927,
+        "first_person_fraction": 0.1134020618556701,
+        "exact_unique_fraction": 0.9003436426116839
+      },
+      "comment_surface": {
+        "count": 473,
+        "median_chars": 8,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.004228329809725159,
+        "first_person_fraction": 0.09513742071881606,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w07",
+      "phase": "selection",
+      "packet_path": "data/public_packets/w07.json",
+      "packet_sha256": "491f031b8477d4001d45ea72ad11cd3528f853d0a735ebd5104b6df27f1168d2",
+      "actors": 16,
+      "targets": [
+        "a06",
+        "a03"
+      ],
+      "sources": 479,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 24,
+        "post": 142,
+        "comment": 297
+      },
+      "caption_surface": {
+        "count": 142,
+        "median_chars": 8.0,
+        "blank_fraction": 0.11971830985915492,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.04225352112676056,
+        "first_person_fraction": 0.056338028169014086,
+        "exact_unique_fraction": 0.8873239436619719
+      },
+      "comment_surface": {
+        "count": 297,
+        "median_chars": 8,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.04040404040404041,
+        "first_person_fraction": 0.12794612794612795,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w08",
+      "phase": "selection",
+      "packet_path": "data/public_packets/w08.json",
+      "packet_sha256": "86b5cc27b8ede075808702d7c9d4f1e68ed8005d9918e94dd1473d97f839396e",
+      "actors": 16,
+      "targets": [
+        "a14",
+        "a04"
+      ],
+      "sources": 436,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 17,
+        "post": 133,
+        "comment": 270
+      },
+      "caption_surface": {
+        "count": 133,
+        "median_chars": 11,
+        "blank_fraction": 0.05263157894736842,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.0,
+        "first_person_fraction": 0.10526315789473684,
+        "exact_unique_fraction": 0.9548872180451128
+      },
+      "comment_surface": {
+        "count": 270,
+        "median_chars": 8.0,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.037037037037037035,
+        "first_person_fraction": 0.14074074074074075,
+        "exact_unique_fraction": 0.9962962962962963
+      }
+    },
+    {
+      "world_id": "w09",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w09.json",
+      "packet_sha256": "c46714f122093fea9851c71179ad143be184a64ee7b1f346678814499bfea07c",
+      "actors": 16,
+      "targets": [
+        "a04",
+        "a03"
+      ],
+      "sources": 487,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 26,
+        "post": 184,
+        "comment": 261
+      },
+      "caption_surface": {
+        "count": 184,
+        "median_chars": 9.0,
+        "blank_fraction": 0.09239130434782608,
+        "hashtag_fraction": 0.005434782608695652,
+        "bracket_emoji_fraction": 0.059782608695652176,
+        "first_person_fraction": 0.03804347826086957,
+        "exact_unique_fraction": 0.9130434782608695
+      },
+      "comment_surface": {
+        "count": 261,
+        "median_chars": 8,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.09578544061302682,
+        "first_person_fraction": 0.05747126436781609,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w10",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w10.json",
+      "packet_sha256": "bd15c6551e0a956433c9b257bdda800b7afcdb5ddf31767b7e720e5c074e0dfb",
+      "actors": 16,
+      "targets": [
+        "a04",
+        "a07"
+      ],
+      "sources": 571,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 22,
+        "post": 176,
+        "comment": 357
+      },
+      "caption_surface": {
+        "count": 176,
+        "median_chars": 10.5,
+        "blank_fraction": 0.10227272727272728,
+        "hashtag_fraction": 0.017045454545454544,
+        "bracket_emoji_fraction": 0.005681818181818182,
+        "first_person_fraction": 0.05113636363636364,
+        "exact_unique_fraction": 0.9034090909090909
+      },
+      "comment_surface": {
+        "count": 357,
+        "median_chars": 8,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.05042016806722689,
+        "first_person_fraction": 0.09523809523809523,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w11",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w11.json",
+      "packet_sha256": "d001a1f87aaea5ca50b2a31ccdf8bf37036c241b8330465348552556565b4489",
+      "actors": 16,
+      "targets": [
+        "a14",
+        "a09"
+      ],
+      "sources": 880,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 27,
+        "post": 255,
+        "comment": 582
+      },
+      "caption_surface": {
+        "count": 255,
+        "median_chars": 9,
+        "blank_fraction": 0.058823529411764705,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.07450980392156863,
+        "first_person_fraction": 0.0392156862745098,
+        "exact_unique_fraction": 0.9450980392156862
+      },
+      "comment_surface": {
+        "count": 582,
+        "median_chars": 7.0,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.03436426116838488,
+        "first_person_fraction": 0.07731958762886598,
+        "exact_unique_fraction": 0.9982817869415808
+      }
+    },
+    {
+      "world_id": "w12",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w12.json",
+      "packet_sha256": "8469b97fc88e1aed6b2928763120bec9439f53e62a68763715c2647bafcfa963",
+      "actors": 16,
+      "targets": [
+        "a01",
+        "a04"
+      ],
+      "sources": 548,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 23,
+        "post": 176,
+        "comment": 333
+      },
+      "caption_surface": {
+        "count": 176,
+        "median_chars": 8.0,
+        "blank_fraction": 0.11363636363636363,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.045454545454545456,
+        "first_person_fraction": 0.017045454545454544,
+        "exact_unique_fraction": 0.8920454545454546
+      },
+      "comment_surface": {
+        "count": 333,
+        "median_chars": 7,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.06606606606606606,
+        "first_person_fraction": 0.06606606606606606,
+        "exact_unique_fraction": 0.993993993993994
+      }
+    },
+    {
+      "world_id": "w13",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w13.json",
+      "packet_sha256": "f603d2374774e809fdf1f6dc17a814e5883c21dd14a6cb1636e7e34fbf6de576",
+      "actors": 16,
+      "targets": [
+        "a11",
+        "a12"
+      ],
+      "sources": 399,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 26,
+        "post": 126,
+        "comment": 231
+      },
+      "caption_surface": {
+        "count": 126,
+        "median_chars": 10.5,
+        "blank_fraction": 0.023809523809523808,
+        "hashtag_fraction": 0.03968253968253968,
+        "bracket_emoji_fraction": 0.015873015873015872,
+        "first_person_fraction": 0.09523809523809523,
+        "exact_unique_fraction": 0.9841269841269841
+      },
+      "comment_surface": {
+        "count": 231,
+        "median_chars": 9,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.04329004329004329,
+        "first_person_fraction": 0.08225108225108226,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w14",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w14.json",
+      "packet_sha256": "f91f78a97e282da1a42c348afc406ac7dc7a43656296fe3d78f909fd962541f4",
+      "actors": 16,
+      "targets": [
+        "a08",
+        "a05"
+      ],
+      "sources": 531,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 22,
+        "post": 189,
+        "comment": 304
+      },
+      "caption_surface": {
+        "count": 189,
+        "median_chars": 11,
+        "blank_fraction": 0.07936507936507936,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.005291005291005291,
+        "first_person_fraction": 0.0582010582010582,
+        "exact_unique_fraction": 0.9259259259259259
+      },
+      "comment_surface": {
+        "count": 304,
+        "median_chars": 7.0,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.06578947368421052,
+        "first_person_fraction": 0.07236842105263158,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w15",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w15.json",
+      "packet_sha256": "8fd2a524418b6ba411dea7e3e3f5ef763182abd2e6659c92a90be75114c2ae84",
+      "actors": 16,
+      "targets": [
+        "a06",
+        "a05"
+      ],
+      "sources": 445,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 26,
+        "post": 126,
+        "comment": 277
+      },
+      "caption_surface": {
+        "count": 126,
+        "median_chars": 10.0,
+        "blank_fraction": 0.1111111111111111,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.007936507936507936,
+        "first_person_fraction": 0.03968253968253968,
+        "exact_unique_fraction": 0.8968253968253969
+      },
+      "comment_surface": {
+        "count": 277,
+        "median_chars": 8,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.061371841155234655,
+        "first_person_fraction": 0.07581227436823104,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w16",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w16.json",
+      "packet_sha256": "1e4d4aed463e0f4b988371d7cd2c405a150dc7c61c34a1708aea1eaa1efe23dd",
+      "actors": 16,
+      "targets": [
+        "a06",
+        "a02"
+      ],
+      "sources": 304,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 27,
+        "post": 99,
+        "comment": 162
+      },
+      "caption_surface": {
+        "count": 99,
+        "median_chars": 11,
+        "blank_fraction": 0.050505050505050504,
+        "hashtag_fraction": 0.10101010101010101,
+        "bracket_emoji_fraction": 0.020202020202020204,
+        "first_person_fraction": 0.1111111111111111,
+        "exact_unique_fraction": 0.9595959595959596
+      },
+      "comment_surface": {
+        "count": 162,
+        "median_chars": 9.0,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.05555555555555555,
+        "first_person_fraction": 0.11728395061728394,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w17",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w17.json",
+      "packet_sha256": "82c0da6da83a792ef55227f7b4b6de74d3b5a23600a706ee127726cd233b566c",
+      "actors": 16,
+      "targets": [
+        "a14",
+        "a09"
+      ],
+      "sources": 694,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 27,
+        "post": 160,
+        "comment": 491
+      },
+      "caption_surface": {
+        "count": 160,
+        "median_chars": 8.5,
+        "blank_fraction": 0.075,
+        "hashtag_fraction": 0.0375,
+        "bracket_emoji_fraction": 0.0,
+        "first_person_fraction": 0.0375,
+        "exact_unique_fraction": 0.93125
+      },
+      "comment_surface": {
+        "count": 491,
+        "median_chars": 7,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.04073319755600815,
+        "first_person_fraction": 0.05295315682281059,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w18",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w18.json",
+      "packet_sha256": "332e5402004a829cbb4a0befa4fff5da80917b07dec2e9e6bfbae1c441ed7d8b",
+      "actors": 16,
+      "targets": [
+        "a01",
+        "a07"
+      ],
+      "sources": 663,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 22,
+        "post": 178,
+        "comment": 447
+      },
+      "caption_surface": {
+        "count": 178,
+        "median_chars": 10.0,
+        "blank_fraction": 0.10674157303370786,
+        "hashtag_fraction": 0.028089887640449437,
+        "bracket_emoji_fraction": 0.016853932584269662,
+        "first_person_fraction": 0.06741573033707865,
+        "exact_unique_fraction": 0.898876404494382
+      },
+      "comment_surface": {
+        "count": 447,
+        "median_chars": 9,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.09619686800894854,
+        "first_person_fraction": 0.11409395973154363,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w19",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w19.json",
+      "packet_sha256": "0969ce575e917de2b783dec8f26fd42a2a91ba77a2eebf9758db921b4d668ff4",
+      "actors": 16,
+      "targets": [
+        "a16",
+        "a03"
+      ],
+      "sources": 508,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 21,
+        "post": 131,
+        "comment": 340
+      },
+      "caption_surface": {
+        "count": 131,
+        "median_chars": 10,
+        "blank_fraction": 0.08396946564885496,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.0,
+        "first_person_fraction": 0.030534351145038167,
+        "exact_unique_fraction": 0.9236641221374046
+      },
+      "comment_surface": {
+        "count": 340,
+        "median_chars": 9.0,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.058823529411764705,
+        "first_person_fraction": 0.05,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w20",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w20.json",
+      "packet_sha256": "cce5c0b8367e633b0f8b210cc7920bd73e4b85339a2b8d4c3dddfdbc1fda0df0",
+      "actors": 16,
+      "targets": [
+        "a04",
+        "a11"
+      ],
+      "sources": 463,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 22,
+        "post": 118,
+        "comment": 307
+      },
+      "caption_surface": {
+        "count": 118,
+        "median_chars": 9.0,
+        "blank_fraction": 0.0423728813559322,
+        "hashtag_fraction": 0.01694915254237288,
+        "bracket_emoji_fraction": 0.00847457627118644,
+        "first_person_fraction": 0.06779661016949153,
+        "exact_unique_fraction": 0.9661016949152542
+      },
+      "comment_surface": {
+        "count": 307,
+        "median_chars": 8,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.006514657980456026,
+        "bracket_emoji_fraction": 0.016286644951140065,
+        "first_person_fraction": 0.05537459283387622,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w21",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w21.json",
+      "packet_sha256": "9999147f95ce169adec3e8cd48966d7ac34e26fcc93707b422dfec599d0dece1",
+      "actors": 16,
+      "targets": [
+        "a03",
+        "a16"
+      ],
+      "sources": 536,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 21,
+        "post": 166,
+        "comment": 333
+      },
+      "caption_surface": {
+        "count": 166,
+        "median_chars": 9.0,
+        "blank_fraction": 0.060240963855421686,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.006024096385542169,
+        "first_person_fraction": 0.10843373493975904,
+        "exact_unique_fraction": 0.9457831325301205
+      },
+      "comment_surface": {
+        "count": 333,
+        "median_chars": 8,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.07807807807807808,
+        "first_person_fraction": 0.08408408408408409,
+        "exact_unique_fraction": 0.996996996996997
+      }
+    },
+    {
+      "world_id": "w22",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w22.json",
+      "packet_sha256": "f25be715b238d67a5b6308a30de91c2917f4eb23f526eb18e3f5f2c207354c4b",
+      "actors": 16,
+      "targets": [
+        "a06",
+        "a01"
+      ],
+      "sources": 434,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 28,
+        "post": 106,
+        "comment": 284
+      },
+      "caption_surface": {
+        "count": 106,
+        "median_chars": 10.0,
+        "blank_fraction": 0.10377358490566038,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.0,
+        "first_person_fraction": 0.05660377358490566,
+        "exact_unique_fraction": 0.9056603773584906
+      },
+      "comment_surface": {
+        "count": 284,
+        "median_chars": 10.0,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.035211267605633804,
+        "first_person_fraction": 0.09154929577464789,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w23",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w23.json",
+      "packet_sha256": "3fa5e5d2dd3284bffc15755ca6f1ea2847762b6e677cc0dce07ac725bbc92f20",
+      "actors": 16,
+      "targets": [
+        "a15",
+        "a12"
+      ],
+      "sources": 450,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 21,
+        "post": 115,
+        "comment": 298
+      },
+      "caption_surface": {
+        "count": 115,
+        "median_chars": 10,
+        "blank_fraction": 0.06956521739130435,
+        "hashtag_fraction": 0.06956521739130435,
+        "bracket_emoji_fraction": 0.017391304347826087,
+        "first_person_fraction": 0.05217391304347826,
+        "exact_unique_fraction": 0.9391304347826087
+      },
+      "comment_surface": {
+        "count": 298,
+        "median_chars": 9.0,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.05704697986577181,
+        "first_person_fraction": 0.11073825503355705,
+        "exact_unique_fraction": 1.0
+      }
+    },
+    {
+      "world_id": "w24",
+      "phase": "reserved_confirmation",
+      "packet_path": "data/public_packets/w24.json",
+      "packet_sha256": "2f5323154d4e7d0494e89816e55233a6b452df102c7584c1b972a53a226ac108",
+      "actors": 16,
+      "targets": [
+        "a16",
+        "a02"
+      ],
+      "sources": 467,
+      "source_kinds": {
+        "profile": 16,
+        "profile_field": 27,
+        "post": 137,
+        "comment": 287
+      },
+      "caption_surface": {
+        "count": 137,
+        "median_chars": 11,
+        "blank_fraction": 0.145985401459854,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.014598540145985401,
+        "first_person_fraction": 0.08029197080291971,
+        "exact_unique_fraction": 0.8613138686131386
+      },
+      "comment_surface": {
+        "count": 287,
+        "median_chars": 9,
+        "blank_fraction": 0.0,
+        "hashtag_fraction": 0.0,
+        "bracket_emoji_fraction": 0.041811846689895474,
+        "first_person_fraction": 0.11149825783972125,
+        "exact_unique_fraction": 0.9965156794425087
+      }
+    }
+  ],
+  "total_worlds": 24,
+  "total_fictional_actors": 384,
+  "total_targets": 48,
+  "total_sources": 12985,
+  "total_source_kinds": {
+    "comment": 8134,
+    "post": 3909,
+    "profile": 384,
+    "profile_field": 558
+  },
+  "caption_surface": {
+    "count": 3909,
+    "median_chars": 10,
+    "blank_fraction": 0.08774622665643388,
+    "hashtag_fraction": 0.021233051931440265,
+    "bracket_emoji_fraction": 0.026093630084420567,
+    "first_person_fraction": 0.06676899462778205,
+    "exact_unique_fraction": 0.9094397544128934
+  },
+  "comment_surface": {
+    "count": 8134,
+    "median_chars": 8.0,
+    "blank_fraction": 0.0,
+    "hashtag_fraction": 0.00024588148512417015,
+    "bracket_emoji_fraction": 0.06048684534054586,
+    "first_person_fraction": 0.08765674944676666,
+    "exact_unique_fraction": 0.9954511925252029
+  },
+  "scope": "All scheduled histories in the named final public packets. No source filtering or text rewriting is performed by this inventory. Finite synthetic archives, not a claim to full real-platform histories.",
+  "validation_boundaries": [
+    "Structural and author self-checks do not establish natural-language realism.",
+    "Reference annotation, private alignment, prediction and confirmation statuses must be read from their separate receipts.",
+    "Surface frequencies describe this corpus, not the Douyin population.",
+    "No real owner labels, real account records, latent biographies or private seeds are included."
+  ]
+}

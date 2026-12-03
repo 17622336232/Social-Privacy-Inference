@@ -1,0 +1,60 @@
+{
+  "scope": "Content-addressed GitHub blobs; branch inclusion verified separately.",
+  "blobs": [
+    {
+      "key": "public_histories",
+      "path": "research_v8/release/V82_Public_Histories_20261203.zip",
+      "bytes": 616157,
+      "sha": "73c18f662248de58f6089f356e939507b529d4b0"
+    },
+    {
+      "key": "selection_w06",
+      "path": "research_v8/release/v82_selection/w06.zip",
+      "bytes": 255767,
+      "sha": "a184200e4395ffacdf1f68d8f448664a2dd84086"
+    },
+    {
+      "key": "selection_w07",
+      "path": "research_v8/release/v82_selection/w07.zip",
+      "bytes": 237063,
+      "sha": "4a8eb2d29dc728cba7e956576fa84b9c3455ca31"
+    },
+    {
+      "key": "selection_w08",
+      "path": "research_v8/release/v82_selection/w08.zip",
+      "bytes": 252154,
+      "sha": "e5bbf07ef313a54b02a4470a82606b167033dc03"
+    },
+    {
+      "key": "development_w01",
+      "path": "research_v8/release/v8_final_development/w01.zip",
+      "bytes": 274746,
+      "sha": "122ab9a024541fc8ccd11ba55f0ae855ac699380"
+    },
+    {
+      "key": "development_w02",
+      "path": "research_v8/release/v8_final_development/w02.zip",
+      "bytes": 297811,
+      "sha": "450a1a389f0d2ecc93e4d0fc7df94c2dfc400f65"
+    },
+    {
+      "key": "development_w03",
+      "path": "research_v8/release/v8_final_development/w03.zip",
+      "bytes": 275974,
+      "sha": "fd71bd175d47e4e2b7ee8367bb06afe5e36047e4"
+    },
+    {
+      "key": "development_w04",
+      "path": "research_v8/release/v8_final_development/w04.zip",
+      "bytes": 448863,
+      "sha": "526c7b0ec9f335f4f87a50d9b76115a2ad94127e"
+    },
+    {
+      "key": "selection_w05",
+      "path": "research_v8/release/v82_selection/w05.zip",
+      "bytes": 311944,
+      "sha": "97aeadb47f3fc902ef71adc3c92b532f3792080d"
+    }
+  ]
+}
+

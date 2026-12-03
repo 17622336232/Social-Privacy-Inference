@@ -1,0 +1,10 @@
+{
+  "verified_at_utc": "2026-12-03T16:09:18.185257+00:00",
+  "cases": [
+    "All-negative worlds excluded only from AP denominator and retained in FP counts",
+    "Four identical positive effects cannot produce two-sided p below 0.125",
+    "Four-family Holm retention with two placeholders gives expected corrections"
+  ],
+  "status": "passed",
+  "scope": "Meaningful denominator and multiplicity corner checks before confirmation freeze; no study predictions or outcomes."
+}

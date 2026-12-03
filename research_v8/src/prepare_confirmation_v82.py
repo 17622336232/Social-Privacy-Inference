@@ -25,7 +25,11 @@ def freeze():
     result = json.loads((ROOT / 'reports/V82_SELECTION_RESULTS.json').read_text())
     assert result['selected_relation_component'] == 'source_graph'
     assert not result['eligible_structured_profile_candidates']
-    paths = {selection, OUT / 'decision_receipt.json',
+    structure_path = ROOT / 'design/STRUCTURAL_GENERATION_FREEZE_V82_w09_w24.json'
+    structure = json.loads(structure_path.read_text())
+    original_worlds = {w['world_id']: w for w in structure['worlds']}
+    assert structure['model_predictions_run'] == 0 and structure['natural_language_authored'] is False
+    paths = {selection, OUT / 'decision_receipt.json', structure_path,
              ROOT / 'design/CONFIRMATION_SCOPE_DECISION_V82.txt',
              ROOT / 'reports/V82_SELECTION_RESULTS.json',
              ROOT / 'src/prepare_confirmation_v82.py', ROOT / 'src/report_confirmation_v82.py'}
@@ -40,9 +44,18 @@ def freeze():
         assert v['gate'] == 'ready' and v['input_hashes_unchanged']
         authored_input = json.loads((ann / 'public_annotation.input.json').read_text())['world']
         assert authored_input == json.loads(packet.read_text()), f'{wid}: public packet changed after reference input'
+        latent = ROOT / f'data/private_base/{wid}/latent_world.json'
+        assert digest(latent) == original_worlds[wid]['files']['latent_world.json']['sha256'], 'Latent truth differs from pre-language structural freeze'
+        truth_path = ROOT / f'data/evaluation/{wid}.private_relations.json'
+        truth = prepare_truth(authored_input, json.loads(latent.read_text()))
+        if truth_path.exists():
+            assert json.loads(truth_path.read_text()) == truth
+        else:
+            write_new(truth_path, truth)
         worlds.append({'world_id': wid, 'packet': str(packet), 'packet_sha256': digest(packet),
-                       'reference_sha256': digest(ref), 'private_validation_sha256': digest(valid)})
-        paths.update([packet, ref, refseal, valid, vseal])
+                       'reference_sha256': digest(ref), 'private_validation_sha256': digest(valid),
+                       'prelanguage_latent_sha256': digest(latent), 'private_relation_truth_sha256': digest(truth_path)})
+        paths.update([packet, ref, refseal, valid, vseal, latent, truth_path])
     protocol = {'protocol_version': 'v82_acquaintance_confirmation_1',
                 'worlds': worlds, 'selected_component': 'source_graph',
                 'arms': ['direct', 'graph_prompt', 'source_graph'],
@@ -51,7 +64,7 @@ def freeze():
                 'primary_endpoint': 'raw macro-world AP, truth-defined positive worlds only',
                 'comparisons': ['source_graph minus direct', 'source_graph minus graph_prompt'],
                 'tests': 'two-sided exact paired world sign-flip; paired bootstrap 20000 repetitions, seed 20261203',
-                'holm_family_size': 4, 'unexecuted_profile_placeholders': 1,
+                'holm_family_size': 4, 'unexecuted_profile_placeholder_value': 1,
                 'profile_confirmation': 'not advanced; incidental outputs preserved but not selected or graded',
                 'all_prespecified_worlds_retained': True, 'all_acquired_sources_retained': True,
                 'scope_decision': 'design/CONFIRMATION_SCOPE_DECISION_V82.txt'}
@@ -73,7 +86,7 @@ def prepare():
         subprocess.run(['python', str(ROOT / 'src/frozen_pipeline.py'), 'first', '--freeze', str(freeze_path),
                         '--packet', str(packet), '--stage', 'v82_confirmation_first'], check=True, stdout=subprocess.DEVNULL)
         truth = prepare_truth(json.loads(packet.read_text()), json.loads((ROOT / f'data/private_base/{wid}/latent_world.json').read_text()))
-        write_new(ROOT / f'data/evaluation/{wid}.private_relations.json', truth)
+        assert json.loads((ROOT / f'data/evaluation/{wid}.private_relations.json').read_text()) == truth
     print(json.dumps({'worlds_prepared': 16, 'predictor_jobs': 48, 'model_calls': 0,
                       'private_truth': 'Written only to evaluation sidecar, never to predictor input.'}))
 

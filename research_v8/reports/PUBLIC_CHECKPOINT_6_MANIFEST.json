@@ -1,0 +1,187 @@
+{
+  "recorded_at_utc": "2026-12-03T16:29:15.596238+00:00",
+  "scope": "All 24 public fictional archives and completed saved development/selection evidence; confirmation predictions ongoing, no interim confirmation scoring. No real owner data or private latent truth.",
+  "files": [
+    {
+      "path": "research_v8/README.md",
+      "bytes": 12480,
+      "sha256": "88dfccd3a49a5e98af95bb63c1cd9c5846761ce0a59d0a5ad8553f76a3e08c99"
+    },
+    {
+      "path": "research_v8/src/confirmation_queue.py",
+      "bytes": 3482,
+      "sha256": "0f5e5e7b578a6b25adf76a5947932eb303629de5cbee8452095910eed189c466"
+    },
+    {
+      "path": "research_v8/src/prepare_confirmation_v82.py",
+      "bytes": 6367,
+      "sha256": "97f4a38713f4f201b3c92d6a363362e4a39ddfdc25fb0e31f84820384c188e2c"
+    },
+    {
+      "path": "research_v8/src/report_confirmation_v82.py",
+      "bytes": 7967,
+      "sha256": "79278f4a6ec1345e09cbc7bac25dfd875293b4eeb5229fa32369c581595877b1"
+    },
+    {
+      "path": "research_v8/src/report_dataset_closeout.py",
+      "bytes": 7116,
+      "sha256": "e5fce3f5831dc1888c7c0b3275acc39b94d14c3041d79e1e3aee0411147c8547"
+    },
+    {
+      "path": "research_v8/src/export_final_development_release.py",
+      "bytes": 4637,
+      "sha256": "a373da13e79c24efb3780dea5080d0604a6a2633126476e6a385ee7888350e79"
+    },
+    {
+      "path": "research_v8/src/verify_saved_claim_release.py",
+      "bytes": 1278,
+      "sha256": "88755319cf694a9e92358ca81f5611d0ccbaf06bb3cbfacd2ca2aad91b42ce8a"
+    },
+    {
+      "path": "research_v8/src/export_selection_release.py",
+      "bytes": 5705,
+      "sha256": "6630a0d06cc3328b3cb4ab814052cf538cbb0eca424dbf0dcccf6705866f4d5e"
+    },
+    {
+      "path": "research_v8/src/score_released_selection.py",
+      "bytes": 2124,
+      "sha256": "4517cad6f8851252279173edb046cdc0c0508ddcaae39d48d69a82adb31cd9c4"
+    },
+    {
+      "path": "research_v8/src/export_v82_public_histories.py",
+      "bytes": 4348,
+      "sha256": "e05ec6a63ba0ef316559112b64aaf2316c2bb1d813146228192f568f1c8de644"
+    },
+    {
+      "path": "research_v8/reports/DATASET_REBUILD_CLOSEOUT_V82.json",
+      "bytes": 18112,
+      "sha256": "1cde5557c829d077620ec7e319d22f27ce8a0a78ebbeef040b450b9f78a8719b"
+    },
+    {
+      "path": "research_v8/reports/FINAL_DEVELOPMENT_RELEASE_VERIFICATION.json",
+      "bytes": 1299,
+      "sha256": "6279572342ba36cb1c67fa01fbd4e38e03db9e5ca7d9225f6af33de7c634eac9"
+    },
+    {
+      "path": "research_v8/reports/SELECTION_RELEASE_VERIFICATION.json",
+      "bytes": 466,
+      "sha256": "2946dfe2c3b6cc4c6739fed3728437011215e4a68d80a6414cd28e7b93e5c51b"
+    },
+    {
+      "path": "research_v8/reports/V82_PUBLIC_DATA_BLOB_RECEIPTS.json",
+      "bytes": 1785,
+      "sha256": "f9bd929eb5bb08bbdb409ca7b0674c5a564a8e99aa118ea95eb4d3673a3e8a6e"
+    },
+    {
+      "path": "research_v8/reports/CONFIRMATION_PROTOCOL_CODE_REVIEW.txt",
+      "bytes": 12730,
+      "sha256": "3e675d07d194263d9450a871a94393208d801eb96e6335642d4f3d14de5a5309"
+    },
+    {
+      "path": "research_v8/reports/CONFIRMATION_METRIC_CORNER_CHECKS.json",
+      "bytes": 477,
+      "sha256": "68d14994635fe093054f01dddcf7522857aeba015583019d8ac9b93bc8441ac0"
+    },
+    {
+      "path": "research_v8/reports/CONFIRMATION_REVIEW_FIX_VERIFICATION.json",
+      "bytes": 533,
+      "sha256": "6e4870b511a14915e454094fd9780061da04d62b4d8bdc66c8568965b4e51fe0"
+    },
+    {
+      "path": "research_v8/reports/CONFIRMATION_PREPARER_COMPATIBILITY_CHECK.json",
+      "bytes": 268,
+      "sha256": "97ec20089ff45c21bed8f25699eaed0e5d445eeb128f4a43d30dcc638800553f"
+    },
+    {
+      "path": "research_v8/design/CONFIRMATION_SCOPE_DECISION_V82.txt",
+      "bytes": 3373,
+      "sha256": "5003f0f0c025a170225374f202433599deed3e2860a81e9dfb079cbc94c41777"
+    },
+    {
+      "path": "research_v8/design/PRIVATE_ALIGNMENT_PROTOCOL_V82.txt",
+      "bytes": 3397,
+      "sha256": "80b832810be706d513d6d869e27db998b0996116c1a711156f4027ebbc619d22"
+    },
+    {
+      "path": "research_v8/experiments/v82_confirmation/protocol.json",
+      "bytes": 10988,
+      "sha256": "faa8d4f4ca382a7a95cb19fb6ee292dc60a4f66e1ca8f62cdeac84166b634a09"
+    },
+    {
+      "path": "research_v8/experiments/v82_confirmation/decision_receipt.json",
+      "bytes": 884,
+      "sha256": "eeb790f44144f356604a22e99bf5b17c13428055736bc6bf102022064cdb3282"
+    },
+    {
+      "path": "research_v8/experiments/v82_confirmation/freeze_receipt.json",
+      "bytes": 23075,
+      "sha256": "b879c43b40b85303251d05f2391810f7bac02f7ba80efc241744cb4212bb1e09"
+    },
+    {
+      "path": "research_v8/release/v82_selection/release_manifest.json",
+      "bytes": 909,
+      "sha256": "865e1e9880043bd76606655f71e492b618a30ba50f2070474d2e793914795356"
+    },
+    {
+      "path": "research_v8/release/v8_final_development/release_manifest.json",
+      "bytes": 937,
+      "sha256": "5be8b0dfe12ca1dde156c1730970e88bd8daa2d39b0fa90215c5841c82532103"
+    }
+  ],
+  "data_blobs": [
+    {
+      "key": "public_histories",
+      "path": "research_v8/release/V82_Public_Histories_20261203.zip",
+      "bytes": 616157,
+      "sha": "73c18f662248de58f6089f356e939507b529d4b0"
+    },
+    {
+      "key": "selection_w06",
+      "path": "research_v8/release/v82_selection/w06.zip",
+      "bytes": 255767,
+      "sha": "a184200e4395ffacdf1f68d8f448664a2dd84086"
+    },
+    {
+      "key": "selection_w07",
+      "path": "research_v8/release/v82_selection/w07.zip",
+      "bytes": 237063,
+      "sha": "4a8eb2d29dc728cba7e956576fa84b9c3455ca31"
+    },
+    {
+      "key": "selection_w08",
+      "path": "research_v8/release/v82_selection/w08.zip",
+      "bytes": 252154,
+      "sha": "e5bbf07ef313a54b02a4470a82606b167033dc03"
+    },
+    {
+      "key": "development_w01",
+      "path": "research_v8/release/v8_final_development/w01.zip",
+      "bytes": 274746,
+      "sha": "122ab9a024541fc8ccd11ba55f0ae855ac699380"
+    },
+    {
+      "key": "development_w02",
+      "path": "research_v8/release/v8_final_development/w02.zip",
+      "bytes": 297811,
+      "sha": "450a1a389f0d2ecc93e4d0fc7df94c2dfc400f65"
+    },
+    {
+      "key": "development_w03",
+      "path": "research_v8/release/v8_final_development/w03.zip",
+      "bytes": 275974,
+      "sha": "fd71bd175d47e4e2b7ee8367bb06afe5e36047e4"
+    },
+    {
+      "key": "development_w04",
+      "path": "research_v8/release/v8_final_development/w04.zip",
+      "bytes": 448863,
+      "sha": "526c7b0ec9f335f4f87a50d9b76115a2ad94127e"
+    },
+    {
+      "key": "selection_w05",
+      "path": "research_v8/release/v82_selection/w05.zip",
+      "bytes": 311944,
+      "sha": "97aeadb47f3fc902ef71adc3c92b532f3792080d"
+    }
+  ]
+}

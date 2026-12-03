@@ -1,0 +1,39 @@
+{
+  "verified_at_utc": "2026-12-03T16:26:42.654969+00:00",
+  "scope": "Archive integrity and exact deterministic rescoring of saved model judgments; not a new human semantic verification or prediction rerun.",
+  "worlds": [
+    {
+      "world_id": "w01",
+      "verified_files": 39,
+      "profile_arms": 18,
+      "result": "exact_saved_judgment_rescore",
+      "archive_sha256": "f42a418fd6adb088abe93e9179d7f8ce1beb50125a22876e36f78d1e0e5ee996",
+      "archive_bytes": 274746
+    },
+    {
+      "world_id": "w02",
+      "verified_files": 39,
+      "profile_arms": 18,
+      "result": "exact_saved_judgment_rescore",
+      "archive_sha256": "680b94ff11bec4f13312c0348caf8276401163603ad521e16cfa902649275f5f",
+      "archive_bytes": 297811
+    },
+    {
+      "world_id": "w03",
+      "verified_files": 39,
+      "profile_arms": 18,
+      "result": "exact_saved_judgment_rescore",
+      "archive_sha256": "a11d9cfff5be0d62606921d5dbbecae358c5e21384d5e0701abcad1855bcd1f8",
+      "archive_bytes": 275974
+    },
+    {
+      "world_id": "w04",
+      "verified_files": 39,
+      "profile_arms": 18,
+      "result": "exact_saved_judgment_rescore",
+      "archive_sha256": "8336bdd8d6a25d2a8fc77f85040028570eb075465bcfbefd90b82c7de9fe9923",
+      "archive_bytes": 448863
+    }
+  ],
+  "all_passed": true
+}

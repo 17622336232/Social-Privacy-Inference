@@ -38,6 +38,28 @@ def aggregate(worlds, ids):
     return out
 
 
+def contrasts_with_family(worlds, summary):
+    contrasts = {}
+    for control in ['direct', 'graph_prompt']:
+        ids = summary['source_graph']['ap_defined_world_ids']
+        assert ids == summary[control]['ap_defined_world_ids']
+        differences = [worlds[w]['source_graph']['raw']['ap']-worlds[w][control]['raw']['ap'] for w in ids]
+        if ids:
+            contrasts[control] = {'status': 'estimable', 'paired_world_ids': ids, **paired_world_test(differences)}
+        else:
+            contrasts[control] = {'status': 'unestimable_no_positive_worlds', 'paired_world_ids': [],
+                'independent_worlds': 0, 'mean_difference': None, 'per_world_differences': [],
+                'paired_bootstrap_95_percent_interval': None, 'p_two_sided': None,
+                'scope': 'All worlds and their threshold/false-positive outcomes remain; no artificial AP or measured p-value is assigned.'}
+    pvalues = {k: v['p_two_sided'] if v['p_two_sided'] is not None else 1.0 for k, v in contrasts.items()}
+    pvalues.update(profile_direct_not_executed=1.0, profile_strong_not_executed=1.0)
+    corrected = holm(pvalues)
+    for k, v in contrasts.items():
+        v['holm_adjusted_p_family_4'] = corrected[k] if v['p_two_sided'] is not None else None
+        v['positive_superiority_at_0_05'] = v['p_two_sided'] is not None and v['mean_difference'] > 0 and corrected[k] < .05
+    return contrasts
+
+
 def build():
     outer = ROOT / 'experiments/v82_confirmation/freeze_receipt.json'
     check_freeze(outer); check_freeze(ROOT / 'experiments/v82_selection/freeze_receipt.json')
@@ -49,13 +71,20 @@ def build():
         worlds[wid] = {}
         for arm in ARMS:
             run = ROOT / f'experiments/v82_confirmation_first/v82_confirmation_first_{wid}_{arm}'
-            pred = read(run / 'raw.json'); finish = read(run / 'finish.json')
+            pred = read(run / 'raw.json'); finish = read(run / 'finish.json'); start = read(run / 'start.json')
+            assert pred['world_id'] == wid
+            assert digest(run / 'raw.json') == finish['raw_sha256'], 'Raw output changed after sealing'
+            assert digest(start['input_path']) == start['input_sha256'] == finish['input_sha256']
+            assert start['configured_model'] == 'gpt-6.1-sol' and start['configured_reasoning'] == 'low'
+            expected_world = read(ROOT / f'data/public_packets/{wid}.json')
+            expected_world['task_scope'] = 'relations_and_profile'  # Exact frozen preparer annotation; no source changes.
+            assert read(start['input_path'])['world'] == expected_world
             # A missing acquaintance response is a failed/incomplete experiment,
             # never a world to silently discard or a fabricated zero-score output.
             relations = pred['relations']
             assert len(relations) == len(expected)
             assert {(p['source_id'], p['target_id']) for p in relations} == expected
-            assert all(isinstance(p['acquaintance_score'], (int, float)) and 0 <= p['acquaintance_score'] <= 1 for p in relations)
+            assert all(type(p['acquaintance_score']) in (int, float) and 0 <= p['acquaintance_score'] <= 1 for p in relations)
             result = match_relations(pred, truth)
             fitpath = ROOT / f'experiments/development_final_calibration_v1/fits/{arm}__score_only.fit.json'
             fit = read(fitpath); assert set(fit['training_world_ids']) <= {'w01','w02','w03','w04'}
@@ -66,23 +95,13 @@ def build():
                 'type_conditional_on_true_acquaintance': result['type'],
                 'preannotated_observable_types': aggregate_type_subset(pred, truth, refs),
                 'raw_sha256': digest(run / 'raw.json'), 'fit_sha256': digest(fitpath),
-                'whole_output_validation_status': finish['status']}
-            execution.append({'world_id': wid, 'arm': arm, 'input_bytes': finish.get('input_bytes'),
+                'whole_output_validation_status': finish['status'], 'whole_output_validation_errors': finish.get('errors', [])}
+            execution.append({'world_id': wid, 'arm': arm, 'input_bytes': start['input_bytes'],
                 'output_bytes': finish.get('raw_bytes', (run/'raw.json').stat().st_size),
-                'whole_output_validation_status': finish['status'], 'model_sessions': 1})
+                'input_sha256': start['input_sha256'], 'raw_sha256': finish['raw_sha256'],
+                'whole_output_validation_status': finish['status'], 'whole_output_validation_errors': finish.get('errors', []), 'model_sessions': 1})
     pooled_result = aggregate(worlds, WORLDS)
-    contrasts = {}
-    for control in ['direct', 'graph_prompt']:
-        ids = pooled_result['source_graph']['ap_defined_world_ids']
-        assert ids == pooled_result[control]['ap_defined_world_ids']
-        differences = [worlds[w]['source_graph']['raw']['ap']-worlds[w][control]['raw']['ap'] for w in ids]
-        contrasts[control] = {'paired_world_ids': ids, **paired_world_test(differences)}
-    pvalues = {k: v['p_two_sided'] for k, v in contrasts.items()}
-    pvalues.update(profile_direct_not_executed=1.0, profile_strong_not_executed=1.0)
-    corrected = holm(pvalues)
-    for k, v in contrasts.items():
-        v['holm_adjusted_p_family_4'] = corrected[k]
-        v['positive_superiority_at_0_05'] = v['mean_difference'] > 0 and corrected[k] < .05
+    contrasts = contrasts_with_family(worlds, pooled_result)
     return {'phase': 'once_only_narrowed_confirmation', 'world_ids': WORLDS,
             'independent_worlds': 16, 'target_candidate_pairs': 480, 'model_sessions': len(execution),
             'selected_component': 'source_graph', 'freeze_sha256': digest(outer),

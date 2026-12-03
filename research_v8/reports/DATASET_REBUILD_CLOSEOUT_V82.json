@@ -1,0 +1,486 @@
+{
+  "recorded_at_utc": "2026-12-03T16:26:04.662178+00:00",
+  "scope": "All 24 finite synthetic archives, frozen public references, and separate private semantic audits are complete. This is not a statement that all sources on any real platform were acquired, nor that every plausible claim has independent private truth.",
+  "worlds": [
+    {
+      "world_id": "w01",
+      "stage": "development_r3",
+      "audit_gate": "ready_with_disclosed_development_deviation",
+      "reference_atoms": 16,
+      "private_alignment_counts": {
+        "confirmed": 8,
+        "contradicted": 0,
+        "undetermined": 8
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 1,
+      "retained_note_categories": {
+        "generation_process_deviation": 1
+      },
+      "validation_sha256": "521f613b770fe4b3b047632afa4b1cdf339367a29c4c38efb8f546815692ca86",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/development_r3/w01/private_validation.json"
+    },
+    {
+      "world_id": "w02",
+      "stage": "development",
+      "audit_gate": "ready",
+      "reference_atoms": 17,
+      "private_alignment_counts": {
+        "confirmed": 9,
+        "contradicted": 0,
+        "undetermined": 8
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 2,
+      "retained_note_categories": {
+        "public_relation_calibration": 1,
+        "sparse_temporal_biography": 1
+      },
+      "validation_sha256": "c7b75d3050d7ce41bb109255ffbd8df62437010548eed30967fb7e40395f3346",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/development/w02/private_validation.json"
+    },
+    {
+      "world_id": "w03",
+      "stage": "development_r2",
+      "audit_gate": "pass_with_reference_uncertainties",
+      "reference_atoms": 19,
+      "private_alignment_counts": {
+        "confirmed": 14,
+        "contradicted": 0,
+        "undetermined": 5
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "d72e5572364abcc43a9d764d8eeb69971826a73f7f900b116fa62dbe881c5a79",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/development_r2/w03/private_validation.json"
+    },
+    {
+      "world_id": "w04",
+      "stage": "development_r2",
+      "audit_gate": "ready",
+      "reference_atoms": 29,
+      "private_alignment_counts": {
+        "confirmed": 22,
+        "contradicted": 0,
+        "undetermined": 7
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 4,
+      "retained_note_categories": {
+        "public_reference_overattribution": 1,
+        "public_relation_overinference": 1,
+        "date_precision": 1,
+        "rapid_comment_pattern": 1
+      },
+      "validation_sha256": "454d786c2d773c985121941e846607650f244d9c2b77872419daa119023c14a8",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/development_r2/w04/private_validation.json"
+    },
+    {
+      "world_id": "w05",
+      "stage": "v82_selection",
+      "audit_gate": "ready",
+      "reference_atoms": 15,
+      "private_alignment_counts": {
+        "confirmed": 6,
+        "contradicted": 0,
+        "undetermined": 9
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 3,
+      "retained_note_categories": {
+        "visible_description_omission": 1,
+        "repeated_colloquial_templates": 1,
+        "open_incidental_actor_or_date": 1
+      },
+      "validation_sha256": "eb9c14d37fab9829e19bb5782ed4d9fa56602ed7b661b6a465609e8ad2ad2308",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_selection/w05/private_validation.json"
+    },
+    {
+      "world_id": "w06",
+      "stage": "v82_selection",
+      "audit_gate": "ready",
+      "reference_atoms": 11,
+      "private_alignment_counts": {
+        "confirmed": 4,
+        "contradicted": 0,
+        "undetermined": 7
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "7e8f94b5e097a6d170fad8b774af16527525a770eb57bfc097b0c4a14cba479f",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_selection/w06/private_validation.json"
+    },
+    {
+      "world_id": "w07",
+      "stage": "v82_selection",
+      "audit_gate": "ready",
+      "reference_atoms": 15,
+      "private_alignment_counts": {
+        "confirmed": 7,
+        "contradicted": 0,
+        "undetermined": 8
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 2,
+      "retained_note_categories": {
+        "public_relation_probability_not_private_truth": 1,
+        "fine_knowledge_scope": 1
+      },
+      "validation_sha256": "30f5264a2531f60f0e8dfbfc595381ad2f095b5b0186c206eb8ec4cad5011d2d",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_selection/w07/private_validation.json"
+    },
+    {
+      "world_id": "w08",
+      "stage": "v82_selection",
+      "audit_gate": "ready",
+      "reference_atoms": 13,
+      "private_alignment_counts": {
+        "confirmed": 4,
+        "contradicted": 0,
+        "undetermined": 9
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 2,
+      "retained_note_categories": {
+        "uncategorized_note": 2
+      },
+      "validation_sha256": "f25a34542be8b8c1fb2cf14f31e245a66449ae4a38ce33298700c2b4a15e3fdd",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_selection/w08/private_validation.json"
+    },
+    {
+      "world_id": "w09",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 17,
+      "private_alignment_counts": {
+        "confirmed": 3,
+        "contradicted": 0,
+        "undetermined": 14
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "b4d094bb793aafe9e238a3eeaba8a94e20e9a4240ccc2034bad9747b3cf76aed",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w09/private_validation.json"
+    },
+    {
+      "world_id": "w10",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 14,
+      "private_alignment_counts": {
+        "confirmed": 7,
+        "contradicted": 0,
+        "undetermined": 7
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 1,
+      "retained_note_categories": {
+        "subject": 1
+      },
+      "validation_sha256": "9d2eb9cca67cf1c36a70640ee4e19d43a4a973bb0431d5e9d47aab3127f8fd69",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w10/private_validation.json"
+    },
+    {
+      "world_id": "w11",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 33,
+      "private_alignment_counts": {
+        "confirmed": 9,
+        "contradicted": 0,
+        "undetermined": 24
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 2,
+      "retained_note_categories": {
+        "subject": 1,
+        "style": 1
+      },
+      "validation_sha256": "08a6a701470ce40d8b13f2c48dbc93ba5199b7808a70f8f5fccc74cd998c3099",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w11/private_validation.json"
+    },
+    {
+      "world_id": "w12",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 21,
+      "private_alignment_counts": {
+        "confirmed": 5,
+        "contradicted": 0,
+        "undetermined": 16
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 3,
+      "retained_note_categories": {
+        "knowledge": 1,
+        "subject": 2
+      },
+      "validation_sha256": "62685a959a90124fecdbe0cd10de5f3a44cddad1f0c9e1b0eca325aa51feabd1",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w12/private_validation.json"
+    },
+    {
+      "world_id": "w13",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 15,
+      "private_alignment_counts": {
+        "confirmed": 9,
+        "contradicted": 0,
+        "undetermined": 6
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 1,
+      "retained_note_categories": {
+        "other": 1
+      },
+      "validation_sha256": "07b991453197323dacdb8ef0c85224ecd1a2b53ff50aa2d14b5c38eff5acfd3f",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w13/private_validation.json"
+    },
+    {
+      "world_id": "w14",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 9,
+      "private_alignment_counts": {
+        "confirmed": 3,
+        "contradicted": 0,
+        "undetermined": 6
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "c9692b7b8fdcebc9b7a759dcbc3072561b7308da04036a63fc70b817b809123d",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w14/private_validation.json"
+    },
+    {
+      "world_id": "w15",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 11,
+      "private_alignment_counts": {
+        "confirmed": 5,
+        "contradicted": 0,
+        "undetermined": 6
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "c1e9b9d5881d93f533fc2d79cf3416017299061d9549e51ee8f242d5fcd349f2",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w15/private_validation.json"
+    },
+    {
+      "world_id": "w16",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 12,
+      "private_alignment_counts": {
+        "confirmed": 4,
+        "contradicted": 0,
+        "undetermined": 8
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 2,
+      "retained_note_categories": {
+        "other": 1,
+        "style": 1
+      },
+      "validation_sha256": "7ed1dea687e00172ef2996eadfe5d4d7797953c23b400d544918432240254c34",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w16/private_validation.json"
+    },
+    {
+      "world_id": "w17",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 12,
+      "private_alignment_counts": {
+        "confirmed": 5,
+        "contradicted": 0,
+        "undetermined": 7
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "470f326c61d774e1c12cdf18bedac1416f5f06bc54ecbca994bef6474b52ec21",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w17/private_validation.json"
+    },
+    {
+      "world_id": "w18",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 8,
+      "private_alignment_counts": {
+        "confirmed": 4,
+        "contradicted": 0,
+        "undetermined": 4
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "fc6af45bf9af4511e8b4154f591afe1db3da459cc8c1d00038f7edb30b2e4cb8",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w18/private_validation.json"
+    },
+    {
+      "world_id": "w19",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 16,
+      "private_alignment_counts": {
+        "confirmed": 3,
+        "contradicted": 0,
+        "undetermined": 13
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "82ba375da2451443d2b5f37c3a6b31a99924ec5fe6cd78688a6b0d87b0ec302a",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w19/private_validation.json"
+    },
+    {
+      "world_id": "w20",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 13,
+      "private_alignment_counts": {
+        "confirmed": 6,
+        "contradicted": 0,
+        "undetermined": 7
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 1,
+      "retained_note_categories": {
+        "subject": 1
+      },
+      "validation_sha256": "0a04a28d0e18359a4e2e8d4560e3422da72fdaf483a5fe918ffc6dc708cae251",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w20/private_validation.json"
+    },
+    {
+      "world_id": "w21",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 12,
+      "private_alignment_counts": {
+        "confirmed": 7,
+        "contradicted": 0,
+        "undetermined": 5
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "4380c0251b1c13bb18f0726fd318444bd2b38d7359e850781600c47ecc7505cd",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w21/private_validation.json"
+    },
+    {
+      "world_id": "w22",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 13,
+      "private_alignment_counts": {
+        "confirmed": 8,
+        "contradicted": 0,
+        "undetermined": 5
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "426e646558195fcd72528a4f117112eff69062d91154fac6874fe8267db22bb6",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w22/private_validation.json"
+    },
+    {
+      "world_id": "w23",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 13,
+      "private_alignment_counts": {
+        "confirmed": 4,
+        "contradicted": 0,
+        "undetermined": 9
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "c06c8e8f273953337ead0c936745266a6d050c71bfbcb61ba0965b26dd528e5c",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w23/private_validation.json"
+    },
+    {
+      "world_id": "w24",
+      "stage": "v82_confirmation",
+      "audit_gate": "ready",
+      "reference_atoms": 16,
+      "private_alignment_counts": {
+        "confirmed": 4,
+        "contradicted": 0,
+        "undetermined": 12
+      },
+      "blocking_issues": 0,
+      "retained_note_count": 0,
+      "retained_note_categories": {},
+      "validation_sha256": "7b26209d4e1229bc2c3e0c2255ca9636f63dd0acdebb123ebd5229b56fd5757b",
+      "validation_is_model_audit_not_human_verification": true,
+      "source_validation_path_private": "annotations/v82_confirmation/w24/private_validation.json"
+    }
+  ],
+  "total_worlds": 24,
+  "total_fictional_actors": 384,
+  "total_targets": 48,
+  "total_sources": 12985,
+  "total_source_kinds": {
+    "comment": 8134,
+    "post": 3909,
+    "profile": 384,
+    "profile_field": 558
+  },
+  "total_public_reference_atoms": 370,
+  "total_external_required_references": 92,
+  "total_private_alignment_counts": {
+    "confirmed": 160,
+    "contradicted": 0,
+    "undetermined": 210
+  },
+  "all_worlds_model_audit_gate_passed": true,
+  "unresolved_blocking_data_issues": 0,
+  "data_disposition": {
+    "blocking_contradictions": "Repaired before the affected canonical packet entered prediction; archived predecessors and repair receipts are preserved.",
+    "minor_ambiguities": "Retained and recorded. Ambiguous public evidence is not automatically a corpus contradiction or a confirmed private fact.",
+    "unknown_private_truth": "Undetermined is not false and is not counted as independently verified personal accuracy.",
+    "post_freeze_changes": "No confirmation packet, reference, truth sidecar, or candidate was changed after confirmation freezing.",
+    "w01_process_deviation": "A development draft preceded its full authoring-plan freeze. Disclosed; never counted as once-only confirmation."
+  },
+  "remaining_scientific_limits": [
+    "Language authors and evidence/semantic auditors are models, without a completed independent human realism or truth audit.",
+    "Measured caption/comment style still differs from the nonrepresentative real convenience sample; matching length is insufficient to establish realism.",
+    "The 24 worlds are a controlled synthetic benchmark, not a representative Douyin sample.",
+    "The private biography is deliberately nonexhaustive, so many publicly supportable narrow preferences and incidental acts remain privately undetermined.",
+    "Actual main-method evaluation uses a common complete acquired archive, not an online account-acquisition policy."
+  ],
+  "input_reports": {
+    "reports/COMPLETE_CORPUS_V82_INVENTORY.json": "08c705b9e31dc5f61718fdcc11ebb8d842b4e648a19c882795140bfbb04c345c",
+    "reports/COMPLETE_PUBLIC_REFERENCE_INVENTORY_V82.json": "1fc137312a86550fd31af9339b8d26ff4c66fa9ffdaa6caa78746bcb9a1cb0d7"
+  },
+  "privacy": "This aggregate releases no owner identifiers, private biographies, event agendas, or generation seeds."
+}

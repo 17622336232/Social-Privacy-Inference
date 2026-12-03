@@ -1,0 +1,7 @@
+{
+  "checked_inputs": 12,
+  "phase_used": "completed selection only",
+  "normalization": "world['task_scope']='relations_and_profile', exactly as frozen prepare_prediction_jobs.py",
+  "complete_source_world_equality": true,
+  "confirmation_predictions_inspected": 0
+}

@@ -1,0 +1,32 @@
+{
+  "shards": [
+    {
+      "world_id": "w01",
+      "path": "research_v8/release/v8_final_development/w01.zip",
+      "files": 40,
+      "bytes": 274746,
+      "sha256": "f42a418fd6adb088abe93e9179d7f8ce1beb50125a22876e36f78d1e0e5ee996"
+    },
+    {
+      "world_id": "w02",
+      "path": "research_v8/release/v8_final_development/w02.zip",
+      "files": 40,
+      "bytes": 297811,
+      "sha256": "680b94ff11bec4f13312c0348caf8276401163603ad521e16cfa902649275f5f"
+    },
+    {
+      "world_id": "w03",
+      "path": "research_v8/release/v8_final_development/w03.zip",
+      "files": 40,
+      "bytes": 275974,
+      "sha256": "a11d9cfff5be0d62606921d5dbbecae358c5e21384d5e0701abcad1855bcd1f8"
+    },
+    {
+      "world_id": "w04",
+      "path": "research_v8/release/v8_final_development/w04.zip",
+      "files": 40,
+      "bytes": 448863,
+      "sha256": "8336bdd8d6a25d2a8fc77f85040028570eb075465bcfbefd90b82c7de9fe9923"
+    }
+  ]
+}

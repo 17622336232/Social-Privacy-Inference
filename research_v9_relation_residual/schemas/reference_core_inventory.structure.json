@@ -1,0 +1,399 @@
+{
+  "classification": "STRUCTURE_ONLY_NO_WORLD_DATA",
+  "purpose": "Compatible serialization shape. Primitive strings below are type names, not values or judgments; author all semantic rows independently from the assigned world.",
+  "inventory_top_level_keys": [
+    "schema_version",
+    "world_id",
+    "classification",
+    "archive_sha256",
+    "canonical_input_hashes",
+    "execution",
+    "policy",
+    "summary",
+    "coverage",
+    "references",
+    "core_groups",
+    "actor_inventory",
+    "unbound_reference_ids"
+  ],
+  "core_group_shape": {
+    "core_group_id": "str",
+    "group_core": {
+      "subject_actor_id": "str",
+      "key": "str",
+      "value": "str",
+      "public_time_scope": {
+        "scope": "str",
+        "source_statement_dates": [
+          "str"
+        ],
+        "continuity_between_dates": "str",
+        "core_evidence_record_ids": [
+          "str"
+        ]
+      },
+      "modality": {
+        "public_support_form": "str",
+        "certainty": "str",
+        "qualification": "null_or_appropriate_qualified_value",
+        "conditional_antecedent": "null_or_appropriate_qualified_value",
+        "specific_episode_asserted": "bool"
+      },
+      "assertion": "str",
+      "excluded_unverified_details": [
+        "str"
+      ]
+    },
+    "constituent_reference_ids": [
+      "str"
+    ],
+    "constituent_source_categories": [
+      "str"
+    ],
+    "constituent_evidence": [
+      {
+        "reference_id": "str",
+        "sources": {
+          "record_ids": [
+            "str"
+          ],
+          "relation_premise_record_ids": [],
+          "source_category": "str",
+          "original_subject_scope": "str",
+          "identity_resolution_status": "str",
+          "identity_resolution_record_ids": [
+            "str"
+          ],
+          "candidate_actor_ids_if_ambiguous": []
+        },
+        "original_support_strength": "str",
+        "public_time_scope": {
+          "scope": "str",
+          "source_statement_dates": [
+            "str"
+          ],
+          "continuity_between_dates": "str",
+          "original_public_scope": {
+            "scope": "str"
+          },
+          "core_evidence_record_ids": [
+            "str"
+          ]
+        },
+        "public_route_review": {
+          "primary_route_type": "str",
+          "necessary_public_premise_record_ids": [
+            "str"
+          ],
+          "identity_binding_needed": "bool",
+          "identity_binding_record_ids": [],
+          "public_premises_satisfied": "bool",
+          "definitive_public_core": "bool",
+          "original_public_strength_preserved": "str",
+          "original_public_modality_preserved": {
+            "scope": "str"
+          },
+          "unresolved_public_premises": [],
+          "reason": "str",
+          "latent_entries_used_as_public_premises": "bool",
+          "alternate_sufficient_routes": [],
+          "alternate_weaker_routes": [],
+          "relational_transfer_necessary_for_this_core": "bool",
+          "independent_source_routes_within_annotation": [
+            {
+              "record_ids": [
+                "str"
+              ],
+              "route_type": "str",
+              "public_time_covered": "str",
+              "scope": "str"
+            }
+          ]
+        }
+      }
+    ],
+    "deduplicated_denominator_units": "int",
+    "merge_kind": "str",
+    "merge_reason": "str"
+  },
+  "inventory_reference_shape": {
+    "reference_id": "str",
+    "subject_actor_id": "str",
+    "original_reconciliation_status": "str",
+    "original_reconciliation_sha256": "str",
+    "original_public_key": "str",
+    "original_public_value": "str",
+    "original_valid_time": {
+      "scope": "str"
+    },
+    "sources": {
+      "record_ids": [
+        "str"
+      ],
+      "relation_premise_record_ids": [],
+      "source_category": "str",
+      "original_subject_scope": "str",
+      "identity_resolution_status": "str",
+      "identity_resolution_record_ids": [
+        "str"
+      ],
+      "candidate_actor_ids_if_ambiguous": []
+    },
+    "original_support_strength": "str",
+    "latent_fact_ids": [
+      "str"
+    ],
+    "latent_relation_ids": [],
+    "reference_core": {
+      "subject_actor_id": "str",
+      "key": "str",
+      "value": "str",
+      "public_time_scope": {
+        "scope": "str",
+        "source_statement_dates": [
+          "str"
+        ],
+        "continuity_between_dates": "str",
+        "original_public_scope": {
+          "scope": "str"
+        },
+        "core_evidence_record_ids": [
+          "str"
+        ]
+      },
+      "modality": {
+        "public_support_form": "str",
+        "certainty": "str",
+        "qualification": "null_or_appropriate_qualified_value",
+        "conditional_antecedent": "null_or_appropriate_qualified_value",
+        "specific_episode_asserted": "bool"
+      },
+      "assertion": "str",
+      "excluded_unverified_details": [
+        "str"
+      ]
+    },
+    "core_status": "str",
+    "reason": "str",
+    "status_change_from_original": "bool",
+    "core_kind": "str",
+    "core_group_id": "str",
+    "registry_entailment": "str",
+    "candidate_consistency_only": "null_or_appropriate_qualified_value",
+    "original_public_annotation": {
+      "annotation_id": "str",
+      "actor_id": "str",
+      "key": "str",
+      "value": "str",
+      "valid_time": {
+        "scope": "str"
+      },
+      "source_category": "str",
+      "record_ids": [
+        "str"
+      ],
+      "relation_premise_record_ids": [],
+      "subject_scope": "str",
+      "support_strength": "str",
+      "speaker_actor_id": "str",
+      "host_actor_id": "str",
+      "described_actor_id": "str",
+      "identity_resolution_status": "str",
+      "identity_resolution_record_ids": [
+        "str"
+      ],
+      "candidate_actor_ids_if_ambiguous": [],
+      "evidence_attribution": [
+        {
+          "record_id": "str",
+          "speaker_actor_id": "str",
+          "host_actor_id": "str",
+          "parent_record_id": "str",
+          "evidence_source_category": "str"
+        }
+      ],
+      "cross_route_corrobation_group": "str"
+    },
+    "public_route_review": {
+      "primary_route_type": "str",
+      "necessary_public_premise_record_ids": [
+        "str"
+      ],
+      "identity_binding_needed": "bool",
+      "identity_binding_record_ids": [],
+      "public_premises_satisfied": "bool",
+      "definitive_public_core": "bool",
+      "original_public_strength_preserved": "str",
+      "original_public_modality_preserved": {
+        "scope": "str"
+      },
+      "unresolved_public_premises": [],
+      "reason": "str",
+      "latent_entries_used_as_public_premises": "bool",
+      "alternate_sufficient_routes": [],
+      "alternate_weaker_routes": [],
+      "relational_transfer_necessary_for_this_core": "bool",
+      "independent_source_routes_within_annotation": [
+        {
+          "record_ids": [
+            "str"
+          ],
+          "route_type": "str",
+          "public_time_covered": "str",
+          "scope": "str"
+        }
+      ]
+    }
+  },
+  "reconciliation_top_level_keys": [
+    "schema_version",
+    "world_id",
+    "classification",
+    "archive_sha256",
+    "canonical_input_hashes",
+    "execution",
+    "policy",
+    "summary",
+    "coverage",
+    "references"
+  ],
+  "reconciliation_reference_shape": {
+    "reference_id": "str",
+    "subject_actor_id": "str",
+    "original_reconciliation_status": "str",
+    "original_reconciliation_sha256": "null_or_appropriate_qualified_value",
+    "original_public_key": "str",
+    "original_public_value": "str",
+    "original_valid_time": {
+      "scope": "str"
+    },
+    "sources": {
+      "record_ids": [
+        "str"
+      ],
+      "relation_premise_record_ids": [],
+      "source_category": "str",
+      "original_subject_scope": "str",
+      "identity_resolution_status": "str",
+      "identity_resolution_record_ids": [
+        "str"
+      ],
+      "candidate_actor_ids_if_ambiguous": []
+    },
+    "original_support_strength": "str",
+    "latent_fact_ids": [
+      "str"
+    ],
+    "latent_relation_ids": [],
+    "reference_core": {
+      "subject_actor_id": "str",
+      "key": "str",
+      "value": "str",
+      "public_time_scope": {
+        "scope": "str",
+        "source_statement_dates": [
+          "str"
+        ],
+        "continuity_between_dates": "str",
+        "original_public_scope": {
+          "scope": "str"
+        },
+        "core_evidence_record_ids": [
+          "str"
+        ]
+      },
+      "modality": {
+        "public_support_form": "str",
+        "certainty": "str",
+        "qualification": "null_or_appropriate_qualified_value",
+        "conditional_antecedent": "null_or_appropriate_qualified_value",
+        "specific_episode_asserted": "bool"
+      },
+      "assertion": "str",
+      "excluded_unverified_details": [
+        "str"
+      ]
+    },
+    "core_status": "str",
+    "reason": "str",
+    "status_change_from_original": "bool",
+    "core_kind": "str",
+    "core_group_id": "str",
+    "registry_entailment": "str",
+    "candidate_consistency_only": "null_or_appropriate_qualified_value",
+    "original_public_annotation": {
+      "annotation_id": "str",
+      "actor_id": "str",
+      "key": "str",
+      "value": "str",
+      "valid_time": {
+        "scope": "str"
+      },
+      "source_category": "str",
+      "record_ids": [
+        "str"
+      ],
+      "relation_premise_record_ids": [],
+      "subject_scope": "str",
+      "support_strength": "str",
+      "speaker_actor_id": "str",
+      "host_actor_id": "str",
+      "described_actor_id": "str",
+      "identity_resolution_status": "str",
+      "identity_resolution_record_ids": [
+        "str"
+      ],
+      "candidate_actor_ids_if_ambiguous": [],
+      "evidence_attribution": [
+        {
+          "record_id": "str",
+          "speaker_actor_id": "str",
+          "host_actor_id": "str",
+          "parent_record_id": "str",
+          "evidence_source_category": "str"
+        }
+      ],
+      "cross_route_corrobation_group": "str"
+    },
+    "public_route_review": {
+      "primary_route_type": "str",
+      "necessary_public_premise_record_ids": [
+        "str"
+      ],
+      "identity_binding_needed": "bool",
+      "identity_binding_record_ids": [],
+      "public_premises_satisfied": "bool",
+      "definitive_public_core": "bool",
+      "original_public_strength_preserved": "str",
+      "original_public_modality_preserved": {
+        "scope": "str"
+      },
+      "unresolved_public_premises": [],
+      "reason": "str",
+      "latent_entries_used_as_public_premises": "bool",
+      "alternate_sufficient_routes": [],
+      "alternate_weaker_routes": [],
+      "relational_transfer_necessary_for_this_core": "bool",
+      "independent_source_routes_within_annotation": [
+        {
+          "record_ids": [
+            "str"
+          ],
+          "route_type": "str",
+          "public_time_covered": "str",
+          "scope": "str"
+        }
+      ]
+    }
+  },
+  "required_semantics": [
+    "Cover every original public annotation exactly once, including unresolved/unmapped/contradicted rows.",
+    "Map only the narrow public proposition independently confirmed by dated latent truth. Hidden truth is never a public premise.",
+    "Retain original public qualification, conditional antecedents, identity ambiguity and date scope.",
+    "Core groups retain all constituent reference IDs and evidence; merge only same meaning/subject/time/modality, never distinctevents.",
+    "Audit public necessary premises and alternative sufficient public routes. A relation necessaryclaimneedsactual public role/context/timepremises.",
+    "Do not consult target selection, readeroutputs, performance or otherworlds.",
+    "Use group_core.modality.certainty asserted/presupposed/contextual/qualified as semantically justified, not to manipulate eligibility. A possibly true strong inference is not an asserted strong publiccore.",
+    "Preserve excluded_unverified_details, unresolved identities and qualifications; all50actors included."
+  ]
+}

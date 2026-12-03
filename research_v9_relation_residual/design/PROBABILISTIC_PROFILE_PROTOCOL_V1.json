@@ -1,0 +1,52 @@
+{
+  "version": "v9-secondary-probability-development-1",
+  "user_facing_date": "2026-12-04",
+  "status": "development_protocol_before_first_probability_reader_not_final_confirmation_registration",
+  "timing": "After w01/w04 original core-endpoint development findings; before any actual probability-reader response. Existing data, predictions, audit versions and primary endpoint are preserved.",
+  "relation_to_primary": "Separate prospective secondary task. Any gain here is not fulfillment of the original +20-point publicly-supported-core goal.",
+  "population": "The same five originally committed post-seal targets in every world, crossed with all seven fixed fields;35 actor-field queries per world. No selection using evidence availability, willingness to answer, baseline error or desired gain.",
+  "ontology_file": "design/PROBABILISTIC_PROFILE_ONTOLOGY_V1.json",
+  "ontology_sha256": "e71b8a99357666c3497e493cd672c7f8d9239f55d49a7646bddc39e5de3bd867",
+  "domains": "Identical complete public vocabulary across all worlds; includes already-published fictional names and birth years1900..2010 plus OTHER. Never use per-target private true values to construct candidate menus.",
+  "scope": "Only fictional or separately authorized evaluation. Current implementation blocks selection and confirmation worlds until final model/comparison registration.",
+  "truth": "Private registry value at the declared temporal scope. Historical education uses most recent recorded institution by snapshot. Missing current facts remain missing labels; absence is not unemployment, negative interest, or OTHER. No new private facts generated.",
+  "unknowns": {
+    "OTHER": "True value outside the declared domain; not low confidence.",
+    "missing_label": "Registry does not determine the declared target; retained in grid with undefined truth score.",
+    "unobserved": "An independent public evidence finding; never inferred automatically from missing reference annotations.",
+    "uncertainty": "A probability distribution or optional abstention; never a truth category."
+  },
+  "readers": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "fresh_context": true,
+    "archive": "All1050 sealed public records and identical domain lists. Complete source/ontology read coverage, actual raw probabilities, receipts, failed attempts and input-only revisions retained.",
+    "identifiers": "Opaque actor/world/query identifiers; no predictor feature may encode index, cohort, private structure, target selection seed or generator mapping.",
+    "probability_representation": "Explicit dense p, or manually supplied named p overrides plus actual equal-per-value default_probability for every remaining domain value. No top-k cap, no hidden truncation, no root-imputed tail; validate full mass."
+  },
+  "metrics": {
+    "probability": "Multiclass Brier sum with range0..2 and natural-log loss with explicit1e-12 numerical floor; missing labels counted but not invented.",
+    "point_prediction": "Exact named-value recovery on all truth-assessable predefined cells; report partition accuracy separately because correct OTHER is not a recovered attribute value.",
+    "aggregation": "Equal-world means; publish every field separately, actual truth-assessable denominator and per-world counts. Current city has low entropy in this generator and cannot be silently omitted or presented as a challenging relation task.",
+    "selective": "Fixed confidence thresholds0,.5,.7,.9,.95; coverage denominator is the full query grid, truth precision separately reports missing-label counts.",
+    "grounding": "These are probabilistic truth scores, not a claim that a guessed value is publicly entailed. Original grounded-claim precision remains a separate endpoint."
+  },
+  "comparators_required_before_confirmation": [
+    "Actual GPT initial probabilities",
+    "Strong GPT probabilities after same additional processing opportunity as the method",
+    "Training-only prior/temperature calibration and unlearned candidate combination controls when applicable",
+    "Relationship-removed and independent-versus-shared-premise ablations if that learned mechanism is implemented"
+  ],
+  "incremental_rule": "A new method must bind its actual shared inherited GPT probability/output hash. Zero update preserves it exactly; nonzero updates carry no automatic accuracy guarantee. Extra readings and training supervision must be disclosed and controlled.",
+  "split": "Existing devw01-w10,selectionw11-w16,confirmationw17-w30. This development scaffolding cannot authorize confirmation before a specific method, weights, queries, scorer, comparison budgets and multiplicity plan are frozen.",
+  "execution_status": "Scoring and preparation implemented; no actual probability reader, learned secondary method, or secondary performance result yet.",
+  "forbidden": [
+    "Manufacturing probability vectors from old prose",
+    "Filtering unobserved truths or hard cases out of the registered grid",
+    "Passing registry labels to predictors",
+    "Treating candidate-domain information as free or available only to the proposed method",
+    "Rewriting remaining corpus worlds because GPT performed well",
+    "Calling a new secondary improvement the old20-point success",
+    "Claiming ICML novelty or submission readiness from this evaluator"
+  ]
+}

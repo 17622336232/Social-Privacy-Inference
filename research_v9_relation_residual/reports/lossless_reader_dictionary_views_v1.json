@@ -1,0 +1,87 @@
+{
+  "format": "lossless_reader_dictionary_views_validation_v1",
+  "scope": "serialization of frozen prepared public inputs only; no private labels, audits, scoring or reader output files accessed",
+  "codec": "src/reader_dictionary_views.py",
+  "focused_tests": "6 passed; token escape, Unicode and mismatched quotes, full precision and null bindings, table completeness, disk reconstruction and tamper rejection, malformed schema width",
+  "jobs": [
+    {
+      "stage": "compiled_residual_v2",
+      "directory": "private/reader_jobs/v9/w04/compiled_residual_v2/dictionary_views",
+      "frozen_input_raw_sha256": "ecf21e74011db2934e68220ac27b6e5af83e7620239e30464804ec769be85b8b",
+      "canonical_input_sha256": "a8d30e0df1af98138460ab22687a7952730bad59a32fc95162963324268fab90",
+      "decoded_canonical_sha256": "a8d30e0df1af98138460ab22687a7952730bad59a32fc95162963324268fab90",
+      "manifest_sha256": "447ab4ad100fd77fcbb7ba7e8daa9d8a9c3432e91781e6654c970dd2c7e01163",
+      "read_order_index": "INDEX.txt",
+      "file_count": 47,
+      "reader_file_count": 45,
+      "max_actual_file_characters": 11991,
+      "counts": {
+        "sources": 1050,
+        "features": 245,
+        "baseline_claims": 39,
+        "atoms": 399,
+        "bindings": 441,
+        "candidates": 66,
+        "unique_exact_evidence_spans": 359
+      },
+      "sizes": {
+        "reader_view_bytes_excluding_manifest": 369655,
+        "prior_lossless_view_bytes": 725756,
+        "reduction_vs_pretty_input": 0.7239023464808763,
+        "reduction_vs_canonical_input": 0.5756018874639786,
+        "reduction_vs_prior_views": 0.49066215091573473,
+        "tokens": "not measured; byte reduction does not guarantee a context fit"
+      },
+      "frozen_existing_files_checks": {
+        "input": true,
+        "metadata": true,
+        "prompt": true,
+        "schema": true,
+        "existing_view_hashes": true
+      },
+      "checked_existing_view_count": 100
+    },
+    {
+      "stage": "structured_refine_v1",
+      "directory": "private/reader_jobs/v9/w04/structured_refine_v1/dictionary_views",
+      "frozen_input_raw_sha256": "954537658b98836d0807fced5b5c5e23ca301d001233128ab2bbb9da74089949",
+      "canonical_input_sha256": "adb82ac88d4228bc723a7920fc4aad810b5b551f45c2d3f08e4047e9d3034871",
+      "decoded_canonical_sha256": "adb82ac88d4228bc723a7920fc4aad810b5b551f45c2d3f08e4047e9d3034871",
+      "manifest_sha256": "2f22b1ce62ff02a6d9e435cb0a88ae1547e8730d3eb8e12915cc7bb9e5ab35fc",
+      "read_order_index": "INDEX.txt",
+      "file_count": 44,
+      "reader_file_count": 42,
+      "max_actual_file_characters": 11999,
+      "counts": {
+        "sources": 1050,
+        "features": 245,
+        "baseline_claims": 39,
+        "atoms": 399,
+        "bindings": 441,
+        "candidates": 0,
+        "unique_exact_evidence_spans": 359
+      },
+      "sizes": {
+        "reader_view_bytes_excluding_manifest": 334362,
+        "prior_lossless_view_bytes": 623277,
+        "reduction_vs_pretty_input": 0.7191169997211012,
+        "reduction_vs_canonical_input": 0.5730729599595497,
+        "reduction_vs_prior_views": 0.4635418922886614,
+        "tokens": "not measured; byte reduction does not guarantee a context fit"
+      },
+      "frozen_existing_files_checks": {
+        "input": true,
+        "metadata": true,
+        "prompt": true,
+        "schema": true,
+        "existing_view_hashes": true
+      },
+      "checked_existing_view_count": 82
+    }
+  ],
+  "limitations": [
+    "Byte reduction is measured; token count and context fit are not guaranteed.",
+    "A model retry consumes additional actual compute; prior failed runs must remain in the experiment ledger.",
+    "This engineering serialization is not an accuracy gain and does not establish paper novelty."
+  ]
+}

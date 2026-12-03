@@ -1,0 +1,49 @@
+{
+  "status": "planned; page budgets are adjustable, not actual rendered lengths",
+  "sections": [
+    {
+      "section": "Introduction",
+      "reference_function": "reference Sections 1 and 7",
+      "target_contract": "Explain the unmeasured risk of information distributed across accounts; state questions and exactly three contributions supported by the final evidence.",
+      "provisional_pages": 1.0
+    },
+    {
+      "section": "Related Work",
+      "reference_function": "reference Section 2",
+      "target_contract": "Separate attribute inference, relationship reasoning, and evidence-aware graph methods; state the narrowly remaining gap.",
+      "provisional_pages": 0.65
+    },
+    {
+      "section": "Task, Data and Threat Model",
+      "reference_function": "reference Sections 3–4",
+      "target_contract": "Define archive scope, access, relations, claim ownership, provenance, annotation and split units before method claims.",
+      "provisional_pages": 1.7
+    },
+    {
+      "section": "Method",
+      "reference_function": "reference Section 5",
+      "target_contract": "Describe executed discovery and typed-evidence operations in order; use equations only when they correspond to implemented computations.",
+      "provisional_pages": 1.65
+    },
+    {
+      "section": "Experiments",
+      "reference_function": "reference Section 6",
+      "target_contract": "Present matched baselines, primary metrics, uncertainty, interventions, shift and failures in the order of the research questions.",
+      "provisional_pages": 2.5
+    },
+    {
+      "section": "Limitations and Conclusion",
+      "reference_function": "reference Section 7 and limitations throughout",
+      "target_contract": "Bound synthetic-to-real validity, uncertain relational transfer and cost conclusions; state only supported outcomes.",
+      "provisional_pages": 0.5
+    }
+  ],
+  "main_total_budget_pages": 8.0,
+  "back_matter": [
+    "Impact Statement",
+    "AI Disclosure Statement",
+    "References",
+    "Appendices"
+  ],
+  "v9_reuse_status": "Controller/template source analysis retained; candidate-specific claims and mappings require V9 review. Not a passed V9 gate."
+}

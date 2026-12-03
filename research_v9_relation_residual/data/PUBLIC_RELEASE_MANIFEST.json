@@ -1,5 +1,5 @@
 {
-  "release": "v9-v91-development-checkpoint",
+  "release": "v9-v91-development-method-checkpoint-02",
   "worlds": [
     {
       "version": "corpus_v9",
@@ -7,7 +7,7 @@
       "actors": 50,
       "records": 1050,
       "archive_sha256": "51d8b4ec088d24186ff4575863bf5085ec1f9418d54affdcea0f4ad85262a8c4",
-      "language_seal_sha256": "7b5ed3cae446515f158104415c3eba8f1753b2140e9926e42dce9a385a514b2b",
+      "language_seal_sha256": "a7217d6b564c153b195216af5c624d8543ceb1681565a66de89eb0ef63723aef",
       "status": "independently_model_audited_public_fictional_language"
     },
     {
@@ -16,7 +16,7 @@
       "actors": 50,
       "records": 1050,
       "archive_sha256": "52155acb7bd5a556926514fd8a73d25e2c0a3394d96c5b966d981c6fb0531e91",
-      "language_seal_sha256": "a91a0fd32e17b72292fac48a1be11e447d4db5e4853bff0f1df71712fa4d34ea",
+      "language_seal_sha256": "914af96c3d64e40967ab9a8d5b5849f2212f240004e4c04eed7ddd4b2f7d5e39",
       "status": "independently_model_audited_public_fictional_language"
     },
     {
@@ -25,12 +25,26 @@
       "actors": 50,
       "records": 1050,
       "archive_sha256": "576081f82077fee87730684bf709a1a1922f158b71a59dbf8c5fd10c4841601b",
-      "language_seal_sha256": "893ab2693a4b47a251f03ddc8f0dd1cf1c8f139464b3d350adef4d651fb90f8c",
+      "language_seal_sha256": "2f3c97e64acdc2f16c56da1e781041bbf4945a9fd8876265566d8ee7ec130ae3",
+      "status": "independently_model_audited_public_fictional_language"
+    },
+    {
+      "version": "corpus_v9_1",
+      "world_id": "w05",
+      "language_revision": "v3",
+      "actors": 50,
+      "records": 1050,
+      "archive_sha256": "dd96042fee75a0cc04f0840bcbe06c030c0714c01bbc512e954925e63c5e3fa6",
+      "language_seal_sha256": "4fe9bbbefe20913dff53e0edc1972f7d2fc31b57520c87312a8d094de54730fd",
       "status": "independently_model_audited_public_fictional_language"
     }
   ],
-  "actors": 150,
-  "records": 3150,
+  "actors": 200,
+  "records": 4200,
   "hidden_truth_or_test_answers_included": false,
-  "human_validation_claimed": false
+  "human_validation_claimed": false,
+  "hash_conventions": {
+    "archive_sha256": "canonical content digest declared inside archive",
+    "language_seal_sha256": "SHA256 of exact UTF8 file bytes"
+  }
 }

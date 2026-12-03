@@ -1,0 +1,49 @@
+{
+  "status": "official original frozen; draft-content changes not yet made",
+  "source": "icml2027_official/example_paper.tex",
+  "source_sha256": "209713159d3590e8fc871a9d629916a8efc21b9bdf90f56482b6060653f065e0",
+  "preserved_preamble_through": "before the argument of \\icmltitlerunning",
+  "preamble_prefix_sha256": "62f14bc0ee832fab47be27f7dbec7931e01d36170aef648213d13c4e235e97a3",
+  "rendering_shell": {
+    "document_class": "article",
+    "style": "icml2027",
+    "mode": "blind review (no accepted or preprint option)",
+    "columns": 2,
+    "paper": "US letter",
+    "body_font_requirement": "10 point Times",
+    "required_affiliation_notice": "\\printAffiliationsAndNotice{}"
+  },
+  "immutable_dependencies": [
+    "icml2027.sty",
+    "icml2027.bst",
+    "algorithm.sty",
+    "algorithmic.sty",
+    "fancyhdr.sty"
+  ],
+  "allowed_content_slots": [
+    "running title and title",
+    "anonymous author content and nonidentifying PDF keywords",
+    "abstract",
+    "main section bodies",
+    "actual equations/tables/algorithms",
+    "impact statement",
+    "AI disclosure",
+    "bibliography database",
+    "appendix"
+  ],
+  "forbidden_layout_edits": [
+    "margin or column-width changes",
+    "font-size compression",
+    "negative spacing added to meet page count",
+    "replacement of the official style",
+    "altering copyright/proceedings metadata in official files"
+  ],
+  "source_issues_preserved": [
+    "Example source retains older conference-number/location metadata in camera-ready comments/style; no local correction has been made.",
+    "Example PDF says 10 MB while author webpage permits 50 MB initial / 20 MB final. A file below 10 MB satisfies both."
+  ],
+  "anonymity": "Do not print the author's identifying public repository URL. An anonymous supplementary archive may be referenced only after it exists and is checked.",
+  "engine_contract": "Binary existence is not build success. Record engine, exit status, generated-PDF hash, fonts and paper size. The ZIP's bundled example PDF is not a build result.",
+  "final_visual_check": "Inspect every final generated page; resolve clipping, broken citations, font substitutions, nonembedded fonts and substantial overflow before release.",
+  "v9_reuse_status": "Controller/template source analysis retained; candidate-specific claims and mappings require V9 review. Not a passed V9 gate."
+}

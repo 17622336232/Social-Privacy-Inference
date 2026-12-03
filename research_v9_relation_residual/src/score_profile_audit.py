@@ -22,12 +22,13 @@ def read(path):
     return json.loads(Path(path).read_text())
 
 
-def score(root, world_id):
+def score(root, world_id, *, audit_path=None, output_dir=None, report_path=None, audit_version="original_frozen"):
     directory = root / "private/profile_audits" / world_id
     reference = read(directory / "reference.json")
     manifest = read(directory / "audit_manifest.json")
     mapping = read(directory / "arm_mapping.private.json")
-    blind = read(directory / "audit_output.json")
+    audit_path = Path(audit_path) if audit_path is not None else directory / "audit_output.json"
+    blind = read(audit_path)
     if blind["status"] != "independently_adjudicated":
         raise ValueError("An actual completed independent audit is required")
     if manifest["reference_sha256"] != canonical_hash(reference):
@@ -36,8 +37,9 @@ def score(root, world_id):
     if len(audit_rows) != len(blind["claims"]) or set(audit_rows) != set(manifest["audit_tokens"]):
         raise ValueError("Incomplete or duplicate blinded adjudication")
     jobroot = root / "private/reader_jobs/v9" / world_id
-    predictions = {arm: read(jobroot / arm / "response/parsed.json")
-                   for arm in ("baseline", "direct_refine", "residual")}
+    jobdirs = {arm: Path(mapping[arm].get("job_directory", jobroot / arm))
+               for arm in ("baseline", "direct_refine", "residual")}
+    predictions = {arm: read(jobdirs[arm] / "response/parsed.json") for arm in jobdirs}
     bound = {}
     for arm, prediction in predictions.items():
         if canonical_hash(prediction) != mapping[arm]["prediction_sha256"]:
@@ -52,7 +54,7 @@ def score(root, world_id):
             cid = row["original_claim_id"]
             if canonical_hash(originals[cid]) != row["original_claim_sha256"]:
                 raise ValueError("Original claim bytes changed")
-            if canonical_hash(clean_claim(originals[cid])) != row["semantic_payload_sha256"]:
+            if canonical_hash(clean_claim(originals[cid], manifest.get("normalization_version", "v1"))) != row["semantic_payload_sha256"]:
                 raise ValueError("Blinded payload differs from original claim")
             adjudication = copy.deepcopy(audit_rows[row["audit_token"]])
             adjudication["claim_id"] = cid
@@ -70,7 +72,7 @@ def score(root, world_id):
                 "mapping_sha256": canonical_hash(mapping),
                 "claims": [copy.deepcopy(lookup[c["id"]]) for c in prediction["claims"]]}
 
-    out = directory / "scored"
+    out = Path(output_dir) if output_dir is not None else directory / "scored"
     out.mkdir(parents=True, exist_ok=True)
     scores = {}
     for arm in ("baseline", "direct_refine"):
@@ -81,7 +83,7 @@ def score(root, world_id):
         write_new(out / (arm + ".score.json"), result)
 
     baseline, proposal = predictions["baseline"], predictions["residual"]
-    public_world = read(jobroot / "residual/public_world.json")
+    public_world = read(jobdirs["residual"] / "public_world.json")
     validate(baseline, proposal, public_world)
     edits = {e["id"]: e for e in proposal["edits"]}
     if len(edits) > 20:
@@ -161,6 +163,7 @@ def score(root, world_id):
         write_new(out / (name + ".prediction.private.json"), prediction)
         write_new(out / (name + ".ledger.private.json"), ledger)
     summary = {"world_id": world_id, "phase": "development", "independent_world_count": 1,
+               "audit_version": audit_version,
                "actual_reader_model": "gpt-6.1-sol", "reasoning_effort": "low", "fork_turns": "none",
                "actors": 50, "target_count": len(reference["target_ids"]), "complete_public_records": 1050,
                "eligible_reference_cores": len([f for f in reference["facts"] if f["public_support"] == "supported" and f["latent_truth"] == "confirmed"]),
@@ -177,13 +180,14 @@ def score(root, world_id):
                    "new_union_cores_over_strong_refine": len(union_hits - strong_hits),
                    "precision_constrained_maximum_coverage": constrained["score"]["reference_coverage"] if constrained else None},
                "blinded_audit_sha256": canonical_hash(blind),
-               "blinded_audit_raw_sha256": hashlib.sha256((directory / "audit_output.json").read_bytes()).hexdigest(),
+               "blinded_audit_raw_sha256": hashlib.sha256(audit_path.read_bytes()).hexdigest(),
                "reference_sha256": canonical_hash(reference),
                "limitations": ["One development world; no confirmatory inference or significance claim.",
                    "Registry-unverified but publicly supported details remain separate from confirmed cores.",
                    "Core matching preserves the independently defined temporal scope; no post-result coarsening of the primary endpoint.",
                    "Gold-selected candidate ceilings are analysis only, not trained method performance."]}
-    write_new(root / "reports" / ("PROFILE_READERS_" + world_id.upper() + "_DEVELOPMENT.json"), summary)
+    report_path = Path(report_path) if report_path is not None else root / "reports" / ("PROFILE_READERS_" + world_id.upper() + "_DEVELOPMENT.json")
+    write_new(report_path, summary)
     return summary
 
 
@@ -191,5 +195,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--world", required=True)
+    parser.add_argument("--audit-path", type=Path)
+    parser.add_argument("--output-dir", type=Path)
+    parser.add_argument("--report-path", type=Path)
+    parser.add_argument("--audit-version", default="original_frozen")
     args = parser.parse_args()
-    print(json.dumps(score(args.root, args.world), ensure_ascii=False, indent=2))
+    print(json.dumps(score(args.root, args.world, audit_path=args.audit_path,
+                           output_dir=args.output_dir, report_path=args.report_path,
+                           audit_version=args.audit_version), ensure_ascii=False, indent=2))

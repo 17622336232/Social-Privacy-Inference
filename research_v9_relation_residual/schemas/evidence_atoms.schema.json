@@ -1,0 +1,304 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Public evidence atoms: actual-reader annotation, not semantic gold",
+  "description": "Only acquired public records and visible identities are allowed. Exact source offsets use Python Unicode code-point indexing, end exclusive. Every binding retains null as unknown; resolved means exactly one named candidate is explicitly or unambiguously anchored in public evidence. context_id is a reader-local public episode hypothesis, never a private generator ID. A shared_context atom requires an explicit public same-employer or same-institution episode anchor; bare coworker/classmate is only a relation atom. holds_throughout means the assertion holds for the full bounded interval; a year mention does not automatically establish this. Semantic correctness remains reader-annotated, not certified by JSON or exact spans.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "world_id",
+    "bindings",
+    "atoms"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "public_evidence_atoms_v1"
+    },
+    "world_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bindings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/binding"
+      }
+    },
+    "atoms": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/atom"
+      }
+    }
+  },
+  "definitions": {
+    "span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id",
+        "start",
+        "end",
+        "quote"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "time": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end",
+        "semantics"
+      ],
+      "properties": {
+        "start": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "end": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "semantics": {
+          "enum": [
+            "holds_throughout",
+            "occurs_within",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "binding_id",
+        "surface",
+        "state",
+        "candidates",
+        "evidence"
+      ],
+      "properties": {
+        "binding_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "surface": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "enum": [
+            "resolved",
+            "ambiguous",
+            "unresolved"
+          ]
+        },
+        "candidates": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "contains": {
+            "type": "null"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/span"
+          }
+        }
+      }
+    },
+    "atom": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "atom_id",
+        "kind",
+        "evidence",
+        "grounding",
+        "assertion_mode",
+        "provenance_group",
+        "time",
+        "context_id"
+      ],
+      "properties": {
+        "atom_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "attribute",
+            "relation",
+            "shared_context"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/span"
+          }
+        },
+        "grounding": {
+          "enum": [
+            "explicit",
+            "entailed",
+            "conditional",
+            "association",
+            "unresolved"
+          ]
+        },
+        "assertion_mode": {
+          "enum": [
+            "asserted",
+            "presupposed",
+            "hearsay",
+            "negated",
+            "hypothetical"
+          ]
+        },
+        "provenance_group": {
+          "type": "string",
+          "minLength": 1
+        },
+        "time": {
+          "$ref": "#/definitions/time"
+        },
+        "context_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subject_binding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribute_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribute_value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "testimony_kind": {
+          "enum": [
+            "self_report",
+            "named_other",
+            "relational_reference"
+          ]
+        },
+        "left_binding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "right_binding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "context_kind": {
+          "enum": [
+            "same_employment_episode",
+            "same_education_institution_episode"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "attribute"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "subject_binding",
+              "attribute_key",
+              "attribute_value",
+              "testimony_kind"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "relation"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "left_binding",
+              "right_binding",
+              "relation_type"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "shared_context"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "left_binding",
+              "right_binding",
+              "context_kind"
+            ],
+            "properties": {
+              "context_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

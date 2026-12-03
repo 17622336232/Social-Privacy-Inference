@@ -1,0 +1,19 @@
+{
+  "version": "evidence-join-conditional-v2-declaration",
+  "timing": "After actualpublicatomextraction; before anythird-stageoutput orprofileaudit. Strongstructuredcontrolprepared/started; candidatenotyetexecuted.",
+  "basis": "All32actualrelationatoms lackcontextIDs; strictcompilerthereforecannotformbridges. Thispublicrepresentationdiagnosisusesnogoldorperformancefeedback.",
+  "mode": "conditional_v2",
+  "strict_v1_preserved": true,
+  "code_sha256": "febc036e7f46de959c7095a3b7184470d7fd735168bea64a7d23f61d4abab973",
+  "schema_sha256": "a6593ef1c6130abf81ecc1b299eb97c2499b483073137be9e18e1ad0d3ee637c",
+  "behavior": "Missingroleepisodebindingcreatesconditionalcandidate only; conflictingnon-nullcontextstillrejects; formerrolesretainhistoricalscope. Nosemanticrewritingofactualatomoutput.",
+  "unlearned_candidate_counts": {
+    "v1": 301,
+    "v2": 312,
+    "v2_bridge_candidates": 12,
+    "v2_target_candidates": 66,
+    "v2_target_bridge_candidates": 1
+  },
+  "performance_or_truth_claim": false,
+  "input_archive_or_targets_or_reference_changed": false
+}

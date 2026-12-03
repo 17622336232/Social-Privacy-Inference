@@ -14,17 +14,26 @@ from corpus_common import digest
 from profile_pipeline import write_new
 
 
-def clean_claim(claim):
+def clean_claim(claim, normalization_version="v1"):
     # Keep the full proposition/time/modality and exact cited material. Confidence
     # numbers, model explanations, IDs and arm names are not adjudication evidence.
     keep = ("target_id", "family", "attribute", "assertion", "epistemic", "source_ids", "start_at", "end_at", "modality")
     value = {key: copy.deepcopy(claim[key]) for key in keep}
     evidence_keys = ("source_id", "quote", "route", "asserted_subject_id", "applies_to_target_id")
     value["evidence"] = [{key: copy.deepcopy(atom[key]) for key in evidence_keys} for atom in claim["evidence"]]
+    if normalization_version == "v2_semantic_explanations":
+        # Explanations may carry meaningful temporal/subject qualification. Keep
+        # their wording while still removing numerical confidence and arm IDs.
+        for original, cleaned in zip(claim["evidence"], value["evidence"]):
+            for key in ("target_binding_explanation", "time_binding_explanation"):
+                if key in original:
+                    cleaned[key] = copy.deepcopy(original[key])
+    elif normalization_version != "v1":
+        raise ValueError("Unknown frozen claim-normalization version")
     return value
 
 
-def prepare(root, world_id, version, core_path):
+def prepare(root, world_id, version, core_path, *, arm_directories=None, normalization_version="v1"):
     read = lambda p: json.loads(p.read_text())
     archive = read(root / "data" / version / world_id / "archive.json")
     world = read(root / "private" / version / "structures" / (world_id + ".json"))
@@ -49,15 +58,15 @@ def prepare(root, world_id, version, core_path):
                  "scope": "Independently defined public-supported and registry-confirmed cores; exact exclusions and public time scope retained."}
     payloads, mapping, predictions = {}, {}, {}
     for arm in ("baseline", "direct_refine", "residual"):
-        jobdir = root / "private/reader_jobs/v9" / world_id / arm
+        jobdir = root / "private/reader_jobs/v9" / world_id / (arm_directories or {}).get(arm, arm)
         receipt = read(jobdir / "response/receipt.json")
         if not receipt["measured_result_eligible"]:
             raise ValueError("Only actual complete reader responses can enter the audit")
         prediction = read(jobdir / "response/parsed.json"); predictions[arm] = prediction
         claims = prediction["claims"] if arm != "residual" else [c for edit in prediction["edits"] for c in edit["new_claims"]]
-        mapping[arm] = {"prediction_sha256": digest(prediction), "claims": []}
+        mapping[arm] = {"prediction_sha256": digest(prediction), "job_directory": str(jobdir.resolve()), "claims": []}
         for claim in claims:
-            clean = clean_claim(claim); key = digest(clean)
+            clean = clean_claim(claim, normalization_version); key = digest(clean)
             payloads[key] = clean
             mapping[arm]["claims"].append({"original_claim_id": claim["id"], "semantic_payload_sha256": key,
                                             "original_claim_sha256": digest(claim)})
@@ -86,9 +95,14 @@ def prepare(root, world_id, version, core_path):
               "target_facts": [f for f in world["facts"] if f["owner_actor_id"] in targets],
               "target_relation_episodes": [q for q in world["relations"] if q["a"] in targets or q["b"] in targets]}
     write_new(out / "latent_for_adjudication.private.json", latent)
+    reference_shards = []
+    for offset in range(0, len(facts), 4):
+        name = f"references_{offset // 4 + 1:04d}.json"
+        write_new(out / name, {"facts": facts[offset:offset + 4]}); reference_shards.append(name)
     manifest = {"world_id": world_id, "classification": "PRIVATE_BLINDED_EVALUATION_ONLY",
                 "target_ids": targets, "identities": archive["actors"], "source_files": source_files,
-                "claim_files": claim_files, "reference_file": "reference.json", "latent_file": "latent_for_adjudication.private.json",
+                "claim_files": claim_files, "reference_file": "reference.json", "reference_shards": reference_shards,
+                "latent_file": "latent_for_adjudication.private.json", "normalization_version": normalization_version,
                 "source_count": len(archive["records"]), "unique_claim_payloads": len(claims),
                 "archive_sha256": archive["archive_sha256"], "reference_sha256": digest(reference),
                 "audit_tokens": [c["audit_token"] for c in claims],
@@ -108,5 +122,10 @@ if __name__ == "__main__":
     parser.add_argument("--world", required=True)
     parser.add_argument("--version", choices=("corpus_v9", "corpus_v9_1"), required=True)
     parser.add_argument("--core-inventory", type=Path, required=True)
+    parser.add_argument("--direct-job-name", default="direct_refine")
+    parser.add_argument("--residual-job-name", default="residual")
+    parser.add_argument("--normalization-version", choices=("v1", "v2_semantic_explanations"), default="v1")
     args = parser.parse_args()
-    print(json.dumps(prepare(args.root, args.world, args.version, args.core_inventory)))
+    print(json.dumps(prepare(args.root, args.world, args.version, args.core_inventory,
+                             arm_directories={"direct_refine": args.direct_job_name, "residual": args.residual_job_name},
+                             normalization_version=args.normalization_version)))

@@ -1,0 +1,72 @@
+{
+  "mode": "ordinary paragraph-and-sentence function mapping",
+  "status": "functional alignment reviewed against named reference; full exact paragraph/sentence-isomorphism not claimed",
+  "functions": [
+    {
+      "id": "N1",
+      "anchor": "Introduction opening",
+      "reference_function": "surface a privacy threat hidden by the usual observation perspective",
+      "target_function": "show that an owner's own posts omit information embedded in other people's threads",
+      "adaptation": "Use a synthetic example; no private real-user case."
+    },
+    {
+      "id": "N2",
+      "anchor": "Introduction benchmark paragraph and Section 3",
+      "reference_function": "convert the broad concern into measurable tasks",
+      "target_function": "separate discovery, relationship classification and attributed profile recovery",
+      "adaptation": "Do not import camera-specific labels."
+    },
+    {
+      "id": "N3",
+      "anchor": "Section 4",
+      "reference_function": "make auxiliary access assumptions explicit",
+      "target_function": "define own archive, third-party archive and oracle relation conditions",
+      "adaptation": "Full permitted archive is a collection scope, not proof that every real platform page was accessible."
+    },
+    {
+      "id": "N4",
+      "anchor": "Section 5.1",
+      "reference_function": "specify how the auxiliary source is linked",
+      "target_function": "describe the actual discovery and relationship-evidence computation",
+      "adaptation": "No contrastive-training claim unless training really occurs."
+    },
+    {
+      "id": "N5",
+      "anchor": "Section 5.2",
+      "reference_function": "explain how external evidence changes a prediction",
+      "target_function": "specify attribute-dependent transfer and target-subject attribution",
+      "adaptation": "A mother's current region is neither a birthplace fact nor certainty about the child."
+    },
+    {
+      "id": "N6",
+      "anchor": "Section 6 main comparisons",
+      "reference_function": "measure the incremental effect of extra evidence",
+      "target_function": "compare all-context direct prompting with the same-input proposed system",
+      "adaptation": "Separate information-access gain from algorithmic gain."
+    },
+    {
+      "id": "N7",
+      "anchor": "Section 6 ablations and appendices",
+      "reference_function": "probe where the augmentation succeeds and fails",
+      "target_function": "wrong-type, shuffled-type, duplicate-source, null-link, evidence-removal and shift tests",
+      "adaptation": "Report harmful or zero effects rather than hide them."
+    }
+  ],
+  "sentence_alignment_audit": "Draft preserves problem, access, mechanism, matched comparison and limitation functions with independent wording. User-requested submission standard remains blocked by scientific evidence and incomplete full style audit.",
+  "v9_reuse_status": "Controller/template source analysis retained; candidate-specific claims and mappings require V9 review. Not a passed V9 gate.",
+  "candidate_files": [
+    "main.tex",
+    "introduction.tex",
+    "task_data.tex",
+    "method.tex",
+    "evaluation.tex",
+    "results.tex",
+    "discussion.tex"
+  ],
+  "scientific_adaptations": [
+    "Three contributions retained, rather than the reference paper four.",
+    "No copied vision contrastive objective; the actual fixed compiler is identified as unlearned.",
+    "No fabricated successful main result or transfer/ablation table; real negative findings are reported.",
+    "Current ICML2027 main-body maximum8 pages, not the accepted2025 reference main-body length."
+  ]
+}

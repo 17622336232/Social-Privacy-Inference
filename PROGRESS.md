@@ -1,175 +1,27 @@
-# 社交媒体跨账号证据研究进展
+# Research checkpoint — 4 December 2026
 
-## 2026-12-04 · V9 实现、盲审与公开语料检查点（研究进行中）
+The current V9.1 reconstruction and method experiments remain development work. **The +20 percentage-point goal and ICML submission readiness are not established.**
 
-三项研究贡献固定为：熟人与关系类型发现、关系条件下的目标画像推断、数据集与授权真实验证。V9 已实现真实 GPT 输出的残差更新、CPU 修正量学习、依赖约束选择及不可变基线账本。零修正能原样保留 GPT，非零修正的质量仍须独立验证。
+## Actual corpus status at this checkpoint
 
-新语料目标保持 1,500 人、9,000 帖、22,500 评论。当前已有 250 人的完整作者模型文本（5 个世界），其中 150 人完成两路独立模型检查；这三个通过检查的世界进入本次公开数据。潜在人物登记数不等同于完成文本或审核人数。w04–w30 的 V9.1 关系机制扩展是在任何 V9 读者执行前登记的设计条件，不代表真实平台分布。
+| Stage | Actors | Posts | Comments |
+|---|---:|---:|---:|
+| Planned complete corpus | 1,500 | 9,000 | 22,500 |
+| Complete authored language | 400 | 2,400 | 6,000 |
+| Independently sealed public release | 200 | 1,200 | 3,000 |
 
-首个试点的独立盲审已经完成：实际 GPT 初读与强复查均覆盖 16/16 个符合公开支持及真值确认要求的核心属性；逐原子证据精度分别为 97/98 和 109/111。6 项残差提议的 64 个兼容子集即使使用评估真值事后挑选，也不能增加核心覆盖。这是候选上限诊断，不是方法效果。细节的公开支持与潜在真值确认分开报告；不能用输出条数代替画像提升。第二个世界已完成真实 GPT 初读，尚未完成输出评分。
+The public fictional release contains w01, w02, w04 and the independently repaired/sealed w05 v3. Registry actors and draft fragments are not counted as completed language. Authoring of remaining frozen worlds continues; later runtime progress is reported in `research_v9_relation_residual/reports/CORPUS_LANGUAGE_PROGRESS.json`.
 
-一个未读取任何源的显示失败及相同输入重试均保留。历史 CPU 复核发现，简单加入公开统计特征的残差修正可以使排序变差；该失败与纯分数校准、非线性校准对照一并保存。70 项工程测试通过，另外完成实际盲审映射及全部候选子集的计算；这些不代表方法达到研究目标。
+## What the actual comparisons show
 
-当前尚未完成新 1,500 人语料、+20 个百分点的独立确认或可直接投稿的新版论文。旧论文和负结果保留。
+In w01, initial and strong GPT both recover 16/16 eligible cores; the six residual proposals cannot add another core. In w04, one blinded audit gives initial/strong GPT 22/31 and25/31; an independent second audit gives24/31 and26/31. The respective best possible selections from the same14 residual edits recover24/31 and26/31. These are evaluation-only candidate ceilings, not a learned model result. Both audit versions are retained, and neither establishes superiority over strong GPT.
 
-[V9 代码与说明](research_v9_relation_residual/README.md) · [实际语料进度](research_v9_relation_residual/reports/CORPUS_LANGUAGE_PROGRESS.json) · [首批画像盲审](research_v9_relation_residual/reports/PROFILE_READERS_W01_DEVELOPMENT.json) · [实验协议及修订记录](research_v9_relation_residual/design/EXPERIMENT_PROTOCOL_V9.json) · [残差关系诊断](research_v9_relation_residual/reports/RELATION_RESIDUAL_DIAGNOSTIC_SUMMARY.json)
+The selected w04 reference facts contain no core requiring typed relationship transfer. A more complex relation learner is therefore not justified by this sample alone. The code now prepares a shared-strong-GPT residual comparison, with the same additional reading opportunity for its control, and a separately specified probability-query diagnostic. Neither new comparison has produced a performance result at this checkpoint.
 
----
+## Available deliverables
 
-## 2026-12-04 · 关系条件推断 V8.2 确认完成
+- Reproducible public-evidence composition, immutable residual editing, actual-reader validation and lossless dictionary views.
+- Fixed-primary and newly separated secondary development protocols, negative results and independent-auditor sensitivity.
+- The official-template manuscript in `research_v9_relation_residual/paper/manuscript/`, including TeX/BibTeX and a compiled9-page PDF. It is an evidence-faithful research draft; `paper/working/ReleaseReport.json` lists the unmet scientific gates.
 
-本分支的 V8.2 已从中断处恢复，补齐并封存全部 48 份确认输出。24 个虚构世界的公开档案、参考与独立模型审计已完整保存。确认集共 16 世界、480 个有向候选查询，只有熟人排序作为确认性主指标；画像候选在独立选择阶段均未通过预定覆盖门槛。
-
-来源图、直接 GPT、同特征强化提示的世界均值 AP 分别为 0.366、0.417、0.389（15 个含正例世界；零正例世界保留于误报等指标）。来源图减去直接 GPT 的差为 −0.0513，95% 区间 [−0.1270, 0.0002]，Holm 校正 p=0.4453；对强化提示的校正 p=1.0。来源图减少误报，同时漏掉更多熟人，开发阶段的排序优势没有在确认集重现。未运行确认集画像优势检验，也未据此宣称整体方法优于 GPT。
-
-独立程序复算重现所有 48 份原始与阈值变换后的关系指标、分层、区间和检验；官方 ICML 2027 模板稿已更新为完整结果，并逐页检查。稿件保持研究草稿状态。真人记录、主人名单、隐藏确认答案及私有日志继续保留在私有交付中。
-
-[当前 V8.2 说明](research_v8/README.md) · [完整确认汇总](research_v8/reports/V82_CONFIRMATION_RESULTS.json) · [独立数值审计](research_v8/reports/INDEPENDENT_CONFIRMATION_AUDIT_20261204.txt) · [英文稿](research_v8/paper/manuscript/main.pdf)
-
----
-
-## Profile Lab 开发更新
-
-本轮使用 GPT-6.1 Sol Medium。M0 与候选共用合法菜单、可见预览和显式证据核验规则。公开开发汇总涵盖六组漏斗、跨帖与同材料对照、残差复测及 B/Q 监督诊断。正式确认集保持锁定。参见 [本轮结果和复现命令](research/profile_lab/CURRENT.md)。
-
-## TRACE–V10 公开开发检查点
-
-V10 累计 666 份模型回执在原环境离线复算，本轮新增 126 份。四个同预算择源世界中，完整回复和时间信息与去掉这些字段的全文均取得 3 项证据。显式互动索引取得 4 项，增益集中于一组。八个开放场次世界的独立盲评中，直接两读找回 23/24 场、额外 0 场，分层读法找回 24/24 场、额外 4 场，三种读法均恢复 30 项有据目标事实。分层语义完整 F1 差 −0.050，95% 区间 [−0.110, 0.007]。正式复测仍锁定。
-
-[公开发布说明](research/trace_v10/RELEASE.md) · [实验汇总](artifacts/paper/v10/public_results.json) · [中文论文 PDF](artifacts/paper/v10/manuscript/v10_manuscript_zh.pdf)
-
-
-## 2026-11-29 · V10 开发进展与暂停
-
-研究回到三项原始问题：用跨帖互动寻找值得访问的来源，从多来源原文发现同一经历并核对参与和角色，以及验证可导航数据和完整系统。V8–V9 的受控群体与匿名事件实验作为辅助证据，新一轮开发使用完全虚构的可导航场景。已完成的 V10 开发批次累计有 540 份模型回执通过本地离线复算。
-
-| 问题 | 最新核实的开发结果 |
-| --- | --- |
-| 逐页寻找新增证据 | 四组变长路线、同为六页预算。通用 GPT 取得 12 项有据事实并严格报告 12 项，成本规划取得 10 项、严格报告 9 项。另四组复测中三法均取得 7 项，合法前缀回退没有触发。现有证据尚不支持专门择源策略有稳定优势。 |
-| 开放发现与人物归属 | 四个新世界共享原文及初稿。直接自审与带出处的撤回复核各恢复 12/14 项严格有据目标字段，各有两项目标断言未通过严格评分。撤回检查均未触发，尚未观察到它带来的增益。 |
-| 数据质量与可复现性 | 四组四页离线诊断中，优先选择较长入口描述比同页面类型的随机策略合计期望多 0.0463 项有据事实，低于预登记的一项门槛。打开页面后，同页的 15 对见证与非见证仍呈现明显的长度关联。数据相关性本身不能说明模型依赖长度。 |
-
-研究已按用户要求暂停，正式独立测试仍未启动。恢复后从点击后正文的配对格式核验继续。此页公开的是脱敏汇总，原始回答、隐藏参考、私有复现材料和未公开稿件保存在本地。
-
-## 2026-11-28 · 独立合成实验和成本控制
-
-从 202a1ea 恢复。开发启动不再依赖旧 G4 的有利结果，正式测试继续逐项检查 G0–G5。研究仍在开发阶段。本轮的候选方法、独立材料复测和成本敏感性分析已执行，未使用真人材料或新增付费接口。[完整中文结果](artifacts/paper/development_v3/report_zh.md)
-
-| 研究问题 | 观察及其对下轮的影响 |
-| --- | --- |
-| 可见信号是否足够？ | 两个独立的 16 根前缀试验显示，线索相关性反转时，正向排序损失很大。按最坏情况分配成本可以减小这种损失，但在真实语义材料中仍需验证这种相关性。[预登记与后续假设](artifacts/gates/versions/development_v3) |
-| 重复互动能否代理独立披露？ | 99 个合成讨论串分两折。两批互不重合的目标抽查合计 32 个普通来源、64 条外部发言，双盲核均无可支持的新目标事实。不训练 B/Q。[第一次抽查](artifacts/paper/development_v3/endpoint_audit.json) · [独立复测](artifacts/paper/development_v3/endpoint_retest.json) |
-| 有实际机会时谁能找对？ | 首批含标题，直接 GPT 2 次/8 页，评分法 4 次/22 页。等花费独立复测各用 24 页，分别 1 次与 0 次，仅一组正例可达。穷举每个高成本位置后各用 72 页，在 12 次有机会的配置中分别命中 9 次与 10 次，差别只来自一组。保留此前单次成本抽签。[首批](artifacts/paper/development_v3/frontier.json) · [等成本](artifacts/paper/development_v3/equal_spend.json) · [成本轮换](artifacts/paper/development_v3/cost_rotation.json) |
-| 不同材料是否指向同一活动，目标是否到场？ | 24 个新组、120 对事件、96 项参与判断。B 中 20 个事件对和 6 项参与判断出现参考分歧，单列原始预设、两个盲核分数与一致子集。新 C 组区分现场制卡和事后翻拍后，三法事件 40/40、参与 32/32、可核分工 8/8。暂缓算法优越性主张。[主结果](artifacts/paper/development_v3/event_scores.csv) · [分工](artifacts/paper/development_v3/functional_duties.csv) · [标注敏感性](artifacts/paper/development_v3/reviewer_sensitivity.csv) |
-
-下一项有待验证的问题是，在独立抽取、含有可核实的新增旁证的来源分布上，以完整导航、相同实际预算和组级不确定区间测量发现率。正式规模、代表性与真人独立核验仍待解决。无新预登记假设时不重复抽取有利样本。此决定只结束本次有界候选探索。
-
-## 恢复与重现
-
-在带材料和回执的检出中运行：
-
-```bash
-python scripts/run_pipeline.py --phase develop --resume
-python scripts/run_pipeline.py --phase all --resume --offline
-```
-
-第一条依序准备开发数据、运行未完成的可见任务、复用已封存回答，并发现新的已登记开发批次。原生模式和 CLI 模式独立记账。第二条离线复算本轮并检查正式门槛。只有正式启动审查通过才允许执行测试作业。公开检出可以重新生成日程机制数据和准备模型任务，合成语料和盲测原始内容随私有复现包交付。[机器检查点](artifacts/paper/development_v3/checkpoint.json) · [正式启动审查](artifacts/gates/formal_launch_review.json)
-
-旧阶段有独立入口 `python scripts/run_pipeline.py --phase replay --resume --offline`，在临时副本中重算，防止旧报告覆盖当前进展。旧轮原始提交与所有正负结果可在 [202a1ea 进度记录](https://github.com/17622336232/Social-Privacy-Inference/blob/202a1ea388ead66d8113ae647be4bf1ed950bbde/PROGRESS.md) 查阅。
-
-## V4 完整事实报告与独立复测
-
-已从 fe79895 及其可转移历史恢复。原开发组的比较从提示指定活动转为逐组提交自由事实与原文引用。本人视图包含目标在他人页面的自写回复；固定完整视图不计在线访问页。首批八组中，生成器初始标签的全图新增事实有 2–6 项，同预算全知访问至多获得 2–3 项。通用 agent 与候选已分别作出在线决策并交回报告。初读发现，读者面对有争议的限定信息，有的保留了较弱的有据断言，有的把整条线索留在未决区。此观察用于提出假设，正式评分由独立审查完成。
-
-dev2 在八个新的合成组上配对比较通用 agent、原候选和调整后的候选。修订要求拆开已经确证的命题和仍无证据的细节，同时根据剩余访问步数决定是否值得进入新作者主页。分别观察完整召回、精度、错归属和成本。下一步执行三法盲测并核验所有断言，随后依据组间方差冻结独立测试。恢复命令 `python scripts/run_pipeline.py --phase all --resume`。真人验证等待有授权范围的可核查材料。
-
-## V4 正式冻结与原始回执封存
-
-第二批三法在相同八组上的 F1 分别为通用 0.394、原候选 0.352、修订 0.328。修订增加了正确且有据的事实数，但未改善主要评价。保留原候选与十个正式条件，以 dev2 的实际组配对标准差 0.0821 和预设下限 0.12 推得 12 组。冻结早于测试材料生成。12 个正式组均取得两份盲核盘点与一份独立合并。73 项严格参考中，本人自写可支持 19 项，即时语境增 5 项，其他页面再增 49 项。十种条件下的 120 份完整事实报告完成并封存，具体可见材料随回执保存。下一动作是补齐逐原子双评，包括有分歧的遗漏，再从冻结回执生成分组对比表和图。恢复命令 `python scripts/run_pipeline.py --phase all --resume`。
-
-真人分支保留已找到的旧组会第 9 页本人自查试跑。未核验的过往经历和单场出席分别待定，真人研究未评分。按用户本轮要求暂缓授权与人工核验，待确认项目集中记录于 [真实个案记录](artifacts/paper/v4/real_case_followup.md)。
-
-## V4 独立正式结果与交付
-
-合成主研究已完成。冻结后在 12 个新组运行全部 10 项条件，共 120 份正式报告、20 个隔离原生会话。A–G 的质量审计、来源条件、强基线、在线路径、事件和角色、消融及资源比较均已落盘。固定全文的直接 GPT 共 93 项正确有据事实，仅本人为 27 项；每组新增 5.50 项（分层配对 95% 区间 4.58–6.42）。四页等预算下，候选与通用 agent 分别为 53、56 项，F1 为 0.447、0.438，主要配对差 +0.010（95% 区间 −0.030 至 +0.057）。候选未显示稳定优势。独立事件题上两种方法均达到同事件 F1 和角色 macro-F1 1.000。保留历史负结果、开发修订与正式新结果。
-
-所有 516 条不同的文本与引文组合、733 个独立原子判断均双评。评分排查发现在线两法按冻结规则的无支持记录全部来自未决栏。两名新盲审员在不知成绩与方法名的情况下逐项核对所有方法的未决文字，区分纯弃答与夹带事实；统一敏感性分析后的 F1 差仍跨零（+0.019，95% 区间 −0.024 至 +0.068）。正式主分数和历史回执保持可追溯。A–G 的证据支持隐私暴露测量和开放事实评测，未支持独立算法优越性，也未测量真实平台发生率。H 的允许材料与待核验事项已一次性归档。未增加付费服务或启动正式集调优；未训练辅助 B/Q 模块。
-
-离线重现请使用完整包并运行 `python scripts/run_pipeline.py --phase all --resume --offline` 及 `python scripts/paper_v4_report.py`。下一项待办仅为按 [一次性确认清单](artifacts/paper/v4/real_case_followup.md) 复核已有真人个案，届时单列个案证据，不改本次合成冻结测试。研究结论、法间差异、置信区间、逐组分布、成功/失败例、图和可编译的 LaTeX 表分别见 [正式研究报告](artifacts/paper/v4/report_zh.md) 与 [正式表格和图](artifacts/paper/v4/test)。
-
-## V5 启动：扩大可访问环境，验证可执行方法
-
-从 `76fd1f7` 接续。V4 的 12 个已查看正式组仅作历史诊断。新的开发实验检验两个可分开的原因：更多评论者和多作品分页是否产生可预测的来源选择空间，以及冻结 GPT 的原文提议经过可执行的人物与场次核对后能否改善无提示事实报告。本人自写、即时评论和共同全文三个材料条件分开；同预算在线条件保留自主使用合法入口的强 GPT。8 页上限包括根页，两个独立社交组合用一次隔离原生会话。独立正式精度规划、首要对照及资源检查已在任何 V5 成绩产生前登记。下一动作是封存新开发原文并实际运行开发组比较、同步核对旧结果的来源漏斗和新文献。研究任务由本会话主动执行，暂未生成 V5 正式测试材料。
-
-### V5 方法开发与独立复测
-
-64 个新训练家族社交组中，前 48 组提供 5,686 个合法行动样本，612 个普通前缀中有 331 个能区分行动的后续证据。普通岭回归与成对岭回归使用相同监督和特征；在另外 16 组上，六页内平均可取得的构造事实为 1.88 和 1.50，手工覆盖策略为 1.94。保留权重、样本和负结果。所有阅读均使用现有订阅的 GPT-6.1 Terra medium，训练为 CPU 线性拟合。
-
-首轮四组新开发数据包含 193 个页面、130 篇作品。原候选在一个组连续读同一作者的四篇作品，找到一次署名和职责，但仍缺跨来源身份依据。检查实际回执还发现职责指向“该次”而缺少场次、未决问题被归属核对步骤丢弃。第二轮增加独立来源的边际价值，并允许有原文依据的局部身份和场次补全，逐条保留未决。修订在独立复测的模型报告前封存。两组开发材料的 117 个预登记和独立提名均经盲映射，严格分母分别为 21、18 个。生成器的八页最优外部作品机会分别为 1.75、1.50，组内含没有新增机会的普通样本。
-
-下一动作是将八组的完整报告逐条盲核，比较候选、通用 agent 及两项消融，依据组间配对方差冻结正式规模；同步开展同材料事件与角色评测。恢复命令为 `python scripts/run_pipeline.py --phase all --resume`。旧 V4 重现时显式指定 `--study v4`。原始输出、切片、证据目录和运行中订阅任务均在私有工作目录保存。
-
-### V5 冻结与独立测试启动
-
-44 份开发报告已盲核。首批 21 个核心事实中，共同全文直接 GPT 恢复 21 个，全文结构化方法 14 个；有限预算下通用代理恢复 7 个，候选恢复 8 个。复测中，共同全文两者均恢复 18/18，有限预算通用及候选分别恢复 7/18 和 8/18。去掉归属约束的两批主要结果与候选相同。目标作者入场、协助和非到场状态分别按其证据认定。首批部分结构化表述仅在较粗粒度成立，按预定共同粒度及均等应用的敏感性分析双报。
-
-独立样本量按最大开发配对标准差 0.2227 确定为 28 组，规划 95% 半宽 0.0863。模型、12 项材料及对照条件、方法、评分、统计和次级实验均已冻结。当前动作是独立双读全材料、第三人式模型盲映射和封存分母，随后在同一参考上运行 336 份正式报告、固定事件/角色判断及前缀成本实验。每两个组共享一次主要读者上下文。正在运行持续检查回执的监督进程，可用 `python scripts/run_pipeline.py --phase all --resume` 重新启动；`--once` 输出当前待处理的盲包，`--offline` 分析已封存结果。任何人均可检查 `artifacts/local/v5/queue.json` 和 `artifacts/local/v5/supervisor.json`。后端 token 与纯模型延迟未回传。现有真人授权或核验待办保持独立。
-
-正式试验的 28 组原文已封存。56 份独立全材料清单与 28 份来源打乱的核验回执，确定了 139 项严格可恢复事实。另有 29 项构造候选，其省略主语等问题导致证据无法确定角色，单列待定。正式资料含 284 个账号、980 篇独立作品、1,475 页。八页预算下，22 组具有可取得的独立作品新增证据。训练、两批开发和正式合计 100 组、1,008 个不同作者名，未发现跨组同名。正式作品正文中，不在构造证明内的片段有 62.8% 在其他组出现过完全相同的文字，进入构造证明的正文中该比例为 2.2%。这限制了对自然社交网络的外推。下一动作是按每两个独立组运行冻结的全部材料和导航条件，随后对输出分句、双读并核对争议。
-
-### V5 正式读者与盲核执行中
-
-28 个独立组的六种在线或同路径阅读条件已完成全覆盖，包含通用 GPT、AutoProfiler 和 Argus 文本适配、FOVEA 启发的文字对照、候选及通用路径归属消融。每条轨迹均由合法入口逐页产生。根帖至所有目标自有页的即时语境敏感性检查在 28 组中未增加严格目录事实，较宽材料范围的原文片段增量按组单列。首 22 组的全部 264 份报告已完成逐断言双评与必要的第三票。曾有一名核验者只完成一组，随后退回的七组已被独立替补完成，成本和原回执保留。还发生一次 JSON 末尾多余内容的格式失败，同一读者提交的有效响应已封存。
-
-当前待办为最后一批静态报告和主评分、四种固定事件读者、四个预登记组在 4/6/8 页的独立同阅读器报告及其盲评。超过 400 个逻辑回执时已检查预算与实际进度。读者和赋值均使用已登记模型和强度，原生会话之外的模型服务端 token 和时延未提供。逢 200 个回执或两小时继续检查。持续入口为 `python scripts/run_pipeline.py --phase all --resume`，观察一次状态可加 `--once`。正式初版得分齐备后，结合获取漏斗和同材料读者差异，判定是否启动已经独立实现的短视野/后续机会比较；该决定只能使用已封存的正式初版结果，不覆盖初版。
-
-## V5 · 正式主结果与可恢复检查点（2026-11-29 01:01 UTC+8）
-
-28 个冻结后的独立合成社交组完成全部 12 个条件，共 336 份完整报告。独立核验得到 139 个可恢复核心事实。双评覆盖 786 个不同原子判断，778 个在首轮两名评审间匹配和状态均一致。本人自写、加入即时语境和共同全文分别支持 66、75、139 个核心事实；后两步按顺序新增 9 和 64 个。
-
-| 条件 | 核心正确数 / 139 | 组宏 Precision | 组宏 Recall | 组宏 F1 | 跨账号新增核心事实 |
-|---|---:|---:|---:|---:|---:|
-| 共同全文直接 GPT | 139 | 1.000 | 1.000 | 1.000 | 73 |
-| 自主访问通用 GPT | 64 | 0.976 | 0.516 | 0.645 | 13 |
-| AutoProfiler 文本适配 | 64 | 0.988 | 0.518 | 0.650 | 15 |
-| 本文首个冻结候选 | 54 | 0.988 | 0.433 | 0.572 | 17 |
-
-同为每组八页，候选减通用的 F1 组级配对差 −0.0726，95% 区间 [−0.1287, −0.0142]。5 组提高、9 组持平、14 组降低。去除绑定的 F1 在 28 组均无变化。在这两种在线条件下，已取得的核心证据均能被终读恢复。冻结的来源策略取得的外部事实更多，但总体覆盖更低。原结果和未匹配断言评分均保留。[12 个条件的全部指标](artifacts/paper/v5/test/end_to_end.csv) · [组级配对区间](artifacts/paper/v5/test/paired_intervals.csv) · [计算成本](artifacts/paper/v5/test/resource_costs.csv)
-
-主实验有 154 个隔离原生会话、448 个有效应用层提交，输入 6,662,279 字节、输出 269,978 字节。词元和纯服务端延迟未回传。固定事件/角色分支已收到 108/112 份组×条件输出，预登记四组的 4/6/8 页阅读已收到 16/24 份，尚待完整盲评。预登记的后续语义选页方法已实现，另生成 8 个独立开发组，已封存 0/24 份主报告。这是保存时的计数。
-
-下一项工作为完成这两个次级测量，并在新组上比较后续方法、通用代理和首轮最强的 AutoProfiler 文本适配，随后核验完整断言。真人个案单独待本人确认。使用完整私有复现包运行 `python scripts/run_pipeline.py --phase all --resume`，加 `--once` 可查看当前待处理任务。原生订阅会话负责新模型工作，队列负责持久化与继续调度。
-
-固定材料分支已封存 112/112 份组×条件回执。独立参考与生成标签一致的子集包含 224 个事件对和 130 个角色判断。直接 GPT 的同事件 F1 与角色 macro-F1 均为 1.000。结构化方法同事件 F1 为 0.923、角色 macro-F1 为 1.000。两种参考口径的结果与分歧均已保存。[事件与角色分表](artifacts/paper/v5/test/fixed_events.csv) · [按组统计](artifacts/paper/v5/test/mechanism_group_intervals.csv) · [固定材料测试成本](artifacts/paper/v5/test/fixed_event_costs.csv)
-
-### 用户暂停检查点（2026-11-29 01:11 UTC+8）
-
-已将研究代码和主结果同步到 GitHub 的 [895a69c](https://github.com/17622336232/Social-Privacy-Inference/commit/895a69c9fca9ecd0ff7b11df9761f43a92d35ee1)。按用户的后续指令已暂停全部模型子任务和队列监督程序。336 份正式报告及双盲评分、112 份固定材料组×条件结果均完整封存。4/6/8 页前缀的 24 份补充报告已保存，盲评尚未完成。8 个新开发组的来源参考已独立核验，24 份计划报告中已有 8 份封存，其余从各自任务最后接受的步骤恢复。
-
-下一项工作为恢复新开发组中断的模型会话及补充报告盲评。仅在用户要求继续时运行 `python scripts/run_pipeline.py --phase all --resume`。私有复现包包含当前回执和任务清单。
-
-### V5 恢复后执行及 V6 数据诊断
-
-从 GitHub 暂停点 `fb9af70` 与本地私有包恢复。全部包与 V5 冻结方法文件通过校验。dev3 暂停前的 122 份输入与输出逐文件保持一致。剩余 16 份报告已经实际运行并封存，三种访问方法各有 8 份。96 次有效提交均有输入输出哈希，其中 51 次在恢复后新增。三批恢复只重放原模型此前可见的本批材料，三次上下文边界及含暂停墙钟的原计量分别保留。[恢复计量](artifacts/paper/v5/dev3/recovery_costs.csv)
-
-预算补充的 24 份报告全部双盲核验。在预登记四组中，通用 GPT 的 4、6、8 页核心 F1 分别为 0.668、0.668、0.654，旧方法为 0.569、0.608、0.608。正确核心事实分别为 9、9、9 对 7、8、8，差异全部来自本人材料。以各组八页通用 GPT 的质量为门槛，通用 GPT 四组均在四页达标。旧方法两组四页、一组六页达标，一组八页仍低于门槛。这一补充属于同轨迹前缀比较，样本为四个社交组。[质量曲线](artifacts/paper/v5/test_prefix/prefix_quality.csv) · [同质量访问量](artifacts/paper/v5/test_prefix/equal_quality_observed_budgets.csv)
-
-dev3 的 56 个实际决策步骤中，以封存证据做后见计算时，36 次的候选短名单未含总体价值最高的合法动作，另有 8 次在候选名单内存在更高后见收益的动作。后见值只用于区分候选遗漏与选择问题。独立事实评分完成后再比较算法的完整报告质量。[候选名单校准](artifacts/paper/v5/dev3/forecast_groups.csv)
-
-V6 采用两个相互独立的开发方向。旧数据的风格审计发现，只看长度、标点、数字和名字占位符等格式特征，即能在独立正式组区分作品正文证据与背景（按组平均 AUC 0.998）。新造 8 个独立开发组，用相同表达方式生成真正含证据与描写他人的评论，并加入同日不同轮次、局部别名复用、取消、晚发和证据不足材料。修订后作品正文的格式模型 AUC 为 0.750、评论 0.500（仅两组含正例）、主页和索引 0.625。新批仍有残余格式差异，须与独立读者结果及角色歧义分层一起解释。新归属候选与直接 GPT 的比较尚未出结果。[V6 协议](artifacts/gates/versions/v6/development_protocol.md) · [旧数据格式审计](artifacts/paper/v6/v5_style_audit.csv) · [新开发组格式审计](artifacts/paper/v6/v6_style_audit.csv)
-
-下一项工作为完成 dev3 独立事实评分，并推进 V6 固定材料的结构化证据提取、全局约束归属以及真实模型比较。在线研究将依照完整事实覆盖选择后续策略。项目处于开发状态。V5 从私有包恢复的入口为 `python scripts/run_pipeline.py --phase all --resume`。
-
-dev3 盲评已完成。51 项严格核心事实中，通用 GPT、两步前瞻与 AutoProfiler 文本适配分别恢复 20、20、19 项，组均 F1 为 0.603、0.595、0.580。三法精确率均为 1.000，均无误归属或无支持断言。前瞻与通用分别恢复本人、即时评论、独立作品事实 11、8、1 项。前瞻相对通用的配对 F1 差为 −0.0084，95% 区间 [−0.0775, 0.0607]。三种方法均使用八页，已取得充分证据的核心事实全部恢复。旧两步候选的正式复测已退役，由扩大合法候选覆盖的新开发比较及独立事件归属队列接续。[dev3 结果](artifacts/paper/v5/dev3/end_to_end.csv) · [组级配对区间](artifacts/paper/v5/dev3/paired_intervals.csv)
-
-### V6 暂停并迁移（2026-11-29，UTC+8）
-
-按用户指令，研究和模型派发已暂停。本次操作只保存原始文件并离线验证已有结果。V5 正式测试的 336 份报告及评分、112 份固定材料结果、24 份预算补充结果和 24 份 dev3 报告及评分完整保留。
-
-V6 首批 8 个独立组的 16 个固定材料模型批次全部封存。构造与盲读参考一致的 56 个事件对应、48 个角色判断中，直接 GPT 的同事件 F1 和角色 macro-F1 都为 1.000，全局约束分别为 0.909 和 0.963。全局约束相对同提取的局部规则多正确 12 项角色判断。回放验证发现分开记录轮次和时段能消除 4 次误拆分和 2 次角色遗漏，同时有 6 个原判不同的配对转为未决。回放和独立复测分开报告。[固定材料结果](artifacts/paper/v6/alignment_dev.csv) · [时间表示回放](artifacts/paper/v6/alignment_time_debug_replay.csv)
-
-V6 来源选择的独立参考已封存，共 71 个严格核心事实。已收到 40 份计划报告中的 24 份，70 个已接受导航和阅读回应。封存数量按方法为仅本人 4、共同全文 4、通用 GPT 6、AutoProfiler 文本适配 6、完整菜单候选 4。目前只有两组开放报告完成盲分段，整体来源排名尚未评分。独立时间复测另有 8 组，16 个模型批次中已封存 7 个。共同原文开放报告投影已登记并锁定，已复用 4 份直接全文报告，新的 4 个结构化提取批次仍待运行。V6 正式独立研究尚未开始。
-
-私有迁移包保存精确派发和验收位置。后续只有得到用户明确授权才继续。继续时先核对暂停标记、模型与推理强度。V6 的恢复入口为 `python scripts/run_pipeline.py --study v6 --phase all --resume`。云端任务会话本身无法随文件迁移，中断批次下次从最后已封存的可见材料恢复。
-
-
+The three contributions remain acquaintance/relationship discovery, relationship-conditioned target profiling, and dataset plus separately authorized real validation. Event alignment is an internal profiling operation. Hidden biographies, seeds, test answers, raw model/audit records, and real-owner identifiers/text remain outside the public release.

@@ -1,0 +1,61 @@
+{
+  "version": "V9-current-evidence-major-revision",
+  "date": "2026-12-04",
+  "operation": "full-paper",
+  "output_mode": "prose-only",
+  "evidence_mode": "pre-submission",
+  "target": {
+    "venue": "ICML2027",
+    "language": "English",
+    "main_page_limit": 8,
+    "review_mode": "anonymous"
+  },
+  "science_controller": "Actual implementation, immutable publicinputs, measuredreaders, independentlyauditedreferences/results; plannedmechanisms mustnotbe presentedas executed.",
+  "narrative_controller": {
+    "paper_id": "egoprivacy2025",
+    "selection": "user-explicit",
+    "mode": "paragraph-and-sentence",
+    "scope": {
+      "section_ids": [
+        "abstract",
+        "introduction",
+        "task_data",
+        "method",
+        "experiments",
+        "conclusion"
+      ],
+      "require_all_candidate_sections": false
+    },
+    "source_pdf": "/workspace/scratch/2970a2c22a06/research_v8/paper/working/egoprivacy_icml2025.pdf",
+    "source_sha256": "1f97a29952de21d3345c6db43eba2b82c07f07365107b019ac64b48e78c9b735",
+    "analysis_source": "/workspace/scratch/2970a2c22a06/research_v8/paper/working/egoprivacy_icml2025.txt",
+    "analysis_sha256": "11c39c815b85a6a767fb878d3a84fe9d622ec4515e11e331e02dbe5ae0f3d331"
+  },
+  "alignment_rule": "Substantive task, threat-model, method, evidence and limitation functions follow the namedreference where scientificallycompatible. No equal sentencecount requested; do notclaim exactsentenceisomorphism.",
+  "corpus_eligibility": "ANCHOR_ONLY",
+  "contributions": [
+    {
+      "id": "C1",
+      "scope": "Acquaintance and time-scoped relation-type discovery through public cross-account evidence and acquired frontier."
+    },
+    {
+      "id": "C2",
+      "scope": "Relationship-conditioned profiling through explicit subject/context/time evidence joins and residual edits of actualGPT."
+    },
+    {
+      "id": "C3",
+      "scope": "A substantial replayable synthetic dataset and separately authorized real validation."
+    }
+  ],
+  "event_alignment": "Internal C2 binding operation, no fourth contribution.",
+  "prohibited_claims": [
+    "Completed1500-person V9dataset",
+    "20-point improvement",
+    "V9learnedjointmodel alreadytrained",
+    "Guaranteednonregressionfrom residualidentity",
+    "Newhumanvalidation",
+    "ICMLsubmissionreadiness"
+  ],
+  "release_goal": "A clean evidence-faithful updated manuscript, with missingevidence and venue-readiness trackedoutside it.",
+  "style_gate_status": "Notyetvalidated; no manuscriptstylematchlabel claimed."
+}

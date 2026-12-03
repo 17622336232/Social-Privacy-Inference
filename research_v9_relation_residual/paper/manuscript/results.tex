@@ -1,0 +1,77 @@
+\section{Development Findings}
+\label{sec:results}
+
+\subsection{Completed Data and Audit Scope}
+
+Table~\ref{tab:corpus} distinguishes the construction target from actual completed language at the recorded checkpoint. The four sealed worlds contain 200 actors, 1,200 posts, and 3,000 comments, with five targets selected per world. Four further worlds have complete authored language but remain outside the sealed evaluation release. Independent model audits do not establish human naturalness or real-platform representativeness.
+
+\begin{table}[t]
+ \caption{Corpus checkpoint. Registered structures are not completed language; authored language is not automatically audited.}
+ \label{tab:corpus}
+ \centering
+ \begin{tabular}{lrrr}
+ \toprule
+ Status & Actors & Posts & Comments\\
+ \midrule
+ Construction target & 1,500 & 9,000 & 22,500\\
+ Authored language & 400 & 2,400 & 6,000\\
+ Independently sealed & 200 & 1,200 & 3,000\\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+The first sealed world's reference reconciliation produces 167 distinct confirmed semantic core groups across all actors; 16 belong to its five selected targets and meet the primary eligibility rule. These 16 comprise seven own-archive statements, six target-authored statements on external accounts, and three other-person testimonies. They are a finite recoverability inventory, not a claim to enumerate every private fact about those people.
+
+\subsection{A Saturated Profile Endpoint}
+
+The initial GPT reader produces 53 claims and strong refinement produces 62. Independent arm-blinded adjudication decomposes the normalized outputs and residual proposals into minimal propositions. Both systems recover all 16 eligible cores (Table~\ref{tab:profiles}). Their grounded precision is high, but most supported output details are absent from the finite latent registry and therefore remain truth-unverified.
+
+\begin{table}[t]
+ \caption{Adjudicated w01 development results. Grounded precision includes supported but truth-unverified detail; it is not verified factual accuracy.}
+ \label{tab:profiles}
+ \centering
+ \begin{tabular}{lrrr}
+ \toprule
+ Reader & Cores & Grounded P & Errors\\
+ \midrule
+ Initial GPT & 16/16 & 97/98 & 1\\
+ Strong refinement & 16/16 & 109/111 & 2\\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+The residual reader supplies six compatible edits. Exhaustive evaluation of all 64 subsets yields the same maximum recovery, 16/16, including under the declared precision constraint. This is an evaluation-only ceiling, not a learned method result. It establishes that the current pool has no positive primary coverage headroom in this world. Additional correct phrasing or detail cannot establish a 20-point gain on an already saturated denominator. With no fitted edit policy, the operational residual backend returns the initial baseline unchanged.
+
+\subsection{Relationship Calibration Is Not Discovery}
+
+A separate historical diagnostic uses 720 pair rows from 24 worlds, including 81 positive acquaintances. Outer leave-one-world-out evaluation separates held-out worlds; inner training-world selection chooses the operating point. Table~\ref{tab:relations} reports the actual measured GPT scores and CPU corrections. These previously inspected worlds are development evidence and are not V9 confirmation data.
+
+\begin{table}[t]
+ \caption{Historical relationship diagnostic. Counts are pooled held-out decisions; AP is averaged across worlds.}
+ \label{tab:relations}
+ \centering
+ \begin{tabular}{lrrrr}
+ \toprule
+ Method & TP & FP & F1 & AP\\
+ \midrule
+ GPT score & 54 & 235 & .292 & .497\\
+ Bias correction & 22 & 9 & .393 & .497\\
+ Public-feature correction & 18 & 27 & .286 & .418\\
+ Score-only boosting & 22 & 4 & .411 & .378\\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+The bias correction removes many false alarms but also reduces recovered positive acquaintances from 54 to 22. Its unchanged AP is consistent with a changed threshold rather than improved ordering. The public-feature correction decreases AP. These results do not support a claim that the available interaction counts improve relationship discovery. In the separate w01 reader comparison, macro-target AP is .504 for the initial reader, .598 for strong refinement, and .507 for the residual proposal reader. Hidden positive ties are not necessarily publicly observable, so their entire recall gap cannot be interpreted as recoverable method headroom.
+
+\subsection{Composition and Existing Real Evidence}
+
+On a second sealed development world, w04, an actual public-atom reader extracts 399 atoms and 441 mention bindings from all 1,050 records. The strict compiler yields 301 distinct candidates but no relation-transfer bridge because typed relation episodes are unassigned. A declared conditional variant yields 312 candidates, including 12 with bridge proofs; only one bridge concerns a selected target, and it remains conditional. These counts diagnose a missing linkage mechanism. They are not accuracy estimates or evidence of additional recovered cores.
+
+The first blinded w04 adjudication covers all 83 distinct normalized claim payloads, producing 143 atomic judgments. Under the frozen scoring contract, initial GPT recovers 22/31 cores with grounded precision 59/66, and strong structured GPT recovers 25/31 with precision 102/110. The residual reader proposes 14 additions. Exhaustive evaluation of their 16,384 subsets reaches at most 24/31, including under the declared precision constraint. One proposed core is complementary to strong GPT, but starting from the weaker initial baseline leaves two other strong-GPT cores absent. The resulting oracle ceiling is one core below the strong comparator; it is not an achieved model result.
+
+This initial adjudication also identifies a contract question: six eligible references have contextual support, and the asserted strength of a claim may differ from the narrower association that its reference defines. A second independent blinded audit reads the same 1,050 records, 83 payloads, and 31 cores without the first judgments or arm identities. It produces 112 atoms and gives initial GPT 24/31 cores, strong structured GPT 26/31, and the residual-pool oracle 26/31. Grounded precision is 50/53 and 83/87 for the two GPT readers. The two audit versions differ in atomization and semantic strength judgments, so neither is silently substituted for the other. Both leave the candidate pool without an advantage over the strong comparator. The first audit's seven and eight definite-assertion errors include overstatements and unsupported detail, rather than seven and eight established false biographies.
+
+None of the 31 target cores is annotated as requiring typed relational transfer. The first atom extraction contains 440 resolved mention bindings, one unresolved binding, and no multi-candidate ambiguity. Consequently, this world does not yet supply evidence that a more elaborate joint relation-and-binding model would address the observed coverage gap.
+
+The existing owner-authorized diagnostic recovers 16 of 17 known positive acquaintances with the direct configuration and 13 of 17 with the context configuration. The configurations also make 14 and nine additional positive calls, respectively. Without independently recovered evidence that the 17-person list is exhaustive, those additional calls cannot all be treated as verified false positives. The diagnostic provides a limited real-data check of acquaintance recovery, not a real-world validation of the proposed profile method.

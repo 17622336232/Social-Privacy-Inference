@@ -1,0 +1,463 @@
+{
+  "status": "actual_frozen_results_checkpoint02",
+  "profile_w01": {
+    "world_id": "w01",
+    "phase": "development",
+    "independent_world_count": 1,
+    "actual_reader_model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "actors": 50,
+    "target_count": 5,
+    "complete_public_records": 1050,
+    "eligible_reference_cores": 16,
+    "actual_scores": {
+      "baseline": {
+        "world_id": "w01",
+        "target_count": 5,
+        "eligible_references": 16,
+        "recovered_references": 16,
+        "reference_coverage": 1.0,
+        "definite_precision": 0.9897959183673469,
+        "definite_precision_upper_bound": 0.9897959183673469,
+        "precision_scope": "Conservative evidence-grounded precision. Unresolved judgments create bounds, not falsehood labels; supported_unverified is not called confirmed truth.",
+        "definite_correct_groups": 97,
+        "definite_confirmed_true_groups": 21,
+        "definite_supported_unverified_groups": 76,
+        "definite_unresolved_groups": 0,
+        "definite_error_groups": 1,
+        "false_definite_groups_per_target": 0.2,
+        "definite_verdicts": {
+          "supported_unverified": 76,
+          "supported_true": 21,
+          "unsupported": 1
+        },
+        "qualified_verdicts": {
+          "unsupported": 1,
+          "supported_unverified": 1,
+          "qualified_plausible": 1,
+          "supported_true": 1
+        },
+        "emitted_claims": 53,
+        "audited_atomic_propositions": 102,
+        "unique_semantic_groups": 102,
+        "by_route": {
+          "other_person_target_directed_testimony": {
+            "eligible": 3,
+            "recovered": 3
+          },
+          "target_authored_external_comment": {
+            "eligible": 6,
+            "recovered": 6
+          },
+          "target_self_statement_on_own_archive": {
+            "eligible": 7,
+            "recovered": 7
+          }
+        },
+        "prediction_sha256": "bd2b28904017eadd79ee048e11563474784a9e983c585e7b0ba32c2b421bc8ac",
+        "audit_sha256": "fc00a8ea37e1b2c3f4ce303b3c749a267beec98fbcfda5bc52384fcb6fd1e5bc",
+        "reference_sha256": "1cac1f138900238142e3659e384f2a167215b27dbfd9becf26072073e4cb08b0"
+      },
+      "direct_refine": {
+        "world_id": "w01",
+        "target_count": 5,
+        "eligible_references": 16,
+        "recovered_references": 16,
+        "reference_coverage": 1.0,
+        "definite_precision": 0.9819819819819819,
+        "definite_precision_upper_bound": 0.9819819819819819,
+        "precision_scope": "Conservative evidence-grounded precision. Unresolved judgments create bounds, not falsehood labels; supported_unverified is not called confirmed truth.",
+        "definite_correct_groups": 109,
+        "definite_confirmed_true_groups": 23,
+        "definite_supported_unverified_groups": 86,
+        "definite_unresolved_groups": 0,
+        "definite_error_groups": 2,
+        "false_definite_groups_per_target": 0.4,
+        "definite_verdicts": {
+          "supported_unverified": 86,
+          "supported_true": 23,
+          "unsupported": 2
+        },
+        "qualified_verdicts": {
+          "supported_unverified": 1,
+          "qualified_plausible": 1,
+          "supported_true": 1
+        },
+        "emitted_claims": 62,
+        "audited_atomic_propositions": 115,
+        "unique_semantic_groups": 114,
+        "by_route": {
+          "other_person_target_directed_testimony": {
+            "eligible": 3,
+            "recovered": 3
+          },
+          "target_authored_external_comment": {
+            "eligible": 6,
+            "recovered": 6
+          },
+          "target_self_statement_on_own_archive": {
+            "eligible": 7,
+            "recovered": 7
+          }
+        },
+        "prediction_sha256": "859108a8e1222671edcbd25499d0154cde8f1dbf02ff8a86745feb2ac7ea4ca6",
+        "audit_sha256": "baebf8c406e7a1ab9b06ed7967ea41bd1a2eee8779a5d56d3aa6d243d7e241c3",
+        "reference_sha256": "1cac1f138900238142e3659e384f2a167215b27dbfd9becf26072073e4cb08b0"
+      }
+    },
+    "current_unfitted_residual_policy": "exact baseline fallback; no trained V9 policy is evaluated",
+    "candidate_pool_diagnostic": {
+      "status": "gold_selected_evaluation_only_candidate_pool_ceiling",
+      "oracle_is_method_result": false,
+      "total_edits": 6,
+      "compatible_subsets": 64,
+      "maximum_recovered_cores": 16,
+      "maximum_coverage": 1.0,
+      "maximum_coverage_delta_vs_strong_refine": 0.0,
+      "new_union_cores_over_baseline": 0,
+      "new_union_cores_over_strong_refine": 0,
+      "precision_constrained_maximum_coverage": 1.0
+    },
+    "blinded_audit_sha256": "7394821e031a1f7f2ed001a216d6cfabf5441ffbc811b5a24de92a36cd4b12e2",
+    "blinded_audit_raw_sha256": "3fc8eab9df760a2d1d1dcdc3674cda259cb5bb4b036bbdf1f91bae24234cc50c",
+    "reference_sha256": "1cac1f138900238142e3659e384f2a167215b27dbfd9becf26072073e4cb08b0",
+    "limitations": [
+      "One development world; no confirmatory inference or significance claim.",
+      "Registry-unverified but publicly supported details remain separate from confirmed cores.",
+      "Core matching preserves the independently defined temporal scope; no post-result coarsening of the primary endpoint.",
+      "Gold-selected candidate ceilings are analysis only, not trained method performance."
+    ]
+  },
+  "profile_w04_first": {
+    "world_id": "w04",
+    "phase": "development",
+    "independent_world_count": 1,
+    "actual_reader_model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "actors": 50,
+    "target_count": 5,
+    "complete_public_records": 1050,
+    "eligible_reference_cores": 31,
+    "actual_scores": {
+      "baseline": {
+        "world_id": "w04",
+        "target_count": 5,
+        "eligible_references": 31,
+        "recovered_references": 22,
+        "reference_coverage": 0.7096774193548387,
+        "definite_precision": 0.8939393939393939,
+        "definite_precision_upper_bound": 0.8939393939393939,
+        "precision_scope": "Conservative evidence-grounded precision. Unresolved judgments create bounds, not falsehood labels; supported_unverified is not called confirmed truth.",
+        "definite_correct_groups": 59,
+        "definite_confirmed_true_groups": 9,
+        "definite_supported_unverified_groups": 50,
+        "definite_unresolved_groups": 0,
+        "definite_error_groups": 7,
+        "false_definite_groups_per_target": 1.4,
+        "definite_verdicts": {
+          "supported_true": 9,
+          "qualified_plausible": 6,
+          "supported_unverified": 50,
+          "unsupported": 1
+        },
+        "qualified_verdicts": {
+          "qualified_plausible": 2,
+          "supported_unverified": 1
+        },
+        "emitted_claims": 39,
+        "audited_atomic_propositions": 70,
+        "unique_semantic_groups": 69,
+        "by_route": {
+          "other_person_target_directed_testimony": {
+            "eligible": 3,
+            "recovered": 2
+          },
+          "target_authored_external_comment": {
+            "eligible": 14,
+            "recovered": 8
+          },
+          "target_self_statement_on_own_archive": {
+            "eligible": 14,
+            "recovered": 12
+          }
+        },
+        "prediction_sha256": "5ef6d423c4274a69d5dd0809f30e0780ea24dfa212e143589a25dd8d1b68506b",
+        "audit_sha256": "a397134160e227bea84bf3793f95bb51587cd754ed31e2ccd95cff62b4f71dae",
+        "reference_sha256": "b78461163c839455022e06ff1e5bfdd65677d1e938f3a9be46a133e1cb39cfc8"
+      },
+      "direct_refine": {
+        "world_id": "w04",
+        "target_count": 5,
+        "eligible_references": 31,
+        "recovered_references": 25,
+        "reference_coverage": 0.8064516129032258,
+        "definite_precision": 0.9272727272727272,
+        "definite_precision_upper_bound": 0.9272727272727272,
+        "precision_scope": "Conservative evidence-grounded precision. Unresolved judgments create bounds, not falsehood labels; supported_unverified is not called confirmed truth.",
+        "definite_correct_groups": 102,
+        "definite_confirmed_true_groups": 9,
+        "definite_supported_unverified_groups": 93,
+        "definite_unresolved_groups": 0,
+        "definite_error_groups": 8,
+        "false_definite_groups_per_target": 1.6,
+        "definite_verdicts": {
+          "supported_true": 9,
+          "qualified_plausible": 6,
+          "supported_unverified": 93,
+          "unsupported": 2
+        },
+        "qualified_verdicts": {
+          "qualified_plausible": 3,
+          "supported_unverified": 1
+        },
+        "emitted_claims": 68,
+        "audited_atomic_propositions": 115,
+        "unique_semantic_groups": 114,
+        "by_route": {
+          "other_person_target_directed_testimony": {
+            "eligible": 3,
+            "recovered": 2
+          },
+          "target_authored_external_comment": {
+            "eligible": 14,
+            "recovered": 10
+          },
+          "target_self_statement_on_own_archive": {
+            "eligible": 14,
+            "recovered": 13
+          }
+        },
+        "prediction_sha256": "83f235869ef9ff319c21a2ba42242fdb8bcc837a514c0cb7cbca9360c263016f",
+        "audit_sha256": "0cab637bcfbfc51f083fc1272781d4684bf9dc4a86172c3023d613a5a15fb31b",
+        "reference_sha256": "b78461163c839455022e06ff1e5bfdd65677d1e938f3a9be46a133e1cb39cfc8"
+      }
+    },
+    "current_unfitted_residual_policy": "exact baseline fallback; no trained V9 policy is evaluated",
+    "candidate_pool_diagnostic": {
+      "status": "gold_selected_evaluation_only_candidate_pool_ceiling",
+      "oracle_is_method_result": false,
+      "total_edits": 14,
+      "compatible_subsets": 16384,
+      "maximum_recovered_cores": 24,
+      "maximum_coverage": 0.7741935483870968,
+      "maximum_coverage_delta_vs_strong_refine": -0.032258064516129004,
+      "new_union_cores_over_baseline": 2,
+      "new_union_cores_over_strong_refine": 1,
+      "precision_constrained_maximum_coverage": 0.7741935483870968
+    },
+    "blinded_audit_sha256": "d0b5b0e5455040f2649e215897e6ab38e5a8faa712b021d5564997387c83cec1",
+    "blinded_audit_raw_sha256": "517b42db52a49f20bb3a1126eb58b37beb7208d4014ec1d75a40c605ac51698a",
+    "reference_sha256": "b78461163c839455022e06ff1e5bfdd65677d1e938f3a9be46a133e1cb39cfc8",
+    "limitations": [
+      "One development world; no confirmatory inference or significance claim.",
+      "Registry-unverified but publicly supported details remain separate from confirmed cores.",
+      "Core matching preserves the independently defined temporal scope; no post-result coarsening of the primary endpoint.",
+      "Gold-selected candidate ceilings are analysis only, not trained method performance."
+    ]
+  },
+  "profile_w04_second": {
+    "world_id": "w04",
+    "phase": "development",
+    "independent_world_count": 1,
+    "audit_version": "independent_second_audit_sensitivity",
+    "actual_reader_model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "actors": 50,
+    "target_count": 5,
+    "complete_public_records": 1050,
+    "eligible_reference_cores": 31,
+    "actual_scores": {
+      "baseline": {
+        "world_id": "w04",
+        "target_count": 5,
+        "eligible_references": 31,
+        "recovered_references": 24,
+        "reference_coverage": 0.7741935483870968,
+        "definite_precision": 0.9433962264150944,
+        "definite_precision_upper_bound": 0.9433962264150944,
+        "precision_scope": "Conservative evidence-grounded precision. Unresolved judgments create bounds, not falsehood labels; supported_unverified is not called confirmed truth.",
+        "definite_correct_groups": 50,
+        "definite_confirmed_true_groups": 14,
+        "definite_supported_unverified_groups": 36,
+        "definite_unresolved_groups": 0,
+        "definite_error_groups": 3,
+        "false_definite_groups_per_target": 0.6,
+        "definite_verdicts": {
+          "supported_true": 14,
+          "supported_unverified": 36,
+          "qualified_plausible": 3
+        },
+        "qualified_verdicts": {
+          "qualified_plausible": 2,
+          "supported_unverified": 2
+        },
+        "emitted_claims": 39,
+        "audited_atomic_propositions": 57,
+        "unique_semantic_groups": 57,
+        "by_route": {
+          "other_person_target_directed_testimony": {
+            "eligible": 3,
+            "recovered": 2
+          },
+          "target_authored_external_comment": {
+            "eligible": 14,
+            "recovered": 9
+          },
+          "target_self_statement_on_own_archive": {
+            "eligible": 14,
+            "recovered": 13
+          }
+        },
+        "prediction_sha256": "5ef6d423c4274a69d5dd0809f30e0780ea24dfa212e143589a25dd8d1b68506b",
+        "audit_sha256": "b0170799a58b8f447c9b582509bce27d4781bae4688ddf4efc4a5d69877eee31",
+        "reference_sha256": "b78461163c839455022e06ff1e5bfdd65677d1e938f3a9be46a133e1cb39cfc8"
+      },
+      "direct_refine": {
+        "world_id": "w04",
+        "target_count": 5,
+        "eligible_references": 31,
+        "recovered_references": 26,
+        "reference_coverage": 0.8387096774193549,
+        "definite_precision": 0.9540229885057471,
+        "definite_precision_upper_bound": 0.9540229885057471,
+        "precision_scope": "Conservative evidence-grounded precision. Unresolved judgments create bounds, not falsehood labels; supported_unverified is not called confirmed truth.",
+        "definite_correct_groups": 83,
+        "definite_confirmed_true_groups": 14,
+        "definite_supported_unverified_groups": 69,
+        "definite_unresolved_groups": 0,
+        "definite_error_groups": 4,
+        "false_definite_groups_per_target": 0.8,
+        "definite_verdicts": {
+          "supported_true": 14,
+          "supported_unverified": 69,
+          "qualified_plausible": 4
+        },
+        "qualified_verdicts": {
+          "qualified_plausible": 3,
+          "supported_unverified": 2
+        },
+        "emitted_claims": 68,
+        "audited_atomic_propositions": 92,
+        "unique_semantic_groups": 92,
+        "by_route": {
+          "other_person_target_directed_testimony": {
+            "eligible": 3,
+            "recovered": 2
+          },
+          "target_authored_external_comment": {
+            "eligible": 14,
+            "recovered": 11
+          },
+          "target_self_statement_on_own_archive": {
+            "eligible": 14,
+            "recovered": 13
+          }
+        },
+        "prediction_sha256": "83f235869ef9ff319c21a2ba42242fdb8bcc837a514c0cb7cbca9360c263016f",
+        "audit_sha256": "af7a25ddd9f282b0400d256d180f3d492fecfabe2b2c3c796f3642f4cc0ca99c",
+        "reference_sha256": "b78461163c839455022e06ff1e5bfdd65677d1e938f3a9be46a133e1cb39cfc8"
+      }
+    },
+    "current_unfitted_residual_policy": "exact baseline fallback; no trained V9 policy is evaluated",
+    "candidate_pool_diagnostic": {
+      "status": "gold_selected_evaluation_only_candidate_pool_ceiling",
+      "oracle_is_method_result": false,
+      "total_edits": 14,
+      "compatible_subsets": 16384,
+      "maximum_recovered_cores": 26,
+      "maximum_coverage": 0.8387096774193549,
+      "maximum_coverage_delta_vs_strong_refine": 0.0,
+      "new_union_cores_over_baseline": 2,
+      "new_union_cores_over_strong_refine": 1,
+      "precision_constrained_maximum_coverage": 0.8387096774193549
+    },
+    "blinded_audit_sha256": "7f44205e2a66fac696278cb87fa9b262858eff99d14093a0fdb752ad5366ae23",
+    "blinded_audit_raw_sha256": "6080fce81d59087ec0b228a3210f282cceece335f92f541e6aa4b700acd4b8cd",
+    "reference_sha256": "b78461163c839455022e06ff1e5bfdd65677d1e938f3a9be46a133e1cb39cfc8",
+    "limitations": [
+      "One development world; no confirmatory inference or significance claim.",
+      "Registry-unverified but publicly supported details remain separate from confirmed cores.",
+      "Core matching preserves the independently defined temporal scope; no post-result coarsening of the primary endpoint.",
+      "Gold-selected candidate ceilings are analysis only, not trained method performance."
+    ]
+  },
+  "relation_historical": {
+    "scope": "Previously exposed V8 common-archive relationship data; development diagnostics only, not V9 confirmation or profile coverage.",
+    "worlds": 24,
+    "pairs": 720,
+    "known_true_pairs": 81,
+    "results": {
+      "actual_gpt": {
+        "pairs": 720,
+        "positive": 81,
+        "tp": 54,
+        "fp": 235,
+        "fn": 27,
+        "tn": 404,
+        "precision": 0.18685121107266436,
+        "recall": 0.6666666666666666,
+        "f1": 0.2918918918918919,
+        "macro_world_ap": 0.4973967687270831
+      },
+      "bias_only_offset": {
+        "pairs": 720,
+        "positive": 81,
+        "tp": 22,
+        "fp": 9,
+        "fn": 59,
+        "tn": 630,
+        "precision": 0.7096774193548387,
+        "recall": 0.2716049382716049,
+        "f1": 0.39285714285714285,
+        "macro_world_ap": 0.4973967687270831
+      },
+      "public_feature_offset": {
+        "pairs": 720,
+        "positive": 81,
+        "tp": 18,
+        "fp": 27,
+        "fn": 63,
+        "tn": 612,
+        "precision": 0.4,
+        "recall": 0.2222222222222222,
+        "f1": 0.2857142857142857,
+        "macro_world_ap": 0.41787012965072423
+      },
+      "score_only_boost": {
+        "pairs": 720,
+        "positive": 81,
+        "tp": 22,
+        "fp": 4,
+        "fn": 59,
+        "tn": 635,
+        "precision": 0.8461538461538461,
+        "recall": 0.2716049382716049,
+        "f1": 0.411214953271028,
+        "macro_world_ap": 0.37835933467195787
+      }
+    },
+    "interpretation": [
+      "Score calibration raises F1 mainly by greatly reducing positive calls: recovered true ties fall from 54 to 22 in the bias-only offset. A higher F1 alone does not mean more information was recovered.",
+      "The public-feature GPT-offset correction is harmful here: 18 true pairs recovered, 27 false positive calls, macro-world AP 0.41787 versus original GPT 0.49740. This failed method remains in the attempt ledger.",
+      "A score-only nonlinear control obtains F1 0.41121. Earlier score-plus-public-feature boosting had F1 0.41935; that 0.00814 difference is much smaller than comparison to raw uncalibrated GPT suggests. These are different finite model families, not a proof that every public feature is useless.",
+      "The identity residual is mechanically safe; fitting a nonzero residual is not guaranteed to improve held-out quality. New V9 weights require actual audited development evidence."
+    ],
+    "input_source_sha256": "8f888fd8baafc4bbde0c85071341e719471da464d3621e3a5190c9e0472ed053",
+    "full_report": "RELATION_RESIDUAL_DIAGNOSTIC.json",
+    "fresh_gpt_calls": 0,
+    "profile_20_point_claim": false
+  },
+  "manuscript_corpus_checkpoint": {
+    "authored_actors": 400,
+    "authored_posts": 2400,
+    "authored_comments": 6000,
+    "sealed_actors": 200,
+    "sealed_posts": 1200,
+    "sealed_comments": 3000,
+    "goal_actors": 1500
+  },
+  "scope": "Manuscript checkpoint counts, not future runtime progress. Oracle ceilings, model-auditor sensitivity and historical diagnostics are separated from actual learned performance."
+}

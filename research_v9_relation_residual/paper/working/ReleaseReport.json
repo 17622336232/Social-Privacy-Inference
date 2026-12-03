@@ -1,0 +1,56 @@
+{
+  "status": "PRE_SUBMISSION_RESEARCH_DRAFT_NOT_READY",
+  "manuscript_sha256": "22ea4b30bcf75a644cb9fa321359cd1b826a0c78dc7a20fd89a49f22e7ff741f",
+  "total_pdf_pages": 9,
+  "main_body_last_page": 7,
+  "main_page_limit": 8,
+  "format_checks": {
+    "official_style_files_unchanged": true,
+    "anonymous_authors_and_metadata": true,
+    "ai_disclosure_present": true,
+    "impact_present": true,
+    "AUTHORERR_in_pdf": false,
+    "undefined_citations_or_references": false,
+    "overfull_boxes": false,
+    "all_citations_resolve": true,
+    "all_bibliography_entries_used": true,
+    "font_embedding": "All13 reported font subsets embedded; build output retained in session."
+  },
+  "visual_review": {
+    "inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "render_dir": "paper/working/render_v9_checkpoint02",
+    "observations": "All9 pages visually inspected individually after the final checkpoint02 build; no clipping, overlapping text or author-command errors. Equation3 tag sits on following line but remains within the column. Appendix is two-column and begins after references."
+  },
+  "scientific_gates": {
+    "completed1500_authored_and_independently_audited_corpus": false,
+    "established_method_novelty_beyond_existing_graph_revision_methods": false,
+    "trained_and_validated_V9_joint_or_edit_policy": false,
+    "superiority_over_matched_strong_GPT": false,
+    "20_point_target": false,
+    "untouched_confirmation_executed": false,
+    "new_real_world_profile_validation": false,
+    "complete_strict_reference_style_audit": false
+  },
+  "release_interpretation": "A faithful compilable checkpoint may be shared for review. It must not be described as directly submission-ready or as having achieved the research objective. Formatting success does not lift scientific blockers.",
+  "source_hashes": {
+    "paper/manuscript/appendix.tex": "0f13843f0210e582689c93251b2339c2cd7342e0247c117491253beb58389de4",
+    "paper/manuscript/discussion.tex": "445f7b789a8e481ea88f74a617ace29bacf169a833e362e1d9492b18e6ba3bd8",
+    "paper/manuscript/evaluation.tex": "fd68b18e2532df461a0c4893327a34aa8cd354ab7a5a85a16908087723a6cb10",
+    "paper/manuscript/introduction.tex": "b43c404d57c7a91868a391db55884102e88d8d0188e1e69e7ebc35e831c171cf",
+    "paper/manuscript/main.tex": "c63a98cf9b5c4a587f46a8087db6401df3c552c233f1ccf48bf75b0404ea4dac",
+    "paper/manuscript/method.tex": "0c25c96d78df36d6257cb2f4d87f065a2ac104c344e46aee252772b2663f84d0",
+    "paper/manuscript/related_work.tex": "d7fb28177ce96d3ba643f7676a4d4ca2156892b7aa509d5592398ddc39f213f1",
+    "paper/manuscript/results.tex": "2f1af0ab184fc7627db359ff6024ac497de563394f45c3e0208b207981a47d31",
+    "paper/manuscript/task_data.tex": "6589a9a237fc0ec4ca52da867741199eb3830659b6030cb84c7ad86c002e0be0"
+  }
+}

@@ -1,0 +1,101 @@
+%%%%%%%% ICML 2027 EXAMPLE LATEX SUBMISSION FILE %%%%%%%%%%%%%%%%%
+
+\documentclass{article}
+
+% Recommended, but optional, packages for figures and better typesetting:
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs} % for professional tables
+
+% hyperref makes hyperlinks in the resulting PDF.
+% If your build breaks (sometimes temporarily if a hyperlink spans a page)
+% please comment out the following usepackage line and replace
+% \usepackage{icml2027} with \usepackage[nohyperref]{icml2027} above.
+\usepackage{hyperref}
+
+
+% Attempt to make hyperref and algorithmic work together better:
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+
+% Use the following line for the initial blind version submitted for review:
+\usepackage{icml2027}
+
+% For preprint, use
+% \usepackage[preprint]{icml2027}
+
+% If accepted, instead use the following line for the camera-ready submission:
+% \usepackage[accepted]{icml2027}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+
+
+% if you use cleveref..
+\usepackage[capitalize,noabbrev]{cleveref}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% THEOREMS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% Todonotes is useful during development; simply uncomment the next line
+%    and comment out the line below the next line to turn off comments
+%\usepackage[disable,textsize=tiny]{todonotes}
+\usepackage[textsize=tiny]{todonotes}
+
+% The \icmltitle you define below is probably too long as a header.
+% Therefore, a short form for the running title is supplied here:
+\icmltitlerunning{Relationship-Conditioned Residual Inference}
+
+\begin{document}
+\twocolumn[
+  \icmltitle{Relationship-Conditioned Residual Inference from Public Social Archives}
+  \begin{icmlauthorlist}
+    \icmlauthor{Anonymous Authors}{anon}
+  \end{icmlauthorlist}
+  \icmlaffiliation{anon}{Anonymous Institution}
+  \icmlcorrespondingauthor{Anonymous Author}{anonymous@example.com}
+  \icmlkeywords{privacy inference, social networks, evidence attribution, residual inference}
+  \vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+Public social archives can expose information about a person through statements made on other accounts, but relationships do not make every neighboring attribute applicable to that person.
+We study acquaintance discovery and relationship-conditioned profiling through an explicit residual update to a measured language-model baseline.
+The implementation binds statements to public subjects, composes evidence under shared-context and time constraints, and preserves unchanged baseline claims while recording additions, replacements, and withdrawals.
+A versioned fictional-world protocol separates hidden truth, dated disclosure permissions, public support, and independent audit, with 400 actors authored and 200 independently sealed at the reported checkpoint toward a 1,500-actor target.
+In the first development world, both GPT readers recover all 16 eligible cores; in a second world, the frozen initial adjudication gives strong structured GPT 25 of 31 cores, whereas even an oracle selection from the residual proposal pool reaches only 24.
+These findings locate concrete candidate and evaluation bottlenecks while leaving the proposed method's large-gain objective unestablished.
+\end{abstract}
+
+\input{introduction}
+\input{related_work}
+\input{task_data}
+\input{method}
+\input{evaluation}
+\input{results}
+\input{discussion}
+
+\section*{Impact Statement}
+This work concerns the privacy risk created by combining public observations across accounts. The released corpus contains fictional people; real owner-authorized records and identifiers remain private and appear only as aggregate diagnostics. The same composition mechanisms could support unauthorized profiling if deployed on real people. This study evaluates evidence handling and privacy exposure without extending the real diagnostic to new sensitive personal profiles. Synthetic performance and model audits should not be interpreted as permission, factual certainty, or validation for consequential use about an individual.
+
+\section*{AI Disclosure Statement}
+Generative models were used for research assistance, implementation, manuscript drafting, fictional language authoring, and evaluation assistance. Configured \texttt{gpt-6.1-sol} low-effort contexts supplied the measured readers, and high-effort contexts supplied authors and independent model auditors. Model-generated semantic judgments remain fallible and are distinguished from mechanical validation and independently confirmed latent facts. The manuscript reports the recorded development checkpoint and does not assert that model audits constitute human review or that unexecuted training and confirmation experiments have been completed.
+
+\bibliography{references}
+\bibliographystyle{icml2027}
+\input{appendix}
+\end{document}

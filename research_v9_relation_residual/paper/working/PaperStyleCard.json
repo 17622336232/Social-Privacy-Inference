@@ -1,0 +1,39 @@
+{
+  "controller": "egoprivacy2025",
+  "observed_structure": [
+    "Introduction",
+    "Related Works",
+    "Benchmark",
+    "Attack/threat models",
+    "Retrieval-Augmented Attack",
+    "Experimental Results",
+    "Conclusions",
+    "Impact/references/appendices"
+  ],
+  "observed_argument": "privacy gap → operational tasks → access assumptions → concrete attack → comparison across capabilities → mechanism diagnostics → limitations",
+  "transferable_functions": [
+    "Separate threat-model capabilities from method implementation",
+    "Define tasks and metrics before reporting attacks",
+    "Explain why auxiliary evidence could help",
+    "Test direct and augmented variants using matched backbones",
+    "Include OOD behavior, ablations and adverse cases"
+  ],
+  "do_not_imitate": [
+    "duplicated retrieval motivation paragraphs",
+    "unreconciled dataset-count statements",
+    "round-number abstract claims detached from specific settings",
+    "nine-page camera-ready body when the current review limit is eight"
+  ],
+  "sentence_roles": [
+    "concrete problem",
+    "bounded gap",
+    "operational definition",
+    "mechanism with assumption",
+    "testable prediction",
+    "measured result with denominator",
+    "limitation tied to evidence"
+  ],
+  "lexical_policy": "Use original wording and concrete operation names; avoid inflated novelty, invented labels or repeated benefit claims.",
+  "counts": "No exact sentence/paragraph count match requested or claimed.",
+  "v9_reuse_status": "Controller/template source analysis retained; candidate-specific claims and mappings require V9 review. Not a passed V9 gate."
+}

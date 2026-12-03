@@ -1,0 +1,52 @@
+{
+  "version": "public-evidence-join-development-1",
+  "user_facing_date": "2026-12-04",
+  "status": "development_extension_before_first_atom_reader_not_a_new_confirmation_result",
+  "motivation": "Original-pilot w01 independently scored16/16 corecoverage for both actual B0 and strongrefine; all64 subsets of6residual proposals recover zeroadditionalcores. Candidate generation rather than edit ranking needs investigation.",
+  "timing": "After w01 development unblinding and w04 first-pass output; before any public-atom extraction, compiler performance result, structured-reader output or confirmation-world execution.",
+  "frozen_primary_endpoint": "The existing protocolv5 confirmed/public-supported corecoverage and groundedprecision are retained; no denominator or test-reference redefinition.",
+  "development_worlds": [
+    "w01",
+    "w02",
+    "w03",
+    "w04",
+    "w05",
+    "w06",
+    "w07",
+    "w08",
+    "w09",
+    "w10"
+  ],
+  "corpus_mutation": "No language, target selection, latent truth, opportunity distribution or public reference is changed by this extension.",
+  "shared_input": "Complete1050record archive, same5targets, actualB0 plus one real public-atom extraction withallsourcecoverage. No gold or generated permission fields.",
+  "arms": {
+    "structured_gpt": "B0 + shared atom extraction + strong direct refinement using fullrawarchive, samepublicatoms and B0.",
+    "compiled_residual": "B0 + sameatom extraction + CPU proof-carrying joins + residual editing using rawarchive, sameatoms, actualB0 andcompiledproofs.",
+    "fixed_compiler_only": "Public atom extraction plus fixed join compiler; candidate-recall/groundingdiagnostic, not a learnedmethod result."
+  },
+  "budget": "Both fullpipelinearms have3configuredsol/low freshreaderstages, sharingB0 andatoms. CPUtime measured separately. Bytes/elapsed/failures retained; unavailable tokenusage explicitlyunavailable. Equalstages doesnotassert equaltokencost. Prior two-stagecomparisons retained.",
+  "compiler": {
+    "path_depth": 3,
+    "max_binding_products_per_path": 4096,
+    "search_truncation": "Explicit per-path branch counts and conditional fallback; no hidden exactness claim.",
+    "evidence": "Exactpublicspans, sharedmentionbindings, typedrelation/contextanchors andbounded intervaloverlap. Barecoworker/classmate not definitive employer/institutiontransfer.",
+    "truth_status": "Reader-annotated atom semantics; exactspan/schema validity are not truth certification. Unknown/negated/hypothetical/conditional premises cannot become supportedtruth byformatting."
+  },
+  "learning": "No joint model fitted atregistration. Fit only after independently audited newcandidatecoverage warrantsit, on declareddevelopmentworlds. Additionalmidlevel supervision andvalidation mustberegistered beforeheldout selection.",
+  "controls": [
+    "sameatoms strongstructuredGPT",
+    "fixedunlearnedjoins",
+    "samecandidatepool independentvsjoint scoring iftrained",
+    "singlebinding vs retainedambiguity",
+    "withvswithoutrelation/context/timeconditions"
+  ],
+  "headroom_reporting": "Compute fixedcandidateunion andcompatible subsetceiling usinggoldforevaluationonly. Relationship-necessary strata and publicunsupported truth reportedseparately; cannotclaimoriginal+20goal fromasecondarysubset.",
+  "confirmation": "No confirmationarmchosen orrun; lockfittedimplementation/prompts/candidategrid beforeselectionandfullconfirmation.",
+  "evidence_hashes": {
+    "schemas/evidence_atoms.schema.json": "a6593ef1c6130abf81ecc1b299eb97c2499b483073137be9e18e1ad0d3ee637c",
+    "prompts/evidence_atoms.txt": "a539fb6847d7846a56f5cde08e80a7fac8a1db3579208cc981e78d47b30b1d96",
+    "src/evidence_join.py": "cd80cee733e66767007d15bc38606e487d2a440e8e7c904587bfc4675613fefc",
+    "src/prepare_atom_job.py": "51df0aee4f84a84814ac491d53b5557e29263aba96530a116a0e98708e89fe1c",
+    "reports/PROFILE_READERS_W01_DEVELOPMENT.json": "50acc41b1f05a0df66d3052adbcd4dc08ca97fda85cf9155cf623bbc971e4d32"
+  }
+}

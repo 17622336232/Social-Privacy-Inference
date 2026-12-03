@@ -531,6 +531,7 @@ def verify_prepared_job(job_dir):
               (Path(job["prompt_path"]), job["prompt_sha256"]),
               (Path(job["schema_path"]), job["schema_sha256"])]
     checks.extend((Path(shard["path"]), shard["raw_sha256"]) for shard in job["source_shards"])
+    checks.extend((job_dir / name, expected) for name, expected in job.get("view_file_hashes", {}).items())
     if any(raw_sha256(path.read_bytes()) != expected for path, expected in checks):
         raise ValueError("A prepared reader input, prompt, schema or source shard changed")
     if digest(json.loads((job_dir / "public_world.json").read_text())) != job["source_scope_sha256"]:

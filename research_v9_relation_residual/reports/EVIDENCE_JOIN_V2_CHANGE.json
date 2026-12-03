@@ -1,0 +1,27 @@
+{
+  "schema_version": "public_evidence_join_v2_representation_amendment",
+  "basis": "Parent-reported actual public extraction has null context on all 32 relation atoms; no gold/reference outcomes consulted",
+  "v1_manifest": "checkpoints/EVIDENCE_JOIN_V1_MANIFEST.json",
+  "new_source_sha256": {
+    "src/evidence_join.py": "febc036e7f46de959c7095a3b7184470d7fd735168bea64a7d23f61d4abab973",
+    "schemas/evidence_atoms.schema.json": "a6593ef1c6130abf81ecc1b299eb97c2499b483073137be9e18e1ad0d3ee637c",
+    "tests/test_evidence_join.py": "be28564fbd31f39185769d781a6ecff91669e9e1e243b01b4d43a752b01108dd"
+  },
+  "schema_changed": false,
+  "atom_output_changed": false,
+  "default_mode": "strict_v1",
+  "new_mode": "conditional_v2",
+  "selection_status": "Explicitly available; root must register chosen third-stage mode before model execution",
+  "changes": [
+    "A null typed-relation context may create a conditional bridge through matching public subjects and shared episode, with an explicit unresolved episode-link assumption",
+    "Non-null conflicting context remains rejected",
+    "Former-role aliases canonicalized only in conditional_v2, with historical qualification, no promotion to current attributes",
+    "Former-role intervals incompatible with public historical observation are rejected; unknown interval remains conditional"
+  ],
+  "strong_claims_not_made": [
+    "Semantic correctness from exact spans",
+    "Learned improvement",
+    "New eligible-core gain",
+    "Causal effect or risk guarantee"
+  ]
+}

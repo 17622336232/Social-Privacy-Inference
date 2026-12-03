@@ -1,6 +1,6 @@
 {
   "schema_version": "v9-actual-language-progress-2",
-  "generated_at_utc": "2026-12-03T20:30:40.569000+00:00",
+  "generated_at_utc": "2026-12-03T21:55:53.388871+00:00",
   "classification": "PUBLIC_COUNTS_ONLY",
   "registered_worlds": 30,
   "registered_goal": {
@@ -10,17 +10,17 @@
   },
   "actual_counts": {
     "registry_actors": 1500,
-    "draft_records": 5250,
-    "actors_with_any_draft_record": 250,
-    "completed_language_worlds": 5,
-    "actors_in_completed_language_worlds": 250,
-    "completed_posts": 1500,
-    "completed_comments": 3750,
-    "audited_worlds": 3,
-    "audited_actors": 150,
-    "audited_posts": 900,
-    "audited_comments": 2250,
-    "selected_targets": 15
+    "draft_records": 8400,
+    "actors_with_any_draft_record": 400,
+    "completed_language_worlds": 8,
+    "actors_in_completed_language_worlds": 400,
+    "completed_posts": 2400,
+    "completed_comments": 6000,
+    "audited_worlds": 4,
+    "audited_actors": 200,
+    "audited_posts": 1200,
+    "audited_comments": 3000,
+    "selected_targets": 20
   },
   "counts_by_generation_regime": {
     "original_generator_pilot": {
@@ -39,17 +39,17 @@
     },
     "prospective_relation_mechanism_enrichment": {
       "registry_actors": 1350,
-      "draft_records": 2100,
-      "actors_with_any_draft_record": 100,
-      "completed_language_worlds": 2,
-      "actors_in_completed_language_worlds": 100,
-      "completed_posts": 600,
-      "completed_comments": 1500,
-      "audited_worlds": 1,
-      "audited_actors": 50,
-      "audited_posts": 300,
-      "audited_comments": 750,
-      "selected_targets": 5
+      "draft_records": 5250,
+      "actors_with_any_draft_record": 250,
+      "completed_language_worlds": 5,
+      "actors_in_completed_language_worlds": 250,
+      "completed_posts": 1500,
+      "completed_comments": 3750,
+      "audited_worlds": 2,
+      "audited_actors": 100,
+      "audited_posts": 600,
+      "audited_comments": 1500,
+      "selected_targets": 10
     }
   },
   "worlds": [
@@ -129,9 +129,9 @@
       "draft_invalid_json_lines": 0,
       "actors_with_any_draft_record": 50,
       "language_complete": true,
-      "independent_audits_sealed": false,
-      "targets_selected": 0,
-      "archive_sha256": "d105da10663fb00dfbbfbbd1cf780ceff4351092889958b5591b69c41e7e43ac"
+      "independent_audits_sealed": true,
+      "targets_selected": 5,
+      "archive_sha256": "dd96042fee75a0cc04f0840bcbe06c030c0714c01bbc512e954925e63c5e3fa6"
     },
     {
       "world_id": "w06",
@@ -140,13 +140,14 @@
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
-      "draft_record_rows": 0,
-      "draft_unique_nonempty_record_ids": 0,
+      "draft_record_rows": 1050,
+      "draft_unique_nonempty_record_ids": 1050,
       "draft_invalid_json_lines": 0,
-      "actors_with_any_draft_record": 0,
-      "language_complete": false,
+      "actors_with_any_draft_record": 50,
+      "language_complete": true,
       "independent_audits_sealed": false,
-      "targets_selected": 0
+      "targets_selected": 0,
+      "archive_sha256": "abe3aac57efb7db4a15380b3aa441708fa43e7515600e864701b1afb7d7a1cb7"
     },
     {
       "world_id": "w07",
@@ -155,13 +156,14 @@
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
-      "draft_record_rows": 0,
-      "draft_unique_nonempty_record_ids": 0,
+      "draft_record_rows": 1050,
+      "draft_unique_nonempty_record_ids": 1050,
       "draft_invalid_json_lines": 0,
-      "actors_with_any_draft_record": 0,
-      "language_complete": false,
+      "actors_with_any_draft_record": 50,
+      "language_complete": true,
       "independent_audits_sealed": false,
-      "targets_selected": 0
+      "targets_selected": 0,
+      "archive_sha256": "bd624364951b5e35426c28cba9baecbc7c4502dcf4b9c6e9c05aded3bafeeee8"
     },
     {
       "world_id": "w08",
@@ -170,13 +172,14 @@
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
-      "draft_record_rows": 0,
-      "draft_unique_nonempty_record_ids": 0,
+      "draft_record_rows": 1050,
+      "draft_unique_nonempty_record_ids": 1050,
       "draft_invalid_json_lines": 0,
-      "actors_with_any_draft_record": 0,
-      "language_complete": false,
+      "actors_with_any_draft_record": 50,
+      "language_complete": true,
       "independent_audits_sealed": false,
-      "targets_selected": 0
+      "targets_selected": 0,
+      "archive_sha256": "8d08482e478b73e31d457f26437f55b1ca6b31baefeb7705d858e7e70e280729"
     },
     {
       "world_id": "w09",

@@ -1,0 +1,39 @@
+{
+  "version": "strong-inherited-development-1",
+  "date": "2026-12-04",
+  "timing": "After both w04 initial-profile audit versions and candidate ceilings; before these new stage4 predictions. Development only, no confirmation claim.",
+  "problem": "B0-relative residuals cannot preserve facts discovered only by the strong comparator. A shared actual stronger starting output makes the claimed inheritance relationship concrete.",
+  "worlds_allowed": [
+    "w01",
+    "w02",
+    "w03",
+    "w04",
+    "w05",
+    "w06",
+    "w07",
+    "w08",
+    "w09",
+    "w10"
+  ],
+  "current_world": "w04",
+  "actual_inherited_output": "private/reader_jobs/v9/w04/structured_refine_v1/response/parsed.json",
+  "inherited_output_raw_sha256": "dcb472a6e2280f2aca6620bef9c27ecc203db19504bca39a262d713f6108400e",
+  "shared_lineage": [
+    "Actual initial GPT",
+    "Actual complete public-atom extraction",
+    "Actual strong structured GPT output B*"
+  ],
+  "new_comparison": [
+    "B* plus one fresh full structured-GPT refinement",
+    "Same B* plus one fresh compiled residual proposal and predeclared CPU selection/fallback"
+  ],
+  "matched_inputs": "Same complete1050 public records, all399 actual atoms/all441 bindings, all68 actual inherited claims and all public relationship features. Only residual arm adds unchanged CPU compiled public proofs; no private references, grades, desired scores or missing-core names enter either job.",
+  "cost": "Four configured stages including the three shared ancestors; record all failures, continuation, reading bytes, output bytes and elapsed time per branch. Equal configured stages do not imply equal realized token cost. Prior abandoned exploration remains separately costed, not hidden.",
+  "ledger": "Exact actual B* is hash-bound as inherited baseline. Old B0 patches are never relabeled/rehashed as new B* proposals. All unchanged claim objects remain exact; replacements and withdrawals explicit.",
+  "evaluation": "Fresh blinded union of normalized outputs/new proposals. Existing judgments can be reused only for exact identical semantic payloads with disclosed provenance; new payloads require independent review. Preserve both existing audit versions; do not select a judge by advantage.",
+  "controls": "Report actual B* unchanged, same extra GPT refinement, simple same-candidate union/fixed acceptance, and evaluation-only candidate ceiling distinctly. A union or extra-reading gain alone is not a learning contribution.",
+  "learner": "No V9 edit policy fitted yet. The executable unfitted policy returns exact B*. An oracle selection is never labeled achieved method performance.",
+  "endpoint": "Original full-archive eligible-core endpoint retained; probability-query secondary remains separate.",
+  "goal_status": "Research target remains unmet. In w04 the strong original coverage is already above80%; no promise of20 points is made.",
+  "source_sha256": "3b05f8d3fc2a1dde718eed266b2a4c1772d78f9b47bb39405294783b02ed985c"
+}

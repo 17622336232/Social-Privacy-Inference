@@ -1,0 +1,184 @@
+{
+  "evidence_mode": "pre-submission",
+  "status": "checkpoint02 implementation and actual result audit; research readiness blocked",
+  "evidence": {
+    "profile_w01": {
+      "path": "reports/PROFILE_READERS_W01_DEVELOPMENT.json",
+      "sha256": "50acc41b1f05a0df66d3052adbcd4dc08ca97fda85cf9155cf623bbc971e4d32",
+      "kind": "recorded_evidence"
+    },
+    "relation_historical": {
+      "path": "reports/RELATION_RESIDUAL_DIAGNOSTIC_SUMMARY.json",
+      "sha256": "988634c7078ef6a9a3da26ee8b5a8a703ddff139109ec1adb8fb922aa66f5fd1",
+      "kind": "recorded_evidence"
+    },
+    "corpus_progress": {
+      "path": "reports/CORPUS_LANGUAGE_PROGRESS.json",
+      "sha256": "99883d6a0b46e928d756d26890722fc97dca3b5f76746978fed3ef2a289100b7",
+      "kind": "recorded_evidence"
+    },
+    "real_scope": {
+      "path": "reports/OWNER_EVIDENCE_SCOPE_V9.json",
+      "sha256": "7e3b536774cb9dba13b0e3ee03ca80f81eec7e63ec807c38a50953fcc394e60f",
+      "kind": "recorded_evidence"
+    },
+    "join_code": {
+      "path": "src/evidence_join.py",
+      "sha256": "febc036e7f46de959c7095a3b7184470d7fd735168bea64a7d23f61d4abab973",
+      "kind": "implementation"
+    },
+    "ledger_code": {
+      "path": "src/residual_ledger.py",
+      "sha256": "37abecf8bd85d9f3a671778dc009e6189cf1b4b81fce12d78129a40abc4bdd69",
+      "kind": "implementation"
+    },
+    "learning_code": {
+      "path": "src/residual_learning.py",
+      "sha256": "bbc0c3ea999dc1728aaf1aa850c05a3d653a43fc48b87c053b1f061023b8d3f5",
+      "kind": "implementation"
+    },
+    "relation_code": {
+      "path": "src/relation_residual.py",
+      "sha256": "30f10423e8858b6eb83b14ded16baeb7812fa1f399d6675008339045ce135e10",
+      "kind": "implementation"
+    },
+    "access_code": {
+      "path": "src/corpus_materialize.py",
+      "sha256": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+      "kind": "implementation"
+    },
+    "protocol": {
+      "path": "design/EXPERIMENT_PROTOCOL_V9.json",
+      "sha256": "15b642bca95f2691b32a87ef487403fe0e1c1fc227e346e927ae25a8bbf110e6",
+      "kind": "recorded_evidence"
+    },
+    "structured_extension": {
+      "path": "design/PUBLIC_EVIDENCE_JOIN_DEVELOPMENT_PROTOCOL.json",
+      "sha256": "fc81688e5392f00d8bb9669ca261c23c87fa57c175bf871b544feda255e0a678",
+      "kind": "recorded_evidence"
+    },
+    "profile_w04_first": {
+      "path": "reports/PROFILE_READERS_W04_DEVELOPMENT.json",
+      "sha256": "9091d9613834cb4a323568bcf17c8ea04a93fa4e93e8cea0a91189fadbc918e2",
+      "kind": "recorded_development_evidence"
+    },
+    "profile_w04_second": {
+      "path": "reports/PROFILE_READERS_W04_SECOND_AUDIT_SENSITIVITY.json",
+      "sha256": "fdeed99cb9eec19f51b57cf5af86bfe4224efa1066742ddb8f57db7f5e3fd446",
+      "kind": "recorded_development_evidence"
+    },
+    "method_status": {
+      "path": "reports/METHOD_DEVELOPMENT_STATUS_02.json",
+      "sha256": "2da22c7cda715ab0d4fabb92f20af5812f901e145ae4d010395e41857d5bea3b",
+      "kind": "recorded_development_evidence"
+    }
+  },
+  "claims": [
+    {
+      "id": "S01",
+      "claim": "Acquired public author/host/mention representations and a GPT-offset relation correction are implemented.",
+      "type": "implementation",
+      "evidence_ids": [
+        "access_code",
+        "relation_code"
+      ],
+      "allowed_strength": "implemented, not proven superior",
+      "forbidden": "novel joint learning or successful V9generalization"
+    },
+    {
+      "id": "S02",
+      "claim": "Fixed public atom joins retain ambiguous bindings, temporal qualifications and shared premise dependencies.",
+      "type": "implementation",
+      "evidence_ids": [
+        "join_code",
+        "structured_extension"
+      ],
+      "allowed_strength": "fixed unlearned candidate generation",
+      "forbidden": "semantictruthcertification or trainedjointinference"
+    },
+    {
+      "id": "S03",
+      "claim": "An immutable baseline ledger and optional audited CPU edit-selection backend are implemented.",
+      "type": "implementation",
+      "evidence_ids": [
+        "ledger_code",
+        "learning_code"
+      ],
+      "allowed_strength": "exactunchangedclaims andzeroeditidentity",
+      "forbidden": "true nonregressionguarantee or fittedV9policy"
+    },
+    {
+      "id": "S04",
+      "claim": "Both actualw01B0 andstrongrefinement recover16/16cores; sixproposalsyieldnoadditionalcore underall64subsets.",
+      "type": "observed_development_result",
+      "evidence_ids": [
+        "profile_w01"
+      ],
+      "allowed_strength": "one-world scoped finding",
+      "forbidden": "confirmation or overallprivacycomplete"
+    },
+    {
+      "id": "S05",
+      "claim": "Historical calibratedrelation F1 gains can accompany lowerrecall and harm fromcurrentpublicfeatures.",
+      "type": "historical_diagnostic",
+      "evidence_ids": [
+        "relation_historical"
+      ],
+      "allowed_strength": "exploratoryhistoricalcomparison",
+      "forbidden": "freshheldoutconfirmation"
+    },
+    {
+      "id": "S06",
+      "claim": "Corpusauthored/auditedcounts follow currentfrozenmanifest;1500 isconstructiongoal.",
+      "type": "data_scope",
+      "evidence_ids": [
+        "corpus_progress"
+      ],
+      "allowed_strength": "exactcheckpointcounts",
+      "forbidden": "completed1500corpus or humanvalidation"
+    },
+    {
+      "id": "S07",
+      "claim": "Previouslyauthorizedsingle-ownerdiagnostic has17knownpositives,91candidates,328sources.",
+      "type": "real_evidence_scope",
+      "evidence_ids": [
+        "real_scope"
+      ],
+      "allowed_strength": "knownpositivecoverage, conditionalexhaustiveness",
+      "forbidden": "newrealprofileaccuracy or populationgeneralization"
+    },
+    {
+      "id": "S08",
+      "claim": "The declaredgoal is20absolutepoints withgroundedprecisionmargin2points underworld-isolatedevaluation.",
+      "type": "protocol",
+      "evidence_ids": [
+        "protocol",
+        "structured_extension"
+      ],
+      "allowed_strength": "predeclaredgoal/developmentextension",
+      "forbidden": "goalachieved or confirmationrun"
+    },
+    {
+      "id": "S09",
+      "claim": "Two independent w04 audits of identical outputs give B0/strong/oracle22/25/24 and24/26/26 out of31; neither shows candidate-pool superiority.",
+      "type": "observed_development_sensitivity",
+      "evidence_ids": [
+        "profile_w04_first",
+        "profile_w04_second"
+      ],
+      "allowed_strength": "Separate model-auditor versions, not consensus or heldout confirmation",
+      "forbidden": "selecting favorable labels or reporting oracle as actual method"
+    },
+    {
+      "id": "S10",
+      "claim": "Current selected w04 cores provide no necessary typed-transfer cases; public bindings have almost no ambiguity.",
+      "type": "mechanism_diagnostic",
+      "evidence_ids": [
+        "method_status"
+      ],
+      "allowed_strength": "This developmental sample",
+      "forbidden": "all social datasets lack useful relations"
+    }
+  ],
+  "claim_ids_are_not_contributions": true
+}

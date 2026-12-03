@@ -1,0 +1,58 @@
+\section{Relationship-Conditioned Residual Inference}
+\label{sec:method}
+
+The system starts from an actual language-model profile and records every subsequent change. Its inputs are acquired public records, visible account identities, and the initial output; private biographies and evaluation annotations are unavailable to prediction. We distinguish three operations: representing who said what about whom, composing applicable evidence, and deciding which changes to make. This separation permits a failure to be located before a more elaborate selection model is fitted.
+
+\subsection{Accounts, Mentions, and Typed Relations}
+
+A record contains an author, a hosting account, a parent record, a timestamp, and its complete text. These identities need not identify the person being described. We therefore represent a textual mention by a binding variable with a finite set of publicly plausible accounts and an explicit unknown state. Different atoms share a binding only when the public discourse connects their referents. A third person's attribute cannot be assigned to the host merely because the statement appears on the host's page.
+
+The reader extracts attribute, relation, and shared-context atoms. Each atom retains exact source spans, assertion strength, temporal scope, and a provenance group. An attribute has a free key and value; a relation connects two mention bindings with a possibly historical type. A shared context must explicitly identify the same employment or educational episode. The phrase ``former classmate'' alone does not establish a common university, and a coworker relation alone does not identify a common current employer. Mechanical checks verify source access and exact quotations; they do not certify the reader's interpretation.
+
+For acquaintance ranking, an optional CPU model learns a correction to the actual reader score. Let $p_0(u,v)$ denote the measured baseline judgment and let $\phi_{uv}$ contain only features of acquired public records. The fitted score is
+\begin{equation}
+ p_\theta(u,v)=\sigma\!\left(\operatorname{logit}(\widetilde p_0(u,v))
+                 +\theta^\top\phi_{uv}\right),
+\end{equation}
+where $\widetilde p_0$ is numerically clipped when fitting a nonzero correction. The implementation returns the original value exactly when the correction strength is zero, including endpoints zero and one. Training uses world-balanced logistic loss and regularization; a failed or worse optimization falls back to zero correction. This fallback is an identity property, not a guarantee that a learned nonzero correction improves held-out ranking. The historical diagnostic in Section~\ref{sec:results} tests this distinction.
+
+In the acquisition setting, the policy receives only the currently acquired records and the account identities linked from them. Visiting an account returns all of its posts and all comments on those posts. The visible frontier expands after each visit; outbound comments on an unopened page are not available in advance. The full-archive backend is used by the acquisition API and evaluation, rather than exposed to an online ranking policy.
+
+\subsection{Evidence Composition with Explicit Premises}
+
+The fixed compiler produces candidates from original public atoms. A direct testimony route binds an attribute to its described actor. A transfer route requires an attribute of another actor, an appropriate typed relation, and an explicit shared episode. For a target $u$, a source person $v$, an episode $c$, and an employer $e$, the intended rule has the form
+\begin{align}
+ &\operatorname{Employer}(v,e,I_1,c) \nonumber\\
+ &\quad\land\operatorname{Coworker}(u,v,I_2,c) \nonumber\\
+ &\quad\land\operatorname{SameEmployment}(u,v,I_3,c) \nonumber\\
+ &\qquad\Rightarrow\operatorname{Employer}(u,e,I,c),
+ \label{eq:join}
+\end{align}
+with $I=I_1\cap I_2\cap I_3$. An analogous rule applies to an explicitly shared educational institution episode. A nonempty intersection of possible occurrence windows is insufficient: a definite transfer requires premises that hold throughout a compatible bounded interval. Missing episode linkage, an ambiguous subject, or an uncertain interval remains a condition on the resulting candidate.
+
+Each compiled candidate includes its premise atoms, exact source spans, binding assignments, context hypotheses, temporal qualification, and unresolved assumptions. The strict implementation requires explicit episode agreement. A separately versioned development variant permits an unassigned relation episode to form a conditional candidate with a compatible public shared-context hypothesis. It records the missing link and does not promote it to established support. Former-role aliases retain historical qualification, and conflicting nonempty context assignments are rejected.
+
+The compiler enumerates consistent assignments to shared mention variables. Unknown alternatives remain in their domains, although an unidentified target cannot receive a definite assertion. The implementation uses at most three original premise atoms and examines at most 4,096 binding products per path, reporting any search truncation. A derived conclusion is not recycled as an original premise. Consequently, a claim cannot manufacture evidence for the relation that was used to derive that same claim.
+
+Repeated paths are merged by their conclusion and proof identity. Candidates depending on the same ambiguous mention, relationship premise, or source group receive a common dependency identifier. This bookkeeping exposes correlated errors without treating repeated comments as independent votes. It does not by itself constitute probabilistic joint inference: the current compiler is unlearned, and reader confidence is not assumed calibrated. A learned joint explanation model requires additional intermediate supervision and a separate empirical evaluation.
+
+\subsection{Residual Editing and Its Limits}
+
+Let $B_0$ be the immutable initial profile and let $\mathcal E$ contain proposed additions, replacements, and withdrawals. Every edit names its affected baseline identifiers and acquired evidence. Dependencies specify prerequisite edits; conflicts prevent incompatible replacements, duplicate additions, or mutually exclusive assignments. The final profile is produced by applying a compatible subset $S$ to $B_0$, preserving every unchanged claim object exactly.
+
+The optional edit-learning backend fits world-balanced regularized regression to independently audited utility changes. Its public features include source routes, attribution and time assessments, contradictions, and summaries of relation-conditioned support. Labels must count distinct recovered reference cores and inherited damage, rather than rewarding repeated paraphrases or unrelated correct details. For example, an audit-derived set utility may be written as
+\begin{equation}
+ U(S)=|R(B_S)\setminus R(B_0)|-|R(B_0)\setminus R(B_S)|
+       -\lambda\,\Delta E(S),
+\end{equation}
+where $R$ denotes independently recovered eligible cores and $\Delta E$ the change in false or unsupported definite assertions. These quantities are training or evaluation labels; the predictor cannot query them for a new world. Overlapping core recovery and shared erroneous premises make set utility different from an unrestricted sum of independent edit rewards.
+
+The implemented selection backend maximizes estimated edit advantage less a nonnegative margin over compatible subsets, retaining the empty subset:
+\begin{equation}
+ \widehat S\in\arg\max_{S\in\mathcal F}
+       \sum_{e\in S}(\widehat\Delta_e-\tau),
+ \qquad \varnothing\in\mathcal F .
+\end{equation}
+It searches dependency components of at most 20 edits exactly and uses a disclosed greedy dependency-closure fallback for larger components. Negative-valued prerequisites can remain when required by a useful bundle. Without a fitted policy, the operational fallback is the exact baseline. No V9 edit policy has yet been fitted in the reported development checkpoint.
+
+The empty feasible subset ensures that estimated objective value need not be negative. It does not ensure that true precision, coverage, or F1 cannot decrease after editing. Even a correct addition can change a metric's denominator, and an incorrect replacement can remove an inherited correct fact. We therefore report recovered and lost cores, corrected and introduced errors, and unsupported assertions separately. Safety guarantees from other settings, such as batch reinforcement learning~\citep{laroche2019}, require their own assumptions and do not follow from baseline preservation here.

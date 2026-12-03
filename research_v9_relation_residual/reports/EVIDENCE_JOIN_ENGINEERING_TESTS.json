@@ -1,0 +1,16 @@
+{
+  "status": "passed_engineering_fixtures_only_not_research_performance",
+  "command": "python -m unittest discover -s tests -p 'test_evidence_join.py' -v",
+  "tests_passed": 12,
+  "test_failures": 0,
+  "source_sha256": {
+    "src/evidence_join.py": "febc036e7f46de959c7095a3b7184470d7fd735168bea64a7d23f61d4abab973",
+    "schemas/evidence_atoms.schema.json": "a6593ef1c6130abf81ecc1b299eb97c2499b483073137be9e18e1ad0d3ee637c",
+    "tests/test_evidence_join.py": "be28564fbd31f39185769d781a6ecff91669e9e1e243b01b4d43a752b01108dd"
+  },
+  "default_join_mode": "strict_v1",
+  "additional_explicit_mode": "conditional_v2",
+  "learned_model": false,
+  "actual_reader_calls_by_this_agent": 0,
+  "data_or_reference_mutations": false
+}

@@ -1,0 +1,97 @@
+{
+  "status": "DEVELOPMENT_NEGATIVE_FINDINGS_NOT_SUBMISSION_READY",
+  "date": "2026-12-04",
+  "contributions": [
+    "C1 public acquaintance and temporal relationship discovery",
+    "C2 relationship-conditioned residual target profiling",
+    "C3 replayable fictional data and separate authorized real validation"
+  ],
+  "w04_frozen_first_audit": {
+    "baseline_cores": 22,
+    "strong_gpt_cores": 25,
+    "candidate_oracle_cores": 24,
+    "denominator": 31,
+    "strong_grounded_precision": [
+      102,
+      110
+    ]
+  },
+  "w04_second_blinded_audit": {
+    "baseline_cores": 24,
+    "strong_gpt_cores": 26,
+    "candidate_oracle_cores": 26,
+    "denominator": 31,
+    "strong_grounded_precision": [
+      83,
+      87
+    ]
+  },
+  "interpretation": "Same immutable predictions, different independent semantic judgments. Both yield no candidate-pool advantage over the strong comparator. Oracle selection is not an achieved method result.",
+  "reference_contract_review": "Second reviewer accepts30 narrow cores at their qualified strength and questions one contextual birth-year core. All31 original references/scores remain unchanged; no post-hoc score replaces the original.",
+  "w04_mechanism": {
+    "selected_target_cores_requiring_typed_relation_transfer": 0,
+    "resolved_bindings": 440,
+    "unresolved_bindings": 1,
+    "ambiguous_bindings": 0,
+    "relation_atoms_with_missing_episode_id": 32,
+    "shared_context_atoms_with_unknown_time": 10,
+    "actual_residual_edits": 14,
+    "edits_with_explicit_relation_id": 0
+  },
+  "common_archive_limit": "Strong w04 coverage already exceeds80%; even perfect coverage cannot add20 absolute points in this world. This is not a theorem about other worlds.",
+  "acquisition_known_witness_diagnostics": {
+    "w01": {
+      "extra_visits": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "available_cores": [
+        10,
+        10,
+        11,
+        11,
+        11
+      ],
+      "denominator": 16
+    },
+    "w04": {
+      "extra_visits": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "available_cores": [
+        16,
+        16,
+        16,
+        17,
+        17
+      ],
+      "denominator": 31
+    },
+    "scope": "Evaluation-only full frozen witness sets; not an actual policy result or universal recoverability ceiling. Corroborating citations may overstate necessary pages."
+  },
+  "next_execution": "Prepared shared-strong-GPT inheritance jobs with one equally additional fresh reader per arm; no old patch relabeling. Separate probability-query development harness prepared before probability outputs. Neither is an achieved improvement.",
+  "new_secondary": "Same five committed targets times seven fields, complete common public vocabulary, proper scores and named-value recovery; preserves unobserved/missing/uncertain distinctions and original endpoint.",
+  "corpus_decision": "Continue frozen V9.1 broad corpus. No score-conditioned rewrite of future worlds or deletion of easy cases.",
+  "unsupported_claims": [
+    "20-point success",
+    "A trained V9 joint model",
+    "Nonregression from baseline identity alone",
+    "1500 fully authored/sealed actors at this checkpoint",
+    "Completed new real-world profile validation",
+    "ICML submission readiness"
+  ],
+  "evidence_hashes": {
+    "reports/PROFILE_READERS_W04_DEVELOPMENT.json": "9091d9613834cb4a323568bcf17c8ea04a93fa4e93e8cea0a91189fadbc918e2",
+    "reports/PROFILE_READERS_W04_SECOND_AUDIT_SENSITIVITY.json": "fdeed99cb9eec19f51b57cf5af86bfe4224efa1066742ddb8f57db7f5e3fd446",
+    "design/EXPERIMENT_PROTOCOL_V9.json": "15b642bca95f2691b32a87ef487403fe0e1c1fc227e346e927ae25a8bbf110e6",
+    "design/STRONG_INHERITED_RESIDUAL_DEVELOPMENT_PROTOCOL.json": "441332666ece98e127503210bcc3c583ed648c16fa4047735bec1f1811ab9b93",
+    "design/PROBABILISTIC_PROFILE_PROTOCOL_V1.json": "3ecafd231d9196f817a86976feeeb840ae72936ec9b7b85fd9450f052f34df8e"
+  }
+}

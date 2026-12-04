@@ -1,0 +1,19 @@
+{
+  "circles": 2,
+  "counts": {
+    "circle_12f1c521c4705f52": {
+      "posts": 36,
+      "records": 108
+    },
+    "circle_3da0e49630c11545": {
+      "posts": 36,
+      "records": 108
+    }
+  },
+  "human_validation": "not_performed",
+  "model_latent_audits": 2,
+  "model_public_support_audits": 4,
+  "public_support_scope": "each selected target's exact S2 only",
+  "status": "model_reviewed_development_archive",
+  "targets": 4
+}

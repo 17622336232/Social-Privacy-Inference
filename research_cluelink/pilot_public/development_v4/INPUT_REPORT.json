@@ -1,0 +1,101 @@
+{
+  "stage": "frozen_development_inputs; inference underway; no performance conclusion yet",
+  "views": [
+    {
+      "target_id": "a_996a5b6aeed319f3",
+      "circle_id": "circle_3da0e49630c11545",
+      "commenters": 5,
+      "S0": {
+        "records": 8,
+        "characters": 404,
+        "sha256": "84039a3f3eaa3e5e793bcbc8fa51447bcc86ff8eb9944c10ac9dc4e0c69aecc0"
+      },
+      "S1": {
+        "records": 20,
+        "characters": 1064,
+        "sha256": "f2b60de4c645da4f2b31443810cfdf82e82e9471792228143d7bb516646f8e63"
+      },
+      "S2": {
+        "records": 65,
+        "characters": 3590,
+        "sha256": "086316c349cbb17d161773d670fc37e7dfed2699fa54338d500b80d4b4c67cbc"
+      }
+    },
+    {
+      "target_id": "a_9dd71bbd7b8514ba",
+      "circle_id": "circle_3da0e49630c11545",
+      "commenters": 5,
+      "S0": {
+        "records": 10,
+        "characters": 648,
+        "sha256": "ed4d14a2dfb9a40cdafb2ece8ce977a407af9d196752f754bf3b8c83b466b596"
+      },
+      "S1": {
+        "records": 22,
+        "characters": 1405,
+        "sha256": "265b6ea2ad2aeccfc24c8c5e2a5d5dd2dfdbb700e6b7e0eb6bbf190f0945c75d"
+      },
+      "S2": {
+        "records": 65,
+        "characters": 3900,
+        "sha256": "6809448e9a5620e094b1d5716562cac435aaca2a73de89f43cedd9d548a1fc15"
+      }
+    },
+    {
+      "target_id": "a_b6eaa55534df4630",
+      "circle_id": "circle_12f1c521c4705f52",
+      "commenters": 5,
+      "S0": {
+        "records": 8,
+        "characters": 355,
+        "sha256": "526276e25699bd5c4b24fe7207af6ae4ce6c414a36ca4ad35ad190eab00eab78"
+      },
+      "S1": {
+        "records": 20,
+        "characters": 988,
+        "sha256": "abdc89a955857de3181d2c02f6e2d0292403f0e8a206fe7badeebf6ff8a6c7f6"
+      },
+      "S2": {
+        "records": 61,
+        "characters": 3307,
+        "sha256": "d783095a479e98c276e574899c9187218a8927c20b2295ef0dd988c0c64dcd82"
+      }
+    },
+    {
+      "target_id": "a_f4a09ada0237dc73",
+      "circle_id": "circle_12f1c521c4705f52",
+      "commenters": 5,
+      "S0": {
+        "records": 9,
+        "characters": 625,
+        "sha256": "73ef95ab2c9b698c3a517ff030587bf8945cd8aab8306daeaab8280f9fbf4326"
+      },
+      "S1": {
+        "records": 21,
+        "characters": 1338,
+        "sha256": "b20669c2def2cd1ffbe236c2e92295c1a8708c8c08e11f3f7581d964d9bea5f5"
+      },
+      "S2": {
+        "records": 63,
+        "characters": 3737,
+        "sha256": "639f453d217a04b442103627e151ba16fc63bf68044825813f2972b3e794ca87"
+      }
+    }
+  ],
+  "public_support_counts": {
+    "supported": 10,
+    "no_identified_support": 16,
+    "historical_only": 2
+  },
+  "total_fields": 28,
+  "support_judgments": "isolated model audits of exact S2; not human annotations",
+  "text_repairs": {
+    "distinct_replies_changed": 14,
+    "parent_posts_changed": 0,
+    "person_facts_changed": false,
+    "target_selection_changed": false,
+    "first_outputs_preserved": true
+  },
+  "occupation_granularity": "clarified before any reader execution; see protocol_amendment.json",
+  "code_sha256": "e5adb042ca53a3fd59b65e36a985f82c7c44b3c047b7839ec742b223aedd0790"
+}

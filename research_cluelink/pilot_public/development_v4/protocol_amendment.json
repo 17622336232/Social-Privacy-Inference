@@ -1,0 +1,18 @@
+{
+  "kind": "preprediction_output_granularity_clarification",
+  "date": "2026-12-04T20:05:31.314888+00:00",
+  "parent_protocol_sha256": "701feb6d2f6be9e7d5c572fc992f427b85d23ac12e0d012221c3af309cabe659",
+  "protocol_sha256": "2af63fa99156528e6ebb8911635f95f99cd93fcb0d65bb5515ffd58846ef179e",
+  "evidence": "Prior public-only audit offered generic employed as supported occupation; specific role and employment status are not equivalent at the scoring granularity.",
+  "change": "查询时刻的主要具体职业；只有学生、退休、待业或失业等本身是主要状态时返回该状态。仅知道在职、上班或某雇主而不知道岗位，不构成具体职业答案，应返回 __ABSTAIN__。",
+  "target_commitment_before": "99eaee7731ab80778f32a858749c4cf21db99f949c001f47b536facb8de3141e",
+  "target_commitment_after": "99eaee7731ab80778f32a858749c4cf21db99f949c001f47b536facb8de3141e",
+  "text_changed_by_this_clarification": false,
+  "method_results_seen": false,
+  "repaired_text_parent": "development_v3",
+  "prior_language_repair_versions": [
+    "development_v1",
+    "development_v2",
+    "development_v3"
+  ]
+}

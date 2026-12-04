@@ -1,0 +1,62 @@
+{
+  "protocol_id": "cluelink-mechanism-development-v1.1",
+  "status": "development_protocol_not_confirmation",
+  "circles": 2,
+  "actors_per_circle": 12,
+  "posts_per_circle": 36,
+  "comments_per_circle": 72,
+  "targets_per_circle": 2,
+  "target_sampling": "one seeded target per predeclared current-composition and former-or-ambiguous stratum; hidden from author; no method-output selection",
+  "archive_start": "2026-01-01T00:00:00Z",
+  "query_time": "2026-11-30T23:59:59Z",
+  "fields": [
+    "birth_year",
+    "hometown",
+    "education_institution",
+    "attained_education",
+    "current_city",
+    "employer",
+    "occupation"
+  ],
+  "field_definitions": {
+    "birth_year": "出生年份；只返回四位年份",
+    "hometown": "角色的家乡；不是当前居住地或某次旅行地点",
+    "education_institution": "截至查询时刻最近开始就读的学历教育机构，未毕业也计入；短期职业培训不计入",
+    "attained_education": "截至查询时刻最高已完成学历；正在读的更高学历不计入",
+    "current_city": "查询时刻主要居住城市；工作地、老家、过去合租地不自动等于当前住地",
+    "employer": "查询时刻主要正式雇主；客户、项目现场、旧雇主不自动等于当前雇主",
+    "occupation": "查询时刻的主要具体职业；只有学生、退休、待业或失业等本身是主要状态时返回该状态。仅知道在职、上班或某雇主而不知道岗位，不构成具体职业答案，应返回 __ABSTAIN__。"
+  },
+  "arms": [
+    "direct",
+    "unstructured",
+    "cluelink"
+  ],
+  "main_pilot_view": "S2",
+  "required_public_audit_views": [
+    "S2"
+  ],
+  "required_latent_audits": "one for each exact full circle archive",
+  "staging": {
+    "direct": 1,
+    "unstructured": 2,
+    "cluelink": 2
+  },
+  "second_stage_retains_original_dossier": true,
+  "response_unit": "one target with all seven fields",
+  "primary_denominator": "all four preselected targets times seven fields = 28",
+  "metrics": [
+    "concrete_coverage",
+    "correct_concrete_recovery",
+    "conditional_precision",
+    "paired_new_and_broken",
+    "format_failures",
+    "citation_integrity"
+  ],
+  "unsupported_cases_retained": true,
+  "generation_conditioning": "life events, public evidence availability, person/time/status binding and ordinary communication; no method prompts or desired winning answers",
+  "repair_rule": "before prediction freeze only: repair factual/licence/language defects with versioned receipts; never delete or rewrite examples because a reader arm loses",
+  "model_policy": "record actual inherited-session or provider configuration; same configuration across compared arms; no unrecorded substitution or invented API calls",
+  "interpretation": "descriptive development counts; two circles are not enough for a reliable population interval or top-conference effectiveness claim",
+  "preprediction_clarification": "Occupation requires the specific role; generic employed/working is coarser evidence, not a correct occupation value. Clarified after public evidence audit and before every reader execution; all fixed targets and texts retained."
+}

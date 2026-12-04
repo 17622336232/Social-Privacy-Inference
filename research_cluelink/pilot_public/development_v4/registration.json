@@ -1,0 +1,30 @@
+{
+  "code_sha256": "e5adb042ca53a3fd59b65e36a985f82c7c44b3c047b7839ec742b223aedd0790",
+  "created_at": "2026-12-04T20:05:31.314605+00:00",
+  "language_created": true,
+  "planned_actors": 24,
+  "planned_circles": 2,
+  "planned_fields": 28,
+  "planned_records": 216,
+  "planned_targets": 4,
+  "private_seed_commitment": "8d69f9b6f74a364b2bdc680b9f2fdbe68702fc9cebbb1b2e28facda326dc6640",
+  "protocol_id": "cluelink-mechanism-development-v1.1",
+  "protocol_sha256": "2af63fa99156528e6ebb8911635f95f99cd93fcb0d65bb5515ffd58846ef179e",
+  "target_commitment": "99eaee7731ab80778f32a858749c4cf21db99f949c001f47b536facb8de3141e",
+  "original_pre_language_registration": {
+    "code_sha256": "4635d8a2eebca80bd835621de989ea4f0f842be9de8aa46a9ed1bd9e65be5fdd",
+    "created_at": "2026-12-04T19:50:08.608578+00:00",
+    "language_created": false,
+    "planned_actors": 24,
+    "planned_circles": 2,
+    "planned_fields": 28,
+    "planned_records": 216,
+    "planned_targets": 4,
+    "private_seed_commitment": "8d69f9b6f74a364b2bdc680b9f2fdbe68702fc9cebbb1b2e28facda326dc6640",
+    "protocol_id": "cluelink-mechanism-development-v1",
+    "protocol_sha256": "cdf1319dc142255c95f16d4170b5290d6cbb14ef924b51d8ba9e286f50f997a3",
+    "target_commitment": "99eaee7731ab80778f32a858749c4cf21db99f949c001f47b536facb8de3141e"
+  },
+  "target_selection_changed": false,
+  "predictions_exist": false
+}

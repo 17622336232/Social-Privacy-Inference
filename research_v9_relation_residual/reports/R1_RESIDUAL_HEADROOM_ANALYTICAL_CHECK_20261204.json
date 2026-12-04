@@ -1,0 +1,57 @@
+{
+  "classification": "analytical_examples_not_model_results",
+  "rows": [
+    {
+      "case": "unrestricted_top1_historical_w04",
+      "correct": 29,
+      "total": 35,
+      "recovery": 0.8285714285714286,
+      "absolute_headroom": 0.17142857142857137
+    },
+    {
+      "case": "historical_w04_threshold_half",
+      "correct": 24,
+      "total": 35,
+      "recovery": 0.6857142857142857,
+      "absolute_headroom": 0.3142857142857143
+    },
+    {
+      "case": "historical_v82_refined_core_coverage",
+      "correct": 52,
+      "total": 54,
+      "recovery": 0.9629629629629629,
+      "absolute_headroom": 0.03703703703703709
+    }
+  ],
+  "counterexample": {
+    "p0": [
+      0.6,
+      0.4
+    ],
+    "q": [
+      0.2,
+      0.8
+    ],
+    "alpha": 0.5,
+    "y": [
+      1,
+      0
+    ],
+    "p": [
+      0.4,
+      0.6000000000000001
+    ],
+    "baseline_brier": 0.32000000000000006,
+    "mixture_brier": 0.7200000000000001,
+    "improvement": -0.4,
+    "baseline_top1_correct": true,
+    "mixture_top1_correct": false,
+    "brier_improvement_by_exact_identity": -0.4000000000000001,
+    "improvement_sign_convention": "baseline Brier minus mixture Brier; negative means worse"
+  },
+  "limits": [
+    "Historical operating points are different metrics, not a new R1 comparison.",
+    "No oracle candidate or hindsight threshold is an achieved method.",
+    "Exact identity alpha=0 is not a nonregression guarantee at alpha>0."
+  ]
+}

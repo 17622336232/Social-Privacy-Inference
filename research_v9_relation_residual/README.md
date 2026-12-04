@@ -1,4 +1,20 @@
-# Relationship-conditioned residual inference — V9 / V9.2
+# Relationship-conditioned residual inference — current R1 recovery
+
+## Latest execution status — 2026-12-04
+
+The current **R1 recovery cohort** is separate from the historical V9/V9.2 checkpoints below. Its 1,500-person goal is unchanged: 30 structurally generated worlds, **4 fully authored worlds / 200 actors** (world 04 awaits root verification and independent review), and **2 independently sealed worlds / 100 actors**. Ten post-seal targets define 70 fixed profile queries. These are different counts, not interchangeable dataset sizes.
+
+Four actual C2 logical reader stages have completed: world 02 has initial, evidence and strong outputs; world 01 has its initial output. Root finalization and scoring of the first complete sequence remain pending. **There is no new R1 fitted-method result, no achieved 20-percentage-point gain, no new R1 real-validation result, and no submission-ready paper.** The workspace executor is unavailable (HTTP 502); no failed invocation is counted as a completed execution.
+
+The implemented residual and scenario calibration are research candidates. Static review identifies finite scenario-support limits, an overly coarse global update strength, and correlated evidence already visible to GPT. A per-field correction-utility gate is **proposed, not implemented or evaluated**. Exact baseline fallback does not prove non-regression on unseen worlds.
+
+See [the current aggregate snapshot](reports/RECOVERY_R1_LATEST_STATUS_20261204.json) and [the detailed Chinese scientific review](reports/R1_RESEARCH_REVIEW_20261204.zh-CN.md). The review preserves C1 acquaintances/typed-time relationships, C2 seven-field relation-conditioned residual inference, and C3 dataset plus separately authorized real validation. It distinguishes the current separate C1/C2 evaluations from an unvalidated end-to-end pipeline.
+
+No raw private biographies, seeds, real-owner materials, or unpublished execution outputs are added in this documentation update. The pending R1 language-archive upload is not represented as complete.
+
+## Historical V9 / V9.2 checkpoint text
+
+The text below is preserved from commit ca7957799280d38afd3a06fb2bc9de4633c4717e. Its statements about “current” counts and incomplete implementations describe that historical checkpoint, not the R1 snapshot above. Historical cohorts must not be pooled with the new recovery cohort.
 
 This is an implementation and dataset-reconstruction checkpoint for the Social-Privacy-Inference project. It does **not** report a completed 1,500-person V9 corpus, a 20-point improvement, or a submission-ready ICML paper. See `reports/CORPUS_LANGUAGE_PROGRESS.json` for actual language and independent-audit counts; a registry entry is not a completed person in the corpus.
 

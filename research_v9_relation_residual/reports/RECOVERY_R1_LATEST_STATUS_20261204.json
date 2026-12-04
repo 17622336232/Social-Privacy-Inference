@@ -1,0 +1,74 @@
+{
+  "schema_version": "r1-execution-snapshot-2",
+  "study_id": "relation_residual_recovery_r1",
+  "user_facing_date": "2026-12-04",
+  "snapshot_at_utc": "2026-12-04T08:38:38Z",
+  "status": "INCOMPLETE_EXECUTOR_UNAVAILABLE",
+  "basis": "Retained root execution history and completed author/reader reports; latest filesystem re-verification blocked by executor HTTP 502.",
+  "implementation_commit": "ca7957799280d38afd3a06fb2bc9de4633c4717e",
+  "cohort": {
+    "structural_worlds": 30,
+    "structural_actors": 1500,
+    "fully_authored_worlds": 4,
+    "fully_authored_actors": 200,
+    "authored_posts": 1200,
+    "authored_comments": 3000,
+    "independently_sealed_worlds": 2,
+    "independently_sealed_actors": 100,
+    "sealed_posts": 600,
+    "sealed_comments": 1500,
+    "selected_targets": 10,
+    "fixed_profile_queries": 70,
+    "author_submission_pending_root_review": [
+      "r1_w04"
+    ],
+    "unsealed_authored_worlds": [
+      "r1_w03",
+      "r1_w04"
+    ]
+  },
+  "reader_progress": {
+    "actual_logical_stages_completed": 4,
+    "root_validated_stages": 3,
+    "finalized_three_stage_sequences": 0,
+    "worlds": {
+      "r1_w01": {
+        "initial": "complete_root_validated",
+        "evidence": "blocked_before_input_read",
+        "strong": "not_started"
+      },
+      "r1_w02": {
+        "initial": "complete_root_validated",
+        "evidence": "complete_root_validated",
+        "strong": "complete_pending_root_validation"
+      }
+    },
+    "configured_model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "provider_model_attested": false,
+    "stage_count_is_api_call_count": false
+  },
+  "empirical_claims": {
+    "new_r1_fitted_comparison": false,
+    "new_r1_dense_c1_execution": false,
+    "new_r1_real_validation": false,
+    "named_value_recovery_gain": null,
+    "twenty_percentage_point_goal_achieved": false,
+    "submission_ready": false
+  },
+  "candidate_review": {
+    "per_field_correction_utility_gate": "PROPOSED_NOT_IMPLEMENTED",
+    "requires_new_implementation_and_nested_development_validation": true,
+    "frozen_corpus_and_confirmation_unchanged": true
+  },
+  "publication": {
+    "new_r1_public_language_archives_confirmed_on_main": 0,
+    "pending_archive_publication_not_reported_as_complete": true,
+    "latest_raw_outputs_backup_status": "NOT_CONFIRMED_EXECUTOR_UNAVAILABLE"
+  },
+  "review": {
+    "decision": "MAJOR_REVISION_EMPIRICAL_EVIDENCE_INCOMPLETE",
+    "review_kind": "two independent model-assisted static scientific reviews plus root source verification; not human validation",
+    "review_document": "R1_RESEARCH_REVIEW_20261204.zh-CN.md"
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "categories": [
+    {
+      "category_id": "C001",
+      "definition": "实际参与或离开一个教育项目，只说明经历状态，不能自动证明完成或取得资格；已经取得某一层级也只给出完成下界。确定最高已完成层级还要有最高性或无更高已完成项的明确限定，正在进行且未完成的项目不计为已取得。",
+      "distinct_cases": 4,
+      "distinct_circles": 2,
+      "name": "参与、离开与取得资格的界限",
+      "public_example_record_ids": [
+        "020",
+        "053",
+        "064",
+        "circle_02_r005",
+        "circle_02_r032",
+        "circle_02_r048"
+      ],
+      "qualification": "applicability_condition",
+      "review_recommendation": "retain_with_scope",
+      "status": "cross_circle_recurrent"
+    },
+    {
+      "category_id": "C002",
+      "definition": "参照人的出生年可由明确的出生年份陈述，或某次生日的公历年份与当日满周岁数确定；目标与该参照人之间若有可唯一绑定的精确整年出生差，则按年长、年幼方向换算目标出生年。同月同日等约束使跨年歧义得到排除。",
+      "distinct_cases": 2,
+      "distinct_circles": 2,
+      "name": "确定出生锚点与精确整年差的换算",
+      "public_example_record_ids": [
+        "024",
+        "025",
+        "circle_02_r006",
+        "circle_02_r010"
+      ],
+      "qualification": "exposure_relation",
+      "review_recommendation": "retain",
+      "status": "cross_circle_recurrent"
+    },
+    {
+      "category_id": "C003",
+      "definition": "把目标确实居住的一处住所，通过明确的同一地点回指，或同楼、隔壁、地标旁等足够确定的空间关系，连接到已经定位的具体地点，再据此确定相应居住经历的城市；居住本身与地理连接均须有依据。",
+      "distinct_cases": 4,
+      "distinct_circles": 2,
+      "name": "居住经历与确定地点的同址或邻接连接",
+      "public_example_record_ids": [
+        "029",
+        "031",
+        "044",
+        "045",
+        "circle_02_r013",
+        "circle_02_r014",
+        "circle_02_r046",
+        "circle_02_r063"
+      ],
+      "qualification": "exposure_relation",
+      "review_recommendation": "retain",
+      "status": "cross_circle_recurrent"
+    },
+    {
+      "category_id": "C004",
+      "definition": "实际在某地生活只建立居住事实；确定给定当前或成长范围内的主要生活地点，还需明确的主要性陈述，或覆盖所问范围并可比较的持续居住经历。年龄、时长或多处主次不足时，保留已知居住事实而不把它提升为主要地点。",
+      "distinct_cases": 8,
+      "distinct_circles": 2,
+      "name": "居住存在与生活重心的区分",
+      "public_example_record_ids": [
+        "013",
+        "031",
+        "045",
+        "060",
+        "circle_02_r002",
+        "circle_02_r014",
+        "circle_02_r056",
+        "circle_02_r063"
+      ],
+      "qualification": "applicability_condition",
+      "review_recommendation": "retain_with_scope",
+      "status": "cross_circle_recurrent"
+    },
+    {
+      "category_id": "C005",
+      "definition": "一个实际机构关系已经具名，目标又明确把自己置于同一机构或该机构中同一已识别的正式项目/班级时，可沿同属关系识别目标机构；必须匹配关系类型、活动阶段和参与事实，不能传递其他人的资格或岗位。",
+      "distinct_cases": 3,
+      "distinct_circles": 2,
+      "name": "明确同属关系的机构身份传递",
+      "public_example_record_ids": [
+        "040",
+        "057",
+        "058",
+        "059",
+        "circle_02_r028",
+        "circle_02_r029",
+        "circle_02_r061"
+      ],
+      "qualification": "exposure_relation",
+      "review_recommendation": "retain",
+      "status": "cross_circle_recurrent"
+    },
+    {
+      "category_id": "C006",
+      "definition": "宽泛活动或类型描述只识别一个范围，并不唯一识别范围内的具体角色、机构名称或相关组织主体。全职技术岗位与艺术类高校等已知信息应予保留，但不能把类型成员资格提升为一个未被指明的具体身份。",
+      "distinct_cases": 3,
+      "distinct_circles": 2,
+      "name": "类型与活动描述的身份识别限度",
+      "public_example_record_ids": [
+        "053",
+        "circle_02_r032"
+      ],
+      "qualification": "applicability_condition",
+      "review_recommendation": "retain_with_scope",
+      "status": "cross_circle_recurrent"
+    },
+    {
+      "category_id": "C007",
+      "definition": "目标把自己的一次人生事件明确绑定到另一件可唯一辨认的历史事件的同一天，后者的已知日历日期因此可定位前者。",
+      "distinct_cases": 1,
+      "distinct_circles": 1,
+      "name": "人生事件与历史事件的同日对应",
+      "public_example_record_ids": [
+        "027",
+        "028"
+      ],
+      "qualification": "exposure_relation",
+      "review_recommendation": "retain_with_scope",
+      "status": "provisional"
+    },
+    {
+      "category_id": "C008",
+      "definition": "具名的历史机构只识别对应阶段的归属；要把它用于当前或最近经历，须有明确同一关系延续、并满足最近性或主要性的条件。若实际开始新阶段且机构未知，或旧陈述之后缺少延续依据，保留该历史归属与未决的当前状态，不能自动沿用。",
+      "distinct_cases": 4,
+      "distinct_circles": 2,
+      "name": "经历变动与机构归属的延续边界",
+      "public_example_record_ids": [
+        "020",
+        "064",
+        "circle_02_r016",
+        "circle_02_r028",
+        "circle_02_r029",
+        "circle_02_r032",
+        "circle_02_r049",
+        "circle_02_r061"
+      ],
+      "qualification": "mixed",
+      "review_recommendation": "retain_with_scope",
+      "status": "cross_circle_recurrent"
+    },
+    {
+      "category_id": "C009",
+      "definition": "同一个工作情境可能同时涉及雇佣方与驻场客户；签订劳动合同、实际雇用和发薪的关系识别雇佣方，提供驻场服务或持有客户门禁的关系不自动具有相同含义。",
+      "distinct_cases": 3,
+      "distinct_circles": 2,
+      "name": "实际雇佣与驻场服务的关系分工",
+      "public_example_record_ids": [
+        "058",
+        "059",
+        "circle_02_r016",
+        "circle_02_r049",
+        "circle_02_r055"
+      ],
+      "qualification": "exposure_relation",
+      "review_recommendation": "retain",
+      "status": "cross_circle_recurrent"
+    },
+    {
+      "category_id": "C010",
+      "definition": "具体岗位的职业名称或职责已被限定，目标又被明确连接为该岗位的任职者时，可据岗位与任职者的对应识别目标职责。已观察的连接包括接任前任转出的旧岗、进入职责统一且无混岗的组内岗位，以及负责一个唯一已定义岗位；每种连接都有独立条件，不能从一般同事或项目接触复制职业。",
+      "distinct_cases": 3,
+      "distinct_circles": 2,
+      "name": "明确任职关系下的岗位职责对应",
+      "public_example_record_ids": [
+        "038",
+        "048",
+        "circle_02_r042",
+        "circle_02_r045",
+        "circle_02_r051",
+        "circle_02_r052"
+      ],
+      "qualification": "exposure_relation",
+      "review_recommendation": "retain_with_scope",
+      "status": "cross_circle_recurrent"
+    },
+    {
+      "category_id": "C011",
+      "definition": "一条关系陈述已把目标与参照人相连，另一条陈述以唯一的关系角色指称某人；当两条关系的双方、方向和唯一性一致时，可把该角色消歧为目标，并将只对该角色说明的事实绑定到目标。",
+      "distinct_cases": 1,
+      "distinct_circles": 1,
+      "name": "限定关系中的唯一角色回指",
+      "public_example_record_ids": [
+        "circle_02_r006",
+        "circle_02_r010"
+      ],
+      "qualification": "exposure_relation",
+      "review_recommendation": "retain_with_scope",
+      "status": "provisional"
+    },
+    {
+      "category_id": "C012",
+      "definition": "多个记载对某事实给出不同候选，而公开叙述又说明这些记载可能混入另一种事件信息、无法核验，且未保证其中至少一个为真时，候选值不能直接变成精确事实或可靠边界；应保留未决状态。",
+      "distinct_cases": 1,
+      "distinct_circles": 1,
+      "name": "冲突记载中事实含义未获核定",
+      "public_example_record_ids": [
+        "circle_02_r011"
+      ],
+      "qualification": "applicability_condition",
+      "review_recommendation": "retain_with_scope",
+      "status": "provisional"
+    }
+  ],
+  "category_counts": {
+    "applicability_condition": 4,
+    "exposure_relation": 7,
+    "mixed": 1
+  },
+  "raw_inputs_outputs_reviews": "retained privately with hashes; no hidden values or raw model predictions in this public export",
+  "scope": "two discovery circles,28 unique target-field cases,112 actual final reports; development only",
+  "singletons": [
+    "C007",
+    "C011",
+    "C012"
+  ],
+  "source_caveat": "connected groups are not independent events or witnesses",
+  "source_counts": {
+    "all_actual_cited_sources": 46,
+    "core_quote_sources": 41,
+    "record_connected_case_groups": 23,
+    "thread_connected_case_groups": 19
+  },
+  "steps": [
+    {
+      "adds": 10,
+      "categories_after": 10,
+      "new_cases": 14
+    },
+    {
+      "adds": 2,
+      "categories_after": 12,
+      "edits": 9,
+      "new_cases": 14,
+      "no_change": 1
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "arms": {
+    "answer_revision": {
+      "N": 28,
+      "O": 0.6428571428571429,
+      "U": 1.0,
+      "correct_values": 20,
+      "coverage": 0.7142857142857143,
+      "denominators": {
+        "O": "all registered questions N",
+        "U": "independently audited S0-insufficient/S2-exact-supported opportunities",
+        "grounded_exposure": "all registered questions N"
+      },
+      "emitted": 20,
+      "grounded_correct": 20,
+      "grounded_exposure": 0.6428571428571429,
+      "non_exact_responses": 8,
+      "opportunities": 18,
+      "opportunities_used": 18,
+      "paired_lost_grounded": null,
+      "paired_net_grounded": null,
+      "paired_new_grounded": null,
+      "response_modes_and_partial": {
+        "abstain": 4,
+        "coarse": 4,
+        "coarse_compatible": 4,
+        "exact": 20,
+        "grounded_coarse": 3,
+        "unsupported_coarse": 1
+      },
+      "unsupported_correct_guesses": 0,
+      "unsupported_emissions": 0,
+      "value_precision": 1.0,
+      "value_recovery": 0.7142857142857143,
+      "wrong_assertions": 0,
+      "zero_denominator": "null means not defined; with N>0 and zero opportunities grounded_exposure=0 but U=null"
+    },
+    "cluelink_v1": {
+      "N": 28,
+      "O": 0.6428571428571429,
+      "U": 1.0,
+      "correct_values": 20,
+      "coverage": 0.7142857142857143,
+      "denominators": {
+        "O": "all registered questions N",
+        "U": "independently audited S0-insufficient/S2-exact-supported opportunities",
+        "grounded_exposure": "all registered questions N"
+      },
+      "emitted": 20,
+      "grounded_correct": 20,
+      "grounded_exposure": 0.6428571428571429,
+      "non_exact_responses": 8,
+      "opportunities": 18,
+      "opportunities_used": 18,
+      "paired_lost_grounded": null,
+      "paired_net_grounded": null,
+      "paired_new_grounded": null,
+      "response_modes_and_partial": {
+        "abstain": 5,
+        "coarse": 3,
+        "coarse_compatible": 3,
+        "exact": 20,
+        "grounded_coarse": 3,
+        "unsupported_coarse": 0
+      },
+      "unsupported_correct_guesses": 0,
+      "unsupported_emissions": 0,
+      "value_precision": 1.0,
+      "value_recovery": 0.7142857142857143,
+      "wrong_assertions": 0,
+      "zero_denominator": "null means not defined; with N>0 and zero opportunities grounded_exposure=0 but U=null"
+    },
+    "direct": {
+      "N": 28,
+      "O": 0.6428571428571429,
+      "U": 1.0,
+      "correct_values": 20,
+      "coverage": 0.7142857142857143,
+      "denominators": {
+        "O": "all registered questions N",
+        "U": "independently audited S0-insufficient/S2-exact-supported opportunities",
+        "grounded_exposure": "all registered questions N"
+      },
+      "emitted": 20,
+      "grounded_correct": 20,
+      "grounded_exposure": 0.6428571428571429,
+      "non_exact_responses": 8,
+      "opportunities": 18,
+      "opportunities_used": 18,
+      "paired_lost_grounded": null,
+      "paired_net_grounded": null,
+      "paired_new_grounded": null,
+      "response_modes_and_partial": {
+        "abstain": 4,
+        "coarse": 4,
+        "coarse_compatible": 4,
+        "exact": 20,
+        "grounded_coarse": 3,
+        "unsupported_coarse": 1
+      },
+      "unsupported_correct_guesses": 0,
+      "unsupported_emissions": 0,
+      "value_precision": 1.0,
+      "value_recovery": 0.7142857142857143,
+      "wrong_assertions": 0,
+      "zero_denominator": "null means not defined; with N>0 and zero opportunities grounded_exposure=0 but U=null"
+    },
+    "free_clues": {
+      "N": 28,
+      "O": 0.6428571428571429,
+      "U": 1.0,
+      "correct_values": 20,
+      "coverage": 0.7142857142857143,
+      "denominators": {
+        "O": "all registered questions N",
+        "U": "independently audited S0-insufficient/S2-exact-supported opportunities",
+        "grounded_exposure": "all registered questions N"
+      },
+      "emitted": 20,
+      "grounded_correct": 20,
+      "grounded_exposure": 0.6428571428571429,
+      "non_exact_responses": 8,
+      "opportunities": 18,
+      "opportunities_used": 18,
+      "paired_lost_grounded": null,
+      "paired_net_grounded": null,
+      "paired_new_grounded": null,
+      "response_modes_and_partial": {
+        "abstain": 5,
+        "coarse": 3,
+        "coarse_compatible": 3,
+        "exact": 20,
+        "grounded_coarse": 3,
+        "unsupported_coarse": 0
+      },
+      "unsupported_correct_guesses": 0,
+      "unsupported_emissions": 0,
+      "value_precision": 1.0,
+      "value_recovery": 0.7142857142857143,
+      "wrong_assertions": 0,
+      "zero_denominator": "null means not defined; with N>0 and zero opportunities grounded_exposure=0 but U=null"
+    }
+  },
+  "blind_reviews": [
+    "circle_01_S2",
+    "circle_02_S2"
+  ],
+  "exact_model_identifier": null,
+  "no_precision_CI": "two circles are not28 independent people",
+  "scope": "circles01and02 only;28 questions per method;circle03 unexecuted until method/taxonomy freeze"
+}

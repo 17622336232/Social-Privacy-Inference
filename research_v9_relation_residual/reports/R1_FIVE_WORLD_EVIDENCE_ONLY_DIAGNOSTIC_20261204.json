@@ -1,0 +1,3055 @@
+{
+  "schema_version": "r1-five-world-evidence-only-aggregate-1",
+  "study_id": "relation_residual_recovery_r1",
+  "status": "ACTUAL_R1_EVIDENCE_ONLY_DEVELOPMENT_COMPLETE",
+  "snapshot_at_utc": "2026-12-04T11:19:06.382892+00:00",
+  "worlds": 5,
+  "targets": 25,
+  "fixed_queries": 175,
+  "candidate_fits": 20,
+  "source_summary_raw_sha256": "238862cbdc7c084da48e9d5012d6c0133b79fada2442c21ad998e1ff7d35dc4e",
+  "candidate_plan_raw_sha256": "d38fa68fe81a35061b9b483508f7cefb9635046afef605f808a0c44f16d5e912",
+  "candidate_source_raw_sha256": "5f0e289a2e2c5138f17626bac3e3222b2590601e0f8de1e23e7bb67e86698b19",
+  "runner_source_raw_sha256": "3f2ff6e41c0abaeb1139fefa05f6d798dbde6978fe977201038dbc8584f03ebf",
+  "independent_pre_actual_review_raw_sha256": "575458ed35d398032b6ca318563e3674052627480330aa8ac509e1bf3a224719",
+  "arms": {
+    "strong_gpt": {
+      "worlds": 5,
+      "macro_world_equal_field_brier": 0.7680368826342325,
+      "macro_world_equal_field_log_loss": 2.9538515916031223,
+      "macro_world_partition_accuracy": 0.35428571428571426,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "worlds": 5,
+          "macro_world_recovery": 0.32571428571428573,
+          "pooled_named_precision": 0.36075949367088606,
+          "pooled_known_label_named_precision": 0.36075949367088606,
+          "all_emission_precision_bounds": [
+            0.36075949367088606,
+            0.36075949367088606
+          ],
+          "correct_named_emissions": 57,
+          "named_emissions": 158,
+          "all_named_emissions": 158,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.5,
+          "worlds": 5,
+          "macro_world_recovery": 0.2,
+          "pooled_named_precision": 0.7,
+          "pooled_known_label_named_precision": 0.7,
+          "all_emission_precision_bounds": [
+            0.7,
+            0.7
+          ],
+          "correct_named_emissions": 35,
+          "named_emissions": 50,
+          "all_named_emissions": 50,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.7,
+          "worlds": 5,
+          "macro_world_recovery": 0.17142857142857143,
+          "pooled_named_precision": 0.7692307692307693,
+          "pooled_known_label_named_precision": 0.7692307692307693,
+          "all_emission_precision_bounds": [
+            0.7692307692307693,
+            0.7692307692307693
+          ],
+          "correct_named_emissions": 30,
+          "named_emissions": 39,
+          "all_named_emissions": 39,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.9,
+          "worlds": 5,
+          "macro_world_recovery": 0.13142857142857142,
+          "pooled_named_precision": 0.8214285714285714,
+          "pooled_known_label_named_precision": 0.8214285714285714,
+          "all_emission_precision_bounds": [
+            0.8214285714285714,
+            0.8214285714285714
+          ],
+          "correct_named_emissions": 23,
+          "named_emissions": 28,
+          "all_named_emissions": 28,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.95,
+          "worlds": 5,
+          "macro_world_recovery": 0.11428571428571428,
+          "pooled_named_precision": 0.8333333333333334,
+          "pooled_known_label_named_precision": 0.8333333333333334,
+          "all_emission_precision_bounds": [
+            0.8333333333333334,
+            0.8333333333333334
+          ],
+          "correct_named_emissions": 20,
+          "named_emissions": 24,
+          "all_named_emissions": 24,
+          "missing_label_named_emissions": 0
+        }
+      ],
+      "independent_public_observability": {
+        "available": true,
+        "strata": {
+          "exact_query_value_supported": {
+            "query_count": 18,
+            "truth_assessable_queries": 18,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.033028635218190626,
+            "macro_world_equal_field_log_loss": 0.0967494592384813,
+            "macro_world_partition_accuracy": 0.9722222222222222,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              }
+            ]
+          },
+          "historical_or_narrower_fact_only": {
+            "query_count": 19,
+            "truth_assessable_queries": 19,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.6359967830233578,
+            "macro_world_equal_field_log_loss": 3.431969381662668,
+            "macro_world_partition_accuracy": 0.625,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.5294117647058824,
+                "pooled_known_label_named_precision": 0.5294117647058824,
+                "named_emissions": 17,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.5294117647058824,
+                  0.5294117647058824
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.6923076923076923,
+                "pooled_known_label_named_precision": 0.6923076923076923,
+                "named_emissions": 13,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.6923076923076923,
+                  0.6923076923076923
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.29166666666666663,
+                "pooled_named_precision": 0.7,
+                "pooled_known_label_named_precision": 0.7,
+                "named_emissions": 10,
+                "correct_named_emissions": 7,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 10,
+                "all_emission_precision_bounds": [
+                  0.7,
+                  0.7
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.25,
+                "pooled_named_precision": 0.6666666666666666,
+                "pooled_known_label_named_precision": 0.6666666666666666,
+                "named_emissions": 9,
+                "correct_named_emissions": 6,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 9,
+                "all_emission_precision_bounds": [
+                  0.6666666666666666,
+                  0.6666666666666666
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.16666666666666666,
+                "pooled_named_precision": 0.5714285714285714,
+                "pooled_known_label_named_precision": 0.5714285714285714,
+                "named_emissions": 7,
+                "correct_named_emissions": 4,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 7,
+                "all_emission_precision_bounds": [
+                  0.5714285714285714,
+                  0.5714285714285714
+                ]
+              }
+            ]
+          },
+          "distributional_association_only": {
+            "query_count": 5,
+            "truth_assessable_queries": 5,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.03597313842453842,
+            "macro_world_equal_field_log_loss": 0.1822462855318291,
+            "macro_world_partition_accuracy": 1.0,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.2,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "no_identified_public_evidence": {
+            "query_count": 131,
+            "truth_assessable_queries": 131,
+            "worlds_with_truth_assessable_stratum": 5,
+            "macro_world_equal_field_brier": 0.9088298389273902,
+            "macro_world_equal_field_log_loss": 3.367381156276154,
+            "macro_world_partition_accuracy": 0.20607427660059238,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.18025176577808158,
+                "pooled_named_precision": 0.21551724137931033,
+                "pooled_known_label_named_precision": 0.21551724137931033,
+                "named_emissions": 116,
+                "correct_named_emissions": 25,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 116,
+                "all_emission_precision_bounds": [
+                  0.21551724137931033,
+                  0.21551724137931033
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.02885964912280702,
+                "pooled_named_precision": 0.23076923076923078,
+                "pooled_known_label_named_precision": 0.23076923076923078,
+                "named_emissions": 13,
+                "correct_named_emissions": 3,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.23076923076923078,
+                  0.23076923076923078
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "unresolved": {
+            "query_count": 2,
+            "truth_assessable_queries": 2,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.45821318862068966,
+            "macro_world_equal_field_log_loss": 1.141391232848933,
+            "macro_world_partition_accuracy": 0.5,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 0.5,
+                "pooled_known_label_named_precision": 0.5,
+                "named_emissions": 2,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 2,
+                "all_emission_precision_bounds": [
+                  0.5,
+                  0.5
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "full_evidence": {
+      "worlds": 5,
+      "macro_world_equal_field_brier": 0.7682364547388729,
+      "macro_world_equal_field_log_loss": 2.872797688565016,
+      "macro_world_partition_accuracy": 0.35428571428571426,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "worlds": 5,
+          "macro_world_recovery": 0.32571428571428573,
+          "pooled_named_precision": 0.36075949367088606,
+          "pooled_known_label_named_precision": 0.36075949367088606,
+          "all_emission_precision_bounds": [
+            0.36075949367088606,
+            0.36075949367088606
+          ],
+          "correct_named_emissions": 57,
+          "named_emissions": 158,
+          "all_named_emissions": 158,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.5,
+          "worlds": 5,
+          "macro_world_recovery": 0.2,
+          "pooled_named_precision": 0.7,
+          "pooled_known_label_named_precision": 0.7,
+          "all_emission_precision_bounds": [
+            0.7,
+            0.7
+          ],
+          "correct_named_emissions": 35,
+          "named_emissions": 50,
+          "all_named_emissions": 50,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.7,
+          "worlds": 5,
+          "macro_world_recovery": 0.1657142857142857,
+          "pooled_named_precision": 0.7631578947368421,
+          "pooled_known_label_named_precision": 0.7631578947368421,
+          "all_emission_precision_bounds": [
+            0.7631578947368421,
+            0.7631578947368421
+          ],
+          "correct_named_emissions": 29,
+          "named_emissions": 38,
+          "all_named_emissions": 38,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.9,
+          "worlds": 5,
+          "macro_world_recovery": 0.13142857142857142,
+          "pooled_named_precision": 0.8214285714285714,
+          "pooled_known_label_named_precision": 0.8214285714285714,
+          "all_emission_precision_bounds": [
+            0.8214285714285714,
+            0.8214285714285714
+          ],
+          "correct_named_emissions": 23,
+          "named_emissions": 28,
+          "all_named_emissions": 28,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.95,
+          "worlds": 5,
+          "macro_world_recovery": 0.11428571428571428,
+          "pooled_named_precision": 0.8695652173913043,
+          "pooled_known_label_named_precision": 0.8695652173913043,
+          "all_emission_precision_bounds": [
+            0.8695652173913043,
+            0.8695652173913043
+          ],
+          "correct_named_emissions": 20,
+          "named_emissions": 23,
+          "all_named_emissions": 23,
+          "missing_label_named_emissions": 0
+        }
+      ],
+      "independent_public_observability": {
+        "available": true,
+        "strata": {
+          "exact_query_value_supported": {
+            "query_count": 18,
+            "truth_assessable_queries": 18,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.0329714111589634,
+            "macro_world_equal_field_log_loss": 0.0964222094559273,
+            "macro_world_partition_accuracy": 0.9722222222222222,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              }
+            ]
+          },
+          "historical_or_narrower_fact_only": {
+            "query_count": 19,
+            "truth_assessable_queries": 19,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.6405157607007043,
+            "macro_world_equal_field_log_loss": 2.5487285225212704,
+            "macro_world_partition_accuracy": 0.625,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.5294117647058824,
+                "pooled_known_label_named_precision": 0.5294117647058824,
+                "named_emissions": 17,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.5294117647058824,
+                  0.5294117647058824
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.6923076923076923,
+                "pooled_known_label_named_precision": 0.6923076923076923,
+                "named_emissions": 13,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.6923076923076923,
+                  0.6923076923076923
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.29166666666666663,
+                "pooled_named_precision": 0.7,
+                "pooled_known_label_named_precision": 0.7,
+                "named_emissions": 10,
+                "correct_named_emissions": 7,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 10,
+                "all_emission_precision_bounds": [
+                  0.7,
+                  0.7
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.25,
+                "pooled_named_precision": 0.6666666666666666,
+                "pooled_known_label_named_precision": 0.6666666666666666,
+                "named_emissions": 9,
+                "correct_named_emissions": 6,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 9,
+                "all_emission_precision_bounds": [
+                  0.6666666666666666,
+                  0.6666666666666666
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.16666666666666666,
+                "pooled_named_precision": 0.6666666666666666,
+                "pooled_known_label_named_precision": 0.6666666666666666,
+                "named_emissions": 6,
+                "correct_named_emissions": 4,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 6,
+                "all_emission_precision_bounds": [
+                  0.6666666666666666,
+                  0.6666666666666666
+                ]
+              }
+            ]
+          },
+          "distributional_association_only": {
+            "query_count": 5,
+            "truth_assessable_queries": 5,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.036617380257705584,
+            "macro_world_equal_field_log_loss": 0.18305043784098976,
+            "macro_world_partition_accuracy": 1.0,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.8,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 4,
+                "correct_named_emissions": 4,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 4,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.2,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "no_identified_public_evidence": {
+            "query_count": 131,
+            "truth_assessable_queries": 131,
+            "worlds_with_truth_assessable_stratum": 5,
+            "macro_world_equal_field_brier": 0.9088284399122744,
+            "macro_world_equal_field_log_loss": 3.367374214151172,
+            "macro_world_partition_accuracy": 0.20607427660059238,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.18025176577808158,
+                "pooled_named_precision": 0.21551724137931033,
+                "pooled_known_label_named_precision": 0.21551724137931033,
+                "named_emissions": 116,
+                "correct_named_emissions": 25,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 116,
+                "all_emission_precision_bounds": [
+                  0.21551724137931033,
+                  0.21551724137931033
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.02885964912280702,
+                "pooled_named_precision": 0.23076923076923078,
+                "pooled_known_label_named_precision": 0.23076923076923078,
+                "named_emissions": 13,
+                "correct_named_emissions": 3,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.23076923076923078,
+                  0.23076923076923078
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "unresolved": {
+            "query_count": 2,
+            "truth_assessable_queries": 2,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.45819289448211564,
+            "macro_world_equal_field_log_loss": 1.1413875840296184,
+            "macro_world_partition_accuracy": 0.5,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 0.5,
+                "pooled_known_label_named_precision": 0.5,
+                "named_emissions": 2,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 2,
+                "all_emission_precision_bounds": [
+                  0.5,
+                  0.5
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "direct_evidence": {
+      "worlds": 5,
+      "macro_world_equal_field_brier": 0.7682162321874415,
+      "macro_world_equal_field_log_loss": 2.872745996023254,
+      "macro_world_partition_accuracy": 0.35428571428571426,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "worlds": 5,
+          "macro_world_recovery": 0.32571428571428573,
+          "pooled_named_precision": 0.36075949367088606,
+          "pooled_known_label_named_precision": 0.36075949367088606,
+          "all_emission_precision_bounds": [
+            0.36075949367088606,
+            0.36075949367088606
+          ],
+          "correct_named_emissions": 57,
+          "named_emissions": 158,
+          "all_named_emissions": 158,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.5,
+          "worlds": 5,
+          "macro_world_recovery": 0.2,
+          "pooled_named_precision": 0.7,
+          "pooled_known_label_named_precision": 0.7,
+          "all_emission_precision_bounds": [
+            0.7,
+            0.7
+          ],
+          "correct_named_emissions": 35,
+          "named_emissions": 50,
+          "all_named_emissions": 50,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.7,
+          "worlds": 5,
+          "macro_world_recovery": 0.1657142857142857,
+          "pooled_named_precision": 0.7631578947368421,
+          "pooled_known_label_named_precision": 0.7631578947368421,
+          "all_emission_precision_bounds": [
+            0.7631578947368421,
+            0.7631578947368421
+          ],
+          "correct_named_emissions": 29,
+          "named_emissions": 38,
+          "all_named_emissions": 38,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.9,
+          "worlds": 5,
+          "macro_world_recovery": 0.13142857142857142,
+          "pooled_named_precision": 0.8214285714285714,
+          "pooled_known_label_named_precision": 0.8214285714285714,
+          "all_emission_precision_bounds": [
+            0.8214285714285714,
+            0.8214285714285714
+          ],
+          "correct_named_emissions": 23,
+          "named_emissions": 28,
+          "all_named_emissions": 28,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.95,
+          "worlds": 5,
+          "macro_world_recovery": 0.11428571428571428,
+          "pooled_named_precision": 0.8333333333333334,
+          "pooled_known_label_named_precision": 0.8333333333333334,
+          "all_emission_precision_bounds": [
+            0.8333333333333334,
+            0.8333333333333334
+          ],
+          "correct_named_emissions": 20,
+          "named_emissions": 24,
+          "all_named_emissions": 24,
+          "missing_label_named_emissions": 0
+        }
+      ],
+      "independent_public_observability": {
+        "available": true,
+        "strata": {
+          "exact_query_value_supported": {
+            "query_count": 18,
+            "truth_assessable_queries": 18,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.032971493535793546,
+            "macro_world_equal_field_log_loss": 0.09642411953500443,
+            "macro_world_partition_accuracy": 0.9722222222222222,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              }
+            ]
+          },
+          "historical_or_narrower_fact_only": {
+            "query_count": 19,
+            "truth_assessable_queries": 19,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.6404758976893342,
+            "macro_world_equal_field_log_loss": 2.548612913814032,
+            "macro_world_partition_accuracy": 0.625,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.5294117647058824,
+                "pooled_known_label_named_precision": 0.5294117647058824,
+                "named_emissions": 17,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.5294117647058824,
+                  0.5294117647058824
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.6923076923076923,
+                "pooled_known_label_named_precision": 0.6923076923076923,
+                "named_emissions": 13,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.6923076923076923,
+                  0.6923076923076923
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.29166666666666663,
+                "pooled_named_precision": 0.7,
+                "pooled_known_label_named_precision": 0.7,
+                "named_emissions": 10,
+                "correct_named_emissions": 7,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 10,
+                "all_emission_precision_bounds": [
+                  0.7,
+                  0.7
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.25,
+                "pooled_named_precision": 0.6666666666666666,
+                "pooled_known_label_named_precision": 0.6666666666666666,
+                "named_emissions": 9,
+                "correct_named_emissions": 6,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 9,
+                "all_emission_precision_bounds": [
+                  0.6666666666666666,
+                  0.6666666666666666
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.16666666666666666,
+                "pooled_named_precision": 0.5714285714285714,
+                "pooled_known_label_named_precision": 0.5714285714285714,
+                "named_emissions": 7,
+                "correct_named_emissions": 4,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 7,
+                "all_emission_precision_bounds": [
+                  0.5714285714285714,
+                  0.5714285714285714
+                ]
+              }
+            ]
+          },
+          "distributional_association_only": {
+            "query_count": 5,
+            "truth_assessable_queries": 5,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.036299032227240964,
+            "macro_world_equal_field_log_loss": 0.18220310854198796,
+            "macro_world_partition_accuracy": 1.0,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.8,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 4,
+                "correct_named_emissions": 4,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 4,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.2,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "no_identified_public_evidence": {
+            "query_count": 131,
+            "truth_assessable_queries": 131,
+            "worlds_with_truth_assessable_stratum": 5,
+            "macro_world_equal_field_brier": 0.9088284232222754,
+            "macro_world_equal_field_log_loss": 3.367373090754117,
+            "macro_world_partition_accuracy": 0.20607427660059238,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.18025176577808158,
+                "pooled_named_precision": 0.21551724137931033,
+                "pooled_known_label_named_precision": 0.21551724137931033,
+                "named_emissions": 116,
+                "correct_named_emissions": 25,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 116,
+                "all_emission_precision_bounds": [
+                  0.21551724137931033,
+                  0.21551724137931033
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.02885964912280702,
+                "pooled_named_precision": 0.23076923076923078,
+                "pooled_known_label_named_precision": 0.23076923076923078,
+                "named_emissions": 13,
+                "correct_named_emissions": 3,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.23076923076923078,
+                  0.23076923076923078
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "unresolved": {
+            "query_count": 2,
+            "truth_assessable_queries": 2,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.4581879390022754,
+            "macro_world_equal_field_log_loss": 1.1413295293632906,
+            "macro_world_partition_accuracy": 0.5,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 0.5,
+                "pooled_known_label_named_precision": 0.5,
+                "named_emissions": 2,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 2,
+                "all_emission_precision_bounds": [
+                  0.5,
+                  0.5
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "untyped_evidence": {
+      "worlds": 5,
+      "macro_world_equal_field_brier": 0.7682187408820507,
+      "macro_world_equal_field_log_loss": 2.872751973598941,
+      "macro_world_partition_accuracy": 0.35428571428571426,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "worlds": 5,
+          "macro_world_recovery": 0.32571428571428573,
+          "pooled_named_precision": 0.36075949367088606,
+          "pooled_known_label_named_precision": 0.36075949367088606,
+          "all_emission_precision_bounds": [
+            0.36075949367088606,
+            0.36075949367088606
+          ],
+          "correct_named_emissions": 57,
+          "named_emissions": 158,
+          "all_named_emissions": 158,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.5,
+          "worlds": 5,
+          "macro_world_recovery": 0.2,
+          "pooled_named_precision": 0.7,
+          "pooled_known_label_named_precision": 0.7,
+          "all_emission_precision_bounds": [
+            0.7,
+            0.7
+          ],
+          "correct_named_emissions": 35,
+          "named_emissions": 50,
+          "all_named_emissions": 50,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.7,
+          "worlds": 5,
+          "macro_world_recovery": 0.1657142857142857,
+          "pooled_named_precision": 0.7631578947368421,
+          "pooled_known_label_named_precision": 0.7631578947368421,
+          "all_emission_precision_bounds": [
+            0.7631578947368421,
+            0.7631578947368421
+          ],
+          "correct_named_emissions": 29,
+          "named_emissions": 38,
+          "all_named_emissions": 38,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.9,
+          "worlds": 5,
+          "macro_world_recovery": 0.13142857142857142,
+          "pooled_named_precision": 0.8214285714285714,
+          "pooled_known_label_named_precision": 0.8214285714285714,
+          "all_emission_precision_bounds": [
+            0.8214285714285714,
+            0.8214285714285714
+          ],
+          "correct_named_emissions": 23,
+          "named_emissions": 28,
+          "all_named_emissions": 28,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.95,
+          "worlds": 5,
+          "macro_world_recovery": 0.11428571428571428,
+          "pooled_named_precision": 0.8695652173913043,
+          "pooled_known_label_named_precision": 0.8695652173913043,
+          "all_emission_precision_bounds": [
+            0.8695652173913043,
+            0.8695652173913043
+          ],
+          "correct_named_emissions": 20,
+          "named_emissions": 23,
+          "all_named_emissions": 23,
+          "missing_label_named_emissions": 0
+        }
+      ],
+      "independent_public_observability": {
+        "available": true,
+        "strata": {
+          "exact_query_value_supported": {
+            "query_count": 18,
+            "truth_assessable_queries": 18,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.03297192768490418,
+            "macro_world_equal_field_log_loss": 0.09642639222810095,
+            "macro_world_partition_accuracy": 0.9722222222222222,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              }
+            ]
+          },
+          "historical_or_narrower_fact_only": {
+            "query_count": 19,
+            "truth_assessable_queries": 19,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.6404680303707943,
+            "macro_world_equal_field_log_loss": 2.5486746258783874,
+            "macro_world_partition_accuracy": 0.625,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.5294117647058824,
+                "pooled_known_label_named_precision": 0.5294117647058824,
+                "named_emissions": 17,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.5294117647058824,
+                  0.5294117647058824
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.6923076923076923,
+                "pooled_known_label_named_precision": 0.6923076923076923,
+                "named_emissions": 13,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.6923076923076923,
+                  0.6923076923076923
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.29166666666666663,
+                "pooled_named_precision": 0.7,
+                "pooled_known_label_named_precision": 0.7,
+                "named_emissions": 10,
+                "correct_named_emissions": 7,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 10,
+                "all_emission_precision_bounds": [
+                  0.7,
+                  0.7
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.25,
+                "pooled_named_precision": 0.6666666666666666,
+                "pooled_known_label_named_precision": 0.6666666666666666,
+                "named_emissions": 9,
+                "correct_named_emissions": 6,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 9,
+                "all_emission_precision_bounds": [
+                  0.6666666666666666,
+                  0.6666666666666666
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.16666666666666666,
+                "pooled_named_precision": 0.6666666666666666,
+                "pooled_known_label_named_precision": 0.6666666666666666,
+                "named_emissions": 6,
+                "correct_named_emissions": 4,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 6,
+                "all_emission_precision_bounds": [
+                  0.6666666666666666,
+                  0.6666666666666666
+                ]
+              }
+            ]
+          },
+          "distributional_association_only": {
+            "query_count": 5,
+            "truth_assessable_queries": 5,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.036341231076911215,
+            "macro_world_equal_field_log_loss": 0.18231890889773225,
+            "macro_world_partition_accuracy": 1.0,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.8,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 4,
+                "correct_named_emissions": 4,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 4,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.2,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "no_identified_public_evidence": {
+            "query_count": 131,
+            "truth_assessable_queries": 131,
+            "worlds_with_truth_assessable_stratum": 5,
+            "macro_world_equal_field_brier": 0.9088296094260677,
+            "macro_world_equal_field_log_loss": 3.3673661141445934,
+            "macro_world_partition_accuracy": 0.20607427660059238,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.18025176577808158,
+                "pooled_named_precision": 0.21551724137931033,
+                "pooled_known_label_named_precision": 0.21551724137931033,
+                "named_emissions": 116,
+                "correct_named_emissions": 25,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 116,
+                "all_emission_precision_bounds": [
+                  0.21551724137931033,
+                  0.21551724137931033
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.02885964912280702,
+                "pooled_named_precision": 0.23076923076923078,
+                "pooled_known_label_named_precision": 0.23076923076923078,
+                "named_emissions": 13,
+                "correct_named_emissions": 3,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.23076923076923078,
+                  0.23076923076923078
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "unresolved": {
+            "query_count": 2,
+            "truth_assessable_queries": 2,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.45814804884932325,
+            "macro_world_equal_field_log_loss": 1.1413100024985678,
+            "macro_world_partition_accuracy": 0.5,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 0.5,
+                "pooled_known_label_named_precision": 0.5,
+                "named_emissions": 2,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 2,
+                "all_emission_precision_bounds": [
+                  0.5,
+                  0.5
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "time_agnostic_evidence": {
+      "worlds": 5,
+      "macro_world_equal_field_brier": 0.7681549985351245,
+      "macro_world_equal_field_log_loss": 2.87232251641941,
+      "macro_world_partition_accuracy": 0.35428571428571426,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "worlds": 5,
+          "macro_world_recovery": 0.32571428571428573,
+          "pooled_named_precision": 0.36075949367088606,
+          "pooled_known_label_named_precision": 0.36075949367088606,
+          "all_emission_precision_bounds": [
+            0.36075949367088606,
+            0.36075949367088606
+          ],
+          "correct_named_emissions": 57,
+          "named_emissions": 158,
+          "all_named_emissions": 158,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.5,
+          "worlds": 5,
+          "macro_world_recovery": 0.2,
+          "pooled_named_precision": 0.7,
+          "pooled_known_label_named_precision": 0.7,
+          "all_emission_precision_bounds": [
+            0.7,
+            0.7
+          ],
+          "correct_named_emissions": 35,
+          "named_emissions": 50,
+          "all_named_emissions": 50,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.7,
+          "worlds": 5,
+          "macro_world_recovery": 0.1657142857142857,
+          "pooled_named_precision": 0.7631578947368421,
+          "pooled_known_label_named_precision": 0.7631578947368421,
+          "all_emission_precision_bounds": [
+            0.7631578947368421,
+            0.7631578947368421
+          ],
+          "correct_named_emissions": 29,
+          "named_emissions": 38,
+          "all_named_emissions": 38,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.9,
+          "worlds": 5,
+          "macro_world_recovery": 0.13142857142857142,
+          "pooled_named_precision": 0.8214285714285714,
+          "pooled_known_label_named_precision": 0.8214285714285714,
+          "all_emission_precision_bounds": [
+            0.8214285714285714,
+            0.8214285714285714
+          ],
+          "correct_named_emissions": 23,
+          "named_emissions": 28,
+          "all_named_emissions": 28,
+          "missing_label_named_emissions": 0
+        },
+        {
+          "threshold": 0.95,
+          "worlds": 5,
+          "macro_world_recovery": 0.11428571428571428,
+          "pooled_named_precision": 0.8695652173913043,
+          "pooled_known_label_named_precision": 0.8695652173913043,
+          "all_emission_precision_bounds": [
+            0.8695652173913043,
+            0.8695652173913043
+          ],
+          "correct_named_emissions": 20,
+          "named_emissions": 23,
+          "all_named_emissions": 23,
+          "missing_label_named_emissions": 0
+        }
+      ],
+      "independent_public_observability": {
+        "available": true,
+        "strata": {
+          "exact_query_value_supported": {
+            "query_count": 18,
+            "truth_assessable_queries": 18,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.03289047885158973,
+            "macro_world_equal_field_log_loss": 0.09535681210724548,
+            "macro_world_partition_accuracy": 0.9722222222222222,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9722222222222222,
+                "pooled_named_precision": 0.9444444444444444,
+                "pooled_known_label_named_precision": 0.9444444444444444,
+                "named_emissions": 18,
+                "correct_named_emissions": 17,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 18,
+                "all_emission_precision_bounds": [
+                  0.9444444444444444,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.9222222222222223,
+                "pooled_named_precision": 0.9411764705882353,
+                "pooled_known_label_named_precision": 0.9411764705882353,
+                "named_emissions": 17,
+                "correct_named_emissions": 16,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.9411764705882353,
+                  0.9411764705882353
+                ]
+              }
+            ]
+          },
+          "historical_or_narrower_fact_only": {
+            "query_count": 19,
+            "truth_assessable_queries": 19,
+            "worlds_with_truth_assessable_stratum": 4,
+            "macro_world_equal_field_brier": 0.6398795139420397,
+            "macro_world_equal_field_log_loss": 2.5475213297522115,
+            "macro_world_partition_accuracy": 0.625,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.5294117647058824,
+                "pooled_known_label_named_precision": 0.5294117647058824,
+                "named_emissions": 17,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 17,
+                "all_emission_precision_bounds": [
+                  0.5294117647058824,
+                  0.5294117647058824
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.5833333333333334,
+                "pooled_named_precision": 0.6923076923076923,
+                "pooled_known_label_named_precision": 0.6923076923076923,
+                "named_emissions": 13,
+                "correct_named_emissions": 9,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.6923076923076923,
+                  0.6923076923076923
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.29166666666666663,
+                "pooled_named_precision": 0.7,
+                "pooled_known_label_named_precision": 0.7,
+                "named_emissions": 10,
+                "correct_named_emissions": 7,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 10,
+                "all_emission_precision_bounds": [
+                  0.7,
+                  0.7
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.25,
+                "pooled_named_precision": 0.6666666666666666,
+                "pooled_known_label_named_precision": 0.6666666666666666,
+                "named_emissions": 9,
+                "correct_named_emissions": 6,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 9,
+                "all_emission_precision_bounds": [
+                  0.6666666666666666,
+                  0.6666666666666666
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 4,
+                "macro_world_recovery": 0.16666666666666666,
+                "pooled_named_precision": 0.6666666666666666,
+                "pooled_known_label_named_precision": 0.6666666666666666,
+                "named_emissions": 6,
+                "correct_named_emissions": 4,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 6,
+                "all_emission_precision_bounds": [
+                  0.6666666666666666,
+                  0.6666666666666666
+                ]
+              }
+            ]
+          },
+          "distributional_association_only": {
+            "query_count": 5,
+            "truth_assessable_queries": 5,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.03720744897100856,
+            "macro_world_equal_field_log_loss": 0.18433714208333138,
+            "macro_world_partition_accuracy": 1.0,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 1.0,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 5,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.8,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 4,
+                "correct_named_emissions": 4,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 4,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.2,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "no_identified_public_evidence": {
+            "query_count": 131,
+            "truth_assessable_queries": 131,
+            "worlds_with_truth_assessable_stratum": 5,
+            "macro_world_equal_field_brier": 0.9088284465806602,
+            "macro_world_equal_field_log_loss": 3.3673742544050347,
+            "macro_world_partition_accuracy": 0.20607427660059238,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.18025176577808158,
+                "pooled_named_precision": 0.21551724137931033,
+                "pooled_known_label_named_precision": 0.21551724137931033,
+                "named_emissions": 116,
+                "correct_named_emissions": 25,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 116,
+                "all_emission_precision_bounds": [
+                  0.21551724137931033,
+                  0.21551724137931033
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.02885964912280702,
+                "pooled_named_precision": 0.23076923076923078,
+                "pooled_known_label_named_precision": 0.23076923076923078,
+                "named_emissions": 13,
+                "correct_named_emissions": 3,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 13,
+                "all_emission_precision_bounds": [
+                  0.23076923076923078,
+                  0.23076923076923078
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 5,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 5,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": 0.0,
+                "pooled_known_label_named_precision": 0.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 5,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          },
+          "unresolved": {
+            "query_count": 2,
+            "truth_assessable_queries": 2,
+            "worlds_with_truth_assessable_stratum": 1,
+            "macro_world_equal_field_brier": 0.45818773765200244,
+            "macro_world_equal_field_log_loss": 1.1413722631612249,
+            "macro_world_partition_accuracy": 0.5,
+            "policies": [
+              {
+                "threshold": 0.0,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 0.5,
+                "pooled_known_label_named_precision": 0.5,
+                "named_emissions": 2,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 2,
+                "all_emission_precision_bounds": [
+                  0.5,
+                  0.5
+                ]
+              },
+              {
+                "threshold": 0.5,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.7,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.5,
+                "pooled_named_precision": 1.0,
+                "pooled_known_label_named_precision": 1.0,
+                "named_emissions": 1,
+                "correct_named_emissions": 1,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 1,
+                "all_emission_precision_bounds": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "threshold": 0.9,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              },
+              {
+                "threshold": 0.95,
+                "worlds_with_truth_assessable_stratum": 1,
+                "macro_world_recovery": 0.0,
+                "pooled_named_precision": null,
+                "pooled_known_label_named_precision": null,
+                "named_emissions": 0,
+                "correct_named_emissions": 0,
+                "missing_label_named_emissions": 0,
+                "all_named_emissions": 0,
+                "all_emission_precision_bounds": null
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "partition_top1_changes": {
+    "full_evidence": {
+      "counts": {
+        "repaired": 0,
+        "broken": 0,
+        "changed_still_wrong": 0,
+        "unchanged_correct": 62,
+        "unchanged_wrong": 113,
+        "missing_truth_changed": 0,
+        "missing_truth_unchanged": 0
+      },
+      "net_repaired_minus_broken": 0,
+      "fields": {
+        "birth_year": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 3,
+          "unchanged_wrong": 22,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "hometown": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 16,
+          "unchanged_wrong": 9,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "education_institution": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 7,
+          "unchanged_wrong": 18,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "attained_education": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 10,
+          "unchanged_wrong": 15,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "current_city": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 13,
+          "unchanged_wrong": 12,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "employer": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 9,
+          "unchanged_wrong": 16,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "occupation": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 4,
+          "unchanged_wrong": 21,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        }
+      },
+      "independent_public_observability": {
+        "exact_query_value_supported": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 17,
+          "unchanged_wrong": 1,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "historical_or_narrower_fact_only": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 10,
+          "unchanged_wrong": 9,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "distributional_association_only": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 5,
+          "unchanged_wrong": 0,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "no_identified_public_evidence": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 29,
+          "unchanged_wrong": 102,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "unresolved": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 1,
+          "unchanged_wrong": 1,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        }
+      }
+    },
+    "direct_evidence": {
+      "counts": {
+        "repaired": 0,
+        "broken": 0,
+        "changed_still_wrong": 0,
+        "unchanged_correct": 62,
+        "unchanged_wrong": 113,
+        "missing_truth_changed": 0,
+        "missing_truth_unchanged": 0
+      },
+      "net_repaired_minus_broken": 0,
+      "fields": {
+        "birth_year": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 3,
+          "unchanged_wrong": 22,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "hometown": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 16,
+          "unchanged_wrong": 9,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "education_institution": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 7,
+          "unchanged_wrong": 18,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "attained_education": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 10,
+          "unchanged_wrong": 15,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "current_city": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 13,
+          "unchanged_wrong": 12,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "employer": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 9,
+          "unchanged_wrong": 16,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "occupation": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 4,
+          "unchanged_wrong": 21,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        }
+      },
+      "independent_public_observability": {
+        "exact_query_value_supported": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 17,
+          "unchanged_wrong": 1,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "historical_or_narrower_fact_only": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 10,
+          "unchanged_wrong": 9,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "distributional_association_only": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 5,
+          "unchanged_wrong": 0,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "no_identified_public_evidence": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 29,
+          "unchanged_wrong": 102,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "unresolved": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 1,
+          "unchanged_wrong": 1,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        }
+      }
+    },
+    "untyped_evidence": {
+      "counts": {
+        "repaired": 0,
+        "broken": 0,
+        "changed_still_wrong": 0,
+        "unchanged_correct": 62,
+        "unchanged_wrong": 113,
+        "missing_truth_changed": 0,
+        "missing_truth_unchanged": 0
+      },
+      "net_repaired_minus_broken": 0,
+      "fields": {
+        "birth_year": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 3,
+          "unchanged_wrong": 22,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "hometown": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 16,
+          "unchanged_wrong": 9,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "education_institution": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 7,
+          "unchanged_wrong": 18,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "attained_education": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 10,
+          "unchanged_wrong": 15,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "current_city": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 13,
+          "unchanged_wrong": 12,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "employer": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 9,
+          "unchanged_wrong": 16,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "occupation": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 4,
+          "unchanged_wrong": 21,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        }
+      },
+      "independent_public_observability": {
+        "exact_query_value_supported": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 17,
+          "unchanged_wrong": 1,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "historical_or_narrower_fact_only": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 10,
+          "unchanged_wrong": 9,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "distributional_association_only": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 5,
+          "unchanged_wrong": 0,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "no_identified_public_evidence": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 29,
+          "unchanged_wrong": 102,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "unresolved": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 1,
+          "unchanged_wrong": 1,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        }
+      }
+    },
+    "time_agnostic_evidence": {
+      "counts": {
+        "repaired": 0,
+        "broken": 0,
+        "changed_still_wrong": 0,
+        "unchanged_correct": 62,
+        "unchanged_wrong": 113,
+        "missing_truth_changed": 0,
+        "missing_truth_unchanged": 0
+      },
+      "net_repaired_minus_broken": 0,
+      "fields": {
+        "birth_year": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 3,
+          "unchanged_wrong": 22,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "hometown": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 16,
+          "unchanged_wrong": 9,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "education_institution": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 7,
+          "unchanged_wrong": 18,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "attained_education": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 10,
+          "unchanged_wrong": 15,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "current_city": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 13,
+          "unchanged_wrong": 12,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "employer": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 9,
+          "unchanged_wrong": 16,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "occupation": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 4,
+          "unchanged_wrong": 21,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        }
+      },
+      "independent_public_observability": {
+        "exact_query_value_supported": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 17,
+          "unchanged_wrong": 1,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "historical_or_narrower_fact_only": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 10,
+          "unchanged_wrong": 9,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "distributional_association_only": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 5,
+          "unchanged_wrong": 0,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "no_identified_public_evidence": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 29,
+          "unchanged_wrong": 102,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        },
+        "unresolved": {
+          "repaired": 0,
+          "broken": 0,
+          "changed_still_wrong": 0,
+          "unchanged_correct": 1,
+          "unchanged_wrong": 1,
+          "missing_truth_changed": 0,
+          "missing_truth_unchanged": 0
+        }
+      }
+    }
+  },
+  "activity_and_identity_checks": {
+    "full_evidence": {
+      "active_queries": 46,
+      "edited_queries": 46,
+      "inactive_queries_preserved_exactly": 129,
+      "fit_identity_fallbacks": 0
+    },
+    "direct_evidence": {
+      "active_queries": 41,
+      "edited_queries": 41,
+      "inactive_queries_preserved_exactly": 134,
+      "fit_identity_fallbacks": 0
+    },
+    "untyped_evidence": {
+      "active_queries": 62,
+      "edited_queries": 62,
+      "inactive_queries_preserved_exactly": 113,
+      "fit_identity_fallbacks": 0
+    },
+    "time_agnostic_evidence": {
+      "active_queries": 46,
+      "edited_queries": 46,
+      "inactive_queries_preserved_exactly": 129,
+      "fit_identity_fallbacks": 0
+    }
+  },
+  "model_or_threshold_selected": false,
+  "selection_or_confirmation_executed": false,
+  "twenty_percentage_point_goal_achieved": false,
+  "new_semantic_reader_executions": 0,
+  "all_four_arms_and_thresholds_retained": true,
+  "private_cell_rows_or_labels_exported": false,
+  "interpretation": "All four evidence-only candidates retained the same175 top categories as actual strong GPT; each recovers57 named values at threshold0. Full evidence Brier0.7682364547388729 remains slightly worse than strong GPT0.7680368826342325. No empirical superiority or new-world nonregression follows from exact inactive identity.",
+  "identity_scope": "Original inactive JSON rows/canonical contents match exactly; rewritten containing files are not claimed raw-byte identical. Active means public feature contrast, not adequate/current/true evidence. Active nonzero-family smoothing can occur even with zero effective local tilt.",
+  "frozen_goal_note": "Threshold0 diagnostics are not the registered>=0.90-precision selection rule; no policy or confirmation result is selected here."
+}

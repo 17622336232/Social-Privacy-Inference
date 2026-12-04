@@ -1,12 +1,12 @@
 {
-  "schema_version": "r1-execution-snapshot-4",
+  "schema_version": "r1-execution-snapshot-5",
   "study_id": "relation_residual_recovery_r1",
   "user_facing_date": "2026-12-04",
-  "snapshot_at_utc": "2026-12-04T10:35:12.191945+00:00",
-  "status": "INCOMPLETE_EXECUTOR_RESTORED_WORK_RESUMED",
-  "basis": "Restored exact retained outputs, four independently sealed fictional archives, three actual scored GPT sequences and retained core/scenario/utility whole-world development fits.",
+  "snapshot_at_utc": "2026-12-04T11:28:25.603024+00:00",
+  "status": "INCOMPLETE_FIVE_WORLD_DEVELOPMENT_COMPLETE",
+  "basis": "Five fully authored and independently sealed fictional archives; all five actual C2 reader sequences, original core/scenario/utility fits, new evidence-only fits, and separate dense C1 development comparison are complete.",
   "implementation_commit": "ca7957799280d38afd3a06fb2bc9de4633c4717e",
-  "previous_public_commit": "c21b26983f38d6556f9a95c3e9c986aa30fcc18e",
+  "previous_public_commit": "aaadaec7fade583d8174104fcfb9b01492426cff",
   "cohort": {
     "structural_worlds": 30,
     "structural_actors": 1500,
@@ -14,26 +14,29 @@
     "fully_authored_actors": 250,
     "authored_posts": 1500,
     "authored_comments": 3750,
-    "independently_sealed_worlds": 4,
-    "independently_sealed_actors": 200,
-    "sealed_posts": 1200,
-    "sealed_comments": 3000,
-    "selected_targets": 20,
-    "fixed_profile_queries": 140,
-    "unsealed_authored_worlds": [
-      "r1_w05"
+    "independently_sealed_worlds": 5,
+    "independently_sealed_actors": 250,
+    "sealed_posts": 1500,
+    "sealed_comments": 3750,
+    "selected_targets": 25,
+    "fixed_profile_queries": 175,
+    "unsealed_authored_worlds": [],
+    "partial_author_worlds": [
+      "r1_w06",
+      "r1_w07"
     ],
-    "partial_author_worlds": [],
     "partial_authorship_not_counted_as_complete_actors": true
   },
   "reader_progress": {
     "original_actual_logical_stages_recovered": 4,
     "original_raw_outputs_match_observed_hashes": true,
-    "finalized_three_stage_sequences": 3,
+    "finalized_three_stage_sequences": 5,
     "scored_development_worlds": [
       "r1_w01",
       "r1_w02",
-      "r1_w03"
+      "r1_w03",
+      "r1_w04",
+      "r1_w05"
     ],
     "world01_original_initial_preserved_but_excluded_due_to_changed_metadata": true,
     "new_fresh_initial_jobs_started": [
@@ -45,8 +48,11 @@
     "reasoning_effort": "low",
     "provider_model_attested": false,
     "stage_count_is_api_call_count": false,
-    "current_incomplete_sequence": "r1_w04",
-    "scored_fixed_queries": 105
+    "current_incomplete_sequence": null,
+    "scored_fixed_queries": 175,
+    "accepted_c2_logical_stages": 15,
+    "completed_separate_c1_logical_contexts": 5,
+    "selection_and_confirmation_locked": true
   },
   "first_baseline": {
     "report": "R1_W02_ACTUAL_BASELINE_20261204.json",
@@ -69,11 +75,12 @@
   },
   "empirical_claims": {
     "new_r1_fitted_comparison": true,
-    "new_r1_dense_c1_execution": false,
+    "new_r1_dense_c1_execution": true,
     "new_r1_real_validation": false,
     "named_value_recovery_gain": {
-      "threshold_zero_scenario_gate": 0.01904761904761905,
-      "threshold_zero_utility_gate": 0.009523809523809525,
+      "threshold_zero_scenario_gate": 0.0,
+      "threshold_zero_utility_gate": 0.0,
+      "threshold_zero_evidence_only": 0.0,
       "confirmation_gain": null
     },
     "twenty_percentage_point_goal_achieved": false,
@@ -87,16 +94,22 @@
   },
   "candidate_review": {
     "per_field_correction_utility_gate": "IMPLEMENTED_INDEPENDENTLY_REVIEWED_ACTUAL_NESTED_DEVELOPMENT_COMPLETE",
-    "worlds": 3,
+    "worlds": 5,
     "new_implementation_and_nested_development_validation_complete": true,
     "frozen_corpus_and_confirmation_unchanged": true,
-    "result_report": "R1_THREE_WORLD_METHOD_DIAGNOSTIC_20261204.json",
-    "further_method_improvement_needed": true
+    "result_report": "R1_FIVE_WORLD_METHOD_DIAGNOSTIC_20261204.json",
+    "further_method_improvement_needed": true,
+    "evidence_only_residual": "IMPLEMENTED_INDEPENDENTLY_REVIEWED_FIVE_WORLD_DEVELOPMENT_COMPLETE",
+    "evidence_only_report": "R1_FIVE_WORLD_EVIDENCE_ONLY_DIAGNOSTIC_20261204.json",
+    "evidence_only_engineering_checks_passed": 9,
+    "evidence_only_actual_fits": 20,
+    "evidence_only_full_inactive_rows_exactly_preserved": 129,
+    "evidence_only_top_category_changes": 0
   },
   "publication": {
-    "sealed_fictional_public_archives_in_this_release": 4,
+    "sealed_fictional_public_archives_in_this_release": 5,
     "raw_private_truth_seeds_logs_and_real_materials_included": false,
-    "completed_private_checkpoint": "0008",
+    "completed_private_checkpoint": "0010",
     "checkpoint_all_hashes_verified": true,
     "checkpoint_persistence_succeeded": true
   },
@@ -105,5 +118,41 @@
     "review_kind": "two independent model-assisted static scientific reviews plus root source verification; not human validation",
     "review_document": "R1_RESEARCH_REVIEW_20261204.zh-CN.md"
   },
-  "current_three_world_diagnostic": "R1_THREE_WORLD_METHOD_DIAGNOSTIC_20261204.json"
+  "current_five_world_diagnostics": {
+    "original_method_families": "R1_FIVE_WORLD_METHOD_DIAGNOSTIC_20261204.json",
+    "evidence_only_family": "R1_FIVE_WORLD_EVIDENCE_ONLY_DIAGNOSTIC_20261204.json",
+    "acquaintance_c1": "R1_FIVE_WORLD_C1_DIAGNOSTIC_20261204.json",
+    "public_feature_activity": "R1_FIVE_WORLD_PUBLIC_FEATURE_ACTIVITY_20261204.json",
+    "source_coverage_review": "R1_CANDIDATE_COVERAGE_REVIEW_20261204.md",
+    "plain_language_explanation": "R1_FIVE_WORLD_PROGRESS_20261204.zh-CN.md"
+  },
+  "historical_three_world_diagnostic": "R1_THREE_WORLD_METHOD_DIAGNOSTIC_20261204.json",
+  "current_c2_summary": {
+    "worlds": 5,
+    "targets": 25,
+    "fixed_queries": 175,
+    "strong_correct_named_values": 57,
+    "original_full_residual_correct_named_values": 42,
+    "scenario_gate_correct_named_values": 57,
+    "utility_gate_correct_named_values": 57,
+    "evidence_only_correct_named_values": 57,
+    "all_full_candidates_worse_brier_than_strong": true,
+    "public_relation_active_queries": 8,
+    "public_feature_inactive_queries": 129,
+    "not_confirmatory": true
+  },
+  "current_c1_summary": {
+    "ordered_pairs": 1225,
+    "typed_role_time_cells": 19600,
+    "latent_positive_acquaintance_pairs": 212,
+    "gpt_true_positives_at_half": 24,
+    "gpt_false_positives_at_half": 0,
+    "residual_true_positives_at_half": 58,
+    "residual_false_positives_at_half": 24,
+    "gpt_target_macro_average_precision": 0.4387054777342969,
+    "residual_target_macro_average_precision": 0.5271596218251158,
+    "typed_role_learner_fitted": false,
+    "online_acquisition_evaluated": false,
+    "fed_into_current_c2": false
+  }
 }

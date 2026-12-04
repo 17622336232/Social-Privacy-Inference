@@ -1,0 +1,108 @@
+{
+  "status": "PUBLIC_INPUT_FEATURE_ACTIVITY_DIAGNOSTIC_NOT_NEW_PREDICTIONS",
+  "query_count": 175,
+  "worlds": [
+    {
+      "allocation": "r1_w01",
+      "public_observations": 24,
+      "scenario_count": 16,
+      "query_counts": {
+        "neither": 20,
+        "direct_only": 13,
+        "relation_only": 2
+      },
+      "packet_raw_sha256": "e300152bdf2b088806749f5d1ed1739798ea7cb4253aed51b78708edea7d5303"
+    },
+    {
+      "allocation": "r1_w02",
+      "public_observations": 24,
+      "scenario_count": 16,
+      "query_counts": {
+        "neither": 23,
+        "both": 2,
+        "direct_only": 9,
+        "relation_only": 1
+      },
+      "packet_raw_sha256": "b130a9f2828e1cecd27c144857b4d9d54453e54eab115a8e19d57dd1d2a01b69"
+    },
+    {
+      "allocation": "r1_w03",
+      "public_observations": 24,
+      "scenario_count": 20,
+      "query_counts": {
+        "neither": 18,
+        "direct_only": 14,
+        "relation_only": 2,
+        "both": 1
+      },
+      "packet_raw_sha256": "5ab56e093ef03a4507d4298bac63e7b24e5b45496258f8be41ca338bbc281b6e"
+    },
+    {
+      "allocation": "r1_w04",
+      "public_observations": 19,
+      "scenario_count": 20,
+      "query_counts": {
+        "neither": 33,
+        "direct_only": 2
+      },
+      "packet_raw_sha256": "cf10fd03a3ae88c2d68e6a1115144eb1ae9fc0cfb34076acd2bd21ae8f0b1257"
+    },
+    {
+      "allocation": "r1_w05",
+      "public_observations": 13,
+      "scenario_count": 22,
+      "query_counts": {
+        "neither": 35
+      },
+      "packet_raw_sha256": "0515510860aac31ffcc3390ab1a501007cf2ea5490ecb06fb0e748d28d88104c"
+    }
+  ],
+  "counts": {
+    "neither": 129,
+    "direct_only": 38,
+    "relation_only": 5,
+    "both": 3
+  },
+  "by_field": {
+    "birth_year": {
+      "neither": 20,
+      "relation_only": 2,
+      "both": 1,
+      "direct_only": 2
+    },
+    "hometown": {
+      "direct_only": 7,
+      "neither": 18
+    },
+    "education_institution": {
+      "neither": 17,
+      "direct_only": 6,
+      "relation_only": 1,
+      "both": 1
+    },
+    "attained_education": {
+      "direct_only": 4,
+      "neither": 21
+    },
+    "current_city": {
+      "direct_only": 8,
+      "neither": 16,
+      "relation_only": 1
+    },
+    "employer": {
+      "direct_only": 6,
+      "relation_only": 1,
+      "neither": 17,
+      "both": 1
+    },
+    "occupation": {
+      "direct_only": 5,
+      "neither": 20
+    }
+  },
+  "definition": "Positive-prior scenario public feature has nonconstant values over a query full ontology. Uses original full core compiler without fitted coefficients or training-label marginals. Direct/relationship refer to implemented incremental channels; these indicators do not measure all information in raw text or inherited GPT.",
+  "gold_labels_used": false,
+  "private_query_rows_exported": false,
+  "inference": "Sparse active relation features can limit this implemented proposal family; no causal performance or recoverability conclusion is inferred from counts alone.",
+  "frozen_compiler_raw_sha256": "4e71f0c75a238e094dffab6e952d8ad0e80811cbc878e5b873ce89d57f8d32b9"
+}

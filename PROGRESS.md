@@ -1,3 +1,15 @@
+# 2026-12-05：第二轮开发已登记，先修复数据支持结构
+
+当前起点为 `e030828`。已核查旧公开语料、冻结哈希和12个视图的一致性；旧私有真值和20阶段原答不在本工作区，尚未重新评分旧结果。旧先导仍是三法10/28、零净增益。
+
+- 代码核查确认：出生年份无披露许可；同雇主/合租为主要预置连接；生活史过于同构；冻结门槛未检验可回答性和跨源必要性；有职业原文位于对应目标S2之外。
+- 已核读SynthPAI、MuSiQue、HotpotQA等一次源，明确分开世界真值、公开支持、方法表现与粒度。
+- 新协议登记3圈×8角色×2目标=42问题，所有数据先构建和审核，再冻结并比较。前两圈发现开发，第三圈类别迁移开发；这是支持条件化诊断样本，非自然曝光率估计。
+- 生活史与文字由分开的新会话生成，实际生成已启动；本里程碑尚无新推断结果。不会按Direct是否答错修正式测试。
+- 当前章程：[development_v2/CHARTER_zh.md](research_cluelink/development_v2/CHARTER_zh.md)；[代码核查](research_cluelink/development_v2/CODE_AUDIT_zh.md)；[文献与属性](research_cluelink/development_v2/LITERATURE_AND_ATTRIBUTES_zh.md)；[协议](research_cluelink/development_v2/protocol.json)。
+
+---
+
 ## 2026-12-05：中文ACL工作稿与交接材料完成
 
 - 最终中文稿v5：10页、无附录，含数据构造、SocialClue、ClueLink、真实先导与明确待填的主研究。

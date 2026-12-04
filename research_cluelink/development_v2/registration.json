@@ -1,0 +1,25 @@
+{
+  "protocol_sha256": "cb130e3ac7cec86b1d07d1cf87c1be85f4ffe362f6ffd417cefc0b80fd516a99",
+  "created_at_host_utc": "2026-12-04T21:41:00.939154+00:00",
+  "client_date": "2026-12-05",
+  "author_job_sha256": {
+    "circle_03_latent.json": "a68262978d627df4de371180a2f9a2880d8cbd45c9eb3d1eba05776101283ba5",
+    "circle_02_latent.json": "20f673040eb954919fbae88fa66a02e9581fa9aca0eca75a4e6cf433ab1554e7",
+    "circle_01_latent.json": "efd4adaecb1a2af1195bffbb46f149067bbbdc767ab0a19ad9695acad2b14ece"
+  },
+  "target_ids_predefined": {
+    "circle_01": [
+      "circle_01_a1",
+      "circle_01_a2"
+    ],
+    "circle_02": [
+      "circle_02_a1",
+      "circle_02_a2"
+    ],
+    "circle_03": [
+      "circle_03_a1",
+      "circle_03_a2"
+    ]
+  },
+  "prediction_started": false
+}

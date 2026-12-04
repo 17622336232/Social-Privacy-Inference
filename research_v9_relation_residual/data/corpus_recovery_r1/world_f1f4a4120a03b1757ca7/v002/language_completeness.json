@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "errors": [],
+  "records": 1050,
+  "unique_texts": 1050,
+  "length": {
+    "min": 5,
+    "max": 63,
+    "total": 34218
+  },
+  "repeated_text_diagnostics": [],
+  "semantic_status": "Mechanical completeness only; naturalness, independent voice, consistency, support and templating require independent audit",
+  "study_id": "relation_residual_recovery_r1",
+  "corpus_version": "v9.2-heterogeneous-histories-and-speaker-disclosure-1",
+  "actual_model_authorship_verified": false,
+  "scope": "Mechanical completeness only; actual authorship and two independent full semantic audits remain required"
+}

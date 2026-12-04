@@ -1,0 +1,30 @@
+{
+  "schema_version": "r1-public-language-release-1",
+  "study_id": "relation_residual_recovery_r1",
+  "world_id": "world_f1f4a4120a03b1757ca7",
+  "language_version": "v002",
+  "allocation_role": "one_use_selection",
+  "classification": "fictional_public_language_only",
+  "status": "FULL_LANGUAGE_AND_TWO_INDEPENDENT_MODEL_AUDITS_PASSED",
+  "archive_sha256": "9b48ce2865888e2f723f7550a73b3604deddfae59351b38103126377718bdc7f",
+  "archive_raw_sha256": "8d3a6d2ca7354ea7c73c15886d628117428fd7deb1a9b87e0f637032c19463a6",
+  "language_seal_canonical_sha256": "2b7890e0cbbe965d3ee468435e5d964ad58cf334e4f581636551d0e28f29905c",
+  "counts": {
+    "actors_with_authored_records": 50,
+    "posts": 300,
+    "comments": 750
+  },
+  "public_audit_cells": 350,
+  "latent_consistency": "passed",
+  "public_only_support": "passed",
+  "human_validation_claimed": false,
+  "configured_author_and_auditor_model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "provider_model_attested": false,
+  "metadata_provenance": "The complete original independent audits are retained. Three pretarget language conflicts were repaired without target predictions or score feedback; both original independent auditors reread bounded exact revisions in their own retained contexts. Initial fresh scope and subsequent nonfresh continuations are explicit. One public-audit receipt required a separate root metadata wrapper aliasing its recorded initial_fork_turns to the legacy validator field; the original receipt remains unchanged. No new fresh audit is claimed by that wrapper.",
+  "public_fields_only": true,
+  "private_truth_seeds_execution_logs_and_real_materials_included": false,
+  "targets_selected": false,
+  "target_predictions_executed": false,
+  "evaluation_or_performance_claim": false
+}

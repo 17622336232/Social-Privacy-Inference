@@ -1,0 +1,61 @@
+{
+  "schema_version": "r1-public-completion-runner-root-freeze-1",
+  "status": "ROOT_REVIEWED_COMPLETION_INGESTION_AND_FIXED_FITTING_FREEZE",
+  "created_at": "2026-12-04T12:48:37.458738+00:00",
+  "reviewed_files_raw_sha256": {
+    "src/run_recovery_r1_public_completion_development.py": "4c2bd3ebe499d1c55618deb21a8817900f95d43883bfbefb5f1635cb9e150ccb",
+    "tests/test_recovery_r1_public_completion_development.py": "6516a4ebd7984d3cf206c01949980bc2854e4492a0586e8990bd626169d59ba4",
+    "tests/test_public_completion_runner_review_r1.py": "3e9fe3d20f5c939422e4c271ad140737585ca1a9152d25701a97b7b335d9ec44",
+    "design/recovery_r1/PUBLIC_COMPLETION_DEVELOPMENT_RUNNER_V1.md": "ad031bfacb97a9394ea906d8eb097c311b9b6d4b87fb1a5a2ef54303b7d89441",
+    "reports/R1_PUBLIC_COMPLETION_RUNNER_IMPLEMENTATION_20261204.md": "a8d92fbfabb5148e682083c386a4fd54d561a8e8170db767109d77477b33b7ee",
+    "reports/R1_PUBLIC_COMPLETION_RUNNER_REVIEW_20261204.md": "a12d73c0a3b97cd2c8709aed3c8238e04cec93efc2733f00160eebe85c4a6555"
+  },
+  "fixed_source_bindings": {
+    "src/public_pair_completion_r1.py": "6cc8a28f084dd5190b3c5dcb7230739771c21a1d3db63695bc12ac40f5fea52b",
+    "src/prepare_v92_reader_sequence.py": "f867ecefd60915ee0a2a3d7542c555ee0f2274e2ea225c3c862eec06a12510ec",
+    "src/typed_temporal_residual_v92.py": "4e71f0c75a238e094dffab6e952d8ad0e80811cbc878e5b873ce89d57f8d32b9",
+    "src/attribute_query_evaluation.py": "4ae7dc5808f620d3d6ca94fcb19d486aa661081b17aa5e41f1c3ed91648c84f2",
+    "src/attribute_query_v92.py": "feeec0b981a8319724622451b4fd0ca8f2c6e83e312c4352157ebae170c14877",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021",
+    "src/run_recovery_r1_development.py": "95630ca86efe7accbcfa46e9cca847215371989e6ee40b475165623698b8da71",
+    "src/recovery_r1_evaluation.py": "f47083ca15d88635413ec4bfb57a5f9c3db27b189c45ea97106a3cbe0f94eaf2",
+    "src/evidence_only_residual_r1.py": "5f0e289a2e2c5138f17626bac3e3222b2590601e0f8de1e23e7bb67e86698b19",
+    "src/run_recovery_r1_evidence_only_development.py": "3f2ff6e41c0abaeb1139fefa05f6d798dbde6978fe977201038dbc8584f03ebf",
+    "src/corpus_audit.py": "701f04dcee0d1150998cf59545f112a7fa15decf1558ee05f08972f2ba198a8a",
+    "src/recovery_r1_public_audit.py": "68f8832a9025486a60c855c29de4a16568ea6e06277abee6a0456a61390a7e71",
+    "design/recovery_r1/EVIDENCE_ONLY_RESIDUAL_CANDIDATE.md": "d38fa68fe81a35061b9b483508f7cefb9635046afef605f808a0c44f16d5e912",
+    "design/recovery_r1/PUBLIC_PAIR_COMPLETION_V1.md": "8b9a720b504d376b837f8bbbe931615fa0f79ef78a16041a26c47e50f895d342",
+    "design/recovery_r1/ROOT_PUBLIC_PAIR_COMPLETION_FREEZE_20261204.json": "7c67e0636a22b9c1755e9621ba1c1be5b2f189a059ea0b997f333d88f00bed1a",
+    "design/recovery_r1/PUBLIC_COMPLETION_DEVELOPMENT_RUNNER_V1.md": "ad031bfacb97a9394ea906d8eb097c311b9b6d4b87fb1a5a2ef54303b7d89441",
+    "src/run_recovery_r1_public_completion_development.py": "4c2bd3ebe499d1c55618deb21a8817900f95d43883bfbefb5f1635cb9e150ccb"
+  },
+  "root_review_scope": "Read complete new runner, implementation and independent tests, plan and both reports; traced complete original revalidator, added finalizer and unchanged evidence-only LOO loop. Inspected retained10-test output and exact source hashes.",
+  "independent_review_decision": "PASS_WITH_STATED_STATIC_AND_FIXTURE_SCOPE",
+  "independent_tests_passed": 10,
+  "actual_new_sequence_fits_before_freeze": 0,
+  "actual_new_comparison_scoring_before_freeze": 0,
+  "new_complete_three_stage_sequences_at_freeze": 1,
+  "actual_fit_requirements": "All five original and added chains and global isolation must pass the unchanged manifested entry before any fitting.",
+  "allocations": [
+    "r1_w01",
+    "r1_w02",
+    "r1_w03",
+    "r1_w04",
+    "r1_w05"
+  ],
+  "fixed_queries": 175,
+  "primary": "full_evidence versus actual new matched strong",
+  "controls": [
+    "direct_evidence",
+    "untyped_evidence",
+    "time_agnostic_evidence"
+  ],
+  "planned_candidate_fits": 20,
+  "old_results_replaced": false,
+  "selection_confirmation_unlocked": false,
+  "source_or_identifier_binding_is_provider_attestation": false,
+  "new_gain": null,
+  "twenty_point_goal_achieved": false,
+  "submission_ready": false
+}

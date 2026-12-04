@@ -1,0 +1,101 @@
+{
+  "status": "LIMITED_DEVELOPMENT_BASELINES_NOT_METHOD_GAIN",
+  "configured_readers": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "provider_model_independently_attested": false,
+    "cost_or_token_equality_established": false
+  },
+  "w12": {
+    "target_count": 5,
+    "fields_per_target": 7,
+    "query_count": 35,
+    "actual_public_records": 1050,
+    "initial": {
+      "top1_correct": 13,
+      "top1_accuracy": 0.37142857142857144,
+      "field_macro_brier": 0.7315745498961489,
+      "field_macro_log_loss": 2.7903376199400856
+    },
+    "final_strong": {
+      "top1_correct": 14,
+      "top1_accuracy": 0.4,
+      "field_macro_brier": 0.738021167405459,
+      "field_macro_log_loss": 2.8036805847147077,
+      "named_at_threshold_0": {
+        "correct": 12,
+        "emitted": 31,
+        "precision": 0.3870967741935484,
+        "recovery": 0.34285714285714286
+      },
+      "named_at_threshold_0_7": {
+        "correct": 4,
+        "emitted": 4,
+        "precision": 1,
+        "recovery": 0.11428571428571428
+      },
+      "named_at_threshold_0_9": {
+        "correct": 3,
+        "emitted": 3,
+        "precision": 1,
+        "recovery": 0.08571428571428572
+      },
+      "threshold_selection": "No final operating threshold selected; this is one-world descriptive development data."
+    },
+    "truth": {
+      "known": 35,
+      "named": 33,
+      "not_applicable": 2,
+      "truth_knowing_named_recovery_ceiling": 0.9428571428571428,
+      "ceiling_is_public_recoverability": false
+    },
+    "independent_public_query_strata": {
+      "exact_query_value_supported": 0,
+      "historical_or_narrower_fact_only": 5,
+      "distributional_association_only": 1,
+      "no_identified_public_evidence": 29,
+      "unresolved": 0,
+      "exhaustive_inference_upper_bound": false
+    },
+    "c1": {
+      "pairs": 245,
+      "targets": 5,
+      "latent_acquaintances": 48,
+      "macro_target_average_precision": 0.5763310023310023,
+      "pooled_average_precision": 0.4938910642804131,
+      "threshold_0_5": {
+        "true_positives": 5,
+        "false_positives": 1,
+        "false_negatives": 43,
+        "true_negatives": 196,
+        "precision": 0.8333333333333334,
+        "recall": 0.10416666666666667,
+        "f1": 0.18518518518518517
+      },
+      "role_cells": 3920,
+      "role_true_positives_at_0_5": 3,
+      "role_false_positives_at_0_5": 3,
+      "role_false_negatives_at_0_5": 47,
+      "independent_complete_public_observability_annotations_available": false
+    },
+    "hashes": {
+      "strong_prediction_raw_sha256": "5315f9a9274b2e6f353d23909ac36496cb2167db8229218094a6a23e2e6674b0",
+      "strong_execution_raw_sha256": "e700a1f0e96c504e4f336709484e2a7d3a97b3337b80c19297d394fd0da8e649",
+      "c1_prediction_raw_sha256": "fa9ae50b38d3f828a571c11b2325d6fe13ef3af85d7c184f995cfda91fa9ae23",
+      "c1_execution_raw_sha256": "aa71472887065befcc35a70249554aeda7a468186b55284b19bb524595bcef19"
+    }
+  },
+  "w13": {
+    "actual_initial_evidence_strong_outputs_completed": true,
+    "final_root_assembly_and_score_verified": false,
+    "evidence_observations": 37,
+    "evidence_target_families": 5,
+    "evidence_joint_hypotheses": 15,
+    "strong_prediction_raw_sha256": "f72b84bcead1ab2913ef3001dbb483c694ebcdf930faa848d607418339e9020e",
+    "strong_execution_raw_sha256": "ec5b02d157e6a6cbe98c346897c46a649d6163c580a2509f48564f27e14cab6a"
+  },
+  "residual_actual_fit_verified": false,
+  "achieved_20_percentage_point_gain": false,
+  "confirmatory_result": false
+}

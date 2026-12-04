@@ -1,0 +1,18 @@
+test_actual_execution_receipts_do_not_accept_missing_freshness (__main__.RecoveryBoundaryTests.test_actual_execution_receipts_do_not_accept_missing_freshness) ... ok
+test_all_sixty_commitments_and_distinctness (__main__.RecoveryBoundaryTests.test_all_sixty_commitments_and_distinctness) ... ok
+test_changed_original_or_new_source_invalidates_freeze (__main__.RecoveryBoundaryTests.test_changed_original_or_new_source_invalidates_freeze) ... ok
+test_existing_reservation_alone_blocks_generator (__main__.RecoveryBoundaryTests.test_existing_reservation_alone_blocks_generator) ... ok
+test_failed_generator_is_reserved_before_call_and_never_redrawn (__main__.RecoveryBoundaryTests.test_failed_generator_is_reserved_before_call_and_never_redrawn) ... ok
+test_fixture_cannot_write_actual_corpus_namespace (__main__.RecoveryBoundaryTests.test_fixture_cannot_write_actual_corpus_namespace) ... ok
+test_original_closure_and_independent_namespace (__main__.RecoveryBoundaryTests.test_original_closure_and_independent_namespace) ... ok
+test_pending_review_blocks_before_draw_reservation (__main__.RecoveryBoundaryTests.test_pending_review_blocks_before_draw_reservation) ... ok
+test_returned_draw_is_saved_even_if_validator_raises (__main__.RecoveryBoundaryTests.test_returned_draw_is_saved_even_if_validator_raises) ... ok
+test_wrong_seed_and_changed_registration_fail_closed (__main__.RecoveryBoundaryTests.test_wrong_seed_and_changed_registration_fail_closed) ... ok
+test_core_ranking_is_original_and_requires_exact_postseal_binding (__main__.TargetAndAuditBoundaryTests.test_core_ranking_is_original_and_requires_exact_postseal_binding) ... ok
+test_full_cell_checker_rejects_partial_annotations (__main__.TargetAndAuditBoundaryTests.test_full_cell_checker_rejects_partial_annotations) ... ok
+test_same_context_cannot_author_and_audit (__main__.TargetAndAuditBoundaryTests.test_same_context_cannot_author_and_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 6.180s
+
+OK

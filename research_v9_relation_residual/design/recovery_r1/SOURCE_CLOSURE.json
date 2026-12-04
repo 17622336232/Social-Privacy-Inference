@@ -1,0 +1,44 @@
+{
+  "study_id": "relation_residual_recovery_r1",
+  "purpose": "Source inventory only; not root approval and no seed commitments",
+  "original_freeze": "design/v9_2/ROOT_SOURCE_CONFIG_FREEZE_A01.json",
+  "original_freeze_raw_sha256": "cca680112c91845c5d357016ae5274eaa8d294e5c504ca2ec5c748a1aebfce5b",
+  "original_eleven_raw_sha256": {
+    "src/corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_targets.py": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+    "src/corpus_v92_authoring.py": "e096cd047b5311caa9fa8a0a1a0315c948a522ef2f73c14b49518ebdd3d6c750",
+    "src/corpus_v92_codec.py": "6c4539cbecaf1c30e97415feb5ccacacab86f6ab2b408367360192f694e76e63",
+    "src/corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021",
+    "src/corpus_v92_io.py": "181a41cdcb8878e51a428e7b4be02a296ba7b08982cf81dc64379c7c3d78832d",
+    "src/corpus_v92_validate.py": "e7c1544aa7fddf46a87ae1780ab00b0de94e100818f208b54891a9c5e2275646",
+    "src/corpus_v92_world.py": "3b2f723aa4f6644b1e8277a8b89058a57043df9c03b1c05b74be3a7955567dea",
+    "src/corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+    "src/reader_dictionary_views.py": "d4d2d9459da522f16c0c520f7b2c72d342e4c2b51b5eecd76fb22f5aa45b9a91"
+  },
+  "original_eleven_unchanged": true,
+  "new_runner_and_checker_raw_sha256": {
+    "src/corpus_recovery_r1.py": "fa1b2b412453cb8b5e760b1d4b9d9960f1ac1b3d56c55a406c29d0c4ce50b236",
+    "src/recovery_r1_public_audit.py": "68f8832a9025486a60c855c29de4a16568ea6e06277abee6a0456a61390a7e71"
+  },
+  "additional_existing_dependency_raw_sha256": {
+    "src/corpus_audit.py": "701f04dcee0d1150998cf59545f112a7fa15decf1558ee05f08972f2ba198a8a"
+  },
+  "complete_source_raw_sha256": {
+    "src/corpus_audit.py": "701f04dcee0d1150998cf59545f112a7fa15decf1558ee05f08972f2ba198a8a",
+    "src/corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_recovery_r1.py": "fa1b2b412453cb8b5e760b1d4b9d9960f1ac1b3d56c55a406c29d0c4ce50b236",
+    "src/corpus_targets.py": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+    "src/corpus_v92_authoring.py": "e096cd047b5311caa9fa8a0a1a0315c948a522ef2f73c14b49518ebdd3d6c750",
+    "src/corpus_v92_codec.py": "6c4539cbecaf1c30e97415feb5ccacacab86f6ab2b408367360192f694e76e63",
+    "src/corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021",
+    "src/corpus_v92_io.py": "181a41cdcb8878e51a428e7b4be02a296ba7b08982cf81dc64379c7c3d78832d",
+    "src/corpus_v92_validate.py": "e7c1544aa7fddf46a87ae1780ab00b0de94e100818f208b54891a9c5e2275646",
+    "src/corpus_v92_world.py": "3b2f723aa4f6644b1e8277a8b89058a57043df9c03b1c05b74be3a7955567dea",
+    "src/corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+    "src/reader_dictionary_views.py": "d4d2d9459da522f16c0c520f7b2c72d342e4c2b51b5eecd76fb22f5aa45b9a91",
+    "src/recovery_r1_public_audit.py": "68f8832a9025486a60c855c29de4a16568ea6e06277abee6a0456a61390a7e71"
+  },
+  "reader_and_method_freezes": "Separate; no reader execution or learned method is authorized by this corpus manifest"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "r1-public-language-release-1",
+  "study_id": "relation_residual_recovery_r1",
+  "world_id": "world_7e0cfefac221f4d82c9c",
+  "language_version": "v002",
+  "allocation_role": "development",
+  "classification": "fictional_public_language_only",
+  "status": "FULL_LANGUAGE_AND_TWO_INDEPENDENT_MODEL_AUDITS_PASSED",
+  "archive_sha256": "b2694f78c2ede7b802cbc142ceeb0ade3716933b0372ac76c08d9a993a8580af",
+  "archive_raw_sha256": "c29e2b5d336e2d1e623719f347bf45604a865a0de08d2d8980f589fd55a07748",
+  "language_seal_canonical_sha256": "be04457a46d2c44ab479cc5b9f479b526d3911850c9f0aedcba9e1110cd38e1e",
+  "counts": {
+    "actors_with_authored_records": 50,
+    "posts": 300,
+    "comments": 750
+  },
+  "public_audit_cells": 350,
+  "latent_consistency": "passed",
+  "public_only_support": "passed",
+  "human_validation_claimed": false,
+  "configured_author_and_auditor_model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "provider_model_attested": false,
+  "metadata_recovery": "Actual original author and independent auditors; v002 is an explicit same-logical-context one-text repair and delta re-audit. Legacy fresh_context denotes only verified INITIAL context freshness; current continuations are explicitly non-fresh and full coverage is cumulative. Original receipts, failed check and compatibility mappings retained privately.",
+  "public_fields_only": true,
+  "private_truth_seeds_execution_logs_and_real_materials_included": false,
+  "evaluation_or_performance_claim": false
+}

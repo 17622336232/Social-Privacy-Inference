@@ -1,49 +1,52 @@
 {
-  "schema_version": "r1-execution-snapshot-3",
+  "schema_version": "r1-execution-snapshot-4",
   "study_id": "relation_residual_recovery_r1",
   "user_facing_date": "2026-12-04",
-  "snapshot_at_utc": "2026-12-04T09:46:01.326377+00:00",
+  "snapshot_at_utc": "2026-12-04T10:35:12.191945+00:00",
   "status": "INCOMPLETE_EXECUTOR_RESTORED_WORK_RESUMED",
-  "basis": "Restored repository and verified private checkpoint; original output commitment checks; unchanged seal/finalizer/join; actual first development scoring.",
+  "basis": "Restored exact retained outputs, four independently sealed fictional archives, three actual scored GPT sequences and retained core/scenario/utility whole-world development fits.",
   "implementation_commit": "ca7957799280d38afd3a06fb2bc9de4633c4717e",
-  "previous_public_commit": "91e8dbf919508e332b246fafc7d628ec0b076103",
+  "previous_public_commit": "c21b26983f38d6556f9a95c3e9c986aa30fcc18e",
   "cohort": {
     "structural_worlds": 30,
     "structural_actors": 1500,
-    "fully_authored_worlds": 4,
-    "fully_authored_actors": 200,
-    "authored_posts": 1200,
-    "authored_comments": 3000,
-    "independently_sealed_worlds": 3,
-    "independently_sealed_actors": 150,
-    "sealed_posts": 900,
-    "sealed_comments": 2250,
-    "selected_targets": 15,
-    "fixed_profile_queries": 105,
+    "fully_authored_worlds": 5,
+    "fully_authored_actors": 250,
+    "authored_posts": 1500,
+    "authored_comments": 3750,
+    "independently_sealed_worlds": 4,
+    "independently_sealed_actors": 200,
+    "sealed_posts": 1200,
+    "sealed_comments": 3000,
+    "selected_targets": 20,
+    "fixed_profile_queries": 140,
     "unsealed_authored_worlds": [
-      "r1_w04"
-    ],
-    "partial_author_worlds": [
       "r1_w05"
     ],
+    "partial_author_worlds": [],
     "partial_authorship_not_counted_as_complete_actors": true
   },
   "reader_progress": {
     "original_actual_logical_stages_recovered": 4,
     "original_raw_outputs_match_observed_hashes": true,
-    "finalized_three_stage_sequences": 1,
+    "finalized_three_stage_sequences": 3,
     "scored_development_worlds": [
-      "r1_w02"
+      "r1_w01",
+      "r1_w02",
+      "r1_w03"
     ],
     "world01_original_initial_preserved_but_excluded_due_to_changed_metadata": true,
     "new_fresh_initial_jobs_started": [
       "r1_w01_recovery_retry001",
-      "r1_w03"
+      "r1_w03",
+      "r1_w04"
     ],
     "configured_model": "gpt-6.1-sol",
     "reasoning_effort": "low",
     "provider_model_attested": false,
-    "stage_count_is_api_call_count": false
+    "stage_count_is_api_call_count": false,
+    "current_incomplete_sequence": "r1_w04",
+    "scored_fixed_queries": 105
   },
   "first_baseline": {
     "report": "R1_W02_ACTUAL_BASELINE_20261204.json",
@@ -65,10 +68,14 @@
     "not_a_candidate_method_comparison": true
   },
   "empirical_claims": {
-    "new_r1_fitted_comparison": false,
+    "new_r1_fitted_comparison": true,
     "new_r1_dense_c1_execution": false,
     "new_r1_real_validation": false,
-    "named_value_recovery_gain": null,
+    "named_value_recovery_gain": {
+      "threshold_zero_scenario_gate": 0.01904761904761905,
+      "threshold_zero_utility_gate": 0.009523809523809525,
+      "confirmation_gain": null
+    },
     "twenty_percentage_point_goal_achieved": false,
     "submission_ready": false
   },
@@ -79,20 +86,24 @@
     "protocol": "../design/recovery_r1/INFRASTRUCTURE_RECOVERY_20261204.md"
   },
   "candidate_review": {
-    "per_field_correction_utility_gate": "PROPOSED_NOT_IMPLEMENTED",
-    "requires_new_implementation_and_nested_development_validation": true,
-    "frozen_corpus_and_confirmation_unchanged": true
+    "per_field_correction_utility_gate": "IMPLEMENTED_INDEPENDENTLY_REVIEWED_ACTUAL_NESTED_DEVELOPMENT_COMPLETE",
+    "worlds": 3,
+    "new_implementation_and_nested_development_validation_complete": true,
+    "frozen_corpus_and_confirmation_unchanged": true,
+    "result_report": "R1_THREE_WORLD_METHOD_DIAGNOSTIC_20261204.json",
+    "further_method_improvement_needed": true
   },
   "publication": {
-    "sealed_fictional_public_archives_in_this_release": 3,
+    "sealed_fictional_public_archives_in_this_release": 4,
     "raw_private_truth_seeds_logs_and_real_materials_included": false,
-    "completed_private_checkpoint": "0006",
+    "completed_private_checkpoint": "0008",
     "checkpoint_all_hashes_verified": true,
     "checkpoint_persistence_succeeded": true
   },
   "review": {
-    "decision": "MAJOR_REVISION_EMPIRICAL_EVIDENCE_INCOMPLETE",
+    "decision": "MAJOR_REVISION_CURRENT_METHODS_DO_NOT_MEET_GOAL",
     "review_kind": "two independent model-assisted static scientific reviews plus root source verification; not human validation",
     "review_document": "R1_RESEARCH_REVIEW_20261204.zh-CN.md"
-  }
+  },
+  "current_three_world_diagnostic": "R1_THREE_WORLD_METHOD_DIAGNOSTIC_20261204.json"
 }

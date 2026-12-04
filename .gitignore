@@ -15,3 +15,6 @@ artifacts/gates/*opportunity_audit.jsonl
 artifacts/gates/versions/*/opportunity_audit.jsonl
 
 deliverables/*.zip
+
+# Owner-only research state must never enter a public progress commit.
+research_v9_relation_residual/private/

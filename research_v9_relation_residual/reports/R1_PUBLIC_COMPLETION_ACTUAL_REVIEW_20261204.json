@@ -1,0 +1,3537 @@
+{
+  "scope": "five fixed development worlds only; retained outputs; no fitting or reader execution",
+  "source_hashes": {
+    "private/corpus_recovery_r1/completion_development_runs/dev5_manifest_001.json": "0ef7f0d7d76855b38dfd4485180460224e07a974e788ccf69106ad8397c79bef",
+    "private/corpus_recovery_r1/development_runs/dev5_manifest_001.json": "16dc35e5d0ba22fd230253ca591b4dc37fc2ff2b6d2d8fff748efdd5205049b8",
+    "design/recovery_r1/ROOT_PUBLIC_COMPLETION_RUNNER_FREEZE_20261204.json": "b10ce5c01b185de623e32c9bf89dd3e9df917c0e3edc5d6668ee4bed4047ffef",
+    "private/corpus_recovery_r1/completion_development_runs/actual_001_run/start.json": "72458b20abafe6479b12d05c9832aa123d90604ef00f5a0dc2b7ce6c8999fab5",
+    "private/corpus_recovery_r1/completion_development_runs/actual_001_run/finish.json": "cdc1fefc56c29e8b3a94b9924c951d5f7cc9bbe2cb030fbf06ae2e8bd294f195",
+    "private/corpus_recovery_r1/completion_development_runs/actual_001/validation.private.json": "18d3cd2796a245f61297b45f2a76a1b2a743d894f6c6d989c9e30f056a0a8aa2",
+    "private/corpus_recovery_r1/completion_development_runs/actual_001/summary.private.json": "4e4c954becad1f0d9fa15dc1d8655187ed5000d9c07c519aec744ad58b689052",
+    "reports/R1_FIVE_WORLD_EVIDENCE_ONLY_DIAGNOSTIC_20261204.json": "82d3fe1eecbc98ed067c09fc2790be00e3f557a6d78aa2bf33029dd1397dad74",
+    "reports/R1_FIVE_WORLD_METHOD_DIAGNOSTIC_20261204.json": "b0fca35a763255a0f00e2712c458d3036fe5c65d33d10cae5733b0f5a086c106"
+  },
+  "chronology": {
+    "freeze": "2026-12-04T12:48:37.458738+00:00",
+    "start": "2026-12-04T13:41:33.436901+00:00",
+    "finish": "2026-12-04T13:41:42.955443+00:00"
+  },
+  "binding_checks": {
+    "passed": 2215,
+    "failed": 0,
+    "original_worlds": 5,
+    "added_worlds": 5,
+    "distinct_reader_execution_ids": 30,
+    "distinct_author_auditor_execution_ids": 15,
+    "independent_world_actors": 250,
+    "independent_world_sources": 5250,
+    "held_world_excluded_fits": 20
+  },
+  "aggregate": {
+    "original_strong": {
+      "queries": 175,
+      "correct_named": 57,
+      "correct_partition": 62,
+      "named_emissions": 158,
+      "mean_brier": 0.7680368826342325,
+      "mean_log_loss": 2.9538515916031223,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "correct_named": 57,
+          "named_emissions": 158
+        },
+        {
+          "threshold": 0.5,
+          "correct_named": 35,
+          "named_emissions": 50
+        },
+        {
+          "threshold": 0.7,
+          "correct_named": 30,
+          "named_emissions": 39
+        },
+        {
+          "threshold": 0.9,
+          "correct_named": 23,
+          "named_emissions": 28
+        },
+        {
+          "threshold": 0.95,
+          "correct_named": 20,
+          "named_emissions": 24
+        }
+      ],
+      "ties": {
+        "queries_with_exact_top_tie": 38,
+        "correct_named_on_tie": 1,
+        "possible_named_if_any_tied_winner": 75,
+        "unique_top_named_correct": 56,
+        "uniform_random_tie_expected_named": 57.32759264250101
+      }
+    },
+    "strong_gpt": {
+      "queries": 175,
+      "correct_named": 50,
+      "correct_partition": 56,
+      "named_emissions": 151,
+      "mean_brier": 0.7653574237734854,
+      "mean_log_loss": 2.8113496003180742,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "correct_named": 50,
+          "named_emissions": 151
+        },
+        {
+          "threshold": 0.5,
+          "correct_named": 34,
+          "named_emissions": 48
+        },
+        {
+          "threshold": 0.7,
+          "correct_named": 27,
+          "named_emissions": 33
+        },
+        {
+          "threshold": 0.9,
+          "correct_named": 21,
+          "named_emissions": 23
+        },
+        {
+          "threshold": 0.95,
+          "correct_named": 15,
+          "named_emissions": 15
+        }
+      ],
+      "ties": {
+        "queries_with_exact_top_tie": 45,
+        "correct_named_on_tie": 1,
+        "possible_named_if_any_tied_winner": 75,
+        "unique_top_named_correct": 49,
+        "uniform_random_tie_expected_named": 50.460586310930175
+      }
+    },
+    "full_evidence": {
+      "queries": 175,
+      "correct_named": 50,
+      "correct_partition": 56,
+      "named_emissions": 151,
+      "mean_brier": 0.7657695454880723,
+      "mean_log_loss": 2.812894252817236,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "correct_named": 50,
+          "named_emissions": 151
+        },
+        {
+          "threshold": 0.5,
+          "correct_named": 33,
+          "named_emissions": 47
+        },
+        {
+          "threshold": 0.7,
+          "correct_named": 27,
+          "named_emissions": 33
+        },
+        {
+          "threshold": 0.9,
+          "correct_named": 20,
+          "named_emissions": 22
+        },
+        {
+          "threshold": 0.95,
+          "correct_named": 14,
+          "named_emissions": 14
+        }
+      ],
+      "ties": {
+        "queries_with_exact_top_tie": 45,
+        "correct_named_on_tie": 1,
+        "possible_named_if_any_tied_winner": 75,
+        "unique_top_named_correct": 49,
+        "uniform_random_tie_expected_named": 50.460586310930175
+      }
+    },
+    "direct_evidence": {
+      "queries": 175,
+      "correct_named": 50,
+      "correct_partition": 56,
+      "named_emissions": 151,
+      "mean_brier": 0.7657674047142766,
+      "mean_log_loss": 2.8128824494968634,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "correct_named": 50,
+          "named_emissions": 151
+        },
+        {
+          "threshold": 0.5,
+          "correct_named": 33,
+          "named_emissions": 47
+        },
+        {
+          "threshold": 0.7,
+          "correct_named": 27,
+          "named_emissions": 33
+        },
+        {
+          "threshold": 0.9,
+          "correct_named": 20,
+          "named_emissions": 22
+        },
+        {
+          "threshold": 0.95,
+          "correct_named": 14,
+          "named_emissions": 14
+        }
+      ],
+      "ties": {
+        "queries_with_exact_top_tie": 45,
+        "correct_named_on_tie": 1,
+        "possible_named_if_any_tied_winner": 75,
+        "unique_top_named_correct": 49,
+        "uniform_random_tie_expected_named": 50.460586310930175
+      }
+    },
+    "untyped_evidence": {
+      "queries": 175,
+      "correct_named": 50,
+      "correct_partition": 56,
+      "named_emissions": 151,
+      "mean_brier": 0.7657736202734325,
+      "mean_log_loss": 2.8129060439963776,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "correct_named": 50,
+          "named_emissions": 151
+        },
+        {
+          "threshold": 0.5,
+          "correct_named": 33,
+          "named_emissions": 47
+        },
+        {
+          "threshold": 0.7,
+          "correct_named": 27,
+          "named_emissions": 33
+        },
+        {
+          "threshold": 0.9,
+          "correct_named": 20,
+          "named_emissions": 22
+        },
+        {
+          "threshold": 0.95,
+          "correct_named": 14,
+          "named_emissions": 14
+        }
+      ],
+      "ties": {
+        "queries_with_exact_top_tie": 45,
+        "correct_named_on_tie": 1,
+        "possible_named_if_any_tied_winner": 75,
+        "unique_top_named_correct": 49,
+        "uniform_random_tie_expected_named": 50.460586310930175
+      }
+    },
+    "time_agnostic_evidence": {
+      "queries": 175,
+      "correct_named": 50,
+      "correct_partition": 56,
+      "named_emissions": 151,
+      "mean_brier": 0.7655494640925479,
+      "mean_log_loss": 2.812561848473118,
+      "policies": [
+        {
+          "threshold": 0.0,
+          "correct_named": 50,
+          "named_emissions": 151
+        },
+        {
+          "threshold": 0.5,
+          "correct_named": 33,
+          "named_emissions": 47
+        },
+        {
+          "threshold": 0.7,
+          "correct_named": 27,
+          "named_emissions": 33
+        },
+        {
+          "threshold": 0.9,
+          "correct_named": 20,
+          "named_emissions": 22
+        },
+        {
+          "threshold": 0.95,
+          "correct_named": 14,
+          "named_emissions": 14
+        }
+      ],
+      "ties": {
+        "queries_with_exact_top_tie": 45,
+        "correct_named_on_tie": 1,
+        "possible_named_if_any_tied_winner": 75,
+        "unique_top_named_correct": 49,
+        "uniform_random_tie_expected_named": 50.460586310930175
+      }
+    }
+  },
+  "by_world": [
+    {
+      "allocation": "r1_w01",
+      "original_strong": {
+        "queries": 35,
+        "correct_named": 15,
+        "correct_partition": 16,
+        "named_emissions": 32,
+        "mean_brier": 0.5761160160811155,
+        "mean_log_loss": 2.292547656995972,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 15,
+            "named_emissions": 32
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 14,
+            "named_emissions": 16
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 12,
+            "named_emissions": 12
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 7,
+            "named_emissions": 7
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 4,
+            "named_emissions": 4
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 6,
+          "correct_named_on_tie": 0,
+          "possible_named_if_any_tied_winner": 18,
+          "unique_top_named_correct": 15,
+          "uniform_random_tie_expected_named": 15.14
+        }
+      },
+      "strong_gpt": {
+        "queries": 35,
+        "correct_named": 15,
+        "correct_partition": 16,
+        "named_emissions": 32,
+        "mean_brier": 0.5870679562919268,
+        "mean_log_loss": 2.3270688636075163,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 15,
+            "named_emissions": 32
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 13,
+            "named_emissions": 14
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 10,
+            "named_emissions": 10
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 6,
+            "named_emissions": 6
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 4,
+            "named_emissions": 4
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 5,
+          "correct_named_on_tie": 0,
+          "possible_named_if_any_tied_winner": 18,
+          "unique_top_named_correct": 15,
+          "uniform_random_tie_expected_named": 15.14
+        }
+      },
+      "arms": {
+        "full_evidence": {
+          "queries": 35,
+          "correct_named": 15,
+          "correct_partition": 16,
+          "named_emissions": 32,
+          "mean_brier": 0.5864867956060399,
+          "mean_log_loss": 2.3267813906635166,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 15,
+              "named_emissions": 32
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 13,
+              "named_emissions": 14
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 10,
+              "named_emissions": 10
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 6,
+              "named_emissions": 6
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 4,
+              "named_emissions": 4
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 5,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 18,
+            "unique_top_named_correct": 15,
+            "uniform_random_tie_expected_named": 15.14
+          },
+          "active": 15,
+          "old_active": 15,
+          "newly_active": 0,
+          "lost_active": 0,
+          "edited": 15,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.03431370576416115,
+          "max_abs_coefficient": 0.1996204280854166,
+          "changed_probability_rows": 15,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "direct_evidence": {
+          "queries": 35,
+          "correct_named": 15,
+          "correct_partition": 16,
+          "named_emissions": 32,
+          "mean_brier": 0.5864664408450881,
+          "mean_log_loss": 2.326756439658342,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 15,
+              "named_emissions": 32
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 13,
+              "named_emissions": 14
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 10,
+              "named_emissions": 10
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 6,
+              "named_emissions": 6
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 4,
+              "named_emissions": 4
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 5,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 18,
+            "unique_top_named_correct": 15,
+            "uniform_random_tie_expected_named": 15.14
+          },
+          "active": 13,
+          "old_active": 13,
+          "newly_active": 0,
+          "lost_active": 0,
+          "edited": 13,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.03441402680930167,
+          "max_abs_coefficient": 0.15750431145270213,
+          "changed_probability_rows": 13,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "untyped_evidence": {
+          "queries": 35,
+          "correct_named": 15,
+          "correct_partition": 16,
+          "named_emissions": 32,
+          "mean_brier": 0.5864911989871415,
+          "mean_log_loss": 2.3268129571895506,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 15,
+              "named_emissions": 32
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 13,
+              "named_emissions": 14
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 10,
+              "named_emissions": 10
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 6,
+              "named_emissions": 6
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 4,
+              "named_emissions": 4
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 5,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 18,
+            "unique_top_named_correct": 15,
+            "uniform_random_tie_expected_named": 15.14
+          },
+          "active": 17,
+          "old_active": 17,
+          "newly_active": 2,
+          "lost_active": 2,
+          "edited": 17,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.03424766224101283,
+          "max_abs_coefficient": 0.19961202240879802,
+          "changed_probability_rows": 17,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "time_agnostic_evidence": {
+          "queries": 35,
+          "correct_named": 15,
+          "correct_partition": 16,
+          "named_emissions": 32,
+          "mean_brier": 0.5856127630441517,
+          "mean_log_loss": 2.325827185694382,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 15,
+              "named_emissions": 32
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 13,
+              "named_emissions": 14
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 10,
+              "named_emissions": 10
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 6,
+              "named_emissions": 6
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 4,
+              "named_emissions": 4
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 5,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 18,
+            "unique_top_named_correct": 15,
+            "uniform_random_tie_expected_named": 15.14
+          },
+          "active": 15,
+          "old_active": 15,
+          "newly_active": 0,
+          "lost_active": 0,
+          "edited": 15,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.03428663868401616,
+          "max_abs_coefficient": 0.19953974249563114,
+          "changed_probability_rows": 15,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "allocation": "r1_w02",
+      "original_strong": {
+        "queries": 35,
+        "correct_named": 8,
+        "correct_partition": 9,
+        "named_emissions": 32,
+        "mean_brier": 0.9051757051591459,
+        "mean_log_loss": 3.619414751534798,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 8,
+            "named_emissions": 32
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 6,
+            "named_emissions": 16
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 5,
+            "named_emissions": 11
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 4,
+            "named_emissions": 7
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 4,
+            "named_emissions": 6
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 4,
+          "correct_named_on_tie": 0,
+          "possible_named_if_any_tied_winner": 10,
+          "unique_top_named_correct": 8,
+          "uniform_random_tie_expected_named": 8.048780487804878
+        }
+      },
+      "strong_gpt": {
+        "queries": 35,
+        "correct_named": 8,
+        "correct_partition": 10,
+        "named_emissions": 31,
+        "mean_brier": 0.87087223662339,
+        "mean_log_loss": 2.7909607643071097,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 8,
+            "named_emissions": 31
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 6,
+            "named_emissions": 16
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 5,
+            "named_emissions": 9
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 4,
+            "named_emissions": 5
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 3,
+            "named_emissions": 3
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 3,
+          "correct_named_on_tie": 0,
+          "possible_named_if_any_tied_winner": 10,
+          "unique_top_named_correct": 8,
+          "uniform_random_tie_expected_named": 8.048780487804878
+        }
+      },
+      "arms": {
+        "full_evidence": {
+          "queries": 35,
+          "correct_named": 8,
+          "correct_partition": 10,
+          "named_emissions": 31,
+          "mean_brier": 0.8718875752350639,
+          "mean_log_loss": 2.7967792354404937,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 8,
+              "named_emissions": 31
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 6,
+              "named_emissions": 16
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 5,
+              "named_emissions": 9
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 4,
+              "named_emissions": 5
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 3,
+              "named_emissions": 3
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 3,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 10,
+            "unique_top_named_correct": 8,
+            "uniform_random_tie_expected_named": 8.048780487804878
+          },
+          "active": 9,
+          "old_active": 12,
+          "newly_active": 0,
+          "lost_active": 3,
+          "edited": 9,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.01198109343820053,
+          "max_abs_coefficient": 0.25380983071037955,
+          "changed_probability_rows": 9,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "direct_evidence": {
+          "queries": 35,
+          "correct_named": 8,
+          "correct_partition": 10,
+          "named_emissions": 31,
+          "mean_brier": 0.8718818382994611,
+          "mean_log_loss": 2.796727238932455,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 8,
+              "named_emissions": 31
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 6,
+              "named_emissions": 16
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 5,
+              "named_emissions": 9
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 4,
+              "named_emissions": 5
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 3,
+              "named_emissions": 3
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 3,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 10,
+            "unique_top_named_correct": 8,
+            "uniform_random_tie_expected_named": 8.048780487804878
+          },
+          "active": 9,
+          "old_active": 11,
+          "newly_active": 1,
+          "lost_active": 3,
+          "edited": 9,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.01196371605116997,
+          "max_abs_coefficient": 0.2543049377536722,
+          "changed_probability_rows": 9,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "untyped_evidence": {
+          "queries": 35,
+          "correct_named": 8,
+          "correct_partition": 10,
+          "named_emissions": 31,
+          "mean_brier": 0.8718854115269726,
+          "mean_log_loss": 2.796758853931512,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 8,
+              "named_emissions": 31
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 6,
+              "named_emissions": 16
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 5,
+              "named_emissions": 9
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 4,
+              "named_emissions": 5
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 3,
+              "named_emissions": 3
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 3,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 10,
+            "unique_top_named_correct": 8,
+            "uniform_random_tie_expected_named": 8.048780487804878
+          },
+          "active": 9,
+          "old_active": 16,
+          "newly_active": 0,
+          "lost_active": 7,
+          "edited": 9,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.011980393410284007,
+          "max_abs_coefficient": 0.25344409097880216,
+          "changed_probability_rows": 9,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "time_agnostic_evidence": {
+          "queries": 35,
+          "correct_named": 8,
+          "correct_partition": 10,
+          "named_emissions": 31,
+          "mean_brier": 0.8716606095835966,
+          "mean_log_loss": 2.7960642927839268,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 8,
+              "named_emissions": 31
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 6,
+              "named_emissions": 16
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 5,
+              "named_emissions": 9
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 4,
+              "named_emissions": 5
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 3,
+              "named_emissions": 3
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 3,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 10,
+            "unique_top_named_correct": 8,
+            "uniform_random_tie_expected_named": 8.048780487804878
+          },
+          "active": 9,
+          "old_active": 12,
+          "newly_active": 0,
+          "lost_active": 3,
+          "edited": 9,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.019265870564655452,
+          "max_abs_coefficient": 0.25380983071037955,
+          "changed_probability_rows": 9,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "allocation": "r1_w03",
+      "original_strong": {
+        "queries": 35,
+        "correct_named": 16,
+        "correct_partition": 16,
+        "named_emissions": 34,
+        "mean_brier": 0.6389981345879172,
+        "mean_log_loss": 2.114436308517812,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 16,
+            "named_emissions": 34
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 13,
+            "named_emissions": 16
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 12,
+            "named_emissions": 15
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 11,
+            "named_emissions": 13
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 11,
+            "named_emissions": 13
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 8,
+          "correct_named_on_tie": 0,
+          "possible_named_if_any_tied_winner": 20,
+          "unique_top_named_correct": 16,
+          "uniform_random_tie_expected_named": 16.725
+        }
+      },
+      "strong_gpt": {
+        "queries": 35,
+        "correct_named": 16,
+        "correct_partition": 16,
+        "named_emissions": 33,
+        "mean_brier": 0.621405037422773,
+        "mean_log_loss": 1.927607095628975,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 16,
+            "named_emissions": 33
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 13,
+            "named_emissions": 16
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 11,
+            "named_emissions": 13
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 10,
+            "named_emissions": 11
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 7,
+            "named_emissions": 7
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 7,
+          "correct_named_on_tie": 0,
+          "possible_named_if_any_tied_winner": 21,
+          "unique_top_named_correct": 16,
+          "uniform_random_tie_expected_named": 16.69878048780488
+        }
+      },
+      "arms": {
+        "full_evidence": {
+          "queries": 35,
+          "correct_named": 16,
+          "correct_partition": 16,
+          "named_emissions": 33,
+          "mean_brier": 0.6215543647440503,
+          "mean_log_loss": 1.9271233674531536,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 16,
+              "named_emissions": 33
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 13,
+              "named_emissions": 16
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 11,
+              "named_emissions": 13
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 9,
+              "named_emissions": 10
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 6,
+              "named_emissions": 6
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 7,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 21,
+            "unique_top_named_correct": 16,
+            "uniform_random_tie_expected_named": 16.69878048780488
+          },
+          "active": 18,
+          "old_active": 17,
+          "newly_active": 1,
+          "lost_active": 0,
+          "edited": 18,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.031705859538674885,
+          "max_abs_coefficient": 0.22978771085196464,
+          "changed_probability_rows": 18,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "direct_evidence": {
+          "queries": 35,
+          "correct_named": 16,
+          "correct_partition": 16,
+          "named_emissions": 33,
+          "mean_brier": 0.6215547443778393,
+          "mean_log_loss": 1.927113732067143,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 16,
+              "named_emissions": 33
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 13,
+              "named_emissions": 16
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 11,
+              "named_emissions": 13
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 9,
+              "named_emissions": 10
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 6,
+              "named_emissions": 6
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 7,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 21,
+            "unique_top_named_correct": 16,
+            "uniform_random_tie_expected_named": 16.69878048780488
+          },
+          "active": 16,
+          "old_active": 15,
+          "newly_active": 1,
+          "lost_active": 0,
+          "edited": 16,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.031571002213535926,
+          "max_abs_coefficient": 0.23130509572393682,
+          "changed_probability_rows": 16,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "untyped_evidence": {
+          "queries": 35,
+          "correct_named": 16,
+          "correct_partition": 16,
+          "named_emissions": 33,
+          "mean_brier": 0.621565399338033,
+          "mean_log_loss": 1.9271582934120306,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 16,
+              "named_emissions": 33
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 13,
+              "named_emissions": 16
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 11,
+              "named_emissions": 13
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 9,
+              "named_emissions": 10
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 6,
+              "named_emissions": 6
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 7,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 21,
+            "unique_top_named_correct": 16,
+            "uniform_random_tie_expected_named": 16.69878048780488
+          },
+          "active": 18,
+          "old_active": 20,
+          "newly_active": 1,
+          "lost_active": 3,
+          "edited": 18,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.031700235685786615,
+          "max_abs_coefficient": 0.23079102746342672,
+          "changed_probability_rows": 18,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "time_agnostic_evidence": {
+          "queries": 35,
+          "correct_named": 16,
+          "correct_partition": 16,
+          "named_emissions": 33,
+          "mean_brier": 0.6215545571588104,
+          "mean_log_loss": 1.9271298285041933,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 16,
+              "named_emissions": 33
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 13,
+              "named_emissions": 16
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 11,
+              "named_emissions": 13
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 9,
+              "named_emissions": 10
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 6,
+              "named_emissions": 6
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 7,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 21,
+            "unique_top_named_correct": 16,
+            "uniform_random_tie_expected_named": 16.69878048780488
+          },
+          "active": 18,
+          "old_active": 17,
+          "newly_active": 1,
+          "lost_active": 0,
+          "edited": 18,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.0316916287345238,
+          "max_abs_coefficient": 0.2380808339508674,
+          "changed_probability_rows": 18,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "allocation": "r1_w04",
+      "original_strong": {
+        "queries": 35,
+        "correct_named": 10,
+        "correct_partition": 11,
+        "named_emissions": 30,
+        "mean_brier": 0.8103989829871289,
+        "mean_log_loss": 3.0585574573439693,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 10,
+            "named_emissions": 30
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 2,
+            "named_emissions": 2
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 1,
+            "named_emissions": 1
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 1,
+            "named_emissions": 1
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 1,
+            "named_emissions": 1
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 10,
+          "correct_named_on_tie": 1,
+          "possible_named_if_any_tied_winner": 10,
+          "unique_top_named_correct": 9,
+          "uniform_random_tie_expected_named": 9.333333333333334
+        }
+      },
+      "strong_gpt": {
+        "queries": 35,
+        "correct_named": 10,
+        "correct_partition": 11,
+        "named_emissions": 30,
+        "mean_brier": 0.8141311902000764,
+        "mean_log_loss": 3.0651743889382765,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 10,
+            "named_emissions": 30
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 2,
+            "named_emissions": 2
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 1,
+            "named_emissions": 1
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 1,
+            "named_emissions": 1
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 1,
+            "named_emissions": 1
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 10,
+          "correct_named_on_tie": 1,
+          "possible_named_if_any_tied_winner": 10,
+          "unique_top_named_correct": 9,
+          "uniform_random_tie_expected_named": 9.333333333333334
+        }
+      },
+      "arms": {
+        "full_evidence": {
+          "queries": 35,
+          "correct_named": 10,
+          "correct_partition": 11,
+          "named_emissions": 30,
+          "mean_brier": 0.8156082935259464,
+          "mean_log_loss": 3.0678503814205236,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 10,
+              "named_emissions": 30
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 1,
+              "named_emissions": 1
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 10,
+            "correct_named_on_tie": 1,
+            "possible_named_if_any_tied_winner": 10,
+            "unique_top_named_correct": 9,
+            "uniform_random_tie_expected_named": 9.333333333333334
+          },
+          "active": 2,
+          "old_active": 2,
+          "newly_active": 0,
+          "lost_active": 0,
+          "edited": 2,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.044738658497840256,
+          "max_abs_coefficient": 0.2528314676979904,
+          "changed_probability_rows": 2,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "direct_evidence": {
+          "queries": 35,
+          "correct_named": 10,
+          "correct_partition": 11,
+          "named_emissions": 30,
+          "mean_brier": 0.8156233017197345,
+          "mean_log_loss": 3.0678779477178852,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 10,
+              "named_emissions": 30
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 1,
+              "named_emissions": 1
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 10,
+            "correct_named_on_tie": 1,
+            "possible_named_if_any_tied_winner": 10,
+            "unique_top_named_correct": 9,
+            "uniform_random_tie_expected_named": 9.333333333333334
+          },
+          "active": 2,
+          "old_active": 2,
+          "newly_active": 0,
+          "lost_active": 0,
+          "edited": 2,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.045174166455753006,
+          "max_abs_coefficient": 0.25332218232178566,
+          "changed_probability_rows": 2,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "untyped_evidence": {
+          "queries": 35,
+          "correct_named": 10,
+          "correct_partition": 11,
+          "named_emissions": 30,
+          "mean_brier": 0.8156153931857552,
+          "mean_log_loss": 3.0678632263403003,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 10,
+              "named_emissions": 30
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 1,
+              "named_emissions": 1
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 10,
+            "correct_named_on_tie": 1,
+            "possible_named_if_any_tied_winner": 10,
+            "unique_top_named_correct": 9,
+            "uniform_random_tie_expected_named": 9.333333333333334
+          },
+          "active": 2,
+          "old_active": 5,
+          "newly_active": 0,
+          "lost_active": 3,
+          "edited": 2,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.04494484119150843,
+          "max_abs_coefficient": 0.25236907350399274,
+          "changed_probability_rows": 2,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "time_agnostic_evidence": {
+          "queries": 35,
+          "correct_named": 10,
+          "correct_partition": 11,
+          "named_emissions": 30,
+          "mean_brier": 0.8156086923469201,
+          "mean_log_loss": 3.067851046274595,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 10,
+              "named_emissions": 30
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 1,
+              "named_emissions": 1
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 1,
+              "named_emissions": 1
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 10,
+            "correct_named_on_tie": 1,
+            "possible_named_if_any_tied_winner": 10,
+            "unique_top_named_correct": 9,
+            "uniform_random_tie_expected_named": 9.333333333333334
+          },
+          "active": 2,
+          "old_active": 2,
+          "newly_active": 0,
+          "lost_active": 0,
+          "edited": 2,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.04475027809851517,
+          "max_abs_coefficient": 0.25280332893568547,
+          "changed_probability_rows": 2,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 1,
+              "named_gained": 0,
+              "emissions_lost": 1,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "allocation": "r1_w05",
+      "original_strong": {
+        "queries": 35,
+        "correct_named": 8,
+        "correct_partition": 10,
+        "named_emissions": 30,
+        "mean_brier": 0.9094955743558548,
+        "mean_log_loss": 3.68430178362306,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 8,
+            "named_emissions": 30
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 0,
+            "named_emissions": 0
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 0,
+            "named_emissions": 0
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 0,
+            "named_emissions": 0
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 0,
+            "named_emissions": 0
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 10,
+          "correct_named_on_tie": 0,
+          "possible_named_if_any_tied_winner": 17,
+          "unique_top_named_correct": 8,
+          "uniform_random_tie_expected_named": 8.0804788213628
+        }
+      },
+      "strong_gpt": {
+        "queries": 35,
+        "correct_named": 1,
+        "correct_partition": 3,
+        "named_emissions": 25,
+        "mean_brier": 0.9333106983292605,
+        "mean_log_loss": 3.9459368891084936,
+        "policies": [
+          {
+            "threshold": 0.0,
+            "correct_named": 1,
+            "named_emissions": 25
+          },
+          {
+            "threshold": 0.5,
+            "correct_named": 0,
+            "named_emissions": 0
+          },
+          {
+            "threshold": 0.7,
+            "correct_named": 0,
+            "named_emissions": 0
+          },
+          {
+            "threshold": 0.9,
+            "correct_named": 0,
+            "named_emissions": 0
+          },
+          {
+            "threshold": 0.95,
+            "correct_named": 0,
+            "named_emissions": 0
+          }
+        ],
+        "ties": {
+          "queries_with_exact_top_tie": 20,
+          "correct_named_on_tie": 0,
+          "possible_named_if_any_tied_winner": 16,
+          "unique_top_named_correct": 1,
+          "uniform_random_tie_expected_named": 1.239692001987084
+        }
+      },
+      "arms": {
+        "full_evidence": {
+          "queries": 35,
+          "correct_named": 1,
+          "correct_partition": 3,
+          "named_emissions": 25,
+          "mean_brier": 0.9333106983292605,
+          "mean_log_loss": 3.9459368891084936,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 1,
+              "named_emissions": 25
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 0,
+              "named_emissions": 0
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 20,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 16,
+            "unique_top_named_correct": 1,
+            "uniform_random_tie_expected_named": 1.239692001987084
+          },
+          "active": 0,
+          "old_active": 0,
+          "newly_active": 0,
+          "lost_active": 0,
+          "edited": 0,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.0,
+          "max_abs_coefficient": 0.25359875229779977,
+          "changed_probability_rows": 0,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "direct_evidence": {
+          "queries": 35,
+          "correct_named": 1,
+          "correct_partition": 3,
+          "named_emissions": 25,
+          "mean_brier": 0.9333106983292605,
+          "mean_log_loss": 3.9459368891084936,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 1,
+              "named_emissions": 25
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 0,
+              "named_emissions": 0
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 20,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 16,
+            "unique_top_named_correct": 1,
+            "uniform_random_tie_expected_named": 1.239692001987084
+          },
+          "active": 0,
+          "old_active": 0,
+          "newly_active": 0,
+          "lost_active": 0,
+          "edited": 0,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.0,
+          "max_abs_coefficient": 0.254096834028284,
+          "changed_probability_rows": 0,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "untyped_evidence": {
+          "queries": 35,
+          "correct_named": 1,
+          "correct_partition": 3,
+          "named_emissions": 25,
+          "mean_brier": 0.9333106983292605,
+          "mean_log_loss": 3.9459368891084936,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 1,
+              "named_emissions": 25
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 0,
+              "named_emissions": 0
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 20,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 16,
+            "unique_top_named_correct": 1,
+            "uniform_random_tie_expected_named": 1.239692001987084
+          },
+          "active": 0,
+          "old_active": 4,
+          "newly_active": 0,
+          "lost_active": 4,
+          "edited": 0,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.0,
+          "max_abs_coefficient": 0.2532000275968379,
+          "changed_probability_rows": 0,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        },
+        "time_agnostic_evidence": {
+          "queries": 35,
+          "correct_named": 1,
+          "correct_partition": 3,
+          "named_emissions": 25,
+          "mean_brier": 0.9333106983292605,
+          "mean_log_loss": 3.9459368891084936,
+          "policies": [
+            {
+              "threshold": 0.0,
+              "correct_named": 1,
+              "named_emissions": 25
+            },
+            {
+              "threshold": 0.5,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.7,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.9,
+              "correct_named": 0,
+              "named_emissions": 0
+            },
+            {
+              "threshold": 0.95,
+              "correct_named": 0,
+              "named_emissions": 0
+            }
+          ],
+          "ties": {
+            "queries_with_exact_top_tie": 20,
+            "correct_named_on_tie": 0,
+            "possible_named_if_any_tied_winner": 16,
+            "unique_top_named_correct": 1,
+            "uniform_random_tie_expected_named": 1.239692001987084
+          },
+          "active": 0,
+          "old_active": 0,
+          "newly_active": 0,
+          "lost_active": 0,
+          "edited": 0,
+          "fit_kind": "fitted",
+          "optimizer_success": true,
+          "top_changes": 0,
+          "max_abs_probability_change": 0.0,
+          "max_abs_coefficient": 0.25357469808549893,
+          "changed_probability_rows": 0,
+          "threshold_outcome_changes": {
+            "0.0": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.5": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.7": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.9": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            },
+            "0.95": {
+              "named_lost": 0,
+              "named_gained": 0,
+              "emissions_lost": 0,
+              "emissions_gained": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "by_field": {
+    "attained_education": {
+      "queries": 25,
+      "original_named": 10,
+      "new_named": 10,
+      "original_partition": 10,
+      "new_partition": 10,
+      "named_gained": 0,
+      "named_lost": 0,
+      "partition_gained": 0,
+      "partition_lost": 0,
+      "top_changed": 0,
+      "old_top_ties": 0,
+      "new_top_ties": 0
+    },
+    "birth_year": {
+      "queries": 25,
+      "original_named": 3,
+      "new_named": 3,
+      "original_partition": 3,
+      "new_partition": 3,
+      "named_gained": 0,
+      "named_lost": 0,
+      "partition_gained": 0,
+      "partition_lost": 0,
+      "top_changed": 4,
+      "old_top_ties": 22,
+      "new_top_ties": 21
+    },
+    "current_city": {
+      "queries": 25,
+      "original_named": 13,
+      "new_named": 10,
+      "original_partition": 13,
+      "new_partition": 10,
+      "named_gained": 0,
+      "named_lost": 3,
+      "partition_gained": 0,
+      "partition_lost": 3,
+      "top_changed": 5,
+      "old_top_ties": 0,
+      "new_top_ties": 5
+    },
+    "education_institution": {
+      "queries": 25,
+      "original_named": 7,
+      "new_named": 7,
+      "original_partition": 7,
+      "new_partition": 7,
+      "named_gained": 0,
+      "named_lost": 0,
+      "partition_gained": 0,
+      "partition_lost": 0,
+      "top_changed": 8,
+      "old_top_ties": 7,
+      "new_top_ties": 6
+    },
+    "employer": {
+      "queries": 25,
+      "original_named": 4,
+      "new_named": 4,
+      "original_partition": 9,
+      "new_partition": 10,
+      "named_gained": 0,
+      "named_lost": 0,
+      "partition_gained": 1,
+      "partition_lost": 0,
+      "top_changed": 2,
+      "old_top_ties": 0,
+      "new_top_ties": 0
+    },
+    "hometown": {
+      "queries": 25,
+      "original_named": 16,
+      "new_named": 12,
+      "original_partition": 16,
+      "new_partition": 12,
+      "named_gained": 0,
+      "named_lost": 4,
+      "partition_gained": 0,
+      "partition_lost": 4,
+      "top_changed": 5,
+      "old_top_ties": 1,
+      "new_top_ties": 6
+    },
+    "occupation": {
+      "queries": 25,
+      "original_named": 4,
+      "new_named": 4,
+      "original_partition": 4,
+      "new_partition": 4,
+      "named_gained": 0,
+      "named_lost": 0,
+      "partition_gained": 0,
+      "partition_lost": 0,
+      "top_changed": 1,
+      "old_top_ties": 8,
+      "new_top_ties": 7
+    }
+  },
+  "by_world_field": [
+    {
+      "allocation": "r1_w01",
+      "field": "attained_education",
+      "queries": 5,
+      "original_named": 2,
+      "new_named": 2,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w01",
+      "field": "birth_year",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w01",
+      "field": "current_city",
+      "queries": 5,
+      "original_named": 4,
+      "new_named": 4,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w01",
+      "field": "education_institution",
+      "queries": 5,
+      "original_named": 1,
+      "new_named": 1,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 1,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w01",
+      "field": "employer",
+      "queries": 5,
+      "original_named": 2,
+      "new_named": 2,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w01",
+      "field": "hometown",
+      "queries": 5,
+      "original_named": 4,
+      "new_named": 4,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w01",
+      "field": "occupation",
+      "queries": 5,
+      "original_named": 2,
+      "new_named": 2,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w02",
+      "field": "attained_education",
+      "queries": 5,
+      "original_named": 2,
+      "new_named": 2,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w02",
+      "field": "birth_year",
+      "queries": 5,
+      "original_named": 2,
+      "new_named": 2,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w02",
+      "field": "current_city",
+      "queries": 5,
+      "original_named": 1,
+      "new_named": 1,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w02",
+      "field": "education_institution",
+      "queries": 5,
+      "original_named": 1,
+      "new_named": 1,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w02",
+      "field": "employer",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 1,
+      "partition_gained": 1,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w02",
+      "field": "hometown",
+      "queries": 5,
+      "original_named": 2,
+      "new_named": 2,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w02",
+      "field": "occupation",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w03",
+      "field": "attained_education",
+      "queries": 5,
+      "original_named": 5,
+      "new_named": 5,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w03",
+      "field": "birth_year",
+      "queries": 5,
+      "original_named": 1,
+      "new_named": 1,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 4,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w03",
+      "field": "current_city",
+      "queries": 5,
+      "original_named": 1,
+      "new_named": 1,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w03",
+      "field": "education_institution",
+      "queries": 5,
+      "original_named": 3,
+      "new_named": 3,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 2,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w03",
+      "field": "employer",
+      "queries": 5,
+      "original_named": 2,
+      "new_named": 2,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 1,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w03",
+      "field": "hometown",
+      "queries": 5,
+      "original_named": 3,
+      "new_named": 3,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w03",
+      "field": "occupation",
+      "queries": 5,
+      "original_named": 1,
+      "new_named": 1,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 1,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w04",
+      "field": "attained_education",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w04",
+      "field": "birth_year",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w04",
+      "field": "current_city",
+      "queries": 5,
+      "original_named": 4,
+      "new_named": 4,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w04",
+      "field": "education_institution",
+      "queries": 5,
+      "original_named": 2,
+      "new_named": 2,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w04",
+      "field": "employer",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w04",
+      "field": "hometown",
+      "queries": 5,
+      "original_named": 3,
+      "new_named": 3,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w04",
+      "field": "occupation",
+      "queries": 5,
+      "original_named": 1,
+      "new_named": 1,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w05",
+      "field": "attained_education",
+      "queries": 5,
+      "original_named": 1,
+      "new_named": 1,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w05",
+      "field": "birth_year",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w05",
+      "field": "current_city",
+      "queries": 5,
+      "original_named": 3,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 3,
+      "top_changed": 5,
+      "partition_gained": 0,
+      "partition_lost": 3
+    },
+    {
+      "allocation": "r1_w05",
+      "field": "education_institution",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 5,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w05",
+      "field": "employer",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    },
+    {
+      "allocation": "r1_w05",
+      "field": "hometown",
+      "queries": 5,
+      "original_named": 4,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 4,
+      "top_changed": 5,
+      "partition_gained": 0,
+      "partition_lost": 4
+    },
+    {
+      "allocation": "r1_w05",
+      "field": "occupation",
+      "queries": 5,
+      "original_named": 0,
+      "new_named": 0,
+      "named_gained": 0,
+      "named_lost": 0,
+      "top_changed": 0,
+      "partition_gained": 0,
+      "partition_lost": 0
+    }
+  ],
+  "coverage": [
+    {
+      "allocation": "r1_w01",
+      "ledger_cells": 350,
+      "ledger_status": {
+        "no_identified_evidence": 259,
+        "observed": 12,
+        "historical": 29,
+        "ambiguous": 50
+      },
+      "old_observations": 24,
+      "new_observations": 171,
+      "ledger_observation_scopes": {
+        "episode_association": 146,
+        "query_exact": 15,
+        "completed_credential_lower_bound": 10
+      },
+      "ledger_relation_candidates": 31,
+      "completed_pairs": 15,
+      "pair_decisions": {
+        "no_source_witness": 4,
+        "eligible_uncertain": 2,
+        "historical_only": 7,
+        "premise_unresolved": 2
+      },
+      "old_scenarios": 16,
+      "new_scenarios": 14,
+      "old_scenario_relations": 9,
+      "new_scenario_relations": 6
+    },
+    {
+      "allocation": "r1_w02",
+      "ledger_cells": 350,
+      "ledger_status": {
+        "no_identified_evidence": 229,
+        "historical": 73,
+        "ambiguous": 23,
+        "observed": 25
+      },
+      "old_observations": 24,
+      "new_observations": 247,
+      "ledger_observation_scopes": {
+        "completed_credential_lower_bound": 23,
+        "query_exact": 42,
+        "episode_association": 182
+      },
+      "ledger_relation_candidates": 19,
+      "completed_pairs": 7,
+      "pair_decisions": {
+        "no_source_witness": 4,
+        "premise_unresolved": 1,
+        "conflict_retained": 1,
+        "historical_only": 1
+      },
+      "old_scenarios": 16,
+      "new_scenarios": 19,
+      "old_scenario_relations": 11,
+      "new_scenario_relations": 11
+    },
+    {
+      "allocation": "r1_w03",
+      "ledger_cells": 350,
+      "ledger_status": {
+        "no_identified_evidence": 206,
+        "observed": 71,
+        "ambiguous": 34,
+        "historical": 39
+      },
+      "old_observations": 24,
+      "new_observations": 153,
+      "ledger_observation_scopes": {
+        "episode_association": 101,
+        "completed_credential_lower_bound": 16,
+        "query_exact": 36
+      },
+      "ledger_relation_candidates": 18,
+      "completed_pairs": 3,
+      "pair_decisions": {
+        "eligible_uncertain": 2,
+        "conflict_retained": 1
+      },
+      "old_scenarios": 20,
+      "new_scenarios": 20,
+      "old_scenario_relations": 11,
+      "new_scenario_relations": 6
+    },
+    {
+      "allocation": "r1_w04",
+      "ledger_cells": 350,
+      "ledger_status": {
+        "no_identified_evidence": 331,
+        "ambiguous": 9,
+        "historical": 9,
+        "observed": 1
+      },
+      "old_observations": 19,
+      "new_observations": 19,
+      "ledger_observation_scopes": {
+        "episode_association": 16,
+        "completed_credential_lower_bound": 2,
+        "query_exact": 1
+      },
+      "ledger_relation_candidates": 1,
+      "completed_pairs": 0,
+      "pair_decisions": {},
+      "old_scenarios": 20,
+      "new_scenarios": 7,
+      "old_scenario_relations": 15,
+      "new_scenario_relations": 0
+    },
+    {
+      "allocation": "r1_w05",
+      "ledger_cells": 350,
+      "ledger_status": {
+        "no_identified_evidence": 336,
+        "historical": 11,
+        "ambiguous": 3
+      },
+      "old_observations": 13,
+      "new_observations": 14,
+      "ledger_observation_scopes": {
+        "episode_association": 12,
+        "query_exact": 2
+      },
+      "ledger_relation_candidates": 3,
+      "completed_pairs": 0,
+      "pair_decisions": {},
+      "old_scenarios": 22,
+      "new_scenarios": 5,
+      "old_scenario_relations": 34,
+      "new_scenario_relations": 0
+    }
+  ],
+  "retained_artifact_hashes": {
+    "r1_w01": {
+      "original": "1f698ce5d9568249e124764281f9d3c0ae62944e76dd95ed72b55819e35a4737",
+      "added": "8e4a50a2bbfedd4d72960b376caa8ea4b65b1a1c4cbed5307824b89415dde69a",
+      "old_strong": "c8c12497b4b776b6364d25a61285e6cc55c2317545b47823ba2be5138a92a577",
+      "new_strong": "66740d48a63cd95f7825dc11042e66172823fdc681efcf6a17ae037bc01c0a55"
+    },
+    "r1_w02": {
+      "original": "aecc6468511862786884761d701ad99ad99e5278882f6aaaa2100fac94b7a7f8",
+      "added": "f86b3227f6f48dfe09510d05b3a1738b639b337bda11651c674b2361a5e91541",
+      "old_strong": "eebfcad3cee20ede4ab5492c5b078bacc8b5f25637219aa6f96472289d895916",
+      "new_strong": "df725b1f37c86b01243cbc6132d601312bae73e5533fa2efea25bd0611625ad8"
+    },
+    "r1_w03": {
+      "original": "075fab9b57c198eecde30fd00c7a17f25c3ea49d1aec71977631ab34376170d3",
+      "added": "e9a3eb6cec5c747eee6084ec50bba2718728ffc5e1ae742fe1e3863bbc31b26d",
+      "old_strong": "f5a73e7e498c10393ba1d7fe99d8be1c8b8aea29aa0fff727a1e7ab31c46f0f9",
+      "new_strong": "078833ff52060e9c9e3468f7d88994b2bba131766b181fc6dfe7097e00a8aad7"
+    },
+    "r1_w04": {
+      "original": "fdf49d8f1741476eb06c545c3ba80456ea08464065ea46b2fb0935e56673ff3a",
+      "added": "2213451666f373507a2f85c0da36491fe10020ca951dcbae1b663731386b2163",
+      "old_strong": "49c0c2f5679127d4bf990fce02056a4370c2abea4d0f46347d555bafa09c9568",
+      "new_strong": "905a5b6bb47520fdff32926df708b25a42f4fce4bff2a6f856a1e4f770c23745"
+    },
+    "r1_w05": {
+      "original": "35a824a1c4b029ce9f170df628294150fda320ae11b37edc94c5124543e75959",
+      "added": "6b1b8a591e7109a033da7459e01daf0c6c79d19663f59589287ae7c369d9d69f",
+      "old_strong": "b46daefcbfd7855037c7eb8ab99b6297d6f1a615c61e9edfa470acbf58a3dd67",
+      "new_strong": "7aa94beee1eca8addd9e87ae6fbf9a087a0c1b204a2e8213d2917ad82927670f"
+    }
+  },
+  "top_change_counts": {
+    "total": 25,
+    "named_gained": 0,
+    "named_lost": 7,
+    "partition_gained": 1,
+    "partition_lost": 7
+  },
+  "schema_version": "r1-public-completion-actual-independent-review-1",
+  "review_status": "PASS_RETAINED_INTEGRITY_NEGATIVE_DEVELOPMENT_RESULT",
+  "supplement": {
+    "independent_public_support": {
+      "no_identified_public_evidence": {
+        "queries": 131,
+        "original_named": 25,
+        "original_partition": 29,
+        "new_named": 18,
+        "new_partition": 23
+      },
+      "exact_query_value_supported": {
+        "queries": 18,
+        "original_named": 17,
+        "original_partition": 17,
+        "new_named": 17,
+        "new_partition": 17
+      },
+      "historical_or_narrower_fact_only": {
+        "queries": 19,
+        "original_named": 9,
+        "original_partition": 10,
+        "new_named": 9,
+        "new_partition": 10
+      },
+      "distributional_association_only": {
+        "queries": 5,
+        "original_named": 5,
+        "original_partition": 5,
+        "new_named": 5,
+        "new_partition": 5
+      },
+      "unresolved": {
+        "queries": 2,
+        "original_named": 1,
+        "original_partition": 1,
+        "new_named": 1,
+        "new_partition": 1
+      }
+    },
+    "named_change_support": {
+      "no_identified_public_evidence": 7
+    },
+    "active_accuracy": {
+      "full": {
+        "active": 44,
+        "active_correct_named": 30,
+        "active_wrong_named": 14,
+        "inactive_correct_named": 20,
+        "inactive_wrong_named": 111
+      },
+      "no_relations": {
+        "active": 40,
+        "active_correct_named": 29,
+        "active_wrong_named": 11,
+        "inactive_correct_named": 21,
+        "inactive_wrong_named": 114
+      },
+      "untyped": {
+        "active": 46,
+        "active_correct_named": 31,
+        "active_wrong_named": 15,
+        "inactive_correct_named": 19,
+        "inactive_wrong_named": 110
+      },
+      "time_agnostic": {
+        "active": 44,
+        "active_correct_named": 30,
+        "active_wrong_named": 14,
+        "inactive_correct_named": 20,
+        "inactive_wrong_named": 111
+      }
+    },
+    "route_coverage": [
+      {
+        "allocation": "r1_w01",
+        "version": "original",
+        "observations": 24,
+        "ever_bound_in_positive_scenario": 24,
+        "never_bound_in_positive_scenario": 0,
+        "ever_direct_target_observations": 15,
+        "ever_neighbor_observations": 14,
+        "positive_scenario_relation_entries": 9
+      },
+      {
+        "allocation": "r1_w01",
+        "version": "completed",
+        "observations": 171,
+        "ever_bound_in_positive_scenario": 36,
+        "never_bound_in_positive_scenario": 135,
+        "ever_direct_target_observations": 29,
+        "ever_neighbor_observations": 30,
+        "positive_scenario_relation_entries": 6
+      },
+      {
+        "allocation": "r1_w02",
+        "version": "original",
+        "observations": 24,
+        "ever_bound_in_positive_scenario": 24,
+        "never_bound_in_positive_scenario": 0,
+        "ever_direct_target_observations": 12,
+        "ever_neighbor_observations": 13,
+        "positive_scenario_relation_entries": 11
+      },
+      {
+        "allocation": "r1_w02",
+        "version": "completed",
+        "observations": 247,
+        "ever_bound_in_positive_scenario": 22,
+        "never_bound_in_positive_scenario": 225,
+        "ever_direct_target_observations": 16,
+        "ever_neighbor_observations": 8,
+        "positive_scenario_relation_entries": 11
+      },
+      {
+        "allocation": "r1_w03",
+        "version": "original",
+        "observations": 24,
+        "ever_bound_in_positive_scenario": 24,
+        "never_bound_in_positive_scenario": 0,
+        "ever_direct_target_observations": 17,
+        "ever_neighbor_observations": 7,
+        "positive_scenario_relation_entries": 11
+      },
+      {
+        "allocation": "r1_w03",
+        "version": "completed",
+        "observations": 153,
+        "ever_bound_in_positive_scenario": 22,
+        "never_bound_in_positive_scenario": 131,
+        "ever_direct_target_observations": 19,
+        "ever_neighbor_observations": 6,
+        "positive_scenario_relation_entries": 6
+      },
+      {
+        "allocation": "r1_w04",
+        "version": "original",
+        "observations": 19,
+        "ever_bound_in_positive_scenario": 5,
+        "never_bound_in_positive_scenario": 14,
+        "ever_direct_target_observations": 2,
+        "ever_neighbor_observations": 3,
+        "positive_scenario_relation_entries": 15
+      },
+      {
+        "allocation": "r1_w04",
+        "version": "completed",
+        "observations": 19,
+        "ever_bound_in_positive_scenario": 2,
+        "never_bound_in_positive_scenario": 17,
+        "ever_direct_target_observations": 2,
+        "ever_neighbor_observations": 0,
+        "positive_scenario_relation_entries": 0
+      },
+      {
+        "allocation": "r1_w05",
+        "version": "original",
+        "observations": 13,
+        "ever_bound_in_positive_scenario": 13,
+        "never_bound_in_positive_scenario": 0,
+        "ever_direct_target_observations": 0,
+        "ever_neighbor_observations": 13,
+        "positive_scenario_relation_entries": 34
+      },
+      {
+        "allocation": "r1_w05",
+        "version": "completed",
+        "observations": 14,
+        "ever_bound_in_positive_scenario": 0,
+        "never_bound_in_positive_scenario": 14,
+        "ever_direct_target_observations": 0,
+        "ever_neighbor_observations": 0,
+        "positive_scenario_relation_entries": 0
+      }
+    ],
+    "feature_families": {
+      "original": {
+        "active_by_field": {
+          "hometown": 7,
+          "attained_education": 4,
+          "current_city": 9,
+          "employer": 8,
+          "occupation": 5,
+          "education_institution": 8,
+          "birth_year": 5
+        },
+        "feature_counts": {
+          "direct:hometown:aligned": 7,
+          "direct:attained_education:unresolved": 4,
+          "direct:current_city:unresolved": 8,
+          "direct:employer:unresolved": 3,
+          "direct:occupation:unresolved": 3,
+          "relation:employer:coworker:unresolved": 2,
+          "direct:education_institution:unresolved": 7,
+          "relation:birth_year:child_of:generation_gap": 1,
+          "direct:birth_year:aligned": 3,
+          "relation:birth_year:classmate:near_age": 1,
+          "relation:education_institution:classmate:unresolved": 2,
+          "direct:employer:historical_overlap": 1,
+          "direct:occupation:historical_overlap": 1,
+          "direct:employer:aligned": 3,
+          "relation:birth_year:parent_of:generation_gap": 1,
+          "relation:current_city:housemate:aligned": 1,
+          "relation:current_city:housemate:unresolved": 1,
+          "direct:occupation:aligned": 1,
+          "direct:current_city:aligned": 1
+        },
+        "direct_feature_cells": 41,
+        "relation_feature_cells": 8
+      },
+      "completed": {
+        "active_by_field": {
+          "hometown": 7,
+          "attained_education": 4,
+          "current_city": 9,
+          "employer": 6,
+          "occupation": 4,
+          "education_institution": 8,
+          "birth_year": 6
+        },
+        "feature_counts": {
+          "direct:hometown:aligned": 7,
+          "direct:attained_education:unresolved": 4,
+          "direct:current_city:unresolved": 8,
+          "direct:employer:unresolved": 5,
+          "direct:occupation:unresolved": 3,
+          "relation:employer:coworker:unresolved": 1,
+          "direct:education_institution:unresolved": 8,
+          "relation:birth_year:child_of:generation_gap": 1,
+          "direct:birth_year:aligned": 4,
+          "relation:birth_year:classmate:near_age": 1,
+          "relation:education_institution:classmate:unresolved": 1,
+          "direct:occupation:historical_overlap": 1,
+          "relation:birth_year:parent_of:generation_gap": 1,
+          "relation:hometown:parent_of:family_origin_affinity": 1,
+          "relation:current_city:housemate:unresolved": 1
+        },
+        "direct_feature_cells": 40,
+        "relation_feature_cells": 7
+      }
+    },
+    "additional_baseline_score_checks_passed": 175,
+    "threshold_harms_aggregated": [
+      {
+        "allocation": "r1_w03",
+        "arm": "full_evidence",
+        "field": "employer",
+        "threshold": 0.95,
+        "baseline_confidence": 0.95,
+        "residual_confidence": 0.9443529165135409
+      },
+      {
+        "allocation": "r1_w03",
+        "arm": "full_evidence",
+        "field": "attained_education",
+        "threshold": 0.9,
+        "baseline_confidence": 0.9,
+        "residual_confidence": 0.8999199213766444
+      },
+      {
+        "allocation": "r1_w03",
+        "arm": "direct_evidence",
+        "field": "employer",
+        "threshold": 0.95,
+        "baseline_confidence": 0.95,
+        "residual_confidence": 0.9443532902965908
+      },
+      {
+        "allocation": "r1_w03",
+        "arm": "direct_evidence",
+        "field": "attained_education",
+        "threshold": 0.9,
+        "baseline_confidence": 0.9,
+        "residual_confidence": 0.8999200630365085
+      },
+      {
+        "allocation": "r1_w03",
+        "arm": "untyped_evidence",
+        "field": "employer",
+        "threshold": 0.95,
+        "baseline_confidence": 0.95,
+        "residual_confidence": 0.9443530363927798
+      },
+      {
+        "allocation": "r1_w03",
+        "arm": "untyped_evidence",
+        "field": "attained_education",
+        "threshold": 0.9,
+        "baseline_confidence": 0.9,
+        "residual_confidence": 0.8999200015131658
+      },
+      {
+        "allocation": "r1_w03",
+        "arm": "time_agnostic_evidence",
+        "field": "employer",
+        "threshold": 0.95,
+        "baseline_confidence": 0.95,
+        "residual_confidence": 0.9443540896431897
+      },
+      {
+        "allocation": "r1_w03",
+        "arm": "time_agnostic_evidence",
+        "field": "attained_education",
+        "threshold": 0.9,
+        "baseline_confidence": 0.9,
+        "residual_confidence": 0.8999204237762298
+      },
+      {
+        "allocation": "r1_w04",
+        "arm": "full_evidence",
+        "field": "current_city",
+        "threshold": 0.5,
+        "baseline_confidence": 0.5,
+        "residual_confidence": 0.45526134150215974
+      },
+      {
+        "allocation": "r1_w04",
+        "arm": "direct_evidence",
+        "field": "current_city",
+        "threshold": 0.5,
+        "baseline_confidence": 0.5,
+        "residual_confidence": 0.454825833544247
+      },
+      {
+        "allocation": "r1_w04",
+        "arm": "untyped_evidence",
+        "field": "current_city",
+        "threshold": 0.5,
+        "baseline_confidence": 0.5,
+        "residual_confidence": 0.45505515880849157
+      },
+      {
+        "allocation": "r1_w04",
+        "arm": "time_agnostic_evidence",
+        "field": "current_city",
+        "threshold": 0.5,
+        "baseline_confidence": 0.5,
+        "residual_confidence": 0.4552497219014848
+      }
+    ]
+  },
+  "fixed_packet_optimistic_headroom": {
+    "full_evidence": {
+      "fixed_packet_active_queries": 44,
+      "active_named_truth_queries": 42,
+      "active_already_correct_named": 30,
+      "immutable_inactive_correct_named": 20,
+      "oracle_named_upper_bound": 62,
+      "additional_named_upper_bound": 12,
+      "additional_percentage_point_upper_bound": 6.857142857142857,
+      "attained_result": false,
+      "general_information_bound": false
+    },
+    "direct_evidence": {
+      "fixed_packet_active_queries": 40,
+      "active_named_truth_queries": 38,
+      "active_already_correct_named": 29,
+      "immutable_inactive_correct_named": 21,
+      "oracle_named_upper_bound": 59,
+      "additional_named_upper_bound": 9,
+      "additional_percentage_point_upper_bound": 5.142857142857143,
+      "attained_result": false,
+      "general_information_bound": false
+    },
+    "untyped_evidence": {
+      "fixed_packet_active_queries": 46,
+      "active_named_truth_queries": 44,
+      "active_already_correct_named": 31,
+      "immutable_inactive_correct_named": 19,
+      "oracle_named_upper_bound": 63,
+      "additional_named_upper_bound": 13,
+      "additional_percentage_point_upper_bound": 7.428571428571429,
+      "attained_result": false,
+      "general_information_bound": false
+    },
+    "time_agnostic_evidence": {
+      "fixed_packet_active_queries": 44,
+      "active_named_truth_queries": 42,
+      "active_already_correct_named": 30,
+      "immutable_inactive_correct_named": 20,
+      "oracle_named_upper_bound": 62,
+      "additional_named_upper_bound": 12,
+      "additional_percentage_point_upper_bound": 6.857142857142857,
+      "attained_result": false,
+      "general_information_bound": false
+    }
+  },
+  "additional_upstream_and_source_equality_checks_passed": 336,
+  "audit_operation_limits": {
+    "reader_executions": 0,
+    "fit_executions": 0,
+    "frozen_code_edits": 0,
+    "selection_or_confirmation_performed": false,
+    "future_worlds_read": false,
+    "real_person_data_used": false,
+    "raw_labels_values_or_execution_logs_exported": false,
+    "provider_attestation_claimed": false
+  },
+  "review_diagnostic_hashes": {
+    "aggregate.private.json": "f971af653e79ea304c09f8c972a154c45163dcd22d3f674f9908e35ab176b6c8",
+    "audit_retained_results.py": "af8ad155b4d010262ad217a4601412f7857625d25483cce5a6f9804bda3feac1",
+    "audit_supplement.py": "f62498ac199193d19ee5f6510403ef8f2d75fe1aa1005818c79320c730f19327",
+    "export_public_aggregate.py": "61a87f9f910b16cf9dbe8951d286111e425d700ddbd90e1821bcf81026dcb194",
+    "integrity_checks.private.json": "3671e40906465d735d37d8dce7875f256fd8395f63f4bd949fc57327a30973b3",
+    "public_feature_diagnostics.private.json": "76bc41d04f7bdae55b19d443395b924de8a648fa4676c1316f590f652ec93fe5",
+    "query_diagnostics.private.json": "dd346608d59e127736aaabd268060b6a9274ad649f3e9e67fc2cfcc05a82a3f9",
+    "query_diagnostics_with_public_audit.private.json": "dcef9407131f00ba2e42d75136961f622e603b14201041b9727b2e1d30f0d981",
+    "reader_identifier_checks.private.json": "1ed44e65f2120fb46a1015b5d9ec79791f884983923381bf86aeb02156d4e45f",
+    "retained_loo_file_hashes.private.json": "5843fabbf81a2d865b50cffca3e341dfb0c89a197010bf410e58f0e00c26b9c2",
+    "supplement.aggregate.private.json": "e38e185760a413363022273d6a090e78197ffd81cd95ec31f6bfbebcdd88a899",
+    "threshold_changes.private.json": "5ee3d6ad97e7aa43294bddf6ac57f115812977f1a66aa1d1d7870c43d23e50e0"
+  }
+}

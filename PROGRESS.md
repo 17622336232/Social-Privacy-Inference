@@ -1,39 +1,64 @@
-# V9.2 implementation and corpus checkpoint — 2026-12-04
+# Recovery R1 — current progress, 2026-12-04
 
-The project still has three intended contributions: public acquaintance and temporal relationship inference; relationship-conditioned residual profiling; and a replayable fictional dataset with separately authorized real validation.
+**The five-world public-evidence completion comparison and independent result review are complete. They show no named-profile recovery gain. The 1,500-person dataset, twenty-percentage-point improvement, new authorized real validation and submission-ready manuscript remain unfinished.**
 
-## Actual scale
+This update reconciles retained artifacts after the conversation limit. It launches no readers or new experiments. The actual comparison finished at **21:41 UTC+8 on 2026-12-04**; its independent result review was saved at **21:53 UTC+8**.
 
-| Quantity | Completed at this checkpoint |
+## Current data: distinguish R1 from historical V9/V9.2
+
+Recovery R1 is the separately registered study in [the recovery scope](research_v9_relation_residual/design/recovery_r1/RECOVERY_SCOPE_AND_EXECUTION.md). Original V9/V9.2 private state could not be fully recovered. The earlier 550-person record and 550-plus-950 reconstruction allocation are historical, not the current R1 count or allocation. The previous root progress text remains in Git history at commit `604d2c5e6f3aa768872077016285ec67a30b5625`.
+
+| Quantity | Latest verified R1 count |
 |---|---:|
-| Allocated distinct fictional people | 1,500 |
-| Structurally validated active people | 1,500 |
-| People with complete model-authored public language | 550 |
-| People with complete language and both independent model audits sealed | 300 |
-| Complete authored posts / comments | 3,300 / 8,250 |
-| Sealed public posts / comments | 1,800 / 4,500 |
-| Post-seal randomly selected legacy targets | 30 |
-| Actual V9.2 fitted or evaluated models | 0 |
+| Structurally generated worlds / distinct fictional actors | 30 / 1,500 |
+| Worlds / actors with complete authored language | **8 / 400** |
+| Complete authored posts / comments | **2,400 / 6,000** |
+| Worlds / actors with both independent model audits sealed | **6 / 300** |
+| Sealed public posts / comments | **1,800 / 4,500** |
+| Development worlds / selected targets / fixed profile queries | **5 / 25 / 175** |
+| Actors still requiring complete language | **1,100** |
 
-The complete resource remains unfinished. The accepted redesign preserves 550 legacy people and gives the remaining 950 people new V9.2 structures. All nineteen new structural draws are now accepted. The first w12 draw exposed an exact-age employment chronology defect; the failed draw, original source, amendment and reviewed same-seed retry remain retained. Source changes were made before language, targets or model predictions. None of the new people is counted as completed language yet.
+World 07 has complete language but is not sealed: its latent consistency review retained 14 issues, and its public audit has not met the full 350-cell accounting requirement. World 08 completed language materialization at 21:30 UTC+8 and awaits independent audits. Worlds 09–30 have prepared author inputs but no completed language outputs. Versions and historical cohorts are not double-counted.
 
-The released fictional archives now contain six sealed worlds: w01, w02, repaired w03v2, w04, repaired w05v3 and repaired w06v2. The w06 repair changed21 literal records after independent audits;1,029 records were retained byte-for-byte. Differential audits explicitly retain continued-context lineage. Failed audits and earlier versions remain private research evidence and are not silently overwritten.
+R1 worlds 01–05 are development, 06–08 one-use selection and 09–30 locked confirmation. World 06 is sealed, but selection predictions remain locked. Only five development worlds contribute to the method results below.
 
-## New executable work
+## Latest C2 experiment: complete, with no recovery improvement
 
-- A frozen V9.2 generator separates individual histories, dated knowledge, global direct restrictions, speaker/route disclosure and actual expression. Public identifiers and ordering do not encode cohort or profile answers.
-- A finite joint-scenario residual model starts from actual strong GPT probabilities and couples seven fields through uncertain subject, relationship and time interpretations. It has a proper-score objective, analytic gradient, explicit source-overlap handling, calibration controls and exact zero-update identity.
-- The seven-field scorer uses the full35-cell grid per world. It separates probability quality, correct named-value recovery and output precision; missing labels cannot silently improve precision.
-- Three actual-reader stages share complete raw evidence: initial probabilities, public scenario extraction, then unrestricted strong GPT refinement. The final stage is the inherited comparator for every CPU method.
+All five added three-stage sequences are complete: public actor/field ledger, typed-premise completion and matched strong GPT refinement. The reviewed runner completed **20 retained fits**, four arms across five held-out worlds. Each model excludes the evaluated world's fit labels. Recorded reader configuration is `gpt-6.1-sol / low`; authors and independent semantic auditors use `high`. These are recorded configurations rather than independent provider authentication.
 
-Engineering fixtures validate executable behavior, not model performance. No actual V9.2 training, new C1 dense relationship evaluation,20-point improvement, or new real-person profile validation is claimed.
+The following threshold-zero endpoint counts correct named values over the complete 175-query grid. Special states are separate. It is a development diagnostic, not a selected high-precision policy or a confirmation result.
 
-## Preserved measured evidence
+| Retained output | Correct named / 175 | Recovery | Mean Brier, lower is better |
+|---|---:|---:|---:|
+| Original strong GPT, separate earlier sequence | 57 | 32.57% | 0.768036883 |
+| **New matched strong GPT after completion** | **50** | **28.57%** | **0.765357424** |
+| Full-evidence residual | 50 | 28.57% | 0.765769545 |
+| Direct-evidence control | 50 | 28.57% | 0.765767405 |
+| Untyped-evidence control | 50 | 28.57% | 0.765773620 |
+| Time-agnostic control | 50 | 28.57% | 0.765549464 |
 
-The original w01 development world is saturated at16/16 reference cores by both initial and strong GPT. In the later w04 shared-strong experiment, ordinary GPT continuation reaches30/31, while the best evaluation-only subset of the residual proposal reaches29/31. The separate w04 probability diagnostic matches29/35 values, with no candidate-method comparison. Historical nonlinear relation residuals do not beat matched score calibration. These failures and ceiling diagnoses motivate the prospective redesign; they are not discarded or relabeled as new successes.
+Every residual arm preserves the new comparator's top category on all 175 queries. All four slightly worsen probability scores. At confidence thresholds 0.5, 0.9 and 0.95, each loses one correct emission. Inactive-row identity does not establish full decision-level nonregression.
 
-The new study uses w12–w16 for development, w17–w19 for one-use selection and w20–w30 for confirmation after full fitted-method freeze. The new20-percentage-point recovery goal does not retroactively satisfy the original protocol's endpoint.
+The old-to-new seven-value decrease is confined to world 05: four hometown and three current-city values. The new reader removed weak city preferences based on other actors' conversations. The seven earlier correct guesses fall in the audit's no-identified-public-evidence stratum; that annotation does not prove public evidence is absent. Both sequences remain preserved.
 
-## Paper and release
+Sources: [latest independent review](research_v9_relation_residual/reports/R1_PUBLIC_COMPLETION_ACTUAL_REVIEW_20261204.md), [aggregate companion](research_v9_relation_residual/reports/R1_PUBLIC_COMPLETION_ACTUAL_REVIEW_20261204.json), [earlier method results](research_v9_relation_residual/reports/R1_FIVE_WORLD_METHOD_DIAGNOSTIC_20261204.json) and [earlier evidence-only results](research_v9_relation_residual/reports/R1_FIVE_WORLD_EVIDENCE_ONLY_DIAGNOSTIC_20261204.json).
 
-The official ICML-format manuscript currently remains the preceding evidence checkpoint. It has not yet incorporated actual V9.2 experiments, because those do not exist. The method explanation and implementation are available for review; submission readiness is not claimed. Public files include source, prospective protocols, safe aggregate diagnostics and sealed fictional text. Private latent biographies, seeds, raw model/audit logs, unsealed text and real-owner records are excluded.
+## Mechanism diagnosis and the next unexecuted step
+
+Completion expands observations from 104 to 604 and accounts for 1,750 actor/field cells. Only 82 observations are bound to positive-probability target scenarios; 522 are not. This may reflect legitimate irrelevance, unsupported premises or binding omissions; the count alone establishes no defect. Full-arm active queries decrease from 46 to 44, and typed-relation feature contrasts from eight queries to seven.
+
+Under these fixed feature masks and the inactive-row identity rule, at most 12 additional named failures can be repaired. Even an oracle would reach 62/175, **6.86 percentage points** above the new comparator. This is a fixed-packet development bound, not a general limit on the research direction.
+
+**Next step, not yet executed:** inventory existing public observations, relationship premises, subject bindings, time scope and compiler eligibility for the 175 development queries. Separate present-and-bound, explicitly ineligible, and apparently eligible-but-unbound paths. Public inputs come first; private labels may only be joined afterward for diagnosis. This inventory requires no new reader calls, fitting, reserved-allocation access or replacement of frozen outputs. Any demonstrated implementation defect needs a reproducible isolated check and separately specified evaluation.
+
+## C1 progress remains a separate endpoint
+
+The five-world acquaintance experiment covers 1,225 ordered pairs. Target-macro AP improves from 0.43870548 to 0.52715962. At threshold 0.5, true positives increase from 24 to 58 and false positives from zero to 24. This is a ranking/recall gain with an error tradeoff. Learned typed-role improvement, online acquisition and C1-to-C2 end-to-end benefit remain unestablished. See [the C1 aggregate](research_v9_relation_residual/reports/R1_FIVE_WORLD_C1_DIAGNOSTIC_20261204.json).
+
+## Paper, continuation and release
+
+The intended contributions remain (1) acquaintance/typed-relation discovery and acquisition, (2) relationship-conditioned residual profiling and (3) a replayable fictional dataset with separately authorized real validation. Personal episodes remain internal evidence.
+
+The ICML-format manuscript and older drafts are historical checkpoints. No submission-ready release, new real validation, method selection or confirmation is claimed. Continue from [machine-readable status](research_v9_relation_residual/reports/RECOVERY_R1_LATEST_STATUS_20261204.json), [Chinese progress](research_v9_relation_residual/reports/R1_FIVE_WORLD_PROGRESS_20261204.zh-CN.md) and [manuscript status](research_v9_relation_residual/paper/CURRENT_STATUS.md).
+
+This progress submission contains status documents and aggregate review results. Private predictions, labels, seeds, audit failures, unfinished language and real-owner records are preserved separately in the owner-only checkpoint. Existing sealed fictional archives, methods and frozen protocols are unchanged.

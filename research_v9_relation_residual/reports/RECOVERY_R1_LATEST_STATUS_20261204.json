@@ -1,19 +1,19 @@
 {
-  "schema_version": "r1-execution-snapshot-7",
+  "schema_version": "r1-execution-snapshot-8",
   "study_id": "relation_residual_recovery_r1",
   "user_facing_date": "2026-12-04",
-  "snapshot_at_utc": "2026-12-04T13:11:06.450250+00:00",
-  "status": "INCOMPLETE_SEVEN_AUTHORED_SIX_SEALED_TWO_NEW_READER_SEQUENCES_COMPLETE",
-  "basis": "Seven fully authored fictional worlds; six independently sealed worlds. Original five development comparisons complete and unchanged. Two of five added three-stage public-ledger sequences assembled; third and fourth complete ledgers accepted and premise-completion readers started. New runner reviewed and frozen; no new fitted comparison.",
+  "snapshot_at_utc": "2026-12-04T14:11:53.500477+00:00",
+  "status": "INCOMPLETE_EIGHT_AUTHORED_SIX_SEALED_PUBLIC_COMPLETION_DEVELOPMENT_FINISHED_NO_NAMED_GAIN",
+  "basis": "Eight fully authored fictional worlds; six independently model-audited and sealed worlds. All five added three-stage public-ledger/premise-completion/matched-strong-GPT sequences and the unchanged twenty leave-one-world-out fits finished before this status recovery. The actual five-world result and independent retained-artifact review show no named-value improvement. No experiment was rerun for this update; selection and confirmation remain locked.",
   "implementation_commit": "ca7957799280d38afd3a06fb2bc9de4633c4717e",
   "previous_public_commit": "56230d62f5023be1d82718e039e4fec94884bce1",
   "cohort": {
     "structural_worlds": 30,
     "structural_actors": 1500,
-    "fully_authored_worlds": 7,
-    "fully_authored_actors": 350,
-    "authored_posts": 2100,
-    "authored_comments": 5250,
+    "fully_authored_worlds": 8,
+    "fully_authored_actors": 400,
+    "authored_posts": 2400,
+    "authored_comments": 6000,
     "independently_sealed_worlds": 6,
     "independently_sealed_actors": 300,
     "sealed_posts": 1800,
@@ -21,12 +21,51 @@
     "selected_targets": 25,
     "fixed_profile_queries": 175,
     "unsealed_authored_worlds": [
-      "r1_w07"
-    ],
-    "partial_author_worlds": [
+      "r1_w07",
       "r1_w08"
     ],
-    "partial_authorship_not_counted_as_complete_actors": true
+    "partial_author_worlds": [],
+    "partial_authorship_not_counted_as_complete_actors": true,
+    "unwritten_language_worlds": [
+      "r1_w09",
+      "r1_w10",
+      "r1_w11",
+      "r1_w12",
+      "r1_w13",
+      "r1_w14",
+      "r1_w15",
+      "r1_w16",
+      "r1_w17",
+      "r1_w18",
+      "r1_w19",
+      "r1_w20",
+      "r1_w21",
+      "r1_w22",
+      "r1_w23",
+      "r1_w24",
+      "r1_w25",
+      "r1_w26",
+      "r1_w27",
+      "r1_w28",
+      "r1_w29",
+      "r1_w30"
+    ],
+    "unwritten_language_actors": 1100,
+    "authored_but_not_sealed_actors": 100,
+    "scope": "Independent recovery R1 cohort only; do not pool with historical V9/V9.2 counts or count revised versions as additional people.",
+    "latest_authorship_materialization_at_utc": "2026-12-04T13:30:13.232990+00:00",
+    "world_audit_status": {
+      "r1_w01_to_r1_w06": "Two independent model audits passed and language sealed; this is not human validation.",
+      "r1_w07": "Complete original language; latent consistency audit failed, and public-support audit is failed/incomplete with full 350 actor-field coverage still missing; no seal.",
+      "r1_w08": "Complete original language materialized with mechanical checks; independent semantic audits not executed; no seal.",
+      "r1_w09_to_r1_w30": "Structures and author input descriptors prepared; no completed authored language."
+    },
+    "pending_selection_worlds": [
+      "r1_w06",
+      "r1_w07",
+      "r1_w08"
+    ],
+    "selection_predictions_executed": false
   },
   "reader_progress": {
     "original_actual_logical_stages_recovered": 4,
@@ -53,7 +92,11 @@
     "scored_fixed_queries": 175,
     "accepted_c2_logical_stages": 15,
     "completed_separate_c1_logical_contexts": 5,
-    "selection_and_confirmation_locked": true
+    "selection_and_confirmation_locked": true,
+    "scope": "Original five-world reader sequence; counts below are retained historical original-stage counts unless explicitly labeled across both sequences.",
+    "completed_public_completion_c2_logical_stages": 15,
+    "total_accepted_c2_logical_stages_across_original_and_completion": 30,
+    "model_reader_calls_in_this_status_update": 0
   },
   "first_baseline": {
     "report": "R1_W02_ACTUAL_BASELINE_20261204.json",
@@ -72,20 +115,33 @@
       "no_identified_public_evidence": 24,
       "unresolved": 2
     },
-    "not_a_candidate_method_comparison": true
+    "not_a_candidate_method_comparison": true,
+    "scope": "Historical first recovered world-02 baseline, retained unchanged; not the latest five-world comparison."
   },
   "empirical_claims": {
     "new_r1_fitted_comparison": true,
     "new_r1_dense_c1_execution": true,
     "new_r1_real_validation": false,
-    "named_value_recovery_gain": {
+    "twenty_percentage_point_goal_achieved": false,
+    "submission_ready": false,
+    "new_r1_public_completion_fitted_comparison": true,
+    "historical_original_named_value_recovery_gain": {
       "threshold_zero_scenario_gate": 0.0,
       "threshold_zero_utility_gate": 0.0,
       "threshold_zero_evidence_only": 0.0,
       "confirmation_gain": null
     },
-    "twenty_percentage_point_goal_achieved": false,
-    "submission_ready": false
+    "named_value_recovery_gain": {
+      "comparator": "Actual matched strong GPT after the same complete-ledger and premise-completion stages",
+      "threshold": 0.0,
+      "fixed_queries": 175,
+      "full_evidence": 0.0,
+      "direct_evidence": 0.0,
+      "untyped_evidence": 0.0,
+      "time_agnostic_evidence": 0.0,
+      "confirmation_gain": null
+    },
+    "no_decision_level_nonregression_claim": true
   },
   "metadata_recovery": {
     "world01_latent_execution_metadata": "explicitly reissued; old timestamp unknown; old initial prediction not rebound",
@@ -105,19 +161,43 @@
     "evidence_only_engineering_checks_passed": 9,
     "evidence_only_actual_fits": 20,
     "evidence_only_full_inactive_rows_exactly_preserved": 129,
-    "evidence_only_top_category_changes": 0
+    "evidence_only_top_category_changes": 0,
+    "scope": "Original five-world method and evidence-only comparisons before the public-completion extension; retained as historical results.",
+    "latest_public_completion_result_report": "R1_PUBLIC_COMPLETION_ACTUAL_REVIEW_20261204.json",
+    "latest_public_completion_result_review_status": "PASS_RETAINED_INTEGRITY_NEGATIVE_DEVELOPMENT_RESULT",
+    "latest_public_completion_actual_fits": 20
   },
   "publication": {
-    "sealed_fictional_public_archives_in_this_release": 6,
+    "scope": "Current verified owner-only checkpoint 0017 and preserved preceding checkpoint 0016; public progress identity is supplied by the containing Git commit and remote ref.",
+    "sealed_fictional_public_archives_in_last_known_release": 6,
     "raw_private_truth_seeds_logs_and_real_materials_included": false,
-    "completed_private_checkpoint": "0014",
+    "last_known_completed_private_checkpoint": "0016",
+    "last_known_private_checkpoint_captured_at_utc": "2026-12-04T13:36:59.118136+00:00",
+    "last_known_checkpoint_all_hashes_verified": true,
+    "last_known_checkpoint_persistence_succeeded": true,
+    "last_known_checkpoint_predates_latest_actual_fit_and_review": true,
+    "current_progress_private_checkpoint_status": "CHECKPOINT_0017_VERIFIED_AND_PERSISTED",
+    "completed_private_checkpoint": "0017",
     "checkpoint_all_hashes_verified": true,
-    "checkpoint_persistence_succeeded": true
+    "checkpoint_persistence_succeeded": true,
+    "checkpoint_captured_at_utc": "2026-12-04T14:09:10.631953+00:00",
+    "checkpoint_sha256": "48d4382c4ab2ad09ded48a008bdeec391fa2cc4ac2926e08f4aad5c99a5808cb",
+    "checkpoint_included_files": 10083,
+    "checkpoint_bytes": 104499633,
+    "checkpoint_omitted_files": 0,
+    "checkpoint_contains_completed_public_completion_run_and_review": true,
+    "public_previous_head": "604d2c5e6f3aa768872077016285ec67a30b5625",
+    "public_submission_scope": "Status documents and aggregate completed-run reviews only; private checkpoint is separate.",
+    "current_commit_self_reference": "Read the containing Git commit for the authoritative submission SHA; no self-referential commit hash is embedded.",
+    "public_submission_receipt": "Containing Git commit and separately verified remote branch ref; not a self-certification in the file being committed."
   },
   "review": {
     "decision": "MAJOR_REVISION_CURRENT_METHODS_DO_NOT_MEET_GOAL",
     "review_kind": "two independent model-assisted static scientific reviews plus root source verification; not human validation",
-    "review_document": "R1_RESEARCH_REVIEW_20261204.zh-CN.md"
+    "review_document": "R1_RESEARCH_REVIEW_20261204.zh-CN.md",
+    "scope": "Original scientific review retained, with the later completed public-completion result review linked separately.",
+    "latest_result_review_document": "R1_PUBLIC_COMPLETION_ACTUAL_REVIEW_20261204.md",
+    "latest_result_review_status": "PASS_RETAINED_INTEGRITY_NEGATIVE_DEVELOPMENT_RESULT"
   },
   "current_five_world_diagnostics": {
     "original_method_families": "R1_FIVE_WORLD_METHOD_DIAGNOSTIC_20261204.json",
@@ -125,23 +205,13 @@
     "acquaintance_c1": "R1_FIVE_WORLD_C1_DIAGNOSTIC_20261204.json",
     "public_feature_activity": "R1_FIVE_WORLD_PUBLIC_FEATURE_ACTIVITY_20261204.json",
     "source_coverage_review": "R1_CANDIDATE_COVERAGE_REVIEW_20261204.md",
-    "plain_language_explanation": "R1_FIVE_WORLD_PROGRESS_20261204.zh-CN.md"
+    "plain_language_explanation": "R1_FIVE_WORLD_PROGRESS_20261204.zh-CN.md",
+    "scope": "Original comparisons remain historical references; latest_public_completion_result and latest_public_completion_review are the latest completed comparison.",
+    "latest_public_completion_result": "R1_PUBLIC_COMPLETION_ACTUAL_REVIEW_20261204.json",
+    "latest_public_completion_review": "R1_PUBLIC_COMPLETION_ACTUAL_REVIEW_20261204.md",
+    "plain_language_explanation_scope": "Earlier five-world progress report; its 350-person and 2-of-5 extension progress statements are superseded by this snapshot."
   },
   "historical_three_world_diagnostic": "R1_THREE_WORLD_METHOD_DIAGNOSTIC_20261204.json",
-  "current_c2_summary": {
-    "worlds": 5,
-    "targets": 25,
-    "fixed_queries": 175,
-    "strong_correct_named_values": 57,
-    "original_full_residual_correct_named_values": 42,
-    "scenario_gate_correct_named_values": 57,
-    "utility_gate_correct_named_values": 57,
-    "evidence_only_correct_named_values": 57,
-    "all_full_candidates_worse_brier_than_strong": true,
-    "public_relation_active_queries": 8,
-    "public_feature_inactive_queries": 129,
-    "not_confirmatory": true
-  },
   "current_c1_summary": {
     "ordered_pairs": 1225,
     "typed_role_time_cells": 19600,
@@ -162,28 +232,39 @@
     "implementation_reviewed": true,
     "engineering_checks_passed": 10,
     "complete_ledger_jobs_prepared": 5,
-    "actual_additional_logical_contexts_started": 10,
-    "actual_additional_logical_contexts_completed": 8,
-    "full_new_sequences_completed": 2,
-    "new_fits_executed": 0,
+    "actual_additional_logical_contexts_started": 15,
+    "actual_additional_logical_contexts_completed": 15,
+    "full_new_sequences_completed": 5,
+    "new_fits_executed": 20,
     "planned_added_stages_per_world": 3,
     "new_baseline": "actual matched strong GPT after the same complete-ledger/premise-completion stages",
     "current_incomplete_sequence": null,
-    "new_gain": null,
+    "new_gain": 0.0,
     "selection_confirmation_locked": true,
-    "current_incomplete_sequences": [
-      "r1_w03",
-      "r1_w04"
-    ],
+    "current_incomplete_sequences": [],
     "accepted_complete_sequences": [
       "r1_w01",
-      "r1_w02"
+      "r1_w02",
+      "r1_w03",
+      "r1_w04",
+      "r1_w05"
     ],
     "additional_accepted_ledgers": [
+      "r1_w01",
+      "r1_w02",
       "r1_w03",
-      "r1_w04"
+      "r1_w04",
+      "r1_w05"
     ],
-    "next_unstarted_ledger": "r1_w05"
+    "next_unstarted_ledger": null,
+    "status": "FIVE_COMPLETE_SEQUENCES_AND_TWENTY_FITS_FINISHED_INDEPENDENT_RESULT_REVIEW_COMPLETE",
+    "stage_count_is_api_call_count": false,
+    "additional_accepted_ledgers_scope": "All five accepted complete ledgers; no ledger remains pending.",
+    "new_gain_scope": "Absolute named-value recovery increment at threshold zero over the completed same-evidence strong-GPT comparator, on 175 fixed development queries; not confirmation.",
+    "actual_run_started_at_utc": "2026-12-04T13:41:33.436901+00:00",
+    "actual_run_finished_at_utc": "2026-12-04T13:41:42.955443+00:00",
+    "actual_result_report": "R1_PUBLIC_COMPLETION_ACTUAL_REVIEW_20261204.json",
+    "rerun_for_this_snapshot": false
   },
   "latest_interruption_recovery": {
     "observed_interrupted_task_contexts": 3,
@@ -193,13 +274,118 @@
     "original_drafts_failures_and_resumption_provenance_retained": true
   },
   "public_completion_development_runner": {
-    "status": "IMPLEMENTED_INDEPENDENTLY_REVIEWED_ROOT_FROZEN",
+    "status": "ACTUAL_FIVE_WORLD_RUN_COMPLETE_INDEPENDENT_RESULT_REVIEWED",
     "root_freeze": "../design/recovery_r1/ROOT_PUBLIC_COMPLETION_RUNNER_FREEZE_20261204.json",
     "review": "R1_PUBLIC_COMPLETION_RUNNER_REVIEW_20261204.md",
     "engineering_checks_passed": 10,
     "actual_single_chain_preflight": "r1_w01_original_and_new_chains_passed_without_fits_or_scoring",
-    "full_five_world_manifest_run": false,
-    "new_actual_fits": 0,
-    "remaining_gate": "All five complete old and new reader chains plus global isolation before unchanged twenty evidence-only development fits."
+    "full_five_world_manifest_run": true,
+    "new_actual_fits": 20,
+    "remaining_gate": null,
+    "actual_run_started_at_utc": "2026-12-04T13:41:33.436901+00:00",
+    "actual_run_finished_at_utc": "2026-12-04T13:41:42.955443+00:00",
+    "actual_run_exit_code": 0,
+    "actual_result_review": "R1_PUBLIC_COMPLETION_ACTUAL_REVIEW_20261204.md",
+    "result_review_report_saved_at_utc": "2026-12-04T13:53:16.123051+00:00",
+    "result_review_saved_time_basis": "Retained report filesystem modification time, not a newly fabricated execution completion receipt.",
+    "remaining_research_work": "Diagnose public evidence coverage and premise binding, complete corpus audits and language, establish method improvement, then separately unlock registered selection/confirmation and authorized real validation.",
+    "rerun_for_this_snapshot": false
+  },
+  "supersedes_snapshot_at_utc": "2026-12-04T13:11:06.450250+00:00",
+  "implementation_commit_scope": "Historical implementation reference retained from the preceding snapshot; not a claim about the commit containing this update.",
+  "previous_public_commit_scope": "Historical publication reference retained from the preceding snapshot; current publication is parent-managed and not certified by this update.",
+  "historical_original_five_world_c2_summary": {
+    "worlds": 5,
+    "targets": 25,
+    "fixed_queries": 175,
+    "strong_correct_named_values": 57,
+    "original_full_residual_correct_named_values": 42,
+    "scenario_gate_correct_named_values": 57,
+    "utility_gate_correct_named_values": 57,
+    "evidence_only_correct_named_values": 57,
+    "all_full_candidates_worse_brier_than_strong": true,
+    "public_relation_active_queries": 8,
+    "public_feature_inactive_queries": 129,
+    "not_confirmatory": true,
+    "scope": "Original five-world experiments before complete public fact ledgers and premise completion; preserved without replacement."
+  },
+  "current_c2_summary": {
+    "scope": "Completed public-ledger and premise-completion extension on the same five fixed development worlds, using its actual shared-evidence strong-GPT comparator.",
+    "result_report": "R1_PUBLIC_COMPLETION_ACTUAL_REVIEW_20261204.json",
+    "worlds": 5,
+    "targets": 25,
+    "fixed_queries": 175,
+    "strong_correct_named_values": 50,
+    "evidence_only_correct_named_values": 50,
+    "all_four_residual_arms_correct_named_values": 50,
+    "all_four_residual_arms_named_value_gain": 0,
+    "metrics_at_threshold_zero": {
+      "strong_gpt": {
+        "correct_named_values": 50,
+        "named_emissions_at_threshold_zero": 151,
+        "named_value_recovery_rate": 0.2857142857142857,
+        "emitted_named_value_precision": 0.33112582781456956,
+        "brier": 0.7653574237734854,
+        "log_loss": 2.8113496003180742
+      },
+      "full_evidence": {
+        "correct_named_values": 50,
+        "named_emissions_at_threshold_zero": 151,
+        "named_value_recovery_rate": 0.2857142857142857,
+        "emitted_named_value_precision": 0.33112582781456956,
+        "brier": 0.7657695454880723,
+        "log_loss": 2.812894252817236
+      },
+      "direct_evidence": {
+        "correct_named_values": 50,
+        "named_emissions_at_threshold_zero": 151,
+        "named_value_recovery_rate": 0.2857142857142857,
+        "emitted_named_value_precision": 0.33112582781456956,
+        "brier": 0.7657674047142766,
+        "log_loss": 2.8128824494968634
+      },
+      "untyped_evidence": {
+        "correct_named_values": 50,
+        "named_emissions_at_threshold_zero": 151,
+        "named_value_recovery_rate": 0.2857142857142857,
+        "emitted_named_value_precision": 0.33112582781456956,
+        "brier": 0.7657736202734325,
+        "log_loss": 2.8129060439963776
+      },
+      "time_agnostic_evidence": {
+        "correct_named_values": 50,
+        "named_emissions_at_threshold_zero": 151,
+        "named_value_recovery_rate": 0.2857142857142857,
+        "emitted_named_value_precision": 0.33112582781456956,
+        "brier": 0.7655494640925479,
+        "log_loss": 2.812561848473118
+      }
+    },
+    "all_full_candidates_worse_brier_than_strong": true,
+    "public_relation_active_queries": 7,
+    "public_feature_active_queries_full_evidence": 44,
+    "public_feature_inactive_queries": 131,
+    "original_strong_correct_named_values_retained_for_historical_comparison": 57,
+    "original_to_completed_strong_named_value_delta": -7,
+    "old_to_new_reader_change_is_not_residual_gain": true,
+    "fixed_threshold_decision_losses_observed": true,
+    "not_confirmatory": true
+  },
+  "manuscript_status": {
+    "status": "HISTORICAL_DRAFT_NOT_FINAL_SUBMISSION",
+    "current_status_document": "../paper/CURRENT_STATUS.md",
+    "document_progress_is_older_than_this_snapshot": true,
+    "latest_completed_result_not_yet_integrated_into_final_manuscript": true,
+    "submission_ready": false
+  },
+  "status_update_provenance": {
+    "kind": "Read-only result reconciliation followed by this status-file edit",
+    "previous_snapshot_retained_in_version_history": true,
+    "actual_experiments_performed_in_this_update": false,
+    "new_reader_calls": 0,
+    "new_fits": 0,
+    "actual_prior_run_finished_at_utc": "2026-12-04T13:41:42.955443+00:00",
+    "actual_prior_review_report_saved_at_utc": "2026-12-04T13:53:16.123051+00:00",
+    "scope": "Only this execution snapshot is updated; no frozen inputs, methods, predictions, source freezes or experiment outputs are modified."
   }
 }

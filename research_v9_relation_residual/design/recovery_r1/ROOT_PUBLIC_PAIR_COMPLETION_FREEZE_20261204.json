@@ -1,0 +1,61 @@
+{
+  "schema_version": "r1-public-completion-root-freeze-1",
+  "status": "ROOT_REVIEWED_DEVELOPMENT_PROTOCOL_AND_IMPLEMENTATION_FREEZE",
+  "created_at": "2026-12-04T11:52:50.081380+00:00",
+  "protocol": "r1_public_pair_completion_v1",
+  "reviewed_files_raw_sha256": {
+    "src/public_pair_completion_r1.py": "6cc8a28f084dd5190b3c5dcb7230739771c21a1d3db63695bc12ac40f5fea52b",
+    "design/recovery_r1/PUBLIC_PAIR_COMPLETION_V1.md": "8b9a720b504d376b837f8bbbe931615fa0f79ef78a16041a26c47e50f895d342",
+    "tests/test_public_pair_completion_r1.py": "bd3d874d37cd620ac83d1612620c076875309f677280520c8719f5a0896ea3a1",
+    "tests/test_public_pair_completion_review_r1.py": "b334c799533202b3cb1722c9d0bb81dc0d618def5ed0d3cefa5f8a3dd729f54c",
+    "reports/R1_PUBLIC_PAIR_COMPLETION_REVIEW_20261204.md": "0ea780d79f34a23b1c15fb7cb4efa25332acb32fad43d6c43b64347b2705c9db"
+  },
+  "direct_dependency_raw_sha256": {
+    "prepare_v92_reader_sequence.py": "f867ecefd60915ee0a2a3d7542c555ee0f2274e2ea225c3c862eec06a12510ec",
+    "typed_temporal_residual_v92.py": "4e71f0c75a238e094dffab6e952d8ad0e80811cbc878e5b873ce89d57f8d32b9",
+    "attribute_query_evaluation.py": "4ae7dc5808f620d3d6ca94fcb19d486aa661081b17aa5e41f1c3ed91648c84f2",
+    "attribute_query_v92.py": "feeec0b981a8319724622451b4fd0ca8f2c6e83e312c4352157ebae170c14877",
+    "corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021"
+  },
+  "root_review_scope": "Complete module, protocol and report read; independent full static review and 10 consequential fixture checks inspected. No actual run is certified by this freeze.",
+  "independent_review": "../../reports/R1_PUBLIC_PAIR_COMPLETION_REVIEW_20261204.md",
+  "review_decision": "PASS_WITH_STATED_IMPLEMENTATION_AND_FIXTURE_SCOPE",
+  "planned_worlds": 5,
+  "planned_fixed_queries": 175,
+  "planned_additional_logical_stages_per_world": 3,
+  "planned_total_additional_logical_stages": 15,
+  "actual_additional_reader_executions_before_this_freeze": 0,
+  "stage_count_is_api_call_or_equal_cost_claim": false,
+  "preserve_prior_three_stage_comparison": true,
+  "new_residual_baseline": "Actual matched strong GPT after complete ledger and typed-premise completion",
+  "allowed_archives": {
+    "world_04247b61867e64adcbb9": "c969f63d16aac2c77899ec0a06ea929b05f84933f196d3d324ce8dacea29c286",
+    "world_0c32963126dd6c397c41": "b4088a8fd5d3ffb8ba0a77a4ac25b3554982578319dde5539d6592c3cab5252b",
+    "world_43765e3dbba018e14ddc": "7389ff9c3155f3ffd0b850c6f97171757dd99d200dfb771eb3f8a6fdf154b368",
+    "world_7e0cfefac221f4d82c9c": "b2694f78c2ede7b802cbc142ceeb0ade3716933b0372ac76c08d9a993a8580af",
+    "world_ef0a3b48819c3be3a012": "ac12a00b336d3f3e7d47cf96b6c71403e65843a0923dce96161353f72eac6fb0"
+  },
+  "selection_confirmation_unlocked": false,
+  "old_data_queries_and_predictions_changed": false,
+  "next_fit_family_plan": {
+    "baseline": "new actual matched strong output",
+    "primary": "unchanged evidence_only_residual_r1 full_evidence",
+    "controls": [
+      "direct_evidence",
+      "untyped_evidence",
+      "time_agnostic_evidence"
+    ],
+    "world_holdout": "five outer leave-one-world-out fits per arm; held world labels excluded from fitting",
+    "source_training_configuration": "Reuse the retained evidence-only objective/bounds/regularization and complete threshold grid. New sequence ingestion/finalizer bindings require a separately reviewed runner before fitting.",
+    "additional_new_fit_executed": false
+  },
+  "claims": {
+    "new_gain": null,
+    "twenty_point_goal_achieved": false,
+    "nonregression_certified": false,
+    "novelty_certified": false,
+    "submission_ready": false
+  },
+  "human_permission_required_for_authorized_development": false
+}

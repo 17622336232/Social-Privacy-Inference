@@ -1,30 +1,30 @@
 {
-  "schema_version": "r1-execution-snapshot-5",
+  "schema_version": "r1-execution-snapshot-6",
   "study_id": "relation_residual_recovery_r1",
   "user_facing_date": "2026-12-04",
-  "snapshot_at_utc": "2026-12-04T11:28:25.603024+00:00",
-  "status": "INCOMPLETE_FIVE_WORLD_DEVELOPMENT_COMPLETE",
-  "basis": "Five fully authored and independently sealed fictional archives; all five actual C2 reader sequences, original core/scenario/utility fits, new evidence-only fits, and separate dense C1 development comparison are complete.",
+  "snapshot_at_utc": "2026-12-04T11:56:11.456400+00:00",
+  "status": "INCOMPLETE_SEVEN_WORLDS_AUTHORED_FIVE_SEALED_NEW_READER_EXTENSION_STARTED",
+  "basis": "Seven fully authored fictional worlds; five independently sealed worlds and their complete C1/C2 development comparisons. A separately reviewed full-public-ledger extension is frozen and its first actual reader is in progress.",
   "implementation_commit": "ca7957799280d38afd3a06fb2bc9de4633c4717e",
-  "previous_public_commit": "aaadaec7fade583d8174104fcfb9b01492426cff",
+  "previous_public_commit": "948756f9bb12673244b32cc23060b191619f5a86",
   "cohort": {
     "structural_worlds": 30,
     "structural_actors": 1500,
-    "fully_authored_worlds": 5,
-    "fully_authored_actors": 250,
-    "authored_posts": 1500,
-    "authored_comments": 3750,
+    "fully_authored_worlds": 7,
+    "fully_authored_actors": 350,
+    "authored_posts": 2100,
+    "authored_comments": 5250,
     "independently_sealed_worlds": 5,
     "independently_sealed_actors": 250,
     "sealed_posts": 1500,
     "sealed_comments": 3750,
     "selected_targets": 25,
     "fixed_profile_queries": 175,
-    "unsealed_authored_worlds": [],
-    "partial_author_worlds": [
+    "unsealed_authored_worlds": [
       "r1_w06",
       "r1_w07"
     ],
+    "partial_author_worlds": [],
     "partial_authorship_not_counted_as_complete_actors": true
   },
   "reader_progress": {
@@ -109,7 +109,7 @@
   "publication": {
     "sealed_fictional_public_archives_in_this_release": 5,
     "raw_private_truth_seeds_logs_and_real_materials_included": false,
-    "completed_private_checkpoint": "0010",
+    "completed_private_checkpoint": "0011",
     "checkpoint_all_hashes_verified": true,
     "checkpoint_persistence_succeeded": true
   },
@@ -154,5 +154,28 @@
     "typed_role_learner_fitted": false,
     "online_acquisition_evaluated": false,
     "fed_into_current_c2": false
+  },
+  "public_completion_extension": {
+    "protocol": "r1_public_pair_completion_v1",
+    "root_freeze": "../design/recovery_r1/ROOT_PUBLIC_PAIR_COMPLETION_FREEZE_20261204.json",
+    "implementation_reviewed": true,
+    "engineering_checks_passed": 10,
+    "complete_ledger_jobs_prepared": 5,
+    "actual_additional_logical_contexts_started": 1,
+    "actual_additional_logical_contexts_completed": 0,
+    "full_new_sequences_completed": 0,
+    "new_fits_executed": 0,
+    "planned_added_stages_per_world": 3,
+    "new_baseline": "actual matched strong GPT after the same complete-ledger/premise-completion stages",
+    "current_incomplete_sequence": "r1_w01",
+    "new_gain": null,
+    "selection_confirmation_locked": true
+  },
+  "latest_interruption_recovery": {
+    "observed_interrupted_task_contexts": 3,
+    "resumed_from_retained_context_and_files": true,
+    "already_completed_five_world_experiments_rerun_due_to_this_interruption": false,
+    "network_or_frontend_root_cause_known": false,
+    "original_drafts_failures_and_resumption_provenance_retained": true
   }
 }

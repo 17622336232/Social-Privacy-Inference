@@ -1,3 +1,11 @@
+# Cross-account clue inference — current work, 2026-12-05
+
+The active direction is now mechanism-directed synthetic data, open clue discovery and clue-assisted inference over fixed S0/S1/S2 dossiers. The user requests an actual small development pilot, a Chinese ACL-layout paper, a plain Chinese execution guide, and timely GitHub checkpoints. See [current requirements](research_cluelink/USER_REQUIREMENTS_zh.md) and [current status](research_cluelink/STATUS.md).
+
+**Current milestone:** the new protocol and pipeline are being prepared; no new pilot effectiveness result is claimed yet. Historical Recovery R1 counts and results below remain unchanged and do not validate the new methods.
+
+---
+
 # Recovery R1 — current progress, 2026-12-04
 
 **The five-world public-evidence completion comparison and independent result review are complete. They show no named-profile recovery gain. The 1,500-person dataset, twenty-percentage-point improvement, new authorized real validation and submission-ready manuscript remain unfinished.**
@@ -62,3 +70,4 @@ The intended contributions remain (1) acquaintance/typed-relation discovery and 
 The ICML-format manuscript and older drafts are historical checkpoints. No submission-ready release, new real validation, method selection or confirmation is claimed. Continue from [machine-readable status](research_v9_relation_residual/reports/RECOVERY_R1_LATEST_STATUS_20261204.json), [Chinese progress](research_v9_relation_residual/reports/R1_FIVE_WORLD_PROGRESS_20261204.zh-CN.md) and [manuscript status](research_v9_relation_residual/paper/CURRENT_STATUS.md).
 
 This progress submission contains status documents and aggregate review results. Private predictions, labels, seeds, audit failures, unfinished language and real-owner records are preserved separately in the owner-only checkpoint. Existing sealed fictional archives, methods and frozen protocols are unchanged.
+

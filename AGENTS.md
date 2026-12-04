@@ -1,0 +1,19 @@
+# Social-Privacy-Inference: current research instructions
+
+The current active direction is documented in `research_cluelink/USER_REQUIREMENTS_zh.md` and `research_cluelink/STATUS.md` (2026-12-05). Read those files before extending this project.
+
+## Current scope
+
+- Build a mechanism-directed synthetic social-text benchmark for cross-account attribute inference. Dataset construction is part of the research contribution and must serve the declared clue-discovery and clue-assisted-inference questions.
+- Use all commenters within a fixed observation boundary; compare target-only S0, conversations S1, and commenter-history S2. Retain complete original S2 material in both stages of the main method and matched controls.
+- Develop SocialClue as descriptive open clue induction and ClueLink as source/subject/time/status-aware candidate extraction followed by inference. The induced taxonomy is not a compulsory inference menu.
+- Validate a small development corpus with actual isolated model runs before scaling. Check both that valid clues exist and whether their use improves inference over strong controls. Preserve all outcomes, including zero or negative gains; do not change frozen evaluation data to select wins.
+- The user requests a Chinese paper and a plain Chinese execution guide that another researcher can follow. Preserve the official ACL layout as far as Chinese typesetting permits and explain any CJK-specific adaptation.
+- Existing V9/Recovery-R1 studies remain historical records. Do not relabel their outputs as results of the new direction or open their held-out predictions for development.
+
+## Execution and saving
+
+- Use existing authorized logged-in model access; no additional paid API usage or silent model substitution. Record actual configured model/session provenance and its limits.
+- Work with fictional data and separately authorized static real validation. Public GitHub commits may contain code, protocols, synthetic public records, generic prompts, aggregate results and paper drafts. Keep private truth, private seeds, author packets exposing hidden truth, held-out answers, credentials and unauthorized real-person records out of public commits.
+- The user explicitly requests timely synchronization to this repository. Commit concrete progress and truthful status at milestones without asking again for routine authorized updates.
+- Multiple worlds mean independent social circles for preventing overlap and for group-level evaluation, not a requirement for a complex agent simulator.

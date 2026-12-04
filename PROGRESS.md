@@ -1,3 +1,11 @@
+## 2026-12-05：中文ACL工作稿与交接材料完成
+
+- 最终中文稿v5：10页、无附录，含数据构造、SocialClue、ClueLink、真实先导与明确待填的主研究。
+- 官方ACL样式未修改，原生TeX源码在干净目录重建；最终10页均实际查看，图中文字已修复。
+- 三方法均10/28正确、18弃答，方法净增益仍为0。10项支持中8项本人表达、2项跨账号组合；未把78候选当有效证据。
+- 数据构建和一页交接说明明确下一步检查生活史多样性、组合支持、适用条件和具体方法错误；旧R1/holdout未改动。
+- 当前入口：research_cluelink/START_HERE_zh.md；论文与源码：research_cluelink/paper_zh/；全部历史稿和模型阅读记录另存writing_records/。
+
 ## 2026-12-05：ClueLink开发先导全部执行，三方法并列
 
 - 20/20真实推断阶段均完成；首次输出与冻结输入保留。
@@ -26,7 +34,7 @@
 
 The active direction is now mechanism-directed synthetic data, open clue discovery and clue-assisted inference over fixed S0/S1/S2 dossiers. The user requests an actual small development pilot, a Chinese ACL-layout paper, a plain Chinese execution guide, and timely GitHub checkpoints. See [current requirements](research_cluelink/USER_REQUIREMENTS_zh.md) and [current status](research_cluelink/STATUS.md).
 
-**Current milestone:** the new protocol, authored development corpus, audits and 20 inference stages are complete. All three methods recover the same 10/28 concrete values and abstain on 18; no ClueLink gain was observed. The Chinese paper and handoff are incorporating these results. Historical Recovery R1 counts and results below remain unchanged and do not validate the new methods.
+**Current milestone:** the new protocol, authored development corpus, audits and 20 inference stages are complete. All three methods recover the same 10/28 concrete values and abstain on 18; no ClueLink gain was observed. The Chinese ACL draft, source project and handoff are complete and include these results. Historical Recovery R1 counts and results below remain unchanged and do not validate the new methods.
 
 ---
 

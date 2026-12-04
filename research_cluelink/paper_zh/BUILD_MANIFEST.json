@@ -1,0 +1,13 @@
+{
+  "engine": "XeLaTeX + BibTeX + xdvipdfmx",
+  "main_tex_sha256": "388da95fe9647270fc9a8ab63b0bacaa2d4028dc93287e6e7b8549fd47f71d95",
+  "pdf_sha256": "4f85e29c1af78f0488ef131e68da7387e3a94eac1a46f96fa183ec7ce66f4666",
+  "style_hashes": {
+    "acl.sty": "615a6437c6fe9b04b017e66f7249b7d0723e3e95e0eebdf494a9a104d0688e22",
+    "acl_natbib.bst": "e788f8ac6bc1a814923bddaa7725a1e0ee61e25abd21154cf4547aee5fc321fc"
+  },
+  "network_used": false,
+  "global_system_changes": false,
+  "build_command": "python scripts/build_local.py",
+  "xelatex_passes": 4
+}

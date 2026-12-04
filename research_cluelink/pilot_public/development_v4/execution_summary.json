@@ -47,5 +47,15 @@
   },
   "candidate_count_caution": "Raw clue objects include historical, conflicting and unresolved proposals; not valid evidence count.",
   "same_recorded_configuration": true,
-  "run_scope": "development descriptive; fixed 4 targets and 28 fields; all first outputs retained"
+  "run_scope": "development descriptive; fixed 4 targets and 28 fields; all first outputs retained",
+  "public_support_composition": {
+    "current_city": 4,
+    "attained_education": 2,
+    "education_institution": 2,
+    "employer": 2,
+    "supported_fields_with_direct_target_statement": 8,
+    "supported_employer_fields_with_cross_account_bridge": 2,
+    "source": "current exact-S2 public audits and independent public-record/view-membership review",
+    "caution": "Input support composition only; no S0 or S1 predictions were run, so this is not a performance comparison."
+  }
 }

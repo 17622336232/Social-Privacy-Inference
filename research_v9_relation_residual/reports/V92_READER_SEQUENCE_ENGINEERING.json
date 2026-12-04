@@ -1,0 +1,54 @@
+{
+  "status": "SOURCE_ONLY_MECHANICAL_CHECKS_NOT_ACTUAL_READER_SEQUENCE_RESULTS",
+  "tests_run": 6,
+  "failures": 0,
+  "passed": true,
+  "cli_prepare_evidence_succeeded": true,
+  "cli_prepare_strong_succeeded": true,
+  "cli_fixture_finalization_rejected": true,
+  "prior_output_bytes_preserved": true,
+  "source_views_losslessly_preserved": true,
+  "private_truth_or_actual_archive_accessed": false,
+  "actual_model_calls": 0,
+  "actual_v92_worlds_generated": 0,
+  "actual_finalization_executed": false,
+  "dense_c1_endpoint_complete": false,
+  "fixture_artifact_directory": "private/method_fixtures/v92_reader_sequence/attempt02_correct_public_projection",
+  "test_log_raw_sha256": "ae5a684bc95e11d399baa3d82bd7b04d58ce8830a182f701f950517b94596437",
+  "source_raw_sha256": {
+    "src/prepare_v92_reader_sequence.py": "f867ecefd60915ee0a2a3d7542c555ee0f2274e2ea225c3c862eec06a12510ec",
+    "tests/test_prepare_v92_reader_sequence.py": "a3a791dec84bcb57acf886a38fa1f623220c453898fdff61eb2b1734972d79d4",
+    "design/v9_2/PUBLIC_READER_SEQUENCE_CONTRACT.json": "5c91ca5e70a6938af37d0a1debe3e88666a17e4274b3afaf9e3009075d6d9864",
+    "design/v9_2/PUBLIC_READER_SEQUENCE_CONTRACT.md": "1bc248fdf595e7dbdcf4001c5947105f7c035e460f406f3953a01afcfc036e2c"
+  },
+  "attempts": [
+    {
+      "tool_chunk_id": "c76630",
+      "tests": 6,
+      "failed_in_setup": 6,
+      "reason": "Literal test fixture used kind/parent_id and lacked post_id instead of exact record_type/parent_record_id/post_id public projection. The fixture was corrected; runtime public validation was not relaxed."
+    },
+    {
+      "tool_chunk_id": "7d3b9b",
+      "tests": 6,
+      "passed": 6
+    },
+    {
+      "tool_chunk_id": "dbcab0",
+      "tests": 6,
+      "passed": 6,
+      "addition": "Strong receipt exact C1 artifact hash commitment exercised."
+    },
+    {
+      "test_log": "private/method_fixtures/v92_reader_sequence/attempt02_correct_public_projection/final_test_log.txt",
+      "tests": 6,
+      "passed": 6,
+      "addition": "CLI prepare both stages plus explicit rejection of fixture finalization."
+    }
+  ],
+  "limits": [
+    "Fixtures contain handwritten numeric placeholders/receipts clearly marked engineering; they are not actual model beliefs or executions.",
+    "Actual stage success, semantic reading, calibrated scenario masses, token/cost equality and benchmark performance remain unmeasured.",
+    "Only complete actual fresh low-effort readers with source/hash receipts can pass production finalization."
+  ]
+}

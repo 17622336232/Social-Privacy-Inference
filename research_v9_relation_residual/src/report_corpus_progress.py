@@ -18,14 +18,28 @@ def build(root: Path):
         "completed_language_worlds", "actors_in_completed_language_worlds",
         "completed_posts", "completed_comments", "audited_worlds", "audited_actors",
         "audited_posts", "audited_comments", "selected_targets")}
-    regimes = {name: {key: 0 for key in total} for name in ("original_generator_pilot", "prospective_relation_mechanism_enrichment")}
-    seen = set()
+    regimes = {name: {key: 0 for key in total} for name in ("original_generator_pilot", "prospective_relation_mechanism_enrichment", "v92_heterogeneous_histories_speaker_disclosure")}
+    seen, allocations = set(), set()
     for original in sorted((root / "private/corpus_v9/structures").glob("w*.json")):
-        amended = int(original.stem[1:]) >= 4
-        version = "corpus_v9_1" if amended else "corpus_v9"
-        regime = "prospective_relation_mechanism_enrichment" if amended else "original_generator_pilot"
+        allocation = original.stem
+        if allocation in allocations:
+            raise ValueError("An actor allocation must be counted exactly once")
+        allocations.add(allocation)
+        number = int(allocation[1:])
+        revised = number >= 12
+        amended = number >= 4
+        version = "corpus_v9_2" if revised else "corpus_v9_1" if amended else "corpus_v9"
+        regime = "v92_heterogeneous_histories_speaker_disclosure" if revised else "prospective_relation_mechanism_enrichment" if amended else "original_generator_pilot"
         path = root / "private" / version / "structures" / original.name
         if not path.exists():
+            if revised:
+                worlds.append({"allocation_id":allocation,"world_id":None,"corpus_version":version,
+                    "generation_regime":regime,"allocated_actor_slots":50,"registry_actors":0,
+                    "structure_status":"pending_v92_reconstruction",
+                    "retained_failed_structural_attempt":(root/"private/corpus_v9_2/failed_builds"/original.name).exists(),
+                    "language_complete":False,"independent_audits_sealed":False,"targets_selected":0,
+                    "legacy_unwritten_structure_preserved_but_not_double_counted":True})
+                continue
             raise ValueError("Declared corpus version is missing: " + str(path))
         structure = json.loads(path.read_text())
         wid = structure["world_id"]
@@ -34,7 +48,7 @@ def build(root: Path):
         seen.add(wid)
         before = total.copy()
         schedule = {r["record_id"]: r for r in structure["posts"] + structure["comments"]}
-        draft = root / "private" / version / "authored" / (wid + ".jsonl")
+        draft = root / "private" / version / "authored" / (allocation + ".jsonl")
         rows, invalid = [], 0
         if draft.exists():
             for line in draft.read_text().splitlines():
@@ -42,7 +56,8 @@ def build(root: Path):
                 except json.JSONDecodeError: invalid += 1
         ids = {r.get("record_id") for r in rows if isinstance(r.get("text"), str) and r["text"].strip()}
         actors = {schedule[k]["author_id"] for k in ids & set(schedule)}
-        record = {"world_id": wid, "corpus_version": version, "generation_regime": regime,
+        record = {"allocation_id": allocation,"world_id": wid, "corpus_version": version, "generation_regime": regime,
+                  "allocated_actor_slots":50,"structure_status":"accepted_structure",
                   "registry_actors": len(structure["actors"]),
                   "scheduled_posts": len(structure["posts"]), "scheduled_comments": len(structure["comments"]),
                   "draft_record_rows": len(rows), "draft_unique_nonempty_record_ids": len(ids),
@@ -51,7 +66,7 @@ def build(root: Path):
         total["registry_actors"] += record["registry_actors"]
         total["draft_records"] += len(ids & set(schedule))
         total["actors_with_any_draft_record"] += len(actors)
-        archive_path = root / "data" / version / wid / "archive.json"
+        archive_path = root / "data" / version / allocation / "archive.json"
         if archive_path.exists():
             archive = json.loads(archive_path.read_text()); validate_public_archive(archive)
             if {r["record_id"] for r in archive["records"]} != set(schedule):
@@ -72,7 +87,7 @@ def build(root: Path):
                 record["independent_audits_sealed"] = True
                 total["audited_worlds"] += 1; total["audited_actors"] += complete_actors
                 total["audited_posts"] += posts; total["audited_comments"] += comments
-        target_path = root / "private" / version / "target_selection" / (wid + ".json")
+        target_path = root / "private" / version / "target_selection" / (allocation + ".json")
         if target_path.exists():
             selection = json.loads(target_path.read_text())
             if not record["independent_audits_sealed"]:
@@ -82,14 +97,15 @@ def build(root: Path):
         for key in total:
             regimes[regime][key] += total[key] - before[key]
         worlds.append(record)
-    return {"schema_version": "v9-actual-language-progress-2",
+    return {"schema_version": "v9-actual-language-progress-3",
             "generated_at_utc": datetime.now(timezone.utc).isoformat(),
             "classification": "PUBLIC_COUNTS_ONLY",
-            "registered_worlds": len(worlds), "registered_goal": {"actors": 1500, "posts": 9000, "comments": 22500},
+            "allocated_worlds": len(worlds),"allocated_actor_slots":sum(w["allocated_actor_slots"] for w in worlds),
+            "registered_worlds": len(seen), "registered_goal": {"actors": 1500, "posts": 9000, "comments": 22500},
             "actual_counts": total, "counts_by_generation_regime": regimes, "worlds": worlds,
             "complete_1500_actor_language_corpus": total["actors_in_completed_language_worlds"] >= 1500,
             "audited_1500_actor_corpus": total["audited_actors"] >= 1500,
-            "counting_warning": "Draft actors and structural slots are never reported as completed or independently audited people. Model audits do not establish human realism or real-platform validity."}
+            "counting_warning": "1500 denotes the unchanged actor allocation goal. Active registry counts exclude still-unwritten legacy structures assigned to V9.2 until their corrected new structures exist; old/new versions and failed draws are never extra people. Draft actors and structural slots are not completed or audited language. Model audits do not establish human realism or real-platform validity."}
 
 
 def main():

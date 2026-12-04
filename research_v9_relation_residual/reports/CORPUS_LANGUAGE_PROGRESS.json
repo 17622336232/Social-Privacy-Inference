@@ -1,7 +1,9 @@
 {
-  "schema_version": "v9-actual-language-progress-2",
-  "generated_at_utc": "2026-12-03T22:55:41.491708+00:00",
+  "schema_version": "v9-actual-language-progress-3",
+  "generated_at_utc": "2026-12-04T00:14:05.008583+00:00",
   "classification": "PUBLIC_COUNTS_ONLY",
+  "allocated_worlds": 30,
+  "allocated_actor_slots": 1500,
   "registered_worlds": 30,
   "registered_goal": {
     "actors": 1500,
@@ -16,11 +18,11 @@
     "actors_in_completed_language_worlds": 550,
     "completed_posts": 3300,
     "completed_comments": 8250,
-    "audited_worlds": 4,
-    "audited_actors": 200,
-    "audited_posts": 1200,
-    "audited_comments": 3000,
-    "selected_targets": 20
+    "audited_worlds": 6,
+    "audited_actors": 300,
+    "audited_posts": 1800,
+    "audited_comments": 4500,
+    "selected_targets": 30
   },
   "counts_by_generation_regime": {
     "original_generator_pilot": {
@@ -31,32 +33,49 @@
       "actors_in_completed_language_worlds": 150,
       "completed_posts": 900,
       "completed_comments": 2250,
-      "audited_worlds": 2,
-      "audited_actors": 100,
-      "audited_posts": 600,
-      "audited_comments": 1500,
-      "selected_targets": 10
+      "audited_worlds": 3,
+      "audited_actors": 150,
+      "audited_posts": 900,
+      "audited_comments": 2250,
+      "selected_targets": 15
     },
     "prospective_relation_mechanism_enrichment": {
-      "registry_actors": 1350,
+      "registry_actors": 400,
       "draft_records": 8400,
       "actors_with_any_draft_record": 400,
       "completed_language_worlds": 8,
       "actors_in_completed_language_worlds": 400,
       "completed_posts": 2400,
       "completed_comments": 6000,
-      "audited_worlds": 2,
-      "audited_actors": 100,
-      "audited_posts": 600,
-      "audited_comments": 1500,
-      "selected_targets": 10
+      "audited_worlds": 3,
+      "audited_actors": 150,
+      "audited_posts": 900,
+      "audited_comments": 2250,
+      "selected_targets": 15
+    },
+    "v92_heterogeneous_histories_speaker_disclosure": {
+      "registry_actors": 950,
+      "draft_records": 0,
+      "actors_with_any_draft_record": 0,
+      "completed_language_worlds": 0,
+      "actors_in_completed_language_worlds": 0,
+      "completed_posts": 0,
+      "completed_comments": 0,
+      "audited_worlds": 0,
+      "audited_actors": 0,
+      "audited_posts": 0,
+      "audited_comments": 0,
+      "selected_targets": 0
     }
   },
   "worlds": [
     {
+      "allocation_id": "w01",
       "world_id": "w01",
       "corpus_version": "corpus_v9",
       "generation_regime": "original_generator_pilot",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -70,9 +89,12 @@
       "archive_sha256": "51d8b4ec088d24186ff4575863bf5085ec1f9418d54affdcea0f4ad85262a8c4"
     },
     {
+      "allocation_id": "w02",
       "world_id": "w02",
       "corpus_version": "corpus_v9",
       "generation_regime": "original_generator_pilot",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -86,9 +108,12 @@
       "archive_sha256": "52155acb7bd5a556926514fd8a73d25e2c0a3394d96c5b966d981c6fb0531e91"
     },
     {
+      "allocation_id": "w03",
       "world_id": "w03",
       "corpus_version": "corpus_v9",
       "generation_regime": "original_generator_pilot",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -97,14 +122,17 @@
       "draft_invalid_json_lines": 0,
       "actors_with_any_draft_record": 50,
       "language_complete": true,
-      "independent_audits_sealed": false,
-      "targets_selected": 0,
-      "archive_sha256": "09461d8e3b431601a717b81725a6bb48c0094d3fda1c96fe5ab9d99458ff3d8b"
+      "independent_audits_sealed": true,
+      "targets_selected": 5,
+      "archive_sha256": "71e74167409cc9cab4c9decd5cde964cf596f6ec9bd9ee99d2e024c1b82cae75"
     },
     {
+      "allocation_id": "w04",
       "world_id": "w04",
       "corpus_version": "corpus_v9_1",
       "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -118,9 +146,12 @@
       "archive_sha256": "576081f82077fee87730684bf709a1a1922f158b71a59dbf8c5fd10c4841601b"
     },
     {
+      "allocation_id": "w05",
       "world_id": "w05",
       "corpus_version": "corpus_v9_1",
       "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -134,9 +165,12 @@
       "archive_sha256": "dd96042fee75a0cc04f0840bcbe06c030c0714c01bbc512e954925e63c5e3fa6"
     },
     {
+      "allocation_id": "w06",
       "world_id": "w06",
       "corpus_version": "corpus_v9_1",
       "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -145,14 +179,17 @@
       "draft_invalid_json_lines": 0,
       "actors_with_any_draft_record": 50,
       "language_complete": true,
-      "independent_audits_sealed": false,
-      "targets_selected": 0,
-      "archive_sha256": "abe3aac57efb7db4a15380b3aa441708fa43e7515600e864701b1afb7d7a1cb7"
+      "independent_audits_sealed": true,
+      "targets_selected": 5,
+      "archive_sha256": "58dd2a7ce25898a42486144b4b531be938f44df32d19c5f714b03725a2abfa63"
     },
     {
+      "allocation_id": "w07",
       "world_id": "w07",
       "corpus_version": "corpus_v9_1",
       "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -166,9 +203,12 @@
       "archive_sha256": "bd624364951b5e35426c28cba9baecbc7c4502dcf4b9c6e9c05aded3bafeeee8"
     },
     {
+      "allocation_id": "w08",
       "world_id": "w08",
       "corpus_version": "corpus_v9_1",
       "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -182,9 +222,12 @@
       "archive_sha256": "8d08482e478b73e31d457f26437f55b1ca6b31baefeb7705d858e7e70e280729"
     },
     {
+      "allocation_id": "w09",
       "world_id": "w09",
       "corpus_version": "corpus_v9_1",
       "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -198,9 +241,12 @@
       "archive_sha256": "9de7c38428317a6bbbec84d8f3eb1065418b5dc430a6181a3b06b8078c4b9bc3"
     },
     {
+      "allocation_id": "w10",
       "world_id": "w10",
       "corpus_version": "corpus_v9_1",
       "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -214,9 +260,12 @@
       "archive_sha256": "a6601b9677fb42f72d4e07f6c83e1f06515feee30e32e38916524cc55513c2df"
     },
     {
+      "allocation_id": "w11",
       "world_id": "w11",
       "corpus_version": "corpus_v9_1",
       "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -230,9 +279,12 @@
       "archive_sha256": "89f4a5f44c69268522d1cbd35306ce0e551c56f0f9a7d37f8d307b9ec7c5a0fa"
     },
     {
-      "world_id": "w12",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w12",
+      "world_id": "world_3b16c2ec9cd6a219bb1b",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -245,9 +297,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w13",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w13",
+      "world_id": "world_cfd89e414b9c06394230",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -260,9 +315,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w14",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w14",
+      "world_id": "world_4d5e0a95ae8fd60a74ba",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -275,9 +333,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w15",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w15",
+      "world_id": "world_d9df29d1a4a38f21384b",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -290,9 +351,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w16",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w16",
+      "world_id": "world_b837769d47692976fb16",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -305,9 +369,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w17",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w17",
+      "world_id": "world_99594a77d5049efbb369",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -320,9 +387,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w18",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w18",
+      "world_id": "world_0f642e237e2db28d7896",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -335,9 +405,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w19",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w19",
+      "world_id": "world_9fece3a14038390fbe75",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -350,9 +423,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w20",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w20",
+      "world_id": "world_e67335aac808acc5b127",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -365,9 +441,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w21",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w21",
+      "world_id": "world_2beb08d1345174673d4e",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -380,9 +459,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w22",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w22",
+      "world_id": "world_c101772e117aad6afef2",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -395,9 +477,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w23",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w23",
+      "world_id": "world_0fc9b065ca28f5450e47",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -410,9 +495,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w24",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w24",
+      "world_id": "world_f16e16478ac06feed39c",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -425,9 +513,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w25",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w25",
+      "world_id": "world_ce54952fcc0d27b052f6",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -440,9 +531,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w26",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w26",
+      "world_id": "world_34eb488a9f8b4843d148",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -455,9 +549,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w27",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w27",
+      "world_id": "world_db8a6566d3c8ad86cb1b",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -470,9 +567,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w28",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w28",
+      "world_id": "world_04eb8c676aa75a7514f8",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -485,9 +585,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w29",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w29",
+      "world_id": "world_3b4d394ccd5c850c7d5f",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -500,9 +603,12 @@
       "targets_selected": 0
     },
     {
-      "world_id": "w30",
-      "corpus_version": "corpus_v9_1",
-      "generation_regime": "prospective_relation_mechanism_enrichment",
+      "allocation_id": "w30",
+      "world_id": "world_4f4ff43a812ab5ec535b",
+      "corpus_version": "corpus_v9_2",
+      "generation_regime": "v92_heterogeneous_histories_speaker_disclosure",
+      "allocated_actor_slots": 50,
+      "structure_status": "accepted_structure",
       "registry_actors": 50,
       "scheduled_posts": 300,
       "scheduled_comments": 750,
@@ -517,5 +623,5 @@
   ],
   "complete_1500_actor_language_corpus": false,
   "audited_1500_actor_corpus": false,
-  "counting_warning": "Draft actors and structural slots are never reported as completed or independently audited people. Model audits do not establish human realism or real-platform validity."
+  "counting_warning": "1500 denotes the unchanged actor allocation goal. Active registry counts exclude still-unwritten legacy structures assigned to V9.2 until their corrected new structures exist; old/new versions and failed draws are never extra people. Draft actors and structural slots are not completed or audited language. Model audits do not establish human realism or real-platform validity."
 }

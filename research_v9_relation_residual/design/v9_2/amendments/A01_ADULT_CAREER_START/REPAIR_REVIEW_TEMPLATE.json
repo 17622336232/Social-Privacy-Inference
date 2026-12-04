@@ -1,0 +1,11 @@
+{
+  "status": "PENDING_ROOT_REVIEW_NOT_AUTHORIZATION",
+  "amendment_id": "A01_ADULT_CAREER_START",
+  "allocation_id": "w12",
+  "failed_build_raw_sha256": "2fffa06c7a28eec341887356f2c26f6c91a55036d8fb110f7d7bb594b7175950",
+  "prior_freeze_raw_sha256": "bfa070d43de68c860aec257b7ce17a5ca42df52c03070553b9a1989480627178",
+  "amendment_registration_raw_sha256": "76e27ac09e31d3a166e6ee8a065939d578d4d5ca67687aad784d68bb614afc0c",
+  "reviewed_current_freeze_sha256": null,
+  "retry_limit_per_allocation": 1,
+  "same_seed_commitments_required": true
+}

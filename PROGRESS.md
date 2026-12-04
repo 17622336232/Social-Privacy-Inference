@@ -1,31 +1,39 @@
-# Social-Privacy-Inference — research checkpoint, 2026-12-04
+# V9.2 implementation and corpus checkpoint — 2026-12-04
 
-**当前结论：尚未超过强 GPT，未达到 +20 个百分点，论文仍是研究稿。** 已完成实际语言的规模为550人；其中200人通过两项独立审核。1,500人仍是建设目标。
+The project still has three intended contributions: public acquaintance and temporal relationship inference; relationship-conditioned residual profiling; and a replayable fictional dataset with separately authorized real validation.
 
-## Completed evidence
+## Actual scale
 
-| Item | Recorded result | Interpretation |
-|---|---|---|
-| Actual language | 550 actors, 3,300 posts, 8,250 comments | Eleven authored worlds; not all independently sealed |
-| Public audited release | 200 actors, 1,200 posts, 3,000 comments | Four exact sealed fictional archives |
-| w01 core recovery | Initial and strong GPT both16/16 | No primary coverage headroom in this world |
-| w04 first/second audits | Strong GPT25/31 and26/31; residual-pool oracles24/31 and26/31 | Different independent judgments of frozen outputs; no candidate-pool advantage |
-| Shared strong-baseline continuation | Inherited GPT28/31, matched GPT continuation30/31, residual-pool oracle29/31 | Fresh within-audit comparison; oracle is not an achieved method |
-| Fixed seven-field diagnostic | One GPT reader matches29/35 named values | No candidate comparison; all six wrong top choices have confidence below0.5 |
-| Nonlinear historical residual | No F1 advantage over matched threshold-selected GPT | Retained unsuccessful engineering experiment, not fresh confirmation |
+| Quantity | Completed at this checkpoint |
+|---|---:|
+| Allocated distinct fictional people | 1,500 |
+| Structurally validated active people | 1,500 |
+| People with complete model-authored public language | 550 |
+| People with complete language and both independent model audits sealed | 300 |
+| Complete authored posts / comments | 3,300 / 8,250 |
+| Sealed public posts / comments | 1,800 / 4,500 |
+| Post-seal randomly selected legacy targets | 30 |
+| Actual V9.2 fitted or evaluated models | 0 |
 
-The inherited68-claim GPT prediction is identical across the w04 audit versions. Its changed score is adjudication variation, not a new prediction. All prior scores and failed attempts remain available. Six new residual edits contain no typed relationship link, so they do not substantiate relationship-conditioned profiling.
+The complete resource remains unfinished. The accepted redesign preserves 550 legacy people and gives the remaining 950 people new V9.2 structures. All nineteen new structural draws are now accepted. The first w12 draw exposed an exact-age employment chronology defect; the failed draw, original source, amendment and reviewed same-seed retry remain retained. Source changes were made before language, targets or model predictions. None of the new people is counted as completed language yet.
 
-## Accepted reconstruction decision
+The released fictional archives now contain six sealed worlds: w01, w02, repaired w03v2, w04, repaired w05v3 and repaired w06v2. The w06 repair changed21 literal records after independent audits;1,029 records were retained byte-for-byte. Differential audits explicitly retain continued-context lineage. Failed audits and earlier versions remain private research evidence and are not silently overwritten.
 
-Source review found deterministic education, residence and cohort attributes, as well as public identifiers correlated with construction order. A global fact-level disclosure restriction also conflated a target's silence with every knowledgeable speaker's silence. Further V9.1 language expansion is paused.
+## New executable work
 
-The isolated V9.2 design separates life histories, dated knowledge, global direct restrictions, individual disclosure tendencies and actual public language. It fixes C2 to seven biography/career fields and preserves strong GPT as the actual baseline. Planned allocation is550 legacy actors plus950 new-regime actors, reported separately. No world is removed, rewritten or regenerated to obtain a desired GPT score. The old experiment and its unmet target are not retroactively renamed as the new study.
+- A frozen V9.2 generator separates individual histories, dated knowledge, global direct restrictions, speaker/route disclosure and actual expression. Public identifiers and ordering do not encode cohort or profile answers.
+- A finite joint-scenario residual model starts from actual strong GPT probabilities and couples seven fields through uncertain subject, relationship and time interpretations. It has a proper-score objective, analytic gradient, explicit source-overlap handling, calibration controls and exact zero-update identity.
+- The seven-field scorer uses the full35-cell grid per world. It separates probability quality, correct named-value recovery and output precision; missing labels cannot silently improve precision.
+- Three actual-reader stages share complete raw evidence: initial probabilities, public scenario extraction, then unrestricted strong GPT refinement. The final stage is the inherited comparator for every CPU method.
 
-The prospective generator and learned typed temporal residual are under implementation. No V9.2 language, trained real-data model or confirmatory gain is claimed in this checkpoint.
+Engineering fixtures validate executable behavior, not model performance. No actual V9.2 training, new C1 dense relationship evaluation,20-point improvement, or new real-person profile validation is claimed.
+
+## Preserved measured evidence
+
+The original w01 development world is saturated at16/16 reference cores by both initial and strong GPT. In the later w04 shared-strong experiment, ordinary GPT continuation reaches30/31, while the best evaluation-only subset of the residual proposal reaches29/31. The separate w04 probability diagnostic matches29/35 values, with no candidate-method comparison. Historical nonlinear relation residuals do not beat matched score calibration. These failures and ceiling diagnoses motivate the prospective redesign; they are not discarded or relabeled as new successes.
+
+The new study uses w12–w16 for development, w17–w19 for one-use selection and w20–w30 for confirmation after full fitted-method freeze. The new20-percentage-point recovery goal does not retroactively satisfy the original protocol's endpoint.
 
 ## Paper and release
 
-The updated anonymous official-ICML manuscript is at `research_v9_relation_residual/paper/manuscript/main.pdf`, with source alongside it. It is10 PDF pages, with the main conclusion onpage8. All pages were rendered and visually checked; official style files remain unchanged.
-
-Scientific submission readiness remains blocked by incomplete corpus audits, unestablished method advantage/novelty, absent confirmation and incomplete new real-world profile validation. Formatting compliance does not resolve those gaps. Real owner identifiers/text, hidden fictional truth, target seeds, private reader logs and unsealed archives are excluded from the public checkpoint.
+The official ICML-format manuscript currently remains the preceding evidence checkpoint. It has not yet incorporated actual V9.2 experiments, because those do not exist. The method explanation and implementation are available for review; submission readiness is not claimed. Public files include source, prospective protocols, safe aggregate diagnostics and sealed fictional text. Private latent biographies, seeds, raw model/audit logs, unsealed text and real-owner records are excluded.

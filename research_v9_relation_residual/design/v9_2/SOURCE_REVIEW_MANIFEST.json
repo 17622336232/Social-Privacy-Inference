@@ -1,0 +1,78 @@
+{
+  "status": "READY_FOR_ROOT_REVIEW_NOT_AN_ACTUAL_GENERATION_FREEZE",
+  "version": "v9.2-heterogeneous-histories-and-speaker-disclosure-1",
+  "source_raw_sha256": {
+    "src/corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_targets.py": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+    "src/corpus_v92_authoring.py": "e096cd047b5311caa9fa8a0a1a0315c948a522ef2f73c14b49518ebdd3d6c750",
+    "src/corpus_v92_codec.py": "6c4539cbecaf1c30e97415feb5ccacacab86f6ab2b408367360192f694e76e63",
+    "src/corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021",
+    "src/corpus_v92_io.py": "91dddf1f46fea1f9f85e1d5debd3663ee9fa1f14c906423685784eb8992cfe85",
+    "src/corpus_v92_validate.py": "48b08e5e2aa62a793bedcf5846902c7cca3643e2c7ed4ffa3dff7b5cbe54a150",
+    "src/corpus_v92_world.py": "a9e61e3fc1cd4940a32367e84484c9f31819628229a69efe68217c72093ed31c",
+    "src/corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+    "src/reader_dictionary_views.py": "d4d2d9459da522f16c0c520f7b2c72d342e4c2b51b5eecd76fb22f5aa45b9a91"
+  },
+  "config_sha256": "a362afceb59da57dbf173c38a431f7e520c56c66680867a53397477a4bb4727a",
+  "registration_raw_sha256": "02d137a060876ede78b827b675e544b828ec9c1aec0beec3c88b3c7e61ae25c3",
+  "config_file_raw_sha256": "5a17111ea342d3dd22024a59662c176efa915841d0e5e7ad6cb3b4aa80449cf7",
+  "ontology_sha256": "ae8babc45d562f944056a52ccc2e95be305b74c4eae25d7d234c2e1c2f28c4c2",
+  "ontology_file_raw_sha256": "17be804bbfba55fca7b5287c7a617861456f2c3691f7cb22fd84fbcff16124c3",
+  "test_source_raw_sha256": "3867579179cf6ec175e2cce9aa80c6ba53930e714f020da61b92d6479557fb65",
+  "test_report": "design/v9_2/FIXTURE_TESTS_ATTEMPT04.json",
+  "tests_passed": 23,
+  "python_version": "3.12.16",
+  "disposable_fixture_directory": "private/corpus_v9_2_fixtures/fixture_smoke_v3",
+  "fixture_structure_sha256": "61eed0ea7a1d680e85a145e2c98f94fd513e8bda2b949966928e5a73e84c0967",
+  "writer_packet_sha256": "778d0c89f4bbbc963f025f49feec35f3d45c0d9a9ab0d868a43e0124c8098ea7",
+  "writer_packet_bytes": 881285,
+  "writer_full_view_count": 87,
+  "writer_dictionary": {
+    "format": "v92-lossless-private-author-dictionaries-1",
+    "directory": "private/corpus_v9_2_fixtures/fixture_smoke_v3/authoring/dictionary_views",
+    "manifest": "manifest.json",
+    "manifest_raw_sha256": "c11a2b08d261aed314cfd6e8ebfd18090a0420f0d217fbf26cbd0f637f210450",
+    "exact_roundtrip_verified": true,
+    "original_canonical_sha256": "778d0c89f4bbbc963f025f49feec35f3d45c0d9a9ab0d868a43e0124c8098ea7",
+    "read_view_count": 60,
+    "counts": {
+      "string_dictionary": 4559,
+      "object_schemas": 78,
+      "repeated_object_dictionary": 32,
+      "complete_tables": 8,
+      "required_language_records": 1050,
+      "actual_language_generated": 0
+    },
+    "sizes": {
+      "read_view_bytes_excluding_manifest": 565154,
+      "read_view_unicode_characters_excluding_manifest": 550960,
+      "byte_reduction_vs_original_canonical": 0.35871523822059637,
+      "largest_read_view_unicode_characters": 10999,
+      "tokens": "Not measured; no tokenizer installed and no context-fit claim is made"
+    }
+  },
+  "complete_dictionary_manifest_unicode_characters": 5782,
+  "writer_lossless_roundtrip_verified": true,
+  "actual_v92_worlds_generated_by_this_child": 0,
+  "actual_v92_authored_actors": 0,
+  "actual_v92_language_records": 0,
+  "actual_v92_fitted_model": false,
+  "actual_v92_measured_result": false,
+  "actual_seed_status": "Root reports all19 one-draw seed commitments now recorded; this child did not read or disclose private actual seeds or generate actual worlds.",
+  "seed_commitments_public_file": "design/v9_2/WORLD_SEED_COMMITMENTS.json",
+  "remaining_root_steps": [
+    "Review six V9.2 modules plus full11-source local import closure, current registration and exact ontology/config; then create the actual ROOT_REVIEWED_SOURCE_AND_CONFIG_FREEZE receipt.",
+    "Use all19 already committed actual private world seeds unchanged, supplying only commitments in the public freeze receipt.",
+    "Call build-registered through the guarded wrapper; preserve every retained draw.",
+    "Run genuine fresh authors using all lossless views and separate full public/latent auditors; retain actual full read/execution receipts.",
+    "Seal complete language before one-shot target selection; keep w12-16 development,w17-19 selection,w20-30 confirmation separate."
+  ],
+  "limitations": [
+    "Whole-world author remains omniscient for consistency; per-character licenses do not create independent cognitive agents.",
+    "565154-byte dictionary view must fit the actual author execution strategy; tokens are not measured and complete read coverage cannot be assumed.",
+    "Metadata validation and mechanical tests do not establish realism, public support, human validation, learned-method novelty or performance.",
+    "Legacy550 and prospective950 are different generation/evaluation regimes; no pooled headline claim or homogeneous new1500.",
+    "No fitted V9.2 method, actual probability prediction or measured gain exists."
+  ]
+}

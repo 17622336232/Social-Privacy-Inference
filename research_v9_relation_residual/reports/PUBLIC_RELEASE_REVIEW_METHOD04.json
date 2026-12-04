@@ -1,0 +1,11 @@
+{
+  "status": "SAFE_PUBLIC_CHECKPOINT_REVISED_AFTER_AUTOMATIC_REVIEW",
+  "rejected_action": "Public GitHub blob creation for original pre-revision diagnostic",
+  "reason": "Original contained per-record internal identifiers and hidden structural, knowledge and disclosure-permission details.",
+  "safer_alternative": "Do not publish original diagnostic. Publish only explicit aggregate-count projection with its provenance hash.",
+  "original_full_diagnostic_retained_private": true,
+  "original_full_diagnostic_in_public_tree": false,
+  "public_projection": "design/v9_2/PRE_REVISION_SHARED_FUNNEL_PUBLIC_SUMMARY.json",
+  "unchanged_other_safe_work_continues": true,
+  "public_tree_or_branch_created_before_review": false
+}

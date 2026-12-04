@@ -1,0 +1,145 @@
+{
+  "status": "ENGINEERING_FIXTURES_ONLY_NO_ACTUAL_MODEL_OR_BENCHMARK_RESULT",
+  "tests_run": 23,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "feature_count": 89,
+  "actual_reader_calls": 0,
+  "actual_v92_training_worlds_used": 0,
+  "actual_v92_people_authored": 0,
+  "benchmark_objective_or_accuracy_claim": false,
+  "cli_controls": [
+    {
+      "mode": "full",
+      "fit_kind": "fitted",
+      "roundtrip_prediction_valid": true,
+      "same_declared_fixture_training_worlds": true,
+      "actual_reader_or_benchmark_result": false
+    },
+    {
+      "mode": "calibration_only",
+      "fit_kind": "fitted",
+      "roundtrip_prediction_valid": true,
+      "same_declared_fixture_training_worlds": true,
+      "actual_reader_or_benchmark_result": false
+    },
+    {
+      "mode": "no_relations",
+      "fit_kind": "fitted",
+      "roundtrip_prediction_valid": true,
+      "same_declared_fixture_training_worlds": true,
+      "actual_reader_or_benchmark_result": false
+    },
+    {
+      "mode": "untyped",
+      "fit_kind": "fitted",
+      "roundtrip_prediction_valid": true,
+      "same_declared_fixture_training_worlds": true,
+      "actual_reader_or_benchmark_result": false
+    },
+    {
+      "mode": "time_agnostic",
+      "fit_kind": "fitted",
+      "roundtrip_prediction_valid": true,
+      "same_declared_fixture_training_worlds": true,
+      "actual_reader_or_benchmark_result": false
+    }
+  ],
+  "zero_strength_cli_exact_identity": true,
+  "actual_generator_public_ontology_canonical_sha256": "ae8babc45d562f944056a52ccc2e95be305b74c4eae25d7d234c2e1c2f28c4c2",
+  "public_ontology_integration_read_world_or_truth": false,
+  "test_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_typed_temporal_residual_v92.py",
+    "-v"
+  ],
+  "test_log_raw_sha256": "207a5d68263cce5a567be550e117f024ec764f44ee2548f25185efa71073e1fd",
+  "fixture_artifacts_directory": "private/method_fixtures/v92_scenario_residual/final_23checks",
+  "fixture_artifact_raw_sha256": {
+    "private/method_fixtures/v92_scenario_residual/final_23checks/calibration_only.config.json": "fa86fa23d1f15fcdc974088b672d104d044b4d14b03bff49c21cfd62731c81be",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/calibration_only.fixture_model.json": "772c6c699427f6ae2e67418de7b82e71b4682e07015b104a90a7bd601f477cc3",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/calibration_only.fixture_prediction.json": "0eb847ab62b0892e85bd5e130e4cd251fc0da252fcc77c6262fa6b38b3a27bdc",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/cli_execution_receipts.fixture.json": "643cb01ef69e1ef8a508588aa904f4e09664eb8e1e95f9898839822675e29f60",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/final_test_log.txt": "207a5d68263cce5a567be550e117f024ec764f44ee2548f25185efa71073e1fd",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/full.config.json": "3052251a263fa8c2d661cc8a8d90776aa44bfcc948f57af4b0d378296d03bcdd",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/full.fixture_model.json": "435daec6eabbccc2e8dbf1a446f8462f09bb62a276cfbc00ce39f3abd7cd3c17",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/full.fixture_prediction.json": "addaa6cdda00fd3461f2ca06d06e96b7519424ba5cde86db32dba524e2529ca9",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/full.zero_strength.fixture_prediction.json": "58b650ecdf3942e1fb2b8e8cb7bd69887681e51e0c2828ea113eb33f8b3307b2",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/new_case.public_fixture.json": "859f6b971db6554fcb2c3a2d2dee781772de0e85fe0c16632fb396f67631b029",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/no_relations.config.json": "70c950302dc03446397485d4f28c1386258e5e24ba92d216f74c591ce09f7b4b",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/no_relations.fixture_model.json": "9c2e864aeb9bdf4243595e8ff61c2e0abd76cba88bd75215a181932cd96a3e0d",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/no_relations.fixture_prediction.json": "0eb847ab62b0892e85bd5e130e4cd251fc0da252fcc77c6262fa6b38b3a27bdc",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/time_agnostic.config.json": "2e41069058c1b3390f02ed10b41bfd9d8da47bfc134f59dc967ee376171824dc",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/time_agnostic.fixture_model.json": "616d5ea863c82c054a47400212dbb866a9c6089d24751650135880ff25183273",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/time_agnostic.fixture_prediction.json": "8df16bae87c82c4096bcbfef8e13974f5b4c20d31dca810b5cf261ab1b89867b",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/train_0.labels_fixture.json": "496c643e1883e9ca2781795cb338e63f07aa46272b98bb485e6d83a3b6ef0802",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/train_0.public_fixture.json": "46eedaabec404704bb3afa2a6d9c3f0c2ab3745a4fa8465d62e4ad475be092cc",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/train_1.labels_fixture.json": "646b12222b844c7b45e35b6c89e5244625ff6c13942d8fd0bbe286a4471f8d82",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/train_1.public_fixture.json": "539ba8fd96160926799969f211ece25e7e64de21bb4774fff80c97a41cb9c066",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/train_2.labels_fixture.json": "c03cf5d9aef76523dc594d1aa2b84ac2470804eebd704085731196912cc15c72",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/train_2.public_fixture.json": "6b15730a1f315365883eba8f3d9cf91730290bca4846efff86075e0f6a547e14",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/untyped.config.json": "8c7ecd809f89d98df15aace679cf5b33560b29c67b4d30f9db2052d709614783",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/untyped.fixture_model.json": "60995cdf57935d4e64db141ba8d1d486a0f60c55a193ced540b74c41dd940253",
+    "private/method_fixtures/v92_scenario_residual/final_23checks/untyped.fixture_prediction.json": "27547e497693abbe38323c93f0ae7e8e0022af54e137a88ab6078a688334bc9e"
+  },
+  "source_raw_sha256": {
+    "src/typed_temporal_residual_v92.py": "4e71f0c75a238e094dffab6e952d8ad0e80811cbc878e5b873ce89d57f8d32b9",
+    "tests/test_typed_temporal_residual_v92.py": "b61b665d38a8e38de20ff6fcc96017052c964609e4f1b82e9b93125cde164fc5",
+    "design/v9_2/METHOD_IMPLEMENTATION_CONTRACT.json": "ca5476146a916b4663cea1f7393adda2bb04c1bc17d72757154bafce7c289f8e",
+    "design/v9_2/TYPED_TEMPORAL_RESIDUAL_IMPLEMENTATION.md": "45d54179164559bf69a0f357fcb29b6bca0be15919c55567c9ce95079cafe1d6"
+  },
+  "attempts": [
+    {
+      "tool_chunk_id": "8b7d33",
+      "tests": 17,
+      "passed": 16,
+      "failures": 1,
+      "reason": "Test fixture shared the same mutable vocabulary list with ontology and query, so mutation reached both; validation still rejected invalid baseline categories, but the expected error text differed. Corrected fixture to make a separate list; runtime inference was not changed to bypass validation."
+    },
+    {
+      "tool_chunk_id": "18c292",
+      "tests": 17,
+      "passed": 17
+    },
+    {
+      "tool_chunk_id": "11de18",
+      "tests": 18,
+      "passed": 18,
+      "addition": "Zero-mass scenario invariance and target-local active-route provenance pooling."
+    },
+    {
+      "tool_chunk_id": "91ef0b",
+      "tests": 18,
+      "passed": 18
+    },
+    {
+      "tool_chunk_id": "2da5b8",
+      "tests": 23,
+      "passed": 23,
+      "addition": "Current joint-scenario model, marginal controls, impossible-role checks, held-world provenance, optimizer exception fallback, explicit direct nonapplicability, and source-only actual-ontology integration."
+    },
+    {
+      "test_log": "private/method_fixtures/v92_scenario_residual/final_23checks/final_test_log.txt",
+      "tests": 23,
+      "passed": 23,
+      "addition": "Final CLI train/predict roundtrip for all five learned arms plus exact strength-zero identity; fixture-only"
+    }
+  ],
+  "preserved_prior_checkpoint": "private/method_fixtures/v92_scenario_residual/pre_marginal_control",
+  "limitations": [
+    "Literal hand-constructed probability fixtures are not actual GPT outputs or new study actors.",
+    "Training IDs in fixtures are toy grouping labels; the CLI smoke test is not evidence of domain generalization.",
+    "No private/future study truths, seeds or actual V9.2 training cases were used.",
+    "Reader-proposed scenario semantic validity, probability calibration and omitted-alternative completeness still need actual independent review.",
+    "Finite supplied-family normalization is not unrestricted joint graph inference.",
+    "Source overlap pooling does not guarantee correlated-error independence.",
+    "No held-out nonregression, novelty,20pp gain or ICML readiness demonstrated."
+  ]
+}

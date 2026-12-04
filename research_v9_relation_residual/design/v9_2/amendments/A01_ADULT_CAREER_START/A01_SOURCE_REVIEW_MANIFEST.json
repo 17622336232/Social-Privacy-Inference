@@ -1,0 +1,46 @@
+{
+  "status": "A01_READY_FOR_ROOT_LOGICAL_REPAIR_REVIEW_NO_ACTUAL_RETRY_BY_CHILD",
+  "amendment_id": "A01_ADULT_CAREER_START",
+  "source_raw_sha256": {
+    "src/corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_targets.py": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+    "src/corpus_v92_authoring.py": "e096cd047b5311caa9fa8a0a1a0315c948a522ef2f73c14b49518ebdd3d6c750",
+    "src/corpus_v92_codec.py": "6c4539cbecaf1c30e97415feb5ccacacab86f6ab2b408367360192f694e76e63",
+    "src/corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021",
+    "src/corpus_v92_io.py": "181a41cdcb8878e51a428e7b4be02a296ba7b08982cf81dc64379c7c3d78832d",
+    "src/corpus_v92_validate.py": "e7c1544aa7fddf46a87ae1780ab00b0de94e100818f208b54891a9c5e2275646",
+    "src/corpus_v92_world.py": "3b2f723aa4f6644b1e8277a8b89058a57043df9c03b1c05b74be3a7955567dea",
+    "src/corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+    "src/reader_dictionary_views.py": "d4d2d9459da522f16c0c520f7b2c72d342e4c2b51b5eecd76fb22f5aa45b9a91"
+  },
+  "changed_production_sources": [
+    "src/corpus_v92_io.py",
+    "src/corpus_v92_validate.py",
+    "src/corpus_v92_world.py"
+  ],
+  "source_diff": "design/v9_2/amendments/A01_ADULT_CAREER_START/SOURCE_CHANGES.diff",
+  "config_sha256": "a362afceb59da57dbf173c38a431f7e520c56c66680867a53397477a4bb4727a",
+  "ontology_sha256": "ae8babc45d562f944056a52ccc2e95be305b74c4eae25d7d234c2e1c2f28c4c2",
+  "config_and_ontology_unchanged": true,
+  "registration_raw_sha256": "021f7e005b31243f2a2e9ea4472de8b378ff3a8d59d64e9a7f6a6a042e643524",
+  "amendment_registration_raw_sha256": "76e27ac09e31d3a166e6ee8a065939d578d4d5ca67687aad784d68bb614afc0c",
+  "prior_root_freeze_raw_sha256": "bfa070d43de68c860aec257b7ce17a5ca42df52c03070553b9a1989480627178",
+  "original_failed_build_raw_sha256_verified": "2fffa06c7a28eec341887356f2c26f6c91a55036d8fb110f7d7bb594b7175950",
+  "public_world_seed_commitments_raw_sha256_unchanged": "e6a2ec168cc7edf3b998522b7c2fbb4657a943253df74df52abe2a490d0600b8",
+  "tests_passed": 26,
+  "test_report": "design/v9_2/amendments/A01_ADULT_CAREER_START/FIXTURE_TESTS_A01_ATTEMPT01.json",
+  "test_source_raw_sha256": "0b84a395c8713c549ae3df3253c311e573f07605f75841314e8b0ee365542df5",
+  "disposable_fixture": {
+    "directory": "private/corpus_v9_2_fixtures/fixture_smoke_v4_A01",
+    "validation": "passed",
+    "structure_sha256": "9b086d21d8c70284eb0afca991c50f2feeb6cb81d9a9c7513b826ec469e6c932",
+    "dictionary_exact_roundtrip": true,
+    "dictionary_bytes": 565154,
+    "actual_language": 0
+  },
+  "actual_private_seed_read_by_child": false,
+  "actual_w12_retry_by_child": false,
+  "root_action": "Review source diff/amendment; create a new current source/config freeze using identical all19 commitments; fill REPAIR_REVIEW_TEMPLATE status ROOT_REVIEWED_LOGICAL_REPAIR_SAME_RETAINED_SEED and reviewed_current_freeze_sha256=digest(newfreeze); call retry-logical-build with the existing w12 seed file. Do not delete the original failed file.",
+  "future_allocations": "w13-w30 use the reviewed amended source freeze with their unchanged retained seeds through ordinary build-registered; only w12 uses the explicit retry API."
+}

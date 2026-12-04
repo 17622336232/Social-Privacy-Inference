@@ -1,5 +1,5 @@
 {
-  "release": "v9-v91-development-method-checkpoint-02",
+  "release": "v9-v91-development-v92-source-checkpoint-04",
   "worlds": [
     {
       "version": "corpus_v9",
@@ -20,6 +20,16 @@
       "status": "independently_model_audited_public_fictional_language"
     },
     {
+      "version": "corpus_v9",
+      "world_id": "w03",
+      "actors": 50,
+      "records": 1050,
+      "archive_sha256": "71e74167409cc9cab4c9decd5cde964cf596f6ec9bd9ee99d2e024c1b82cae75",
+      "language_seal_sha256": "849bfde1f730a7f2238849c8765bce0c29630545e46903909b2718bcb56ef724",
+      "status": "independently_model_audited_public_fictional_language",
+      "language_revision": "v2"
+    },
+    {
       "version": "corpus_v9_1",
       "world_id": "w04",
       "actors": 50,
@@ -31,20 +41,31 @@
     {
       "version": "corpus_v9_1",
       "world_id": "w05",
-      "language_revision": "v3",
       "actors": 50,
       "records": 1050,
       "archive_sha256": "dd96042fee75a0cc04f0840bcbe06c030c0714c01bbc512e954925e63c5e3fa6",
       "language_seal_sha256": "4fe9bbbefe20913dff53e0edc1972f7d2fc31b57520c87312a8d094de54730fd",
-      "status": "independently_model_audited_public_fictional_language"
+      "status": "independently_model_audited_public_fictional_language",
+      "language_revision": "v3"
+    },
+    {
+      "version": "corpus_v9_1",
+      "world_id": "w06",
+      "actors": 50,
+      "records": 1050,
+      "archive_sha256": "58dd2a7ce25898a42486144b4b531be938f44df32d19c5f714b03725a2abfa63",
+      "language_seal_sha256": "9f0854b7c55b109d4980f63b30aad8a658c745cdeec1c8d52d6d2ce2fae00fe8",
+      "status": "independently_model_audited_public_fictional_language",
+      "language_revision": "v2"
     }
   ],
-  "actors": 200,
-  "records": 4200,
+  "actors": 300,
+  "records": 6300,
   "hidden_truth_or_test_answers_included": false,
   "human_validation_claimed": false,
   "hash_conventions": {
     "archive_sha256": "canonical content digest declared inside archive",
     "language_seal_sha256": "SHA256 of exact UTF8 file bytes"
-  }
+  },
+  "scope": "Six sealed legacy fictional worlds. No unsealed legacy language or actual V9.2 future answers included."
 }

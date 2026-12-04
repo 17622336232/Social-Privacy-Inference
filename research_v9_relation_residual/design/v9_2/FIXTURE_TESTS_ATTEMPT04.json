@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "tests": 23,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 4.646584094996797,
+  "scope": "Disposable counterexample fixtures only; no actual study world, author, audit, prediction or language was generated",
+  "actual_study_worlds_generated": 0,
+  "actual_language_records": 0,
+  "source_raw_sha256": {
+    "src/corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_targets.py": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+    "src/corpus_v92_authoring.py": "e096cd047b5311caa9fa8a0a1a0315c948a522ef2f73c14b49518ebdd3d6c750",
+    "src/corpus_v92_codec.py": "6c4539cbecaf1c30e97415feb5ccacacab86f6ab2b408367360192f694e76e63",
+    "src/corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021",
+    "src/corpus_v92_io.py": "91dddf1f46fea1f9f85e1d5debd3663ee9fa1f14c906423685784eb8992cfe85",
+    "src/corpus_v92_validate.py": "48b08e5e2aa62a793bedcf5846902c7cca3643e2c7ed4ffa3dff7b5cbe54a150",
+    "src/corpus_v92_world.py": "a9e61e3fc1cd4940a32367e84484c9f31819628229a69efe68217c72093ed31c",
+    "src/corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+    "src/reader_dictionary_views.py": "d4d2d9459da522f16c0c520f7b2c72d342e4c2b51b5eecd76fb22f5aa45b9a91"
+  },
+  "test_source_raw_sha256": "3867579179cf6ec175e2cce9aa80c6ba53930e714f020da61b92d6479557fb65",
+  "world_acceptance_does_not_depend_on_fixture_label_diversity_or_performance": true
+}

@@ -1,0 +1,35 @@
+{
+  "amendment_id": "A01_ADULT_CAREER_START",
+  "status": "PROPOSED_POST_FREEZE_LOGICAL_REPAIR_REQUIRES_ROOT_REVIEW",
+  "timing": "After the first retained actual w12 structural draw failed logical validation; before any V9.2 language, reader, prediction, fitted model, target or performance outcome.",
+  "prior_root_freeze_raw_sha256": "bfa070d43de68c860aec257b7ce17a5ca42df52c03070553b9a1989480627178",
+  "failed_build_raw_sha256": "2fffa06c7a28eec341887356f2c26f6c91a55036d8fb110f7d7bb594b7175950",
+  "failed_build_file": "private/corpus_v9_2/failed_builds/w12.json",
+  "original_failed_file_preserved": true,
+  "diagnosis": "Career start previously added30-365days to the first completed/incomplete postsecondary episode, or highschool if none, without imposing actual adulthood. Early secondary completion also triggered this; the observed w12 offenders followed highschool, not tertiary dropout.",
+  "minimum_inspection": {
+    "legacy_year_only_errors": 2,
+    "exact_date_errors": 3,
+    "days_before_actual18thbirthday": [
+      67,
+      197,
+      358
+    ],
+    "other_actual_profile_labels_or_future_worlds_inspected": false,
+    "actual_private_seed_values_read_by_child": false
+  },
+  "repair": "Preserve the same proposed school-end-plus-delay draw, then set career start=max(proposed_start,actual18thbirthday). Validate exact calendar dates rather than birthyear subtraction. No validator weakening.",
+  "generation_logic_revision": "A01_ADULT_CAREER_START",
+  "unchanged": [
+    "All nineteen retained private world seeds and commitments",
+    "Population, disclosure and exposure probabilities; fixed ontology",
+    "Target randomization protocol",
+    "World allocation and splits",
+    "Endpoint definitions and comparators",
+    "All old V9/V9.1 data and the failed actual w12 artifact"
+  ],
+  "retry_policy": "Only w12 may use one explicit root-reviewed A01 retry. New freeze and repair review must bind the original failed hash, preserved original freeze, current amendment and identical all-nineteen seed commitments. Reserve one attempt before generation. Never delete the failed world. A failed retry is preserved and not automatically redrawn.",
+  "scope_limit": "Changing first career start can cause downstream seeded history/context/permission/schedule values to differ. This is disclosed as logical regeneration under the same retained seed, not claimed as a local edit preserving every other value. No selection or desired-gain criterion is used.",
+  "actual_retry_by_child": false,
+  "prior_source_and_design_snapshot": "design/v9_2/amendments/A01_ADULT_CAREER_START/prior_source"
+}

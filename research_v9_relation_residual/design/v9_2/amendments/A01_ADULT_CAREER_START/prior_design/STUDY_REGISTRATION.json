@@ -1,0 +1,254 @@
+{
+  "version": "v9.2-heterogeneous-histories-and-speaker-disclosure-1:study-1",
+  "schema_version": "v9-corpus-structural-1.2",
+  "user_facing_date": "2026-12-04",
+  "status": "PROSPECTIVE_DESIGN_DECLARED_ACTUAL_GENERATION_AWAITS_ROOT_SOURCE_CONFIG_SEED_FREEZE",
+  "decision_timing": "After legacy V9/V9.1 development findings and source-code diversity/disclosure audit; before any V9.2 actual world, language, reader, fitted model or target selection. Disposable mechanical fixtures are not study data.",
+  "legacy_status": "All V9/V9.1 source, structures, authored language, predictions, audit versions and original endpoint remain preserved. Original +20-point supported-core goal is not achieved; its planned original-regime confirmation is not relabeled as this new study.",
+  "contributions": [
+    "C1: acquaintance and typed time-scoped relationship discovery from acquired public interactions",
+    "C2: seven-field profiling through learned baseline-relative corrections conditional on uncertain typed temporal relations",
+    "C3: separately versioned fictional corpus with independently audited truth/knowledge/disclosure boundaries and separately authorized real validation"
+  ],
+  "research_scope_exclusions": [
+    "No independent event-alignment contribution",
+    "No anecdote count or personal-experience extraction as a primary profiling gain",
+    "No new third-party sensitive real-person profiles"
+  ],
+  "corpus": {
+    "legacy_allocations": [
+      "w01",
+      "w02",
+      "w03",
+      "w04",
+      "w05",
+      "w06",
+      "w07",
+      "w08",
+      "w09",
+      "w10",
+      "w11"
+    ],
+    "legacy_actor_allocation": 550,
+    "new_allocations": [
+      "w12",
+      "w13",
+      "w14",
+      "w15",
+      "w16",
+      "w17",
+      "w18",
+      "w19",
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24",
+      "w25",
+      "w26",
+      "w27",
+      "w28",
+      "w29",
+      "w30"
+    ],
+    "new_actor_allocation": 950,
+    "actors_per_world": 50,
+    "posts_per_world": 300,
+    "comments_per_world": 750,
+    "composite_distinct_actor_goal": 1500,
+    "composite_post_goal": 9000,
+    "composite_comment_goal": 22500,
+    "new_only_posts": 5700,
+    "new_only_comments": 14250,
+    "counting": "550 legacy plus950 revised allocations, never1500 wholly V9.2 actors. Old unwritten structures for revised allocations never count as additional people. Only actual nonempty original model-authored language counts; fixtures, skeletons and registry rows count0.",
+    "reporting": "Report each generating regime separately. No pooled primary outcome over old and revised regimes; no claim of measured platform prevalence.",
+    "new_actual_worlds_at_registration": 0,
+    "new_actual_authored_actors_at_registration": 0
+  },
+  "split": {
+    "development": [
+      "w12",
+      "w13",
+      "w14",
+      "w15",
+      "w16"
+    ],
+    "one_use_selection_calibration": [
+      "w17",
+      "w18",
+      "w19"
+    ],
+    "locked_confirmation": [
+      "w20",
+      "w21",
+      "w22",
+      "w23",
+      "w24",
+      "w25",
+      "w26",
+      "w27",
+      "w28",
+      "w29",
+      "w30"
+    ],
+    "reallocation_disclosure": "Unexecuted former selection/confirmation allocations are prospectively reassigned for a different generating regime before its language/readers; no old outcome is retrospectively called confirmation.",
+    "independence_limit": "Disjoint worlds share designed simulation and author model family; actors and source records are not independent world replicates."
+  },
+  "target_selection": {
+    "targets_per_world": 5,
+    "original_public_protocol_sha256": "863ebe15f4590fc2537da21d1473cac4b5ae1cbc1b0e80f8f8841a5e9c75d001",
+    "original_target_seed_commitment_sha256": "f2acfccf198d8c89502b6bab82a02215c7412df21c13e46ed48d5cec43644a19",
+    "rule": "Reuse original committed target seed and ranking algorithm only after complete actual language and distinct full-coverage public/latent audits. Bind exact new opaque world ID, actor IDs and archive hash. No new seed shopping or target selection by true values, supports, errors, model outputs or gain.",
+    "private_identity_crosswalk": "Retained for version lineage/counting; never a predictor feature or public identity hint."
+  },
+  "generation": {
+    "config_file": "design/v9_2/FROZEN_DESIGNED_CONFIG.json",
+    "config_canonical_sha256": "a362afceb59da57dbf173c38a431f7e520c56c66680867a53397477a4bb4727a",
+    "config_raw_sha256": "5a17111ea342d3dd22024a59662c176efa915841d0e5e7ad6cb3b4aa80449cf7",
+    "weights_status": "Fixed designed simulation choices, not empirical platform frequencies. Planned degree paths can be incomplete; actual attained credentials are derived from completed episodes.",
+    "source_freeze": "Root must review all six V9.2 production modules, including the author dictionary codec, and their entire statically discovered local Python import closure, freezing every raw source hash, this registration hash, configuration hash and one precommitted actual-world seed per allocation. Imported legacy constants and validators are inside the freeze; no legacy source is changed.",
+    "draw_rule": "One retained draw per allocated seed. Only logical generation errors can block a draw; failures are preserved for versioned code repair. No entropy, agreement, recoverability, GPT accuracy or desired-gain acceptance filter.",
+    "identifier_rule": "Separate random stream for opaque public actor/record/world IDs, handles, names and identity order; no private person, family, cohort, fact or context index in public schema.",
+    "causal_order": [
+      "individual biographies and completed/unfinished education, residence and work histories",
+      "specific shared contexts and time-scoped relations",
+      "dated knowledge K",
+      "global direct-publication restriction G and separate speaker/field/route tendencies D",
+      "exposure and optional licensed publication opportunities",
+      "actual fresh original language P",
+      "independent full public and latent audits",
+      "sealed archive then uniform target selection",
+      "actual readers under frozen comparison"
+    ],
+    "disclosure_layers": "H is truth; K is dated knowledge; G restricts direct utterance of an item; D governs separate self, alter-testimony, shared-context-self and relationship routes; P is actually authored language. Self silence does not globally remove alter knowledge or licenses.",
+    "typed_transfer_rule": "An alter can discuss their own licensed fact in a separately known and dated family, school, work or housing context. Public inference requires independently observable identity, typed relationship and relevant time evidence. Family/classmate ages need not match; attendance is not graduation; coworker occupations may differ; historic housemates do not establish current residence. No route authorizes direct assertion of an unlicensed target attribute.",
+    "authoring": "Fresh configured gpt-6.1-sol/high with complete truth for consistency only plus explicit per-speaker dated route-license maps; no code-generated social language or guaranteed target coverage.",
+    "audits": "Distinct fresh gpt-6.1-sol/high public-only and latent-consistency contexts with exact full coverage and hashes. Model audits are not human realism validation.",
+    "context_sampling": {
+      "route_order": [
+        "familiar_context",
+        "topical",
+        "global"
+      ],
+      "route_weights": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "rationale": "A designed mixed social feed: familiar contexts receive the largest single share, while a majority jointly remain topical/general. These fractions are simulation design choices, not fitted platform rates. Candidates must already have encountered the actual earlier post. Familiar candidates require actual dated role and own-fact knowledge, not G/D eligibility or target recoverability.",
+      "familiar_biography_invitation_probability": 0.35,
+      "ordinary_shared_invitation_probability": 0.08,
+      "independent_familiar_role_expression_probability": 0.25,
+      "invitation_rationale": "A minority, about one third, of familiar replies may invite speaker-own biography; a separate one-quarter draw can invite a known relationship statement. These are optional natural expression opportunities, not quotas for public proof, target fields or gains.",
+      "refusal_rule": "Choose familiar context and an own fact before consulting G/D. Retain every failed G/D invitation as an ordinary reply; never substitute a more disclosable fact, redraw the world, or require a successful chain. One shared-route D draw per speaker/item, not one additional draw per context. Public text remains authored rather than templated.",
+      "before_after_fixture": "design/v9_2/PRE_REVISION_SHARED_FUNNEL_FIXTURE.json preserves initial funnel; corrected same-disposable-seed counts are mechanism checks only. Parameters fixed by design before actual generation, not optimized against scores.",
+      "role_expression": "Role invitations are sampled independently of the own-fact invitation; the role itself still requires its own G/D license. Prior generic interaction alone is not typed evidence."
+    },
+    "career_study_semantics": "The primary career process starts after the first tertiary episode (or secondary school if no tertiary episode). Masters/doctoral episodes that overlap a job are explicitly part_time_continuing_education; all others are full_time. Histories and authors retain this distinction; no incompatible concurrent full-time trajectories are silently assumed.",
+    "low_interaction_semantics": "low_interaction_propensity reduces encounter propensity only. It does not prohibit speech; no V9.2 public_silence flag exists. The legacy speech/permission contracts remain untouched.",
+    "author_serialization": "Retain the complete original writer packet, explicit full context rows, and lossless dictionary/table alternate views. Entire decoded packet and every written shard must roundtrip exactly; no narrative string, fact, context, permission, uncertainty or slot is summarized/truncated. Private short record-ID references may be mechanically resolved to original opaque output IDs only; authored prose is never rewritten and private aliases are rejected in public text. Record measured bytes/characters; no token/context-fit claim without actual measurements."
+  },
+  "profile_task": {
+    "fields": [
+      "birth_year",
+      "hometown",
+      "education_institution",
+      "attained_education",
+      "current_city",
+      "employer",
+      "occupation"
+    ],
+    "units": "Five post-seal targets crossed with seven fixed fields=35 cells/world. A longer sentence cannot add denominator units.",
+    "ontology_file": "design/v9_2/PUBLIC_ATTRIBUTE_ONTOLOGY.json",
+    "ontology_canonical_sha256": "ae8babc45d562f944056a52ccc2e95be305b74c4eae25d7d234c2e1c2f28c4c2",
+    "ontology_raw_sha256": "17be804bbfba55fca7b5287c7a617861456f2c3691f7cb22fd84fbcff16124c3",
+    "ontology_rule": "Entire source-defined global vocabulary is identical across worlds and arms; no person-specific or true-world candidate menu. Omitted probability mass cannot be silently truncated.",
+    "truth_scope": {
+      "education_institution": "Most recently begun actual schooling episode by snapshot, including incomplete attendance; not a graduation claim",
+      "attained_education": "Highest completed credential by snapshot, not intended or in-progress education",
+      "current_city": "Primary residence at snapshot, not workplace location",
+      "employer": "Primary formal employer at snapshot; explicit nonemployment is NOT_APPLICABLE, missing registry truth remains missing",
+      "occupation": "Primary current occupation or explicitly generated retirement/student/nonemployment status",
+      "OTHER": "True value outside the complete declared vocabulary, never uncertainty",
+      "NOT_APPLICABLE": "Explicitly generated absence of applicability, never inferred from a missing fact",
+      "missing": "Unknown registry truth, never fabricated as a negative or NOT_APPLICABLE"
+    },
+    "missingness": "Keep missing registry labels distinct from explicit NOT_APPLICABLE, outside-vocabulary OTHER, uncertainty and no identified public evidence. No truth label is manufactured from absence.",
+    "ordinary_language": "Mundane activity/experience text remains corpus language but cannot produce extra primary profile claims.",
+    "field_scopes": {
+      "birth_year": "biographical_year_of_birth",
+      "hometown": "recorded_hometown_not_current_residence",
+      "education_institution": "most_recent_recorded_education_institution_by_snapshot",
+      "attained_education": "recorded_attainment_at_snapshot",
+      "current_city": "residence_at_snapshot",
+      "employer": "employer_at_snapshot",
+      "occupation": "occupation_at_snapshot"
+    },
+    "fixed_packet_validation": "Exactly five distinct post-seal targets x seven fields, full shared value domains and fixed 2026-11-30T23:59:59Z snapshot. No generic variable-grid scorer, truncation of domain mass or target-specific candidate menu."
+  },
+  "primary_evaluation": {
+    "metric": "Multiclass Brier sum(0..2): average truth-assessable target cells within each field, then equally average observed fields within each world, then equally average worlds. Report missing labels and all per-field/world values.",
+    "companion": "Natural-log loss with explicit1e-12 numerical floor and count of floored probabilities; every field and world reported.",
+    "comparator": "Three shared actual gpt-6.1-sol/low fresh-context stages: (1) raw full-archive direct probability prediction; (2) public observation/joint-scenario extraction; (3) strong direct refinement given full raw archive, initial probabilities and the same extractor output. The residual inherits this final strong output exactly. CPU learned controls receive the same training labels. Any extra method LLM stage requires a matched GPT stage; no equal-token/cost claim without actual measured accounting.",
+    "grounding": "Probability truth scores do not certify public entailment. Separately audit citation adequacy, identity/time binding and strength of definite assertions.",
+    "observability_strata": "Public-only audit marks direct evidence, typed/time-scoped relational evidence, weak association, no identified evidence and unresolved. All strata remain in the fixed probability task; unobservable truth is not relabeled as a definite recoverable miss.",
+    "confirmation": "Freeze prompts, reader versions/settings, algorithm, model weights, policies, ontology, scorer, corpus and annotation contracts before any confirmation predictions/labels are used for evaluation. Evaluate one frozen primary method once; no repeated hidden-test tuning.",
+    "inference": "Paired world-cluster bootstrap resamples worlds and recomputes equal-world proper-score means and pooled precision ratios. Paired randomization swaps arm outputs within each world. The world, not the correlated query cell, is the inferential unit."
+  },
+  "named_value_recovery_goal": {
+    "status": "NEW_PROSPECTIVE_TARGET_NOT_FULFILLMENT_OF_OLD_V9_SUPPORTED_CORE_GOAL",
+    "absolute_recovery_gain_goal": 0.2,
+    "precision_noninferiority_margin": 0.02,
+    "recovery": "For each world, correct emitted concrete named values / all truth-assessable predefined grid cells; then average worlds equally. Correct OTHER/NOT_APPLICABLE is reported as separate category accuracy, never named personal-value recovery.",
+    "precision": "Known-label precision is pooled correct named emissions / pooled named emissions among truth-assessable cells. It is explicitly not precision of all emissions when unknown-label emissions exist. Report named emissions with unknown labels separately. All-emission precision is undefined if any named emission has an unknown label; report pessimistic/optimistic bounds using that count. Zero emissions have undefined precision, never100%.",
+    "threshold_candidates": [
+      0,
+      0.5,
+      0.7,
+      0.9,
+      0.95
+    ],
+    "selection_rule": "Each arm/control uses the same finite threshold grid. A policy is eligible only if there are no unknown-label named emissions and its pooled known-label precision>=0.90. Choose maximum equal-world correct named recovery; break ties by higher pooled precision then higher threshold. If none eligible, choose exact abstention and report undefined precision. Unknown-label predictions may be abstained on; no truth label is invented. This empirical rule is not a safety certificate.",
+    "confirmation_success": "Point equal-world recovery gain>=0.20 and pooled precision difference>=-0.02 are descriptive goal checks, not automatic statistical claims. Both arms must have no unknown-label named emissions and defined precision. Report95% paired world-cluster bootstrap intervals, recomputing pooled ratios after each world resample. Superiority additionally requires interval excluding0 and prespecified paired world-arm randomization p<.05. Noninferiority requires its paired lower95% bound>-0.02. No precision or20pp success claim if precision is unidentified/undefined.",
+    "all_scores_required": "Publish both proper scores and recovery/precision, not only the favorable metric. No stopping on the first favorable model or selectively hiding failures.",
+    "complete_reporting": "Report known-label precision, all-emission precision status/bounds, all denominators, abstentions, unknown-label emissions, false assertions per person, proper scores and category-state accuracy even if a primary goal fails."
+  },
+  "relationship_evaluation": {
+    "acquaintance": "Personal episode begun by snapshot; ended shared context does not erase having known somebody. Online-only topical familiarity is separate.",
+    "metrics": "Average precision per target with positives; retain all-negative targets for false-positive/error reporting. Time-scoped multilabel role performance and uncertainty separately, with public-observable and latent-only strata.",
+    "acquisition": "Complete histories of actually acquired accounts only. Unvisited account text, latent graph, G/D/K flags, true exposure, target labels and future gain unavailable."
+  },
+  "mandatory_controls": [
+    "Shared three-stage actual strong GPT refinement; every additional method LLM stage has a matched comparator stage and actual budget accounting",
+    "Training-only marginal/temperature/support-smoothing calibration",
+    "Exact inherited GPT zero-update policy",
+    "Untyped graph aggregation",
+    "Typed but time-agnostic residual",
+    "Full typed temporal residual",
+    "Removal of inferred relations without changing raw evidence/budget",
+    "Oracle-role diagnostic clearly excluded from achieved method results"
+  ],
+  "learning_contract": {
+    "status": "No V9.2 fitted model or measured result exists at registration",
+    "C1_to_C2": "C2 training consumes out-of-world C1 predicted relations, never true relationships mislabeled as inference-time inputs.",
+    "baseline": "Exact unchanged final shared strong-GPT output at zero update; nonzero density-ratio/logit corrections declare full-support smoothing when raw probabilities contain zeros. Identity is checked by exact serialization, not only equivalent argmax.",
+    "safety_limit": "Zero identity and distance regularization do not guarantee true nonregression. Three selection/calibration worlds cannot certify a tight distribution-free2pp bound.",
+    "training_supervision": "Disclose every training world/actor/label and make equivalent training information available to learned controls. Never use private opaque-ID mapping, generation route or latent availability as predictor features."
+  },
+  "real_validation": {
+    "existing_scope": "Only separately authorized owner evidence; historical one-owner acquaintance results do not validate the seven-field profile task. All real identifiers, texts and rosters remain private. No messages to other people are authorized here.",
+    "new_C2_real_validation_complete": false
+  },
+  "novelty_limits": [
+    "Joint relationship/attribute co-profiling, LLM belief propagation and baseline-preserving revision already exist. Their combination is not automatically new.",
+    "SynthPAI already provides profile-conditioned synthetic social-media simulation; synthetic profiles alone are not a novel dataset claim.",
+    "Potential distinction is explicit timed relations, provenance and H/K/G/D/P disclosure boundaries, coupled to a useful learned inference mechanism. Neither metadata size nor harder data establishes ICML novelty."
+  ],
+  "release_gate": "No1500-completed claim, new20pp success, human-validation claim or ICML submission-readiness claim before its actual evidence exists.",
+  "revision_history": {
+    "initial_design_and_source": "design/v9_2/revision_history/pre_context_exposure_correction",
+    "pre_correction_fixture_report": "design/v9_2/PRE_REVISION_SHARED_FUNNEL_FIXTURE.json",
+    "reason": "Pre-generation structural review: random exposed pairs rarely had a valid intended shared context; global K/G/D semantics, temporal relation scope and baseline accounting clarified. No actual study author, reader, target or performance was available.",
+    "status": "All original V9/V9.1 artifacts untouched; initial V9.2 draft preserved; actual V9.2 generation still awaits root freeze."
+  }
+}

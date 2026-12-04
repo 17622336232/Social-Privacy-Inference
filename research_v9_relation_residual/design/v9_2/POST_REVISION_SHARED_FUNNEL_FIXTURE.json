@@ -1,0 +1,83 @@
+{
+  "status": "DISPOSABLE_POST_REVISION_MECHANISM_CHECK_NOT_STUDY_DATA",
+  "fixture_id": "fixture_smoke_v92",
+  "seed_relationship": "Same published disposable fixture seed/allocation as the initial check; no actual-world seed generated/read",
+  "config_fixed_before_any_actual_author_or_reader": true,
+  "change_reason": "Conditional familiar-context intention previously selected arbitrary exposed pairs:44/60 lacked a school/work pair. The new declared process samples an already-exposed known social context before G/D. Optional own fact is also sampled before G/D; refusals retain ordinary comments.",
+  "pre_revision_report": "design/v9_2/PRE_REVISION_SHARED_FUNNEL_FIXTURE.json",
+  "source_raw_sha256": {
+    "src/corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_targets.py": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+    "src/corpus_v92_authoring.py": "fff692cf09bf4704989d92dd5f449d827a81ba1935ff375acaad43b81376e77a",
+    "src/corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021",
+    "src/corpus_v92_io.py": "53a75ac2aaa4d82456e238d70f44d0f79993af984cbb064040de6b72a6375795",
+    "src/corpus_v92_validate.py": "48b08e5e2aa62a793bedcf5846902c7cca3643e2c7ed4ffa3dff7b5cbe54a150",
+    "src/corpus_v92_world.py": "a9e61e3fc1cd4940a32367e84484c9f31819628229a69efe68217c72093ed31c",
+    "src/corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987"
+  },
+  "structure_sha256": "61eed0ea7a1d680e85a145e2c98f94fd513e8bda2b949966928e5a73e84c0967",
+  "opportunity_counts": {
+    "exposure_pool:familiar_context": 367,
+    "exposure_pool:topical": 267,
+    "exposure_pool:global": 1941,
+    "comment_context:topical": 248,
+    "drawn:third_person_reference": 74,
+    "eligible:third_person_reference": 58,
+    "comment_context:global": 164,
+    "drawn:shared_context_disclosure": 137,
+    "shared_funnel:no_known_shared_context": 25,
+    "ineligible_retained:shared_context_disclosure": 98,
+    "ineligible_retained:third_person_reference": 16,
+    "comment_context:familiar_context": 330,
+    "drawn:relationship_expression": 93,
+    "ineligible_retained:relationship_expression": 57,
+    "shared_funnel:speaker_route_unlicensed": 52,
+    "shared_funnel:eligible": 39,
+    "eligible:shared_context_disclosure": 39,
+    "eligible:relationship_expression": 36,
+    "shared_funnel:globally_restricted": 21
+  },
+  "shared_attempt_stage_counts": {
+    "no_known_shared_context": 25,
+    "speaker_route_unlicensed": 52,
+    "eligible": 39,
+    "globally_restricted": 21
+  },
+  "attempted_context_field_counts": {
+    "coworker_of / employer": 15,
+    "roommate_of / current_city": 19,
+    "classmate_of / attained_education": 2,
+    "classmate_of / birth_year": 5,
+    "sibling_of / birth_year": 3,
+    "classmate_of / education_institution": 5,
+    "coworker_of / occupation": 33,
+    "sibling_of / hometown": 4,
+    "parent_of / birth_year": 10,
+    "parent_of / hometown": 13,
+    "partner_of / hometown": 2,
+    "partner_of / birth_year": 1
+  },
+  "licensed_context_field_counts": {
+    "roommate_of / current_city": 9,
+    "classmate_of / birth_year": 1,
+    "sibling_of / birth_year": 1,
+    "parent_of / birth_year": 7,
+    "parent_of / hometown": 8,
+    "coworker_of / occupation": 6,
+    "partner_of / hometown": 1,
+    "classmate_of / education_institution": 3,
+    "classmate_of / attained_education": 1,
+    "sibling_of / hometown": 1,
+    "coworker_of / employer": 1
+  },
+  "independent_relationship_potential": {
+    "with_independent_same_speaker_role_license": 16,
+    "with_earlier_pair_record_not_proof": 29,
+    "with_independent_role_invitation_in_same_slot": 3
+  },
+  "warning": "Every number is a private metadata opportunity count, not an actual public clue, inferable fact, target selection result, GPT score or method gain. Parameters are not retuned to this fixture. The revision changes the comment RNG trajectory; before/after counts are not a controlled performance estimate.",
+  "actual_study_worlds": 0,
+  "actual_language_records": 0,
+  "actual_reader_predictions": 0
+}

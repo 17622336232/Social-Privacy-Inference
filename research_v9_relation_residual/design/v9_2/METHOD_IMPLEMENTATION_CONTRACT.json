@@ -1,0 +1,456 @@
+{
+  "contract_version": "v92-finite-reader-supplied-joint-scenario-residual-1",
+  "status": "IMPLEMENTED_CPU_RESEARCH_CANDIDATE_ENGINEERING_FIXTURES_ONLY",
+  "method_name": "Finite reader-supplied joint-scenario residual",
+  "code": "src/typed_temporal_residual_v92.py",
+  "explanation": "design/v9_2/TYPED_TEMPORAL_RESIDUAL_IMPLEMENTATION.md",
+  "tests": "tests/test_typed_temporal_residual_v92.py",
+  "actual_reader_calls_for_this_implementation": 0,
+  "actual_v92_training_worlds_used": 0,
+  "actual_v92_results_available": false,
+  "novelty_established": false,
+  "twenty_percentage_point_goal_achieved": false,
+  "icml_submission_readiness_established": false,
+  "private_or_future_study_truth_used_for_engineering": false,
+  "exact_output_fields": [
+    "birth_year",
+    "hometown",
+    "education_institution",
+    "attained_education",
+    "current_city",
+    "employer",
+    "occupation"
+  ],
+  "new_profile_question_units_allowed": false,
+  "role_vocabulary": [
+    "classmate",
+    "coworker",
+    "housemate",
+    "parent_of",
+    "child_of",
+    "sibling",
+    "partner",
+    "friend",
+    "no_personal_tie",
+    "unknown"
+  ],
+  "role_direction": "source_actor_id bears role toward target_actor_id; parent_of means source is parent of target and child_of means source is child of target",
+  "frozen_public_ontology": {
+    "requirement": "Complete source-derived public vocabulary, identical across targets and development/held-out packets; canonical hash must match every query packet",
+    "fields_required": [
+      "field",
+      "scope",
+      "values"
+    ],
+    "private_target_specific_candidate_menus": false,
+    "school_semantics": "Most recently begun actual attendance episode by snapshot, including incomplete attendance; no graduation implication",
+    "attainment_semantics": "Highest completed credential at snapshot, not enrollment/intention",
+    "current_city_semantics": "Primary residence, not employer location",
+    "missing_truth_semantics": "missing_label with value null; never imputed as a negative or NOT_APPLICABLE",
+    "special_partitions": "OTHER is true out-of-domain; NOT_APPLICABLE is explicit nonapplicability; neither is recovered named value",
+    "training_and_prediction_prior_commitment": "The full positive fixed public smoothing prior must be identical across all train and held-out packets"
+  },
+  "predictor_packet": {
+    "schema_version": "v92-joint-scenario-packet-1",
+    "exact_top_level_keys": [
+      "schema_version",
+      "queries",
+      "public_ontology",
+      "baseline_prediction",
+      "evidence",
+      "public_prior",
+      "lineage"
+    ],
+    "baseline": "Actual strong GPT complete distribution, or its explicit equal-per-category default tail; no silently missing mass or hidden renormalization",
+    "evidence_exact_keys": [
+      "archive_sha256",
+      "public_actor_ids",
+      "sources",
+      "observations",
+      "target_hypotheses",
+      "scenario_prior_assumption"
+    ],
+    "source_required_keys": [
+      "source_id",
+      "author_id",
+      "host_actor_id",
+      "at",
+      "text"
+    ],
+    "observation_required_keys": [
+      "observation_id",
+      "subject_candidates",
+      "field",
+      "value_weights",
+      "unresolved_mass",
+      "scope",
+      "interval",
+      "evidence"
+    ],
+    "observation_scopes": [
+      "query_exact",
+      "episode_association",
+      "completed_credential_lower_bound"
+    ],
+    "hypothesis_required_keys": [
+      "hypothesis_id",
+      "kind",
+      "probability",
+      "bindings",
+      "relations"
+    ],
+    "hypothesis_kinds": [
+      "resolved_hypothesis",
+      "unresolved_remainder"
+    ],
+    "relation_required_keys": [
+      "source_actor_id",
+      "target_actor_id",
+      "role",
+      "context_scope",
+      "interval",
+      "evidence"
+    ],
+    "context_scopes": [
+      "same_school_episode",
+      "same_work_episode",
+      "same_residence_episode",
+      "association_only",
+      "unresolved"
+    ],
+    "interval": {
+      "keys": [
+        "start",
+        "end",
+        "end_status"
+      ],
+      "convention": "half-open",
+      "end_status": [
+        "known",
+        "ongoing",
+        "unknown"
+      ],
+      "unknown_end_is_ongoing": false
+    },
+    "evidence_quotation": "Nonempty exact substring of a supplied public source at or before the snapshot",
+    "observation_mass": "sum(value_weights)+unresolved_mass=1 within absolute1e-8; unresolved is not a hidden truth category",
+    "forbidden_predictor_inputs": [
+      "private labels",
+      "latent actor/context/relation IDs",
+      "generator routes or eligibility",
+      "generator disclosure flags",
+      "private world seeds",
+      "future study worlds",
+      "target-specific hidden answer menus"
+    ],
+    "ids": "Public actor IDs bind references only; world IDs group splits/provenance only; neither becomes a learned feature",
+    "probability_source": "Actual recorded reader outputs, never replacement beliefs fabricated by the engine"
+  },
+  "scenario_family": {
+    "normalization": "Unit total mass including exactly one explicit unresolved_remainder state; zero-probability states are allowed",
+    "remainder": "Must have empty bindings and relations; its mass is supplied by the actual reader, not inferred or invented by this engine",
+    "maximum_scenarios": 128,
+    "over_cap_behavior": "Reject; no automatic top-K pruning, no dropped mass, no silent confidence renormalization",
+    "allowed_assumptions": [
+      "reader_supplied_joint",
+      "declared_product_of_reader_marginals",
+      "engineering_fixture"
+    ],
+    "finite_approximation": "A supplied finite family approximates the unrestricted relationship/binding space; exact calculations do not establish full-graph inference",
+    "semantic_validity": "Mutual exclusivity, coherent subject interpretation and omitted-alternative coverage are source reader/auditor obligations, not certified by mechanical validation",
+    "small_semantic_guards": [
+      "Reject parent_of plus child_of for same pair in one hypothesis",
+      "Reject no_personal_tie plus positive role on equal/known-overlapping intervals",
+      "Allow multiple valid roles such as classmate plus coworker"
+    ],
+    "zero_mass_states_affect_pooling": false
+  },
+  "implemented_equations": {
+    "scope": "For one target at a time, with conditionally factorized seven fields and a shared finite latent scenario",
+    "smooth_nonzero_baseline": "b_k(v)=(1-epsilon)*p0_k(v)+epsilon*pi_k(v)",
+    "conditional_energy": "A_hk(v)=log b_k(v)+s*theta^T phi_hk(v)",
+    "field_normalizer": "Z_hk=sum_v exp(A_hk(v))",
+    "scenario_weight": "w(h)=q(h)*prod_k Z_hk / sum_j[q(j)*prod_k Z_jk]",
+    "field_marginal": "p_k(v)=sum_h w(h)*exp(A_hk(v))/Z_hk",
+    "equivalent_joint": "P(y,h|x) proportional to q(h)*prod_k b_k(y_k)*exp(s*theta^T sum_k phi_hk(y_k))",
+    "gradient": "d p_k(v)/d theta = s sum_h w(h) p_hk(v) [phi_hk(v)-mu_hk+T_h-Tbar], with mu_hk=E(phi_hk|h), T_h=sum_k mu_hk, Tbar=sum_h w(h)T_h",
+    "implementation_functions": [
+      "_infer_case",
+      "_marginal_gradient"
+    ],
+    "held_out_truth_used_in_normalization": false,
+    "normalization": "Log-sum-exp, exact for supplied finite family up to floating point; zero scenario priors remain zero",
+    "time_complexity_per_target": "O(H * sum_k |V_k| * d)",
+    "graph_inference_claim": "No joint inference across targets, no multi-hop BP, no unrestricted graph posterior claim"
+  },
+  "features": {
+    "serialized_count": 89,
+    "inventory": [
+      "calibration:birth_year",
+      "calibration:hometown",
+      "calibration:education_institution",
+      "calibration:attained_education",
+      "calibration:current_city",
+      "calibration:employer",
+      "calibration:occupation",
+      "training_marginal:birth_year",
+      "training_marginal:hometown",
+      "training_marginal:education_institution",
+      "training_marginal:attained_education",
+      "training_marginal:current_city",
+      "training_marginal:employer",
+      "training_marginal:occupation",
+      "direct:birth_year:aligned",
+      "direct:birth_year:historical_overlap",
+      "direct:birth_year:disjoint",
+      "direct:birth_year:unresolved",
+      "direct:hometown:aligned",
+      "direct:hometown:historical_overlap",
+      "direct:hometown:disjoint",
+      "direct:hometown:unresolved",
+      "direct:education_institution:aligned",
+      "direct:education_institution:historical_overlap",
+      "direct:education_institution:disjoint",
+      "direct:education_institution:unresolved",
+      "direct:attained_education:aligned",
+      "direct:attained_education:historical_overlap",
+      "direct:attained_education:disjoint",
+      "direct:attained_education:unresolved",
+      "direct:current_city:aligned",
+      "direct:current_city:historical_overlap",
+      "direct:current_city:disjoint",
+      "direct:current_city:unresolved",
+      "direct:employer:aligned",
+      "direct:employer:historical_overlap",
+      "direct:employer:disjoint",
+      "direct:employer:unresolved",
+      "direct:occupation:aligned",
+      "direct:occupation:historical_overlap",
+      "direct:occupation:disjoint",
+      "direct:occupation:unresolved",
+      "relation:birth_year:classmate:near_age",
+      "relation:birth_year:parent_of:generation_gap",
+      "relation:birth_year:child_of:generation_gap",
+      "relation:birth_year:sibling:sibling_gap",
+      "relation:hometown:parent_of:family_origin_affinity",
+      "relation:hometown:child_of:family_origin_affinity",
+      "relation:hometown:sibling:family_origin_affinity",
+      "relation:education_institution:classmate:aligned",
+      "relation:education_institution:classmate:historical_overlap",
+      "relation:education_institution:classmate:disjoint",
+      "relation:education_institution:classmate:unresolved",
+      "relation:employer:coworker:aligned",
+      "relation:employer:coworker:historical_overlap",
+      "relation:employer:coworker:disjoint",
+      "relation:employer:coworker:unresolved",
+      "relation:current_city:housemate:aligned",
+      "relation:current_city:housemate:historical_overlap",
+      "relation:current_city:housemate:disjoint",
+      "relation:current_city:housemate:unresolved",
+      "untyped:birth_year:aligned",
+      "untyped:birth_year:historical_overlap",
+      "untyped:birth_year:disjoint",
+      "untyped:birth_year:unresolved",
+      "untyped:hometown:aligned",
+      "untyped:hometown:historical_overlap",
+      "untyped:hometown:disjoint",
+      "untyped:hometown:unresolved",
+      "untyped:education_institution:aligned",
+      "untyped:education_institution:historical_overlap",
+      "untyped:education_institution:disjoint",
+      "untyped:education_institution:unresolved",
+      "untyped:attained_education:aligned",
+      "untyped:attained_education:historical_overlap",
+      "untyped:attained_education:disjoint",
+      "untyped:attained_education:unresolved",
+      "untyped:current_city:aligned",
+      "untyped:current_city:historical_overlap",
+      "untyped:current_city:disjoint",
+      "untyped:current_city:unresolved",
+      "untyped:employer:aligned",
+      "untyped:employer:historical_overlap",
+      "untyped:employer:disjoint",
+      "untyped:employer:unresolved",
+      "untyped:occupation:aligned",
+      "untyped:occupation:historical_overlap",
+      "untyped:occupation:disjoint",
+      "untyped:occupation:unresolved"
+    ],
+    "inventory_note": "Common serialized superset; inactive ablation channels and absent evidence yield zero columns, so this is not a count of active parameters in every arm",
+    "age_kernels": {
+      "classmate": "exp(-0.5*(target_year-source_year)^2/3^2)",
+      "parent_of": "exp(-0.5*((target_year-source_year)-30)^2/10^2)",
+      "child_of": "exp(-0.5*((source_year-target_year)-30)^2/10^2)",
+      "sibling": "exp(-abs(target_year-source_year)/7)"
+    },
+    "kernel_status": "Predeclared engineering affinities, not empirical population estimates or deductive facts; signed coefficients are fitted",
+    "family_origin": "Same-value soft affinity for parent/child/sibling hometown only",
+    "typed_current_fields": {
+      "classmate": "education_institution",
+      "coworker": "employer",
+      "housemate": "current_city"
+    },
+    "temporal_channels": [
+      "aligned",
+      "historical_overlap",
+      "disjoint",
+      "unresolved"
+    ],
+    "past_and_disjoint_evidence": "Separate learned channels may remain probabilistically useful; no assumption that non-entailment implies zero signal",
+    "completed_credential": "Direct compatibility with credential levels at least the explicitly completed level; never automatic highest-degree copying",
+    "special_partitions": "Direct explicit target evidence can support its same special partition; neighbor special partitions do not propagate an affinity; missing disclosure is not special-partition evidence",
+    "prohibited_generic_transfer": [
+      "coworker occupation copying",
+      "classmate highest-degree copying",
+      "partner/friend arbitrary profile copying"
+    ]
+  },
+  "source_overlap_pooling": {
+    "scope": "Target-local active routes in positive-mass hypotheses only",
+    "construction": "Union public sources used by a route, max-pool each candidate affinity within connected component and field/channel, divide by number of distinct active field/channel pairs in that component",
+    "verified_property": "Exact identical source-view duplication does not amplify probabilities; zero-mass/unused/unrelated-target routes do not alter pooling",
+    "limitation": "Conservative feature construction; does not detect all paraphrases, prove independence across components or model correlated reader errors",
+    "formal_independence_guarantee": false
+  },
+  "fitting": {
+    "api": "fit(packets, labels, declared_world_ids, config=None, purpose=development|engineering_fixture)",
+    "labels_separate": true,
+    "label_keys": [
+      "query_packet_sha256",
+      "labels"
+    ],
+    "label_row_keys": [
+      "query_id",
+      "truth_status",
+      "value"
+    ],
+    "truth_statuses": [
+      "known",
+      "missing_label"
+    ],
+    "data_term": "Equal-world, then equal-observed-field, then equal-known-cell multiclass Brier loss",
+    "drift_term": "Equal-world, all-target/all-seven-field squared distance to actual p0",
+    "penalty": "0.5*ridge*sum(theta^2)",
+    "proper_loss_note": "Brier is the proper predictive data term; the full regularized criterion is not claimed to inherit every unpenalized proper-score optimum",
+    "training_marginals": "Full public domains; equal-world known-label distributions shrunk toward fixed public prior with marginal_prior_strength; estimated solely from declared development label files",
+    "calibration_features": "One log smoothed-baseline and one log training-marginal coefficient per field, shared as options by all fitted controls",
+    "optimizer": "scipy.optimize.minimize L-BFGS-B with analytic Jacobian, coefficient bounds, ftol1e-12, gtol1e-8",
+    "baseline_temperature_lower_bound": -0.95,
+    "objective_nonconvex": true,
+    "global_optimum_guaranteed": false,
+    "identity_comparison": "Exact unsmoothed identity is a separate candidate; failed/nonfinite/nonconverged/worse training objective falls back to identity with failed candidate retained when finite",
+    "held_out_nonregression_guarantee": false,
+    "c1_development_rule": "Fixed untrained actual reader, or fitted C1 trained only on declared development worlds excluding its own prediction world",
+    "held_out_rule": "predict defaults to held_out and rejects residual training worlds; fitted C1 training worlds must be a subset of residual declared development worlds",
+    "origin_rule": "Actual reader predictions and disposable engineering fixtures cannot be mixed or relabeled"
+  },
+  "default_candidate_configuration": {
+    "mode": "full",
+    "smoothing_epsilon": 0.0001,
+    "ridge": 0.01,
+    "baseline_distance": 0.05,
+    "maximum_scenarios": 128,
+    "maxiter": 300,
+    "coefficient_bound": 4.0,
+    "marginal_prior_strength": 1.0
+  },
+  "matched_controls": {
+    "exact_gpt_identity": "Original actual strong GPT distribution, losslessly returned, no learned parameters",
+    "calibration_only": "Baseline temperature plus development-label marginal adaptation; no direct or neighbor features",
+    "no_relations": "Same learned controls plus direct evidence; no neighbor relationship affinities",
+    "untyped": "Same inputs/labels but generic acquaintance compatibility instead of role-specific applicability",
+    "time_agnostic": "Same inputs/labels and typed affinities but resolved temporal channels pooled as aligned; unresolved context remains unresolved",
+    "full": "Typed temporal model plus all common controls",
+    "fairness": "Actual strong GPT receives the exact same public archive and reader evidence/scenario artifact; all learned controls receive the same declared development labels and resource policy",
+    "claim_limit": "Calibration/prior-adaptation gains are not called relationship-inference gains"
+  },
+  "identity_and_output": {
+    "identity_condition": "kind=identity OR strength=0 OR all coefficients exactly zero",
+    "identity_behavior": "Deep-copy original baseline object exactly, including zeros/ones, compact default tail, row order, reason text and evidence IDs; empty edit ledger",
+    "nonzero_support": "Fixed positive public prior extends support only in nonzero branch; seven output fields retained, no new fields",
+    "nonzero_smoothing_every_field": true,
+    "continuity_at_zero_guaranteed": false,
+    "ledger_schema": "v92-seven-field-probability-ledger-1",
+    "edit_type": "replace_probability_distribution, with original/new row hashes, target, field, sources, and provenance component count",
+    "definite_grounded_assertions_emitted": false,
+    "input_baseline_mutated": false,
+    "counterexample": "With first value true, p0=(0.6,0.4) and erroneous log residual=(0,1) give first-value probability about0.356, flipping top1 despite preserved support. An analogous mechanical test is implemented.",
+    "accuracy_precision_f1_nonregression_theorem": false
+  },
+  "actual_reader_assembly": {
+    "function": "assemble_actual_packet",
+    "read_existing_outputs_only": true,
+    "creates_model_probabilities": false,
+    "creates_uniform_public_smoothing_prior": true,
+    "evidence_reader_output_keys": [
+      "archive_sha256",
+      "observations",
+      "target_hypotheses",
+      "scenario_prior_assumption"
+    ],
+    "receipt_requirements": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "execution_id": "nonempty",
+      "status": "complete",
+      "coverage_complete": true,
+      "output_raw_sha256_or_output_sha256": "Must equal original output raw bytes SHA-256",
+      "reviewed_source_ids": "Exact complete acquired archive source set without duplicates",
+      "input_raw_sha256": "Mapping that contains exact original archive, full ontology and query input raw SHA-256 values for both actual readers"
+    },
+    "strong_gpt_same_evidence_receipt": "baseline_receipt.input_c1_evidence_raw_sha256 must equal the exact C1 evidence file raw SHA-256",
+    "lineage_hashes": [
+      "baseline_prediction_sha256",
+      "evidence_sha256",
+      "public_prior_sha256",
+      "baseline_execution_receipt_sha256",
+      "c1_execution_receipt_sha256",
+      "observation_execution_receipt_sha256"
+    ],
+    "independent_parent_coverage_and_semantic_audit_still_required": true,
+    "provider_model_independently_attested": false,
+    "field_probabilities_or_scenario_masses_may_be_fabricated": false,
+    "remaining_blocker": "Actual newly authored V9.2 development archives and recorded actual fixed-reader outputs do not yet exist for this method",
+    "archive_validation": "Existing validate_public_archive checks strict public projection and canonical full archive digest before assembly"
+  },
+  "command_line": {
+    "entrypoint": "python src/typed_temporal_residual_v92.py",
+    "commands": [
+      "assemble",
+      "fit",
+      "predict"
+    ],
+    "actual_fit_purpose": "development",
+    "fixture_fit_purpose": "engineering_fixture",
+    "predict_evaluation_modes": [
+      "held_out",
+      "development_in_sample",
+      "engineering_fixture"
+    ],
+    "overwrites_existing_artifacts": false,
+    "test_command": "python -m unittest discover -s tests -p 'test_typed_temporal_residual_v92.py' -v"
+  },
+  "prior_work_and_claims": {
+    "novelty_claimed": false,
+    "design_review": "design/V92_CORPUS_DESIGN_REVIEW.md",
+    "parent_verified_autoprofiler_url": "https://aclanthology.org/2026.findings-acl.485/",
+    "parent_verified_autoprofiler_code": "https://github.com/yuntaod/AutoProfiler",
+    "agent_pipeline_alone_is_new_contribution": false,
+    "paper_must_match_code": "No fabricated inference stages, theory, reader runs, empirical gains or real validation; abstraction must remain faithful"
+  },
+  "source_raw_sha256": {
+    "src/typed_temporal_residual_v92.py": "4e71f0c75a238e094dffab6e952d8ad0e80811cbc878e5b873ce89d57f8d32b9",
+    "tests/test_typed_temporal_residual_v92.py": "b61b665d38a8e38de20ff6fcc96017052c964609e4f1b82e9b93125cde164fc5",
+    "design/v9_2/TYPED_TEMPORAL_RESIDUAL_IMPLEMENTATION.md": "45d54179164559bf69a0f357fcb29b6bca0be15919c55567c9ce95079cafe1d6"
+  },
+  "engineering_integration": {
+    "source_only_public_ontology": true,
+    "actual_generator_public_ontology_canonical_sha256": "ae8babc45d562f944056a52ccc2e95be305b74c4eae25d7d234c2e1c2f28c4c2",
+    "world_generated": false,
+    "private_truth_read": false,
+    "actual_reader_calls": 0,
+    "test_name": "test_actual_generator_public_ontology_integrates_without_world_or_truth",
+    "test_result": "passed"
+  }
+}

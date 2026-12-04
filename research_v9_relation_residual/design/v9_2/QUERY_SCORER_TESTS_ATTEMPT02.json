@@ -1,0 +1,13 @@
+{
+  "classification": "ENGINEERING_FIXTURE_CHECKS_NOT_MODEL_RESULTS",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "test_comparison_rejects_different_grids (test_attribute_query_v92.V92ScoringTests.test_comparison_rejects_different_grids) ... ok\ntest_equal_field_weight_with_missingness (test_attribute_query_v92.V92ScoringTests.test_equal_field_weight_with_missingness) ... ok\ntest_exact_paired_world_randomization (test_attribute_query_v92.V92ScoringTests.test_exact_paired_world_randomization) ... ok\ntest_frozen_threshold_tie_prefers_higher (test_attribute_query_v92.V92ScoringTests.test_frozen_threshold_tie_prefers_higher) ... ok\ntest_missing_labels_do_not_become_errors (test_attribute_query_v92.V92ScoringTests.test_missing_labels_do_not_become_errors) ... ok\ntest_recovery_denominator_is_full_grid (test_attribute_query_v92.V92ScoringTests.test_recovery_denominator_is_full_grid) ... ok\ntest_special_states_are_not_named_recovery (test_attribute_query_v92.V92ScoringTests.test_special_states_are_not_named_recovery) ... ok\ntest_unfavorable_selection_abstains (test_attribute_query_v92.V92ScoringTests.test_unfavorable_selection_abstains) ... ok\ntest_zero_emissions_have_undefined_precision (test_attribute_query_v92.V92ScoringTests.test_zero_emissions_have_undefined_precision) ... ok\ntest_latest_attendance_and_completed_credential_stay_separate (test_attribute_query_v92.V92TruthBoundaryTests.test_latest_attendance_and_completed_credential_stay_separate) ... ok\ntest_na_requires_explicit_nonemployment (test_attribute_query_v92.V92TruthBoundaryTests.test_na_requires_explicit_nonemployment) ... ok\ntest_same_date_conflicting_latest_school_is_rejected (test_attribute_query_v92.V92TruthBoundaryTests.test_same_date_conflicting_latest_school_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.031s\n\nOK\n",
+  "prior_attempt": "design/v9_2/QUERY_SCORER_TESTS_ATTEMPT01.json",
+  "change": "Per-field ontology scopes landed; paired proper-score intervals now reported. No benchmark data or predictions used.",
+  "source_raw_sha256": {
+    "src/attribute_query_v92.py": "975619401917114b6273c1726bdbfadaf3549665cc8bbad261090c502307591e",
+    "tests/test_attribute_query_v92.py": "6c16894e4afcd43f1b6a62e0203b658657249bf749654cd327d66d2de468115f",
+    "src/corpus_v92_config.py": "c86ca90385a0d8056f05aee3c9d211209cad9a1b2cd49a62cfec8a340bf3db73"
+  }
+}

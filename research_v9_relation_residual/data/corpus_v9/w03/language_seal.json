@@ -1,0 +1,16 @@
+{
+  "schema_version": "v9-corpus-structural-1",
+  "world_id": "w03",
+  "status": "authored_language_and_full_coverage_audits_sealed",
+  "archive_sha256": "71e74167409cc9cab4c9decd5cde964cf596f6ec9bd9ee99d2e024c1b82cae75",
+  "author_execution_receipt_sha256": "ddefd53e88e0677ede7e6ebffe52a27f6b662520890c1aa1458dd1d55f81d663",
+  "consistency_audit_receipt_sha256": "ebba0f537a63a21ed1076688ab2abfe953c400ea19adc0b88d8dc91dd9137b50",
+  "public_support_audit_receipt_sha256": "cb20300792fd1a619f1565232527ee1c17083bb6476e006590a92f5402f1ff7c",
+  "counts": {
+    "actors_with_authored_records": 50,
+    "posts": 300,
+    "comments": 750
+  },
+  "targets_selected": false,
+  "support_status": "Public audit determines support; latent truth and author opportunity tags do not establish identifiability"
+}

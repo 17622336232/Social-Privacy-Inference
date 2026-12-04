@@ -1,0 +1,13 @@
+{
+  "status": "ROOT_REVIEWED_LOGICAL_REPAIR_SAME_RETAINED_SEED",
+  "amendment_id": "A01_ADULT_CAREER_START",
+  "allocation_id": "w12",
+  "failed_build_raw_sha256": "2fffa06c7a28eec341887356f2c26f6c91a55036d8fb110f7d7bb594b7175950",
+  "prior_freeze_raw_sha256": "bfa070d43de68c860aec257b7ce17a5ca42df52c03070553b9a1989480627178",
+  "amendment_registration_raw_sha256": "76e27ac09e31d3a166e6ee8a065939d578d4d5ca67687aad784d68bb614afc0c",
+  "reviewed_current_freeze_sha256": "faf59cfb82d261c657aaa15a0ed91f371eabce8e852eb836ac09b5b1a55295f3",
+  "retry_limit_per_allocation": 1,
+  "same_seed_commitments_required": true,
+  "root_reviewed_at_utc": "2026-12-04T00:07:38.389323+00:00",
+  "source_review": "Source diff and chronology boundary/one-attempt tests accepted; use originalw12seed and preserve failed draw."
+}

@@ -1,0 +1,160 @@
+{
+  "classification": "ACTUAL_STRUCTURAL_GENERATION_NOT_AUTHORED_LANGUAGE",
+  "generated_at_utc": "2026-12-04T00:08:58.553715+00:00",
+  "source_freeze_sha256": "faf59cfb82d261c657aaa15a0ed91f371eabce8e852eb836ac09b5b1a55295f3",
+  "retained_first_failed_w12_draw": true,
+  "w12_same_seed_repair_status": "registered_private_structure_after_reviewed_same_seed_logical_repair_no_language",
+  "w12_structure_sha256": "8f924519e25a2f2c59ace5f3f23e0696f411abddbec17427e369c2e42415042e",
+  "allocations": [
+    {
+      "allocation_id": "w13",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "1bebccf6b6df3619d7649ad3bca52cfcec6a89ddcd204f573f9c170f4c99a9c4",
+      "writer_packet_sha256": "7ceb752b21b08bc1c3609d9b8274668947ab688d988f9dd9742fb48dac4938db"
+    },
+    {
+      "allocation_id": "w14",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "05f6dca26f1a17b63cd99f1960e6ed95cf66cc5e5b765b0e74e2d8d586e7513d",
+      "writer_packet_sha256": "7e712010da96505ae24d9d5f50c492ce2f0241975aa5e14a7c63f0e8f19d84ec"
+    },
+    {
+      "allocation_id": "w15",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "56c210ac5fddebfdd9bdcc1936b175afe0b57ba4b53167556f08e6f241248976",
+      "writer_packet_sha256": "83b469ac9d76c2c0c9a016469c05d8fb2a000a9d07a050bc2d13d26124b886c3"
+    },
+    {
+      "allocation_id": "w16",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "6a21737f41780a7246a2b4a5016394e502e077ee48ef01e8e6e55fbc09e5e843",
+      "writer_packet_sha256": "9f56c21cc368626888bf614067ceff1464f54a2a77558162716d0b83c34e4bb3"
+    },
+    {
+      "allocation_id": "w17",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "99c4af0a056699b655a229ee14352d9c1003f104c35bf359bfb5ae705d1f6255",
+      "writer_packet_sha256": "507518a1f34205178f2c6e8849f079117daca82e7ba1d34221dfdeb2f72ef032"
+    },
+    {
+      "allocation_id": "w18",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "0586ce548d46418ee0a651707e32d88305536261ec8c735c1cd0fbf3495362b6",
+      "writer_packet_sha256": "732e91f47b7447745c0bd1a506b48e582e37cc9cc1e66d1c5ca1a25eeff68c89"
+    },
+    {
+      "allocation_id": "w19",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "b836818a88f6d9c9448e0699ef3116833eb13502d3dd51c66e7061bf5fa3332d",
+      "writer_packet_sha256": "4cd713a6917241f821d7d0cb65ccfeb3ca1191a603675988c9480b093ddf59ee"
+    },
+    {
+      "allocation_id": "w20",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "28bda50020d4321f239bf41444db0c09e2c2dcc59c7b771e4bab112ae90517e3",
+      "writer_packet_sha256": "3aed01ff68143e3d61b9f4648c461a180aab33b72bb4606e99bd12f9f159b84b"
+    },
+    {
+      "allocation_id": "w21",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "469695898314082cc5ddd8c063025a69f81e9934df994729816e93860fa0a0dc",
+      "writer_packet_sha256": "a221647a7a93978cfa8f7f7efeafc6c8d720f411f4253aca804015634e5a4d33"
+    },
+    {
+      "allocation_id": "w22",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "a5269035c1ac35c57d88569e3dd15ceb1ce4c72bee7203af6cbbceb567b2ab0b",
+      "writer_packet_sha256": "c112bf5bfdf130924b6c82d6aff282a730edd8e67908ba08175ccd8aaf8914d5"
+    },
+    {
+      "allocation_id": "w23",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "c0e06410f67aa5a0aa6f9e24e4c6f8df765743d29a9c4e52ec57a5260b89c424",
+      "writer_packet_sha256": "764a1792a6675577bd7326948bac6519aa751793c1668ae0a307ef4635f114df"
+    },
+    {
+      "allocation_id": "w24",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "49b45740c58d308d31287a7d8aeb06bd972b7b0c23b5ccdd9507ab6ac2ee1379",
+      "writer_packet_sha256": "fa31d8aedc7e0649e0af552a42d46bce2eba58d7f8a136a713283048f3b65f0d"
+    },
+    {
+      "allocation_id": "w25",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "9e3ab5209230886e39e9c096b682741e70b9c7fdd8c95e89595e9d4a4af9dc65",
+      "writer_packet_sha256": "1e4f1a490f4d77ccd757ae248617c38479fac2a19cc672bf9da1a2c06c24262a"
+    },
+    {
+      "allocation_id": "w26",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "ee8c4cd379ab1139d03e8e8f3634459c104d531be20c14cf406b93663c7c90eb",
+      "writer_packet_sha256": "a318d33beb0d373cd9e4c3a29530a0672c2318e9f91598d13491b0bd30bf9cdd"
+    },
+    {
+      "allocation_id": "w27",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "f8b9a59d38a3101069f2c523042c5bbb10e2bb9dc198d66204b8f04d12e6a55b",
+      "writer_packet_sha256": "fa391aa1ecaf1e0e3f68b8839f25c3648bc6ad601d130d7ee0bf53aa7c3b6f91"
+    },
+    {
+      "allocation_id": "w28",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "a6ba3c6b9c3fd9e1b2295ab7024d963f1b603bacf9b6ce6342db9187ec924913",
+      "writer_packet_sha256": "b08e8b0696a810fdbccb4f04ebb4f90d40336463ad13ae34d04b78f01a6b322f"
+    },
+    {
+      "allocation_id": "w29",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "b9b7d98be1ce463f03ff601967c80c34280405c27ba9da11a75b39e84a1b11e2",
+      "writer_packet_sha256": "a276f63488318c8ef341b031a6fa8dd0c504a004b46ac0cc2692aee3c839187f"
+    },
+    {
+      "allocation_id": "w30",
+      "status": "structural_validation_passed_language_not_authored",
+      "registry_actors": 50,
+      "actual_language_records": 0,
+      "structure_sha256": "0ffdc6d60b5e337b83015fd2294321251eb3cb4cfc96a7821fd6ec73db1d7368",
+      "writer_packet_sha256": "27b39ab3c17c74c3b51da706848d9dacee70e8526236d8c251dac6b88b44abfa"
+    }
+  ],
+  "accepted_new_registry_actors": 950,
+  "actual_new_language_records": 0,
+  "actual_new_authored_actors": 0,
+  "actual_model_predictions": 0,
+  "no_entropy_or_reader_outcome_selection": true,
+  "truth_or_seed_values_included": false
+}

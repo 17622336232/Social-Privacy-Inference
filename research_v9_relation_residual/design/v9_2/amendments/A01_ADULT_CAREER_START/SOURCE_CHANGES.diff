@@ -1,0 +1,245 @@
+--- accepted_before_A01/src/corpus_v92_io.py
++++ proposed_A01/src/corpus_v92_io.py
+@@ -20,6 +20,7 @@
+ from corpus_v92_codec import expand_submission
+ 
+ REGISTERED_ALLOCATIONS = {f"w{i:02d}" for i in range(12,31)}
++LOGICAL_REPAIR_ID = "A01_ADULT_CAREER_START"
+ PRODUCTION_SOURCES = ["src/corpus_v92_config.py", "src/corpus_v92_world.py", "src/corpus_v92_validate.py",
+                       "src/corpus_v92_authoring.py", "src/corpus_v92_io.py", "src/corpus_v92_codec.py"]
+ 
+@@ -102,6 +103,75 @@
+                "allocation_id":allocation,"public_world_id":world["world_id"],"structure_sha256":world["structure_sha256"],
+                "writer_packet_sha256":writer["packet_sha256"],"freeze_sha256":digest(freeze),
+                "registered_actors":50,"actual_language_actors":0,"actual_language_records":0}
++    write_json(directory/"build_receipts"/(allocation+".json"),receipt,private=True)
++    return receipt
++
++
++def validate_logical_repair(root,allocation,private_seed,freeze,repair):
++    """Authorize one reviewed same-seed retry while retaining the failed draw."""
++    root=Path(root)
++    validate_freeze(root,freeze,allocation,private_seed)
++    if repair.get("status")!="ROOT_REVIEWED_LOGICAL_REPAIR_SAME_RETAINED_SEED" or repair.get("amendment_id")!=LOGICAL_REPAIR_ID or repair.get("allocation_id")!=allocation or allocation!="w12":
++        raise ValueError("No root-reviewed A01 same-seed repair authorization for this allocation")
++    if repair.get("reviewed_current_freeze_sha256")!=digest(freeze):
++        raise ValueError("Logical repair does not bind the reviewed current freeze")
++    amendment=root/"design/v9_2/amendments"/LOGICAL_REPAIR_ID/"AMENDMENT_REGISTRATION.json"
++    if repair.get("amendment_registration_raw_sha256")!=hashlib.sha256(amendment.read_bytes()).hexdigest():
++        raise ValueError("Logical repair amendment changed after root review")
++    prior_path=root/"design/v9_2/amendments"/LOGICAL_REPAIR_ID/"prior_design/ROOT_SOURCE_CONFIG_FREEZE.json"
++    if repair.get("prior_freeze_raw_sha256")!=hashlib.sha256(prior_path.read_bytes()).hexdigest():
++        raise ValueError("Preserved original source freeze does not match repair review")
++    prior=read_json(prior_path)
++    if prior.get("status")!="ROOT_REVIEWED_SOURCE_AND_CONFIG_FREEZE":
++        raise ValueError("The preserved prior receipt was not an accepted source/config freeze")
++    if prior.get("world_seed_commitments")!=freeze.get("world_seed_commitments"):
++        raise ValueError("Logical repair may not change any of the nineteen retained seed commitments")
++    failure=root/"private/corpus_v9_2/failed_builds"/(allocation+".json")
++    if repair.get("failed_build_raw_sha256")!=hashlib.sha256(failure.read_bytes()).hexdigest():
++        raise ValueError("Original failed draw changed or is not the reviewed failed draw")
++    failed=read_json(failure);world=failed["world"]
++    if (world.get("allocation_id_private")!=allocation or world.get("private_seed_commitment_sha256")!=hashlib.sha256(str(private_seed).encode()).hexdigest()
++            or world.get("language_records_generated")!=0 or world.get("targets") is not None):
++        raise ValueError("Logical retry must use the same retained unexposed seed and zero-language draw")
++    if failed["validation"].get("status")!="failed" or not failed["validation"].get("errors") or set(failed["validation"]["errors"])!={"Employment starts before adult history"}:
++        raise ValueError("A01 repair is restricted to the reviewed adult-career chronology failure")
++    if repair.get("retry_limit_per_allocation")!=1 or repair.get("same_seed_commitments_required") is not True:
++        raise ValueError("Logical repair must declare exactly one same-seed retry")
++    return failure
++
++
++def retry_logical_build(root,allocation,private_seed,freeze,repair):
++    """Root-owned API. Never deletes or overwrites the original failed artifact."""
++    root=Path(root);failure=validate_logical_repair(root,allocation,private_seed,freeze,repair)
++    directory=root/"private/corpus_v9_2"
++    structure=directory/"structures"/(allocation+".json")
++    authoring=directory/"authoring"/allocation
++    if structure.exists() or authoring.exists():raise FileExistsError("An actual structure/author packet already exists")
++    attempt=directory/"logical_repair_attempts"/LOGICAL_REPAIR_ID/(allocation+".json")
++    attempt.parent.mkdir(parents=True,exist_ok=True)
++    attempt_receipt={"status":"one_reviewed_same_seed_retry_reserved","amendment_id":LOGICAL_REPAIR_ID,
++        "allocation_id":allocation,"failed_build_raw_sha256":hashlib.sha256(failure.read_bytes()).hexdigest(),
++        "retained_seed_commitment_sha256":hashlib.sha256(str(private_seed).encode()).hexdigest(),
++        "current_freeze_sha256":digest(freeze),"root_repair_review_sha256":digest(repair)}
++    # An exclusive reservation is kept even if generation raises unexpectedly.
++    with attempt.open("x") as handle:
++        __import__("json").dump(attempt_receipt,handle,ensure_ascii=False,indent=2);handle.write("\n")
++    attempt.chmod(0o600)
++    world=generate_world(allocation,private_seed)
++    validation=validate_world(world)
++    if validation["status"]!="passed":
++        path=directory/"failed_logical_repairs"/LOGICAL_REPAIR_ID/(allocation+".json")
++        write_json(path,{"world":world,"validation":validation,"repair_attempt":attempt_receipt},private=True)
++        raise ValueError("Same-seed logical retry failed and was preserved; another attempt requires a new reviewed amendment")
++    write_json(structure,world,private=True)
++    writer=export_writer_packet(world,authoring)
++    write_json(directory/"validation"/(allocation+".json"),validation,private=True)
++    write_json(directory/"information_audits"/(allocation+".json"),information_audit(world),private=True)
++    receipt={"status":"registered_private_structure_after_reviewed_same_seed_logical_repair_no_language",
++        "allocation_id":allocation,"public_world_id":world["world_id"],"structure_sha256":world["structure_sha256"],
++        "writer_packet_sha256":writer["packet_sha256"],"freeze_sha256":digest(freeze),
++        "registered_actors":50,"actual_language_actors":0,"actual_language_records":0,
++        "logical_repair":attempt_receipt,"original_failed_build_preserved":True}
+     write_json(directory/"build_receipts"/(allocation+".json"),receipt,private=True)
+     return receipt
+ 
+@@ -206,6 +276,7 @@
+     parser=argparse.ArgumentParser(description=__doc__);sub=parser.add_subparsers(dest="command",required=True)
+     f=sub.add_parser("fixture");f.add_argument("--fixture-id",required=True);f.add_argument("--seed",required=True);f.add_argument("--output-dir",type=Path,required=True)
+     b=sub.add_parser("build-registered");b.add_argument("--root",type=Path,default=Path(__file__).resolve().parents[1]);b.add_argument("--allocation",required=True);b.add_argument("--private-seed-file",type=Path,required=True);b.add_argument("--freeze-receipt",type=Path,required=True)
++    r=sub.add_parser("retry-logical-build");r.add_argument("--root",type=Path,default=Path(__file__).resolve().parents[1]);r.add_argument("--allocation",required=True);r.add_argument("--private-seed-file",type=Path,required=True);r.add_argument("--freeze-receipt",type=Path,required=True);r.add_argument("--repair-receipt",type=Path,required=True)
+     m=sub.add_parser("materialize");m.add_argument("--world",type=Path,required=True);m.add_argument("--language",type=Path,required=True);m.add_argument("--output-dir",type=Path,required=True)
+     e=sub.add_parser("expand-author-submission");e.add_argument("--dictionary-views",type=Path,required=True);e.add_argument("--authored-rows",type=Path,required=True);e.add_argument("--output",type=Path,required=True)
+     a=sub.add_parser("audit-inputs");a.add_argument("--world",type=Path,required=True);a.add_argument("--archive",type=Path,required=True);a.add_argument("--output-dir",type=Path,required=True)
+@@ -214,10 +285,11 @@
+     args=parser.parse_args();root=Path(__file__).resolve().parents[1]
+     if args.command=="fixture":
+         result=fixture(args.output_dir,args.fixture_id,args.seed,root)
+-    elif args.command=="build-registered":
++    elif args.command in {"build-registered","retry-logical-build"}:
+         seed=read_json(args.private_seed_file)
+         if seed.get("allocation_id")!=args.allocation:raise ValueError("Seed file allocation mismatch")
+-        result=build_registered_world(args.root,args.allocation,seed["seed"],read_json(args.freeze_receipt))
++        result=(build_registered_world(args.root,args.allocation,seed["seed"],read_json(args.freeze_receipt)) if args.command=="build-registered" else
++                retry_logical_build(args.root,args.allocation,seed["seed"],read_json(args.freeze_receipt),read_json(args.repair_receipt)))
+     elif args.command=="materialize":
+         archive,report=materialize(read_json(args.world),read_jsonl(args.language));args.output_dir.mkdir(parents=True,exist_ok=True)
+         if (args.output_dir/"archive.json").exists():raise FileExistsError("Use a new version directory; retain original language")
+--- accepted_before_A01/src/corpus_v92_validate.py
++++ proposed_A01/src/corpus_v92_validate.py
+@@ -129,7 +129,8 @@
+             f = facts[fid]
+             require((f["owner_actor_id"],f["key"],f["value"],f["valid_from"],f["valid_to"],f["context_id"]) ==
+                     (e["actor_id"],key,e[key],e["start_at"],e["end_at"],e["context_id"]), "Employment episode/fact mismatch")
+-        require(int(e["start_at"][:4])-actors[e["actor_id"]]["birth_year"] >= 18, "Employment starts before adult history")
++        a=actors[e["actor_id"]]
++        require(dt(e["start_at"]) >= dt(a["birth_at"]).replace(year=a["birth_year"]+18), "Employment starts before actual18thbirthday")
+     relation_keys = set()
+     for r in roles.values():
+         require(r["a"] in actors and r["b"] in actors and r["a"] != r["b"], "Invalid relation endpoints")
+--- accepted_before_A01/src/corpus_v92_world.py
++++ proposed_A01/src/corpus_v92_world.py
+@@ -289,7 +289,11 @@
+             for key, value in (("employer", NOT_APPLICABLE), ("occupation", status), ("employment_status", "student")):
+                 self.add_fact(aid, key, value, status_at)
+             return
+-        work_start = iso(dt(basis["end_at"])+timedelta(days=r.randint(30, 365)))
++        # A01 logical repair: early graduation/dropout is not permission to
++        # begin the registered adult career before the actual 18th birthday.
++        proposed_start = dt(basis["end_at"])+timedelta(days=r.randint(30, 365))
++        adult_at = dt(actor["birth_at"]).replace(year=birth+18)
++        work_start = iso(max(proposed_start,adult_at))
+         snapshot = dt(self.cfg["snapshot_at"])
+         if dt(work_start) >= snapshot:
+             for key, value in (("employer", NOT_APPLICABLE), ("occupation", "暂未就业"), ("employment_status", "not_employed")):
+@@ -747,6 +751,7 @@
+                     used_names.add(name); break
+             a["display_name"], a["handle"] = name, opaque("u")
+         world = {"schema_version": SCHEMA, "corpus_version": VERSION, "allocation_id_private": self.allocation,
++            "generation_logic_revision":"A01_ADULT_CAREER_START",
+             "world_id": opaque("world"), "classification": "PRIVATE_V92_STRUCTURE_NOT_PUBLIC_LANGUAGE",
+             "status": "structural_registry_only_language_not_authored", "config": self.cfg,
+             "population_regime_private": self.regime, "world_locations_private": self.cities,
+--- accepted_before_A01/src/corpus_v92_tests.py
++++ proposed_A01/src/corpus_v92_tests.py
+@@ -12,16 +12,18 @@
+ import tempfile
+ import time
+ import unittest
++from unittest.mock import patch
+ 
+ from corpus_common import digest
+ from corpus_materialize import public_projection, validate_public_archive, PublicAcquisitionSession
+-from corpus_v92_world import Builder, generate_world, remap_strings, shared_reference_span
++from corpus_v92_world import Builder, generate_world, remap_strings, shared_reference_span, stamp
+ from corpus_v92_validate import validate_world, slot_permissions
+ from corpus_v92_authoring import export_writer_packet, make_writer_packet
+ from corpus_v92_config import public_ontology, FIELDS
+ from corpus_v92_codec import AuthorCodec, load_author_views, expand_submission
+ from reader_dictionary_views import Decoder
+-from corpus_v92_io import materialize, build_registered_world, source_hashes, validate_freeze, REGISTERED_ALLOCATIONS
++from corpus_v92_io import (materialize, build_registered_world, source_hashes, validate_freeze,
++    validate_logical_repair, retry_logical_build, REGISTERED_ALLOCATIONS, LOGICAL_REPAIR_ID)
+ 
+ SEED = "disposable-fixture-only-20261204-not-a-study-seed"
+ 
+@@ -178,6 +180,29 @@
+         e=next(e for e in w["education_episodes"] if e["attendance_mode"]=="part_time_continuing_education")
+         e["attendance_mode"]="full_time"
+         self.reject(w,"Concurrent work/study lacks permitted")
++
++    def test_early_school_completion_and_dropout_wait_for_actual18thbirthday(self):
++        for dropout in (False,True):
++            with self.subTest(dropout=dropout):
++                b=Builder("fixture_career_age_boundary_v92",SEED)
++                aid=b.uid("person")
++                a={"actor_id":aid,"birth_year":2001,"birth_at":"2001-01-15T00:00:00Z"}
++                b.actors=[a];b.actor_map={aid:a}
++                b.residence=[{"actor_id":aid,"start_at":a["birth_at"],"end_at":None,"city":b.cities[0]}]
++                b.education=[{"actor_id":aid,"credential":"高中","start_at":"2015-09-01T00:00:00Z","end_at":"2018-07-01T00:00:00Z","completed":True}]
++                if dropout:b.education.append({"actor_id":aid,"credential":"本科","start_at":"2018-09-01T00:00:00Z","end_at":"2018-12-01T00:00:00Z","completed":False})
++                ordinary_randint=b.rng["life"].randint
++                def fixed_career_delay(low,high):
++                    return 30 if (low,high)==(30,365) else ordinary_randint(low,high)
++                with patch.object(b.rng["life"],"randint",side_effect=fixed_career_delay):b.jobs(a)
++                self.assertEqual(b.employment[0]["start_at"],"2019-01-15T00:00:00Z")
++
++    def test_employment_validator_uses_actual_birthday_not_only_calendar_year(self):
++        w=deepcopy(self.world)
++        actors={a["actor_id"]:a for a in w["actors"]}
++        e=next(e for e in w["employment_episodes"] if actors[e["actor_id"]]["birth_at"][5:10]!="01-01")
++        e["start_at"]=stamp(actors[e["actor_id"]]["birth_year"]+18,1,1)
++        self.reject(w,"Employment starts before actual18thbirthday")
+ 
+     def test_imported_legacy_constants_are_inside_source_freeze(self):
+         root=Path(__file__).resolve().parents[1]
+@@ -220,6 +245,48 @@
+             with self.assertRaisesRegex(ValueError,"configuration/ontology differs"):
+                 validate_freeze(target,receipt,"w12",seed)
+ 
++    def test_logical_repair_retains_failure_same_seeds_and_only_one_reserved_attempt(self):
++        # Synthetic guard metadata only; actual generation is mocked before entry.
++        root=Path(__file__).resolve().parents[1]
++        from corpus_v92_config import DEFAULT_CONFIG
++        with tempfile.TemporaryDirectory(prefix="v92_same_seed_repair_guard_") as directory:
++            target=Path(directory)
++            for name in source_hashes(root):
++                (target/name).parent.mkdir(parents=True,exist_ok=True)
++                (target/name).write_bytes((root/name).read_bytes())
++            design=target/"design/v9_2";design.mkdir(parents=True)
++            for name in ("STUDY_REGISTRATION.json","FROZEN_DESIGNED_CONFIG.json","PUBLIC_ATTRIBUTE_ONTOLOGY.json"):
++                (design/name).write_bytes((root/"design/v9_2"/name).read_bytes())
++            amendment=design/"amendments"/LOGICAL_REPAIR_ID; (amendment/"prior_design").mkdir(parents=True)
++            source_amendment=root/"design/v9_2/amendments"/LOGICAL_REPAIR_ID/"AMENDMENT_REGISTRATION.json"
++            (amendment/"AMENDMENT_REGISTRATION.json").write_bytes(source_amendment.read_bytes())
++            seed="disposable-guard-only-not-an-actual-world-seed"
++            commitments={w:hashlib.sha256((seed if w=="w12" else "disposable-placeholder-"+w).encode()).hexdigest() for w in REGISTERED_ALLOCATIONS}
++            prior=amendment/"prior_design/ROOT_SOURCE_CONFIG_FREEZE.json"
++            prior.write_text(json.dumps({"status":"ROOT_REVIEWED_SOURCE_AND_CONFIG_FREEZE","world_seed_commitments":commitments}))
++            failed={"world":{"allocation_id_private":"w12","private_seed_commitment_sha256":hashlib.sha256(seed.encode()).hexdigest(),"language_records_generated":0,"targets":None},"validation":{"status":"failed","errors":["Employment starts before adult history"]}}
++            failure=target/"private/corpus_v9_2/failed_builds/w12.json";failure.parent.mkdir(parents=True);failure.write_text(json.dumps(failed));original=failure.read_bytes()
++            freeze={"status":"ROOT_REVIEWED_SOURCE_AND_CONFIG_FREEZE","config_sha256":digest(DEFAULT_CONFIG),"source_raw_sha256":source_hashes(target),
++                "registration_raw_sha256":hashlib.sha256((design/"STUDY_REGISTRATION.json").read_bytes()).hexdigest(),"world_seed_commitments":commitments}
++            review={"status":"ROOT_REVIEWED_LOGICAL_REPAIR_SAME_RETAINED_SEED","amendment_id":LOGICAL_REPAIR_ID,"allocation_id":"w12",
++                "failed_build_raw_sha256":hashlib.sha256(original).hexdigest(),"prior_freeze_raw_sha256":hashlib.sha256(prior.read_bytes()).hexdigest(),
++                "amendment_registration_raw_sha256":hashlib.sha256((amendment/"AMENDMENT_REGISTRATION.json").read_bytes()).hexdigest(),
++                "reviewed_current_freeze_sha256":digest(freeze),"retry_limit_per_allocation":1,"same_seed_commitments_required":True}
++            validate_logical_repair(target,"w12",seed,freeze,review)
++            with self.assertRaisesRegex(FileExistsError,"overwrite/re-draw"):
++                build_registered_world(target,"w12",seed,freeze)
++            changed=deepcopy(freeze);changed["world_seed_commitments"]["w30"]="f"*64
++            changed_review=deepcopy(review);changed_review["reviewed_current_freeze_sha256"]=digest(changed)
++            with self.assertRaisesRegex(ValueError,"nineteen retained seed commitments"):
++                validate_logical_repair(target,"w12",seed,changed,changed_review)
++            with patch("corpus_v92_io.generate_world",side_effect=RuntimeError("mechanical stop before any actual generation")) as generate:
++                with self.assertRaisesRegex(RuntimeError,"mechanical stop before"):
++                    retry_logical_build(target,"w12",seed,freeze,review)
++                with self.assertRaises(FileExistsError):retry_logical_build(target,"w12",seed,freeze,review)
++                self.assertEqual(generate.call_count,1)
++            self.assertEqual(failure.read_bytes(),original)
++            self.assertFalse((target/"private/corpus_v9_2/structures").exists())
++
+     def test_complete_public_projection_and_no_unvisited_text(self):
+         # In-memory mechanical marker strings, not social-media authored language.
+         rows=[{"record_id":s["record_id"],"text":"MECHANICAL_TEST_ONLY:"+s["record_id"]} for s in self.world["posts"]+self.world["comments"]]

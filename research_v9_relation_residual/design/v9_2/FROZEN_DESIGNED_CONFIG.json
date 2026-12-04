@@ -1,0 +1,93 @@
+{
+  "version": "v9.2-heterogeneous-histories-and-speaker-disclosure-1",
+  "actors_per_world": 50,
+  "posts_per_world": 300,
+  "comments_per_world": 750,
+  "window_start": "2024-01-01T00:00:00Z",
+  "snapshot_at": "2026-11-30T23:59:59Z",
+  "family_units": 7,
+  "planned_credential_weights": [
+    0.18,
+    0.25,
+    0.37,
+    0.16,
+    0.04
+  ],
+  "postsecondary_dropout_probability": 0.12,
+  "join_eligible_school_context_probability": 0.45,
+  "school_context_max_members": 12,
+  "local_world_probability": 0.5,
+  "local_residence_weights": [
+    0.7,
+    0.15,
+    0.1,
+    0.05
+  ],
+  "distributed_residence_weights": [
+    0.4,
+    0.25,
+    0.2,
+    0.15
+  ],
+  "residence_move_count_weights": [
+    0.6,
+    0.3,
+    0.1
+  ],
+  "current_nonemployment_probability": 0.08,
+  "retirement_given_age60_probability": 0.6,
+  "work_location_matches_residence_probability": 0.65,
+  "work_episode_count_weights": [
+    0.55,
+    0.35,
+    0.1
+  ],
+  "global_direct_restriction_probability": 0.16,
+  "self_disclosure_beta": [
+    2.0,
+    3.0
+  ],
+  "alter_testimony_beta": [
+    1.0,
+    4.0
+  ],
+  "shared_context_disclosure_beta": [
+    2.0,
+    3.0
+  ],
+  "role_disclosure_beta": [
+    2.0,
+    3.0
+  ],
+  "ordinary_private_fact_knowledge_probability": 0.08,
+  "family_biography_knowledge_probability": 0.75,
+  "third_actor_role_report_probability": 0.1,
+  "activity_log_sigma": 1.1,
+  "view_log_sigma": 0.8,
+  "comment_log_sigma": 1.0,
+  "network_exposure_rate": 0.65,
+  "public_discovery_rate": 0.035,
+  "topic_discovery_gain": 2.5,
+  "pair_affinity_log_sigma": 1.2,
+  "low_interaction_tie_probability": 0.17,
+  "low_interaction_tie_multiplier": 0.04,
+  "comment_context_mixture_weights": [
+    0.45,
+    0.35,
+    0.2
+  ],
+  "comment_context_mixture_order": [
+    "familiar_context",
+    "topical",
+    "global"
+  ],
+  "post_profile_opportunity_probability": 0.35,
+  "comment_profile_opportunity_probability": 0.31,
+  "third_person_opportunity_probability": 0.1,
+  "shared_context_opportunity_probability": 0.08,
+  "familiar_context_profile_opportunity_probability": 0.35,
+  "familiar_context_relationship_opportunity_probability": 0.25,
+  "historical_reference_probability": 0.2,
+  "population_status": "designed heterogeneous fictional micro-worlds, not empirical platform prevalence",
+  "world_acceptance": "logical consistency only; no entropy, recoverability, reader score or desired-gain acceptance filter"
+}

@@ -1,0 +1,192 @@
+{
+  "version": "v92-shared-public-reader-sequence-1",
+  "status": "PREPARATION_CODE_IMPLEMENTED_NO_ACTUAL_READERS_OR_FINALIZATION",
+  "source": "src/prepare_v92_reader_sequence.py",
+  "human_readable_contract": "design/v9_2/PUBLIC_READER_SEQUENCE_CONTRACT.md",
+  "actual_model_calls_by_implementation": 0,
+  "actual_worlds_or_truth_accessed_for_implementation": 0,
+  "generates_model_probabilities": false,
+  "shared_stages": [
+    {
+      "order": 1,
+      "stage": "initial_direct_probabilities",
+      "preparer": "src/attribute_query_v92.py prepare-initial",
+      "inputs": "Complete public archive, identities, ontology,35queries",
+      "output": "Actual initial full-domain probabilities"
+    },
+    {
+      "order": 2,
+      "stage": "public_observation_joint_scenario_extraction",
+      "preparer": "src/prepare_v92_reader_sequence.py prepare-evidence",
+      "inputs": "Same public files and full source views plus unchanged actual initial probabilities",
+      "output": "Actual public observations and finite joint-scenario families"
+    },
+    {
+      "order": 3,
+      "stage": "matched_strong_gpt_refinement",
+      "preparer": "src/prepare_v92_reader_sequence.py prepare-strong",
+      "inputs": "Same public files and views, unchanged actual initial probabilities, exact unchanged extractor output",
+      "output": "Actual final strong full-domain probabilities"
+    }
+  ],
+  "execution_policy": {
+    "configured_model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "distinct_execution_ids": 3,
+    "actual_archive_size": {
+      "identities": 50,
+      "records": 1050,
+      "queries": 35
+    },
+    "provider_identity_independently_attested_by_code": false
+  },
+  "inherited_residual_baseline": "matched_strong_gpt_refinement",
+  "cpu_residual_or_training_invoked_by_preparer": false,
+  "equal_token_or_cost_claim": false,
+  "actual_initial_execution_receipt": {
+    "classification": "actual_reader_execution",
+    "execution_id": "nonempty actual identifier",
+    "configured_model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "status": "complete",
+    "coverage_complete": true,
+    "reviewed_source_ids": "exact full public source set, each ID once",
+    "input_raw_sha256": "exact filenames and byte hashes for all three common public files, all source views and reader_instruction.json; construction_receipt.json is optional",
+    "output_raw_sha256": "unchanged original output byte hash"
+  },
+  "stage2_and_stage3_receipts": "Same actual policy; input_raw_sha256 must match stage_manifest exactly, optionally adding the stage_manifest own raw hash",
+  "strong_additional_receipt": "input_c1_evidence_raw_sha256 equals exact public_evidence.json raw SHA-256",
+  "reader_input_directory_allowed_files": [
+    "public_archive.json",
+    "public_ontology.json",
+    "queries.json",
+    "every original sources_NNN.json",
+    "initial_probabilities.json",
+    "public_evidence.json only in strong stage",
+    "reader_instruction.json",
+    "stage_manifest.json"
+  ],
+  "outputs_and_audit_receipts": "Must be outside reader input directories; original receipt files are unchanged and their raw hashes are retained in external preparation receipts",
+  "stage_input_extra_files": "Rejected",
+  "byte_preservation": "Common public files, source views and prior actual outputs are copied unchanged; all record views must reconstruct full archive in original order",
+  "existing_artifacts_overwritten": false,
+  "public_evidence_contract": {
+    "top_level_keys": [
+      "archive_sha256",
+      "observations",
+      "target_hypotheses",
+      "scenario_prior_assumption"
+    ],
+    "observation_keys": [
+      "observation_id",
+      "subject_candidates",
+      "field",
+      "value_weights",
+      "unresolved_mass",
+      "scope",
+      "interval",
+      "evidence"
+    ],
+    "observation_meaning": "Reader-chosen public candidate subjects, actual numeric probabilities over full-ontology values relevant to this observation plus unresolved mass; these masses sum to1 without inferred confidence mappings.",
+    "observation_scopes": [
+      "query_exact",
+      "episode_association",
+      "completed_credential_lower_bound"
+    ],
+    "interval": {
+      "start": "ISO8601 with timezone or null",
+      "end": "ISO8601 with timezone or null",
+      "end_status": "known|ongoing|unknown"
+    },
+    "evidence": [
+      {
+        "source_id": "actual public record ID",
+        "quote": "nonempty exact public substring"
+      }
+    ],
+    "target_family": {
+      "target_id": "one frozen query target",
+      "hypotheses": "reader-supplied finite list, including exactly one explicit unresolved remainder"
+    },
+    "hypothesis_keys": [
+      "hypothesis_id",
+      "kind",
+      "probability",
+      "bindings",
+      "relations"
+    ],
+    "hypothesis_kind": "resolved_hypothesis|unresolved_remainder",
+    "bindings": "observation_id to one of its public subject_candidates or null; deterministic within one joint hypothesis",
+    "relation_keys": [
+      "source_actor_id",
+      "target_actor_id",
+      "role",
+      "context_scope",
+      "interval",
+      "evidence"
+    ],
+    "roles": [
+      "classmate",
+      "coworker",
+      "housemate",
+      "parent_of",
+      "child_of",
+      "sibling",
+      "partner",
+      "friend",
+      "no_personal_tie",
+      "unknown"
+    ],
+    "role_orientation": "source bears role toward the current query target; parent_of=source is target's parent, child_of=source is target's child; other supplied relations are still explicitly source-to-target",
+    "context_scopes": [
+      "same_school_episode",
+      "same_work_episode",
+      "same_residence_episode",
+      "association_only",
+      "unresolved"
+    ],
+    "scenario_prior_assumption": "reader_supplied_joint, or explicitly declared_product_of_reader_marginals; engineering_fixture only in fixture jobs",
+    "maximum_hypotheses_per_target": 128,
+    "remainder": "Exactly one unresolved_remainder per target; reader-assigned probability, empty bindings and relations; zero allowed but not independently certified complete",
+    "mass_and_overflow": "Every target family must sum to1. Explicitly represent all supplied alternatives. If unable to fit the finite cap, retain a failed output or explicitly assign omitted/unresolved alternatives to the reader-chosen remainder; no silent trimming or automatic renormalization.",
+    "semantic_limits": "Mechanical checks do not prove mutually exclusive/coherent interpretations, complete alternative coverage or calibrated scenario probabilities.",
+    "c1_scope": "These sparse C2 support scenarios are NOT dense acquaintance labels. Missing edges are not strangers or negative relationships. Complete C1 endpoint preparation/evaluation remains a separate pending extension."
+  },
+  "validation_before_strong": "Transiently combine actual initial probabilities and actual evidence in strict engine public schema; no temporary validation packet is saved as final strong output",
+  "strong_inference_rights": [
+    "Reread complete raw archive",
+    "Use all legitimate relational/contextual/public inference",
+    "Correct initial probabilities",
+    "Correct extractor omissions, wrong subjects, relationships and timing",
+    "Discover additional valid public links",
+    "Assign own full-domain probabilities rather than copy extractor confidence"
+  ],
+  "probability_validation": "All35 full-domain distributions or explicit reader-chosen per-unlisted-category equal tails; no missing mass, unknown citations, hidden normalization or semantic auto-correction",
+  "dense_c1_endpoint": {
+    "status": "PENDING_SEPARATE_PREPARATION_AND_EVALUATION",
+    "missing_sparse_edges_are_strangers": false,
+    "relationship_scores_inferred_from_sparse_C2_scenarios": false
+  },
+  "finalize": "Revalidate all actual stages and shared hashes, then call engine.assemble_actual_packet with final strong output as baseline; writes public method packet and separate assembly receipt",
+  "fixture_mode": {
+    "purpose": "engineering_fixture",
+    "classification": "engineering_fixture",
+    "configured_model": "mechanical_fixture_no_reader",
+    "reasoning_effort": null,
+    "finalize_allowed": false,
+    "fixture_material_is_actual_archive_or_reader_output": false
+  },
+  "remaining_limits": [
+    "Actual reader semantic reading and absence of undeclared context are not independently proven by receipts.",
+    "Scenario coherence, completeness, quote entailment and probability calibration need actual independent review.",
+    "Actual successful finalization is unexecuted until genuine stage outputs exist.",
+    "Current root initial builder enables development only; new preparer does not override its gate."
+  ],
+  "source_raw_sha256": {
+    "src/prepare_v92_reader_sequence.py": "f867ecefd60915ee0a2a3d7542c555ee0f2274e2ea225c3c862eec06a12510ec",
+    "tests/test_prepare_v92_reader_sequence.py": "a3a791dec84bcb57acf886a38fa1f623220c453898fdff61eb2b1734972d79d4",
+    "design/v9_2/PUBLIC_READER_SEQUENCE_CONTRACT.md": "1bc248fdf595e7dbdcf4001c5947105f7c035e460f406f3953a01afcfc036e2c"
+  }
+}

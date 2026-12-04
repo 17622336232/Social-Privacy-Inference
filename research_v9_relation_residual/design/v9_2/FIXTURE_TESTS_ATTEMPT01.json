@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "tests": 14,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 1.9275764310004888,
+  "scope": "Disposable counterexample fixtures only; no actual study world, author, audit, prediction or language was generated",
+  "actual_study_worlds_generated": 0,
+  "actual_language_records": 0,
+  "source_raw_sha256": {
+    "src/corpus_v92_config.py": "44dcf14427bfc45b2ed6c9f7ffcee58d60c5b30200304497115c988ba351b0db",
+    "src/corpus_v92_world.py": "2958445fb687b3a637f0ef6bc688dde685e2d8fe3d55ba313c4c37660d527446",
+    "src/corpus_v92_validate.py": "637f976fae9033fa86d38d8f0575dae691316acc5211e1d00c8b5c529c71fed1",
+    "src/corpus_v92_authoring.py": "f7d38bc18fd4450fcaf1eb9ae90fcd2f0e1efcc9fa2ead770c607856d38584a0",
+    "src/corpus_v92_io.py": "61c22b7af2f6dea0740cf520440b439b06c4ec0a86991e3119f9cb14b76fd3f8"
+  },
+  "test_source_raw_sha256": "c7e922143aa617fc342a4aedd43cc40ce8cd9438a0eba2730dbb7fbc6cdb13bc",
+  "world_acceptance_does_not_depend_on_fixture_label_diversity_or_performance": true
+}

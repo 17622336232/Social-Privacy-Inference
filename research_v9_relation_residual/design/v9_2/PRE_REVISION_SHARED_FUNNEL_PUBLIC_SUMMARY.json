@@ -1,0 +1,46 @@
+{
+  "status": "DISPOSABLE_PRE_REVISION_DIAGNOSTIC_NOT_STUDY_DATA",
+  "fixture_id": "fixture_smoke_v92",
+  "source_raw_sha256": {
+    "src/corpus_v92_config.py": "44dcf14427bfc45b2ed6c9f7ffcee58d60c5b30200304497115c988ba351b0db",
+    "src/corpus_v92_world.py": "df259b1fbb2a8eee1a5194c63ac14cea30184e3742e467e882ba6afec4019e92",
+    "src/corpus_v92_validate.py": "637f976fae9033fa86d38d8f0575dae691316acc5211e1d00c8b5c529c71fed1",
+    "src/corpus_v92_authoring.py": "f7d38bc18fd4450fcaf1eb9ae90fcd2f0e1efcc9fa2ead770c607856d38584a0",
+    "src/corpus_v92_io.py": "61c22b7af2f6dea0740cf520440b439b06c4ec0a86991e3119f9cb14b76fd3f8"
+  },
+  "opportunity_counts": {
+    "drawn:shared_context_disclosure": 60,
+    "ineligible_retained:shared_context_disclosure": 54,
+    "drawn:third_person_reference": 62,
+    "eligible:third_person_reference": 50,
+    "ineligible_retained:third_person_reference": 12,
+    "eligible:shared_context_disclosure": 6
+  },
+  "all_comment_pairs": {
+    "all_comments": 750,
+    "nonself_comments": 717,
+    "known_school_or_work_pair_comments": 112
+  },
+  "shared_funnel": {
+    "attempts": 60,
+    "no_context_pair": 44,
+    "reach:context_pair": 16,
+    "reach:matching_own_fact": 16,
+    "reach:known_before_slot": 16,
+    "reach:G_allows": 13,
+    "reach:D_allows": 6,
+    "eligible": 6,
+    "eligible_with_relation_license": 0,
+    "eligible_with_prior_pair_record": 4,
+    "eligible_role:coworker_of": 4,
+    "all_globally_restricted": 3,
+    "eligible_role:classmate_of": 2,
+    "no_shared_route_D_license": 7
+  },
+  "explanation": "No disclosure coin is redrawn in the slot scheduler: one route license draw is filtered once. The shared-intent coin was independent of whether the selected random exposed host/commenter pair actually had a school/work context. No target, profile recovery or model score was consulted.",
+  "actual_study_worlds": 0,
+  "actual_language": 0,
+  "public_projection": "Aggregate counts only; no per-record identifiers, latent values, knowledge entries or disclosure flags",
+  "source_diagnostic_raw_sha256": "2671060837e94eb8b58ef9b2bc717a7c369df0d2f526ebd353cd677ddc71937d",
+  "per_record_private_detail_included": false
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "r1-public-language-release-1",
+  "study_id": "relation_residual_recovery_r1",
+  "world_id": "world_0c32963126dd6c397c41",
+  "language_version": "v002",
+  "allocation_role": "development",
+  "classification": "fictional_public_language_only",
+  "status": "FULL_LANGUAGE_AND_TWO_INDEPENDENT_MODEL_AUDITS_PASSED",
+  "archive_sha256": "b4088a8fd5d3ffb8ba0a77a4ac25b3554982578319dde5539d6592c3cab5252b",
+  "archive_raw_sha256": "6d2caf9979f4eb4178ab2c503d0036c3b4a10e611a709a8657e8e4498ce607ed",
+  "language_seal_canonical_sha256": "6349c7c831200688e0925da85ec08f2993c898a38d8db1bfe20b50ba26c333bc",
+  "counts": {
+    "actors_with_authored_records": 50,
+    "posts": 300,
+    "comments": 750
+  },
+  "public_audit_cells": 350,
+  "latent_consistency": "passed",
+  "public_only_support": "passed",
+  "human_validation_claimed": false,
+  "configured_author_and_auditor_model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "provider_model_attested": false,
+  "metadata_recovery": "New seal uses explicitly reissued/reconstructed execution metadata and exact recovered original semantic outputs; see design/recovery_r1/INFRASTRUCTURE_RECOVERY_20261204.md. World03 public v002 is an actual resumed audit.",
+  "public_fields_only": true,
+  "private_truth_seeds_execution_logs_and_real_materials_included": false,
+  "evaluation_or_performance_claim": false
+}

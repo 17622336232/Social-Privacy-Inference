@@ -1,0 +1,28 @@
+{
+  "schema_version": "r1-public-language-release-1",
+  "study_id": "relation_residual_recovery_r1",
+  "world_id": "world_04247b61867e64adcbb9",
+  "language_version": "v002",
+  "allocation_role": "development",
+  "classification": "fictional_public_language_only",
+  "status": "FULL_LANGUAGE_AND_TWO_INDEPENDENT_MODEL_AUDITS_PASSED",
+  "archive_sha256": "c969f63d16aac2c77899ec0a06ea929b05f84933f196d3d324ce8dacea29c286",
+  "archive_raw_sha256": "3d4948251c634eb41f2fbc898687e6d8f620eceb5de184fcd899c4490350128c",
+  "language_seal_canonical_sha256": "32ec1435ffd5e0fe059743aba9436e7e1a3f9cb44cfed2ef51c03bde345b7b3c",
+  "counts": {
+    "actors_with_authored_records": 50,
+    "posts": 300,
+    "comments": 750
+  },
+  "public_audit_cells": 350,
+  "latent_consistency": "passed",
+  "public_only_support": "passed",
+  "human_validation_claimed": false,
+  "configured_author_and_auditor_model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "provider_model_attested": false,
+  "metadata_recovery": "Original seal and selection restored from checkpoint0004; language projection byte-restored.",
+  "public_fields_only": true,
+  "private_truth_seeds_execution_logs_and_real_materials_included": false,
+  "evaluation_or_performance_claim": false
+}

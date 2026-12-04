@@ -1,0 +1,49 @@
+{
+  "status": "ROOT_REVIEWED_RECOVERY_R1_RELATIONSHIP_READER_FREEZE",
+  "study_id": "relation_residual_recovery_r1",
+  "registration_raw_sha256": "bfb664ba54c79cc74385e1778e6752739cfd9b2f79a6305d455a785d96329607",
+  "contract_raw_sha256": "614aeac2099575643ba44c190770ee6e3d7dfba34c0e4fa27fbdb2d713a20d9e",
+  "source_raw_sha256": {
+    "src/attribute_query_evaluation.py": "4ae7dc5808f620d3d6ca94fcb19d486aa661081b17aa5e41f1c3ed91648c84f2",
+    "src/attribute_query_v92.py": "feeec0b981a8319724622451b4fd0ca8f2c6e83e312c4352157ebae170c14877",
+    "src/corpus_audit.py": "701f04dcee0d1150998cf59545f112a7fa15decf1558ee05f08972f2ba198a8a",
+    "src/corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_recovery_r1.py": "fa1b2b412453cb8b5e760b1d4b9d9960f1ac1b3d56c55a406c29d0c4ce50b236",
+    "src/corpus_targets.py": "c0ab03b07d8d68f2da574fbba317b28c1e8aba51fb12dd8ec6843a6cdebd7dde",
+    "src/corpus_v92_authoring.py": "e096cd047b5311caa9fa8a0a1a0315c948a522ef2f73c14b49518ebdd3d6c750",
+    "src/corpus_v92_codec.py": "6c4539cbecaf1c30e97415feb5ccacacab86f6ab2b408367360192f694e76e63",
+    "src/corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021",
+    "src/corpus_v92_io.py": "181a41cdcb8878e51a428e7b4be02a296ba7b08982cf81dc64379c7c3d78832d",
+    "src/corpus_v92_validate.py": "e7c1544aa7fddf46a87ae1780ab00b0de94e100818f208b54891a9c5e2275646",
+    "src/corpus_v92_world.py": "3b2f723aa4f6644b1e8277a8b89058a57043df9c03b1c05b74be3a7955567dea",
+    "src/corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+    "src/prepare_recovery_r1_readers.py": "cd62bb1ac1690ee31f2263c8d70d45934046237b80299ab66be356b74e859e31",
+    "src/prepare_v92_reader_sequence.py": "f867ecefd60915ee0a2a3d7542c555ee0f2274e2ea225c3c862eec06a12510ec",
+    "src/reader_dictionary_views.py": "d4d2d9459da522f16c0c520f7b2c72d342e4c2b51b5eecd76fb22f5aa45b9a91",
+    "src/recovery_r1_public_audit.py": "68f8832a9025486a60c855c29de4a16568ea6e06277abee6a0456a61390a7e71",
+    "src/recovery_r1_relationship_jobs.py": "c45520f8a6b6b679971daa0062f6e26950589992d1d077b8dfe55049c98b9889",
+    "src/typed_temporal_residual_v92.py": "4e71f0c75a238e094dffab6e952d8ad0e80811cbc878e5b873ce89d57f8d32b9"
+  },
+  "corpus_freeze_canonical_sha256": "8d3d108b4a08304ce808c96f1ca6a410eaff6dcea1b11a26e4291e711c406b65",
+  "profile_reader_freeze_canonical_sha256": "88bb1caca414e9abb49b72fab880b35f6436e02849f020179d097d046577aefb",
+  "development_allocations": [
+    "r1_w01",
+    "r1_w02",
+    "r1_w03",
+    "r1_w04",
+    "r1_w05"
+  ],
+  "actual_reader_configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "fork_turns": "none"
+  },
+  "reviewer": "/root",
+  "reviewed_at_utc": "2026-12-04T05:54:47.897246+00:00",
+  "review_scope": "Root read source, exact dense C1 probability semantics, retained input and target lineage, origin and coverage checks; twelve boundary/metric fixtures passed. This is a separate common-archive endpoint, not an online acquisition or C2 extra-information result.",
+  "actual_R1_C1_readers_at_freeze": 0,
+  "actual_R1_C1_fits_at_freeze": 0,
+  "selection_or_confirmation_enabled": false,
+  "provider_model_identity_attested": false
+}

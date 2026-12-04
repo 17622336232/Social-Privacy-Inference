@@ -1,0 +1,26 @@
+{
+  "classification": "ENGINEERING_ONLY_NO_ACTUAL_MODEL_EXECUTION",
+  "study_id": "relation_residual_recovery_r1",
+  "created_at_utc": "2026-12-04T05:54:47.897246+00:00",
+  "test_files": {
+    "tests/test_recovery_r1_relationship_jobs.py": "439c7e1b95dbf1400559aba1b946d4fe8589729bccb822c131884d3b416f79be",
+    "tests/test_recovery_r1_relationship_evaluation.py": "be157d95da3e5f30aed79515254b99d5db5957638799ef8e6fa4e8c417eea5cc"
+  },
+  "checks_passed": 12,
+  "initial_test_failure_retained_in_tool_execution": "One feature-builder fixture included an acquired empty account. The unchanged legacy session omitted its identity from acquired_packet. The new common-archive wrapper now retains the explicitly returned visited-account identity; it does not read or expose unvisited identities. The first run passed11/12; the corrected run passed12/12.",
+  "areas": [
+    "complete pair and16-role coverage; no missing-to-negative filling",
+    "actual/fixture origin separation and selection/confirmation guard",
+    "immutable public input/output byte hashes and exact read coverage",
+    "probability union bounds without normalization or clipping",
+    "parent/child direction, ended acquaintance, online-only and future episode semantics",
+    "all-negative targets remain in error denominators",
+    "typed-role/current/former event denominators",
+    "strict public feature extraction including empty visited accounts"
+  ],
+  "actual_readers": 0,
+  "actual_fitted_models": 0,
+  "profile_goal_evaluated": false,
+  "root_reader_freeze_raw_sha256": "53941d899ddd126a52e9d31a06503cbd49e1e9ff827053073713bde6e2d81557",
+  "development_plan_raw_sha256": "cd2e123e02c25aaca3793fc11867f7b46e05d8542f2c1c8d788135ab7ef3afd6"
+}

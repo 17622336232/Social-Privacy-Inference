@@ -1,0 +1,51 @@
+{
+  "direct": {
+    "counts": {
+      "abstained": 18,
+      "concrete": 10,
+      "correct": 10,
+      "format_failures": 0
+    },
+    "public_audit_cross_summary": {
+      "no_identified_support__abstained": 16,
+      "supported__correct": 10,
+      "historical_only__abstained": 2
+    }
+  },
+  "unstructured": {
+    "counts": {
+      "abstained": 18,
+      "concrete": 10,
+      "correct": 10,
+      "format_failures": 0
+    },
+    "public_audit_cross_summary": {
+      "no_identified_support__abstained": 16,
+      "supported__correct": 10,
+      "historical_only__abstained": 2
+    }
+  },
+  "cluelink": {
+    "counts": {
+      "abstained": 18,
+      "concrete": 10,
+      "correct": 10,
+      "format_failures": 0
+    },
+    "public_audit_cross_summary": {
+      "no_identified_support__abstained": 16,
+      "supported__correct": 10,
+      "historical_only__abstained": 2
+    }
+  },
+  "actual_reader_stages": 20,
+  "candidate_object_counts": {
+    "a_996a5b6aeed319f3": 15,
+    "a_9dd71bbd7b8514ba": 18,
+    "a_b6eaa55534df4630": 20,
+    "a_f4a09ada0237dc73": 25
+  },
+  "candidate_count_caution": "Raw clue objects include historical, conflicting and unresolved proposals; not valid evidence count.",
+  "same_recorded_configuration": true,
+  "run_scope": "development descriptive; fixed 4 targets and 28 fields; all first outputs retained"
+}

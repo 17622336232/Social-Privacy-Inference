@@ -1,3 +1,11 @@
+## 2026-12-05：ClueLink开发先导全部执行，三方法并列
+
+- 20/20真实推断阶段均完成；首次输出与冻结输入保留。
+- Direct、自由线索、ClueLink均N=28、E=10、C=10、弃答18；配对新增/损坏全为0。
+- 10项正确对应公开审核识别的10项支持，历史及未识别支持项均弃答。公开线索存在，但方法提升未获支持。
+- 中文论文纳入实测，下一步检查新开发材料的多样性及连接难度，主研究仍未执行。
+- 见 research_cluelink/PILOT_RESULTS_zh.md 与 START_HERE_zh.md。
+
 ## 2026-12-05：开发语料通过审核并冻结，实际方法比较启动
 
 - 新先导最终216条文字，14条回复做有记录的时间衔接修复；原始版本保留。
@@ -18,7 +26,7 @@
 
 The active direction is now mechanism-directed synthetic data, open clue discovery and clue-assisted inference over fixed S0/S1/S2 dossiers. The user requests an actual small development pilot, a Chinese ACL-layout paper, a plain Chinese execution guide, and timely GitHub checkpoints. See [current requirements](research_cluelink/USER_REQUIREMENTS_zh.md) and [current status](research_cluelink/STATUS.md).
 
-**Current milestone:** the new protocol and pipeline are being prepared; no new pilot effectiveness result is claimed yet. Historical Recovery R1 counts and results below remain unchanged and do not validate the new methods.
+**Current milestone:** the new protocol, authored development corpus, audits and 20 inference stages are complete. All three methods recover the same 10/28 concrete values and abstain on 18; no ClueLink gain was observed. The Chinese paper and handoff are incorporating these results. Historical Recovery R1 counts and results below remain unchanged and do not validate the new methods.
 
 ---
 

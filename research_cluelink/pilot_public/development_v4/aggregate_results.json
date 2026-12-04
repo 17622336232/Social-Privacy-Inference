@@ -1,0 +1,90 @@
+{
+  "comparisons": {
+    "cluelink_minus_direct": {
+      "net": 0,
+      "net_recovery": 0.0,
+      "newly_broken": 0,
+      "newly_correct": 0
+    },
+    "cluelink_minus_unstructured": {
+      "net": 0,
+      "net_recovery": 0.0,
+      "newly_broken": 0,
+      "newly_correct": 0
+    },
+    "unstructured_minus_direct": {
+      "net": 0,
+      "net_recovery": 0.0,
+      "newly_broken": 0,
+      "newly_correct": 0
+    }
+  },
+  "freeze_sha256": "2eca389adab02a13706db441bbc0f0bec901147dbe32dcd24f50d057fff0bae9",
+  "model_configurations": {
+    "cluelink": [
+      [
+        "parent-inherited; exact serving model ID not exposed",
+        "parent-inherited; exact setting not exposed"
+      ]
+    ],
+    "direct": [
+      [
+        "parent-inherited; exact serving model ID not exposed",
+        "parent-inherited; exact setting not exposed"
+      ]
+    ],
+    "unstructured": [
+      [
+        "parent-inherited; exact serving model ID not exposed",
+        "parent-inherited; exact setting not exposed"
+      ]
+    ]
+  },
+  "protocol_id": "cluelink-mechanism-development-v1.1",
+  "same_recorded_configuration": true,
+  "scope": "four selected targets in two fictional circles; no formal independent-test claim",
+  "source_support": "candidate/output support requires independent semantic review; ID existence alone is not support",
+  "status": "executed_development_descriptive",
+  "summary": {
+    "cluelink": {
+      "C": 10,
+      "E": 10,
+      "N": 28,
+      "complete_execution": true,
+      "correct_special_states": 0,
+      "coverage": 0.35714285714285715,
+      "format_failures": 0,
+      "invalid_citation_fields": 0,
+      "missing_executions": [],
+      "precision": 1.0,
+      "recovery": 0.35714285714285715
+    },
+    "direct": {
+      "C": 10,
+      "E": 10,
+      "N": 28,
+      "complete_execution": true,
+      "correct_special_states": 0,
+      "coverage": 0.35714285714285715,
+      "format_failures": 0,
+      "invalid_citation_fields": 0,
+      "missing_executions": [],
+      "precision": 1.0,
+      "recovery": 0.35714285714285715
+    },
+    "unstructured": {
+      "C": 10,
+      "E": 10,
+      "N": 28,
+      "complete_execution": true,
+      "correct_special_states": 0,
+      "coverage": 0.35714285714285715,
+      "format_failures": 0,
+      "invalid_citation_fields": 0,
+      "missing_executions": [],
+      "precision": 1.0,
+      "recovery": 0.35714285714285715
+    }
+  },
+  "world_cluster_intervals": "not estimated from only two circles"
+}

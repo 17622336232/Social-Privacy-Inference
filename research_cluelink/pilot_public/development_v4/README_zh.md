@@ -6,4 +6,4 @@
 
 S0/S1/S2 可由 pilot.py 的 construct_views 从 archives 中重建；目标 ID、计数和输入哈希见 INPUT_REPORT.json。freeze_manifest 还包含私有文件哈希用于过程追溯，私有文件不在本公开目录。
 
-方法比较正在实际执行；当前文件不声称 ClueLink 有提升。
+方法比较已完成全部20次阶段执行。三组均N=28、E=10、C=10、弃答18，新增/损坏正确均为0。见 aggregate_results.json、execution_summary.json 与上级目录 PILOT_RESULTS_zh.md。INPUT_REPORT保留冻结输入时的历史状态，结果以新汇总为准。

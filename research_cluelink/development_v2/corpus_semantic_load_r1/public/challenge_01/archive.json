@@ -1,0 +1,1060 @@
+{
+  "actors": [
+    {
+      "actor_id": "challenge_01_a1",
+      "display_name": "林栖",
+      "handle": "linqi_inkcup"
+    },
+    {
+      "actor_id": "challenge_01_a2",
+      "display_name": "周弈舟",
+      "handle": "yizhou_smallstage"
+    },
+    {
+      "actor_id": "challenge_01_a3",
+      "display_name": "沈岚",
+      "handle": "shenlan_oldchair"
+    },
+    {
+      "actor_id": "challenge_01_a4",
+      "display_name": "唐沐",
+      "handle": "tangmu_toast"
+    },
+    {
+      "actor_id": "challenge_01_a5",
+      "display_name": "许禾",
+      "handle": "xuhe_leafnote"
+    },
+    {
+      "actor_id": "challenge_01_a6",
+      "display_name": "周砚",
+      "handle": "zhouyan_stitch"
+    },
+    {
+      "actor_id": "challenge_01_a7",
+      "display_name": "陆苇",
+      "handle": "luwei_toolbag"
+    },
+    {
+      "actor_id": "challenge_01_a8",
+      "display_name": "孟澄",
+      "handle": "mengcheng_evening"
+    },
+    {
+      "actor_id": "challenge_01_a9",
+      "display_name": "罗远",
+      "handle": "luoyuan_paperboat"
+    },
+    {
+      "actor_id": "challenge_01_a10",
+      "display_name": "杜宁",
+      "handle": "duning_slowbell"
+    }
+  ],
+  "archive_start": "2023-01-01T00:00:00Z",
+  "circle_id": "challenge_01",
+  "fictional": true,
+  "query_time": "2026-11-30T23:59:59Z",
+  "records": [
+    {
+      "at": "2023-03-05T09:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a6",
+      "parent_record_id": null,
+      "post_id": "r001",
+      "record_id": "r001",
+      "record_type": "post",
+      "text": "给这件旧外套换好耐磨袖口了，剩下两条短布，扔了可惜，收起来又怕一直压在抽屉底。平时接活给人改衣、补衣，这件倒是自己留下练手的旧衣，没有客户催单，可以慢慢琢磨。你们说这两条做点什么好？想做真能派上用场的小东西。"
+    },
+    {
+      "at": "2023-03-05T10:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a6",
+      "parent_record_id": "r001",
+      "post_id": "r001",
+      "record_id": "r002",
+      "record_type": "comment",
+      "text": "我的旧工具袋正好缺两个小隔层，这种短布应该不用拼成大块就能用。下次碰面我把袋子带来比比尺寸？先别急着把这两条收进抽屉。"
+    },
+    {
+      "at": "2023-03-05T11:00:00Z",
+      "author_id": "challenge_01_a1",
+      "host_actor_id": "challenge_01_a6",
+      "parent_record_id": "r002",
+      "post_id": "r001",
+      "record_id": "r003",
+      "record_type": "comment",
+      "text": "我就喜欢旧布洗软以后的手感。我有只不用的小布袋，可以拿给周砚看看做法，隔层怎么留也好比较一下。"
+    },
+    {
+      "at": "2023-05-21T09:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a3",
+      "parent_record_id": null,
+      "post_id": "r004",
+      "record_id": "r004",
+      "record_type": "post",
+      "text": "想给旧椅子换个布面，又翻出了它跟着搬家的照片。林栖在我家连续生活的那十年，最初两整年在白陶楼，随后六整年在旧居民区的柚子巷，最后两整年在北坡院，这把椅子一处也没落下。木架还结实，只换掉磨薄的布面就好，扶手上的旧划痕我想留着。"
+    },
+    {
+      "at": "2023-05-21T10:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a3",
+      "parent_record_id": "r004",
+      "post_id": "r004",
+      "record_id": "r005",
+      "record_type": "comment",
+      "text": "拆下来的旧布先别扔，留着照做纸样吧。扶手下面的接缝可以藏到背面，不必把整把椅子重新包严，这样也省布。"
+    },
+    {
+      "at": "2023-05-21T11:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a3",
+      "parent_record_id": "r005",
+      "post_id": "r004",
+      "record_id": "r006",
+      "record_type": "comment",
+      "text": "包边前我来帮你把椅背的小木钉紧一紧吧，等胶干了再动布。都包好再拆一次，怪可惜的。"
+    },
+    {
+      "at": "2023-07-17T09:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a5",
+      "parent_record_id": null,
+      "post_id": "r007",
+      "record_id": "r007",
+      "record_type": "post",
+      "text": "给旧街景明信片重新装袋，特意核了一遍旧地址页：白陶楼和北坡院都在雁榆市，旧居民区那条柚子巷在芦穗市。苇岑市后来新建的柚子巷商业街是另一处，不能因为同名就放到一起。我把这两叠照片换成了不同纸袋，下次翻的时候就好认了。"
+    },
+    {
+      "at": "2023-07-17T10:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a5",
+      "parent_record_id": "r007",
+      "post_id": "r007",
+      "record_id": "r008",
+      "record_type": "comment",
+      "text": "复印地图折到能塞进照片袋的大小，边缘会不会顶着照片？我先拿废纸试折一下吧，别直接在原件上压出新痕。"
+    },
+    {
+      "at": "2023-07-17T11:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a5",
+      "parent_record_id": "r008",
+      "post_id": "r007",
+      "record_id": "r009",
+      "record_type": "comment",
+      "text": "袋口记得多留一指宽，别卡得刚刚好。旧纸吸了湿就不好抽出来了，装的时候留点余量，之后也省心。"
+    },
+    {
+      "at": "2023-09-02T09:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a4",
+      "parent_record_id": null,
+      "post_id": "r010",
+      "record_id": "r010",
+      "record_type": "post",
+      "text": "第一回往小烤箱里放面团，烤出来的裂口大得很有气势。好在切开里面还能吃，没白忙。这次用的都是家里现成的普通材料，下次想把烤盘往下挪一层再试。我一个人吃不完，准备分掉半条，有人愿意接几片吗？"
+    },
+    {
+      "at": "2023-09-02T10:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a4",
+      "parent_record_id": "r010",
+      "post_id": "r010",
+      "record_id": "r011",
+      "record_type": "comment",
+      "text": "最靠边的两片给我留着吧，抹果酱正合适。我自己带盒子来装！"
+    },
+    {
+      "at": "2023-09-02T11:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a4",
+      "parent_record_id": "r011",
+      "post_id": "r010",
+      "record_id": "r012",
+      "record_type": "comment",
+      "text": "别急着盖盖子，等面包凉一些再盖。我以前把热面包装进去就闷上，底都软了……如果还有，我也想尝一小片。"
+    },
+    {
+      "at": "2023-11-24T09:00:00Z",
+      "author_id": "challenge_01_a8",
+      "host_actor_id": "challenge_01_a8",
+      "parent_record_id": null,
+      "post_id": "r013",
+      "record_id": "r013",
+      "record_type": "post",
+      "text": "想找人帮我听一遍《风廊》，就是我自己写的那篇短文。练朗读时一到长句，我总在中间换气换得太急，自己越听越拿不准该停哪儿。桌面小，茶杯都放软木垫上吧，纸稿离杯口远一点，先把位置留好再读。"
+    },
+    {
+      "at": "2023-11-24T10:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a8",
+      "parent_record_id": "r013",
+      "post_id": "r013",
+      "record_id": "r014",
+      "record_type": "comment",
+      "text": "翻页的声音其实不用特意盖住，就把那里当成一个自然停顿好了。我愿意听一次完整试读，连起来听更容易知道哪里该缓一缓。"
+    },
+    {
+      "at": "2023-11-24T11:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a8",
+      "parent_record_id": "r014",
+      "post_id": "r013",
+      "record_id": "r015",
+      "record_type": "comment",
+      "text": "那我带一只保温壶，再拿几张备用杯垫。这样大家不用围着小桌来回倒水，你安心读就好。"
+    },
+    {
+      "at": "2024-01-09T09:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a7",
+      "parent_record_id": null,
+      "post_id": "r016",
+      "record_id": "r016",
+      "record_type": "post",
+      "text": "只是给自己的旧自行车换个车灯固定带，收完工却像摊了一地的工具展。找扳手，最后发现它压在手套底下。下次想拿个浅盘暂放拆下的小螺丝，别让小东西也跟着到处藏。"
+    },
+    {
+      "at": "2024-01-09T10:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a7",
+      "parent_record_id": "r016",
+      "post_id": "r016",
+      "record_id": "r017",
+      "record_type": "comment",
+      "text": "我有个旧月饼铁盒，可以拿来装小螺丝。先给盒沿包一圈胶带，下次见面带给你，这个不用专门买。"
+    },
+    {
+      "at": "2024-01-09T11:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a7",
+      "parent_record_id": "r017",
+      "post_id": "r016",
+      "record_id": "r018",
+      "record_type": "comment",
+      "text": "夜骑前再看看固定带的收尾，别让它碰到车轮。我可以带条备用束带给你试试长度。"
+    },
+    {
+      "at": "2024-03-28T09:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a9",
+      "parent_record_id": null,
+      "post_id": "r019",
+      "record_id": "r019",
+      "record_type": "post",
+      "text": "雨里碰上公交临时改停，绕了一段路，书包外层也湿了。回家赶紧把那本旧书摊开，封面压在吸水纸下面，先让它缓一缓。这回才发现包里的备用塑料袋居然有道裂口，得换掉，光想着带着了可不顶用。"
+    },
+    {
+      "at": "2024-03-28T10:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a9",
+      "parent_record_id": "r019",
+      "post_id": "r019",
+      "record_id": "r020",
+      "record_type": "comment",
+      "text": "书页有没有互相黏住？我这里多一只防雨内袋，给你留着吧，破的那只就别继续将就了。"
+    },
+    {
+      "at": "2024-03-28T11:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a9",
+      "parent_record_id": "r020",
+      "post_id": "r019",
+      "record_id": "r021",
+      "record_type": "comment",
+      "text": "分袋还是有用。我有回把湿雨衣一折，直接塞进包，后来整个包都潮了。我也打算给干的和湿的各留一个袋子，不能都往一处放。"
+    },
+    {
+      "at": "2024-04-19T09:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a5",
+      "parent_record_id": null,
+      "post_id": "r022",
+      "record_id": "r022",
+      "record_type": "post",
+      "text": "童年演出相册这两组日期总算能按拍摄账册标清了：破角绿棚那组举铜铃的开场照片，拍于2004年9月16日；白棚那组拍于2005年4月20日。先把两组的边框和棚角完整留着，怎么裁印慢慢再定，别裁完反倒分不清是哪一次。"
+    },
+    {
+      "at": "2024-04-19T10:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a5",
+      "parent_record_id": "r022",
+      "post_id": "r022",
+      "record_id": "r023",
+      "record_type": "comment",
+      "text": "先出一张小尺寸校样看看明暗吧，大幅怎么裁可以晚点决定。别直接把大幅裁切版当成唯一存档，想回头看全景时就没得找了。"
+    },
+    {
+      "at": "2024-04-19T11:00:00Z",
+      "author_id": "challenge_01_a8",
+      "host_actor_id": "challenge_01_a5",
+      "parent_record_id": "r023",
+      "post_id": "r022",
+      "record_id": "r024",
+      "record_type": "comment",
+      "text": "我也觉得先留全景方便整理。我可以带只放大镜来，胶印边缘一起看看，再决定哪些地方要裁。"
+    },
+    {
+      "at": "2024-05-02T09:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a10",
+      "parent_record_id": null,
+      "post_id": "r025",
+      "record_id": "r025",
+      "record_type": "post",
+      "text": "翻旧生日开场的布置页，举铜铃是专门给那两次过生日的孩子安排的。破角绿棚那次，举铃的孩子当天正满十二周岁；白棚那次，举铃的孩子当天正满十五周岁。旧铜铃的布套已经磨破了，想找块厚一点的余布重做一个，收起来别一碰就响。"
+    },
+    {
+      "at": "2024-05-02T10:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a10",
+      "parent_record_id": "r025",
+      "post_id": "r025",
+      "record_id": "r026",
+      "record_type": "comment",
+      "text": "旧布套先留着，还能照着做纸样。不过别直接压在那叠发黄的工作页上，分开包好吧。"
+    },
+    {
+      "at": "2024-05-02T11:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a10",
+      "parent_record_id": "r026",
+      "post_id": "r025",
+      "record_id": "r027",
+      "record_type": "comment",
+      "text": "我有只空的小硬纸盒，可以拿来装铃和新做的布套。下次活动我带过去，看看怎么放合适。"
+    },
+    {
+      "at": "2024-06-08T09:00:00Z",
+      "author_id": "challenge_01_a1",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": null,
+      "post_id": "r028",
+      "record_id": "r028",
+      "record_type": "post",
+      "text": "翻家里的旧相册，想起从六岁生日到十六岁生日前那整整十年，我日常和寒暑假都跟小姨沈岚生活。偶尔去别的亲人家吃顿饭，假期也没另换一处长期住家。两组举铜铃的照片也认出来了：破角绿棚里是我，白棚里是许禾，看棚角和自己的动作就能对上。棚角拍全的照片想留在原相册，椅子的照片另夹一页吧，不想把所有旧痕都裁得干干净净。"
+    },
+    {
+      "at": "2024-06-08T10:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r028",
+      "post_id": "r028",
+      "record_id": "r029",
+      "record_type": "comment",
+      "text": "说到整理旧物，旁边那块闲置投影布还能展开铺平吗？周末木偶队能不能借它试一次影子？"
+    },
+    {
+      "at": "2024-06-08T11:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r028",
+      "post_id": "r028",
+      "record_id": "r030",
+      "record_type": "comment",
+      "text": "椅布上那个淡淡的水印，我还是想留着。林栖，别为了照片好看就把整块布剪掉啊。"
+    },
+    {
+      "at": "2024-06-08T12:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r029",
+      "post_id": "r028",
+      "record_id": "r031",
+      "record_type": "comment",
+      "text": "晾投影布的话，我可以借你们两只不留齿印的夹子。也先挑不起眼的边角试一下，看看夹着怎么样。"
+    },
+    {
+      "at": "2024-06-08T13:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r028",
+      "post_id": "r028",
+      "record_id": "r032",
+      "record_type": "comment",
+      "text": "能给我留一张带原边框的试印吗？我自己准备纸，想要没裁过的那种。"
+    },
+    {
+      "at": "2024-06-08T14:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r030",
+      "post_id": "r028",
+      "record_id": "r033",
+      "record_type": "comment",
+      "text": "可以从背面垫一小片布，不用从正面把水印盖掉。针脚藏在扶手底下，想留的地方就能留着了。"
+    },
+    {
+      "at": "2024-06-08T15:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r028",
+      "post_id": "r028",
+      "record_id": "r034",
+      "record_type": "comment",
+      "text": "我来帮忙把放相册的小桌挪到亮一点的地方吧。桌脚先垫上布，别把地板划了。"
+    },
+    {
+      "at": "2024-06-08T16:00:00Z",
+      "author_id": "challenge_01_a8",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r034",
+      "post_id": "r028",
+      "record_id": "r035",
+      "record_type": "comment",
+      "text": "那我想带一段自己录的窗外雨声，翻相册时放着当背景。音量开小一点就好，别弄得大家说话还要跟着提高声。"
+    },
+    {
+      "at": "2024-06-08T17:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r028",
+      "post_id": "r028",
+      "record_id": "r036",
+      "record_type": "comment",
+      "text": "我手边有几只没用过的纸封套，散着的小照片可以装进去。林栖，你先量一下最大那张的边长，我看看尺寸够不够。"
+    },
+    {
+      "at": "2024-06-08T18:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r036",
+      "post_id": "r028",
+      "record_id": "r037",
+      "record_type": "comment",
+      "text": "标签就用能取下来的小纸条，放在封套上吧。别在原照片背面反复添新字，以后要换个标法也方便。"
+    },
+    {
+      "at": "2024-12-07T09:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": null,
+      "post_id": "r038",
+      "record_id": "r038",
+      "record_type": "post",
+      "text": "翻旧箱子，翻出了小时候戏台边用过的小凳子，还有我和姐姐各自的生日小木牌。凳子只准备让它承道具，不再让人坐了。刻过字的木牌暂时留在家里，没留纪念字样的边角料想送给周末木偶队，看看能派什么用场。"
+    },
+    {
+      "at": "2024-12-07T10:00:00Z",
+      "author_id": "challenge_01_a1",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r038",
+      "post_id": "r038",
+      "record_id": "r039",
+      "record_type": "comment",
+      "text": "先在废边上试试颜色吧，我可以带一只不用的小刷子。别上来就涂到有刻字的部分，先看试色再说。"
+    },
+    {
+      "at": "2024-12-07T11:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r038",
+      "post_id": "r038",
+      "record_id": "r040",
+      "record_type": "comment",
+      "text": "我有块不再拿来铺桌的旧布，可以裁个小垫放在凳子上承道具。用暗一点的颜色，边角也不显眼。"
+    },
+    {
+      "at": "2024-12-07T12:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r039",
+      "post_id": "r038",
+      "record_id": "r041",
+      "record_type": "comment",
+      "text": "刷之前先腾出能平放晾干的地方吧，一次只刷一面。别几件道具挤着放，最后又互相沾住。"
+    },
+    {
+      "at": "2024-12-07T13:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r038",
+      "post_id": "r038",
+      "record_id": "r042",
+      "record_type": "comment",
+      "text": "我有一卷比较软的绑绳，可以带来固定凳子和纸板。搬的时候别让它们来回蹭，边角刮了也可惜。"
+    },
+    {
+      "at": "2024-12-07T14:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r038",
+      "post_id": "r038",
+      "record_id": "r043",
+      "record_type": "comment",
+      "text": "木牌收好了别丢，更别把上面的两个日子磨成一样！我比你早出生整整四年零一天，按公历算，生日就在你前一天。看这些东西就想起你六岁到十五岁那一段，一直在枫渠市跟爸妈生活，寒暑假也在那儿；去榆澜外婆家通常就两三天，可不是换个地方长住。"
+    },
+    {
+      "at": "2024-12-07T15:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r041",
+      "post_id": "r038",
+      "record_id": "r044",
+      "record_type": "comment",
+      "text": "接缝要是看不清，我可以带小手电来照，不占桌面的插座。做完提醒我一起收走就行。"
+    },
+    {
+      "at": "2024-12-07T16:00:00Z",
+      "author_id": "challenge_01_a8",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r038",
+      "post_id": "r038",
+      "record_id": "r045",
+      "record_type": "comment",
+      "text": "木偶戏那段过场歌，我准备缩短几小节。搬道具的人就不用一直等音乐结束，接起来也好安排。"
+    },
+    {
+      "at": "2024-12-07T17:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r045",
+      "post_id": "r038",
+      "record_id": "r046",
+      "record_type": "comment",
+      "text": "短版我来录一段节奏示范吧，就发在这条排练串里。你们想先听慢一点的，还是正常速度？"
+    },
+    {
+      "at": "2024-12-07T18:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r043",
+      "post_id": "r038",
+      "record_id": "r047",
+      "record_type": "comment",
+      "text": "生日木牌的旧划痕也留着吧，不用都磨平。拿软纸隔开，收进盒子里就好。"
+    },
+    {
+      "at": "2025-02-16T09:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a3",
+      "parent_record_id": null,
+      "post_id": "r048",
+      "record_id": "r048",
+      "record_type": "post",
+      "text": "刚退休不久，终于不用每天赶原来的班，今天慢慢收拾阳台。三只旧花盆排开，才看见中间那只的底托裂了。先拿现成的浅盘接水，等天气稳一点再换大盆；多余的小盆有人想要的话，可以来认领。"
+    },
+    {
+      "at": "2025-02-16T10:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a3",
+      "parent_record_id": "r048",
+      "post_id": "r048",
+      "record_id": "r049",
+      "record_type": "comment",
+      "text": "浇完水记得把托盘里多出来的水倒掉。也先看看盆底有没有堵住，观察一下再决定要不要换盆，不用一下全折腾了。"
+    },
+    {
+      "at": "2025-02-16T11:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a3",
+      "parent_record_id": "r049",
+      "post_id": "r048",
+      "record_id": "r050",
+      "record_type": "comment",
+      "text": "我有结实的旧布带，可以编个简单提手给你。挪小花盆时提着走，来回换位置也方便。"
+    },
+    {
+      "at": "2025-06-10T09:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a5",
+      "parent_record_id": null,
+      "post_id": "r051",
+      "record_id": "r051",
+      "record_type": "post",
+      "text": "把自己那把被风吹坏的旧伞捡回来了。伞骨还能收合，就是手柄松了，不打算再靠它挡大雨，想固定在阳台上，给小盆遮一点午后的太阳。伞布还有条小裂口，先用夹子夹着，等朋友来看看能不能补牢，舍不得就这么扔掉。"
+    },
+    {
+      "at": "2025-06-10T10:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a5",
+      "parent_record_id": "r051",
+      "post_id": "r051",
+      "record_id": "r052",
+      "record_type": "comment",
+      "text": "先看看手柄那里是螺纹松了，还是塑料已经裂开？我有旧垫圈可以拿来试，不过不敢保证一次就合适，得看清松在哪儿。"
+    },
+    {
+      "at": "2025-06-10T11:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a5",
+      "parent_record_id": "r052",
+      "post_id": "r051",
+      "record_id": "r053",
+      "record_type": "comment",
+      "text": "我这里有一块拆下来的防水布边料，可以留给你补伞面。颜色不一样也没关系吧，先让这把伞能用上。"
+    },
+    {
+      "at": "2025-08-03T09:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a7",
+      "parent_record_id": null,
+      "post_id": "r054",
+      "record_id": "r054",
+      "record_type": "post",
+      "text": "开始做家电维修学徒后，老把两个长得很像的接头放混。这次画了小标签，重新分进小袋里，希望伸手拿的时候别再猜。标签还没经受几次开合，不知道能撑多久，有没有不容易掉的办法？暂时不想为这个再买个大盒子。"
+    },
+    {
+      "at": "2025-08-03T10:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a7",
+      "parent_record_id": "r054",
+      "post_id": "r054",
+      "record_id": "r055",
+      "record_type": "comment",
+      "text": "工具袋先空一格吧，不用这次就塞满。当天临时拆下来的东西有处可放，也免得滚到桌边。"
+    },
+    {
+      "at": "2025-08-03T11:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a7",
+      "parent_record_id": "r055",
+      "post_id": "r054",
+      "record_id": "r056",
+      "record_type": "comment",
+      "text": "我留了几只透明小盒，先借你试一周怎么样？哪种开合顺手，用过再定，不急着添新的。"
+    },
+    {
+      "at": "2026-03-14T09:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a6",
+      "parent_record_id": null,
+      "post_id": "r057",
+      "record_id": "r057",
+      "record_type": "post",
+      "text": "替弈舟分装2013年的旧学校文件，翻出穗湾开放工学院和枫穗远程学院两套开学材料，两处校门的照片也都在。上课材料和参访材料混在同一个纸箱里，光看封皮可不能替照片定学校。我准备先各装一袋，弈舟你看看，哪几张需要另夹出来？"
+    },
+    {
+      "at": "2026-03-14T10:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a6",
+      "parent_record_id": "r057",
+      "post_id": "r057",
+      "record_id": "r058",
+      "record_type": "comment",
+      "text": "姐，两袋先都保留吧。2013年后来，我确实在这两家中的一家实际开始读过学历班，之后到现在没再开始别的学历项目。帮我把2006年已经领到的专科毕业证单独夹好，先把那张收妥，其余两袋不用急着动。"
+    },
+    {
+      "at": "2026-03-14T11:00:00Z",
+      "author_id": "challenge_01_a1",
+      "host_actor_id": "challenge_01_a6",
+      "parent_record_id": "r058",
+      "post_id": "r057",
+      "record_id": "r059",
+      "record_type": "comment",
+      "text": "我有两只一样大的纸袋，可以带给周砚。先在袋外夹个小纸条就好，别把胶贴到原文件上，之后要换标记也省事。"
+    },
+    {
+      "at": "2026-08-21T09:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a3",
+      "parent_record_id": null,
+      "post_id": "r060",
+      "record_id": "r060",
+      "record_type": "post",
+      "text": "给课程小展核展签，开办方这栏别跟场地混了：从2025年秋天开始的周二夜课，实际是苇岑织声学院办的；今年的雨廊周末，实际是枫穗形艺学院办的。两组借同一座旧馆布展，旧馆只是场地。我想把两组展签的细线朝不同方向排，观众顺着看，就不容易把作品认到另一所学校名下。"
+    },
+    {
+      "at": "2026-08-21T10:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a3",
+      "parent_record_id": "r060",
+      "post_id": "r060",
+      "record_id": "r061",
+      "record_type": "comment",
+      "text": "我手头有一小叠厚纸，可以裁成一样大的展签。沈岚先帮我量一下架子多宽吧，尺寸定了再下剪子。"
+    },
+    {
+      "at": "2026-08-21T11:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a3",
+      "parent_record_id": "r061",
+      "post_id": "r060",
+      "record_id": "r062",
+      "record_type": "comment",
+      "text": "我能带几只小木夹。不同组的先分成两袋装好，到现场就不用再翻来翻去找了。"
+    },
+    {
+      "at": "2026-11-30T09:00:00Z",
+      "author_id": "challenge_01_a1",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": null,
+      "post_id": "r063",
+      "record_id": "r063",
+      "record_type": "post",
+      "text": "学期快结束了，整理课表时又翻出五月带回的材料。从2025年9月开始，我一直跟着周二夜课的课程表实际上课，这学期也还在同一个班。到今天为止，我最近两次实际开始参加的学习，一次是2025年9月的周二夜课，一次是今年五月的雨廊周末，再之后没开始过别的学习项目。两种材料夹在一起，找周二课表时老翻错页，还是分开放。三枚没用完的长尾夹正好继续给小展用。"
+    },
+    {
+      "at": "2026-11-30T10:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r063",
+      "post_id": "r063",
+      "record_id": "r064",
+      "record_type": "comment",
+      "text": "装订材料可以用我的订书机，不太容易卡纸，我带来给大家用。长尾夹留给那些不能打孔的页就好。"
+    },
+    {
+      "at": "2026-08-26T09:00:00Z",
+      "author_id": "challenge_01_a8",
+      "host_actor_id": "challenge_01_a8",
+      "parent_record_id": null,
+      "post_id": "r065",
+      "record_id": "r065",
+      "record_type": "post",
+      "text": "小展的讲解词里，两组作品的学习过程得说清楚。周二夜课是正式硕士学历教育项目，实际在读的人有该项目学籍，按学期上课；雨廊周末是两天开放体验，不授学历，也不建立学历学籍。把作品怎么完成的讲明白就好，别把来参加开放体验的人直接写成毕业生，观众看着会误会。"
+    },
+    {
+      "at": "2026-08-26T10:00:00Z",
+      "author_id": "challenge_01_a1",
+      "host_actor_id": "challenge_01_a8",
+      "parent_record_id": "r065",
+      "post_id": "r065",
+      "record_id": "r066",
+      "record_type": "comment",
+      "text": "我翻到2014年的本科毕业照片了，那年本科读完，毕业证也领到了。这张照片能另夹在我自己的材料袋背面吗？想单独放妥，免得边角卷起来。"
+    },
+    {
+      "at": "2026-08-26T11:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a8",
+      "parent_record_id": "r066",
+      "post_id": "r065",
+      "record_id": "r067",
+      "record_type": "comment",
+      "text": "我可以用薄纸做四个小纸角来固定，不往照片本体上涂胶。先拿一张同样大小的废纸试试，合适了再放照片。"
+    },
+    {
+      "at": "2026-09-02T09:00:00Z",
+      "author_id": "challenge_01_a8",
+      "host_actor_id": "challenge_01_a8",
+      "parent_record_id": null,
+      "post_id": "r068",
+      "record_id": "r068",
+      "record_type": "post",
+      "text": "折页馆今年秋冬的借用批次确认了：晨场这一批全是立式钢琴，共十六台；暮场另一批全是扬琴，共七张，两批都没有混入别的种类。搬运的朋友帮忙按批次留好包装，晨场和暮场的箱罩别装进同一车尾，后面就不用再拆着找了。"
+    },
+    {
+      "at": "2026-09-02T10:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a8",
+      "parent_record_id": "r068",
+      "post_id": "r068",
+      "record_id": "r069",
+      "record_type": "comment",
+      "text": "卸下来的软垫也按原来的批次装袋留着吧，交回去时容易配套，不用到现场再临时找泡沫。"
+    },
+    {
+      "at": "2026-09-02T11:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a8",
+      "parent_record_id": "r069",
+      "post_id": "r068",
+      "record_id": "r070",
+      "record_type": "comment",
+      "text": "大家借用的小推车刹车调好了，已经能正常刹住。我想先空车试推一遍，确认顺手了再往上装东西。"
+    },
+    {
+      "at": "2026-09-17T09:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a6",
+      "parent_record_id": null,
+      "post_id": "r071",
+      "record_id": "r071",
+      "record_type": "post",
+      "text": "2026年9月17日，今天就是我的公历生日，正满四十六周岁。买了只小蛋糕给自己，切成小块，留张记忆。两块留给晚些来取衣服的熟人，余下的就归我慢慢吃啦。"
+    },
+    {
+      "at": "2026-09-17T10:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a6",
+      "parent_record_id": "r071",
+      "post_id": "r071",
+      "record_id": "r072",
+      "record_type": "comment",
+      "text": "姐，我带点不太甜的水果过来配蛋糕吧。要不要顺便带空盒子？"
+    },
+    {
+      "at": "2026-09-17T11:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a6",
+      "parent_record_id": "r072",
+      "post_id": "r071",
+      "record_id": "r073",
+      "record_type": "comment",
+      "text": "蜡烛底下记得垫个小碟，滴到桌布上可不好收拾。周砚，祝你今天吃得自在！"
+    },
+    {
+      "at": "2026-09-22T09:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a7",
+      "parent_record_id": null,
+      "post_id": "r074",
+      "record_id": "r074",
+      "record_type": "post",
+      "text": "九月初从鹭衫路的旧租屋搬到榕笺街的新租屋，日常已经都住在新屋了，窗帘也刚挂好。旧屋现在只暂放还没搬完的箱子，剩下两个，主要是书和空盒，打算分两趟搬完。先把这最后一点收尾安排上，别一直惦记着。"
+    },
+    {
+      "at": "2026-09-22T10:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a7",
+      "parent_record_id": "r074",
+      "post_id": "r074",
+      "record_id": "r075",
+      "record_type": "comment",
+      "text": "窗帘长出来的先别剪，手缝一个宽折边就行。租屋里以后要改长度，拆开也容易，不急着把布去掉。"
+    },
+    {
+      "at": "2026-09-22T11:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a7",
+      "parent_record_id": "r075",
+      "post_id": "r074",
+      "record_id": "r076",
+      "record_type": "comment",
+      "text": "我有条宽布带可以借你搬箱子。打结的地方再垫一点旧布，别让带子把箱角勒破了。"
+    },
+    {
+      "at": "2026-09-28T09:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a10",
+      "parent_record_id": null,
+      "post_id": "r077",
+      "record_id": "r077",
+      "record_type": "post",
+      "text": "给修好的小灯核配送地址，地址簿得把城市看全：鹭衫路属于芦穗市，榕笺街属于穗湾市，是两座不同城市的街道，不能只看路名就合成一条线路。我准备分两袋装灯，把目的地纸条先夹在袋外，别到了门口才发现送错。"
+    },
+    {
+      "at": "2026-09-28T10:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a10",
+      "parent_record_id": "r077",
+      "post_id": "r077",
+      "record_id": "r078",
+      "record_type": "comment",
+      "text": "深色袋子配浅色纸条吧，傍晚看字也清楚一点。我能带几张剩下的卡纸，不用另找。"
+    },
+    {
+      "at": "2026-09-28T11:00:00Z",
+      "author_id": "challenge_01_a7",
+      "host_actor_id": "challenge_01_a10",
+      "parent_record_id": "r078",
+      "post_id": "r077",
+      "record_id": "r079",
+      "record_type": "comment",
+      "text": "袋外那张纸条再套层透明废包装吧，纸角也别露出来，免得一淋雨就湿了。字能看清就行。"
+    },
+    {
+      "at": "2026-10-07T09:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a9",
+      "parent_record_id": null,
+      "post_id": "r080",
+      "record_id": "r080",
+      "record_type": "post",
+      "text": "这次替收藏社装箱，先把两批分清：穗灯这一批借出的全是旧电影胶片，河音这一批全是纸质电影海报，两批不能混装。箱罩和垫纸也得分开放，原箱标记我准备留着，归还时好找回对应的箱子。"
+    },
+    {
+      "at": "2026-10-07T10:00:00Z",
+      "author_id": "challenge_01_a8",
+      "host_actor_id": "challenge_01_a9",
+      "parent_record_id": "r080",
+      "post_id": "r080",
+      "record_id": "r081",
+      "record_type": "comment",
+      "text": "临时放箱子的地方能不能先空出靠墙那一块？先留一条走道，再把空箱靠墙码好，大家来拿东西就不用跨过包装了。"
+    },
+    {
+      "at": "2026-10-07T11:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a9",
+      "parent_record_id": "r081",
+      "post_id": "r080",
+      "record_id": "r082",
+      "record_type": "comment",
+      "text": "垫纸也分一下吧，用过的和没用过的各放一叠。临时忙着装箱时，别顺手就拿错了。"
+    },
+    {
+      "at": "2026-10-10T09:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a4",
+      "parent_record_id": null,
+      "post_id": "r083",
+      "record_id": "r083",
+      "record_type": "post",
+      "text": "十月到十一月这轮已经开始，穗灯、河音两批都按前后段交接：前段做材料清洁和物理断损修补，完成后再交后段扫描及数字处理；前段岗位不兼扫描，也不做数字调色。后段的空盒先放架子下吧，前段桌上只留当天需要交接的材料，省得各自反复挪来挪去。"
+    },
+    {
+      "at": "2026-10-10T10:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a4",
+      "parent_record_id": "r083",
+      "post_id": "r083",
+      "record_id": "r084",
+      "record_type": "comment",
+      "text": "我能带几只平口小夹子，把交接纸夹住。起风时别让纸卷到材料旁边，找起来也费事。"
+    },
+    {
+      "at": "2026-10-10T11:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a4",
+      "parent_record_id": "r084",
+      "post_id": "r083",
+      "record_id": "r085",
+      "record_type": "comment",
+      "text": "桌边没在用的擦桌布也先收进抽屉吧。台面清爽一点，大家也不会顺手拿错。"
+    },
+    {
+      "at": "2026-10-21T09:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a9",
+      "parent_record_id": null,
+      "post_id": "r086",
+      "record_id": "r086",
+      "record_type": "post",
+      "text": "折页馆这轮秋冬的晨场批和暮场批，都是同一个顺序：先检查、修整活动机械，最后一轮再校准各弦的基准音、张力和音程。最后这一轮只做这整套音准工作，不承担木壳或机械修理。运送车能不能等最后一轮做完再来？别还没完成就催着移走，移走后又得重新检查，交接时间得给这里留足。"
+    },
+    {
+      "at": "2026-10-21T10:00:00Z",
+      "author_id": "challenge_01_a3",
+      "host_actor_id": "challenge_01_a9",
+      "parent_record_id": "r086",
+      "post_id": "r086",
+      "record_id": "r087",
+      "record_type": "comment",
+      "text": "等候的时候，桌边留块干净地方放茶杯吧。杯子别搁在器材边缘，大家有处放就好。"
+    },
+    {
+      "at": "2026-10-21T11:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a9",
+      "parent_record_id": "r087",
+      "post_id": "r086",
+      "record_id": "r088",
+      "record_type": "comment",
+      "text": "空箱我会先收进旁边的小间，把推车回转的地方让出来。别等临出门才又搬一回。"
+    },
+    {
+      "at": "2026-10-25T09:00:00Z",
+      "author_id": "challenge_01_a4",
+      "host_actor_id": "challenge_01_a4",
+      "parent_record_id": null,
+      "post_id": "r089",
+      "record_id": "r089",
+      "record_type": "post",
+      "text": "折页馆这轮从十月底排到十一月底的分组已经开始了，周弈舟在回声组，岸铃组另有一张归还清单。两组有些桌子共用过，借工具的朋友别按桌子的位置猜东西归哪边。两张清单我各夹在一个硬板上，借走的小刷子先挂回对应的板后面，找起来省事。"
+    },
+    {
+      "at": "2026-10-25T10:00:00Z",
+      "author_id": "challenge_01_a8",
+      "host_actor_id": "challenge_01_a4",
+      "parent_record_id": "r089",
+      "post_id": "r089",
+      "record_id": "r090",
+      "record_type": "comment",
+      "text": "我借的白板笔已经放回公共笔盒了。那支笔的帽子容易松，用完记得再压紧一点。"
+    },
+    {
+      "at": "2026-10-25T11:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a4",
+      "parent_record_id": "r090",
+      "post_id": "r089",
+      "record_id": "r091",
+      "record_type": "comment",
+      "text": "午餐盒另外摆一排吧，别也挤在板边。看清单的人手上一顺，很容易把盒子放到工具袋上。"
+    },
+    {
+      "at": "2026-10-27T09:00:00Z",
+      "author_id": "challenge_01_a10",
+      "host_actor_id": "challenge_01_a10",
+      "parent_record_id": null,
+      "post_id": "r092",
+      "record_id": "r092",
+      "record_type": "post",
+      "text": "餐费名单这次得按组分开。回声组由穗湾弦汀设备工坊组织，岸铃组由苇岑木响器材社组织；两组里都有各自公司正式受雇的成员，也可能有外聘或志愿来搭手的人。正式受雇成员的劳动合同和月薪归对应的组织公司，外聘和志愿者不能照这个算。折页馆提供工位、承担活动餐费，并不因此成了这些人的共同雇主。餐盒我想先把清淡的和普通的分层摆好，晚到的人就不用反复开盖找了。"
+    },
+    {
+      "at": "2026-10-27T10:00:00Z",
+      "author_id": "challenge_01_a6",
+      "host_actor_id": "challenge_01_a10",
+      "parent_record_id": "r092",
+      "post_id": "r092",
+      "record_id": "r093",
+      "record_type": "comment",
+      "text": "如果那天我过去帮忙改布帘，给我留一份清淡饭就好。我愿意自己带筷子和空盒，省得再找。"
+    },
+    {
+      "at": "2026-10-27T11:00:00Z",
+      "author_id": "challenge_01_a9",
+      "host_actor_id": "challenge_01_a10",
+      "parent_record_id": "r093",
+      "post_id": "r092",
+      "record_id": "r094",
+      "record_type": "comment",
+      "text": "保温袋别被餐盒塞得太满，最上层留个能伸手提起来的位置。取饭时不用挤着掏，就不容易碰翻了。"
+    },
+    {
+      "at": "2026-11-09T09:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": null,
+      "post_id": "r095",
+      "record_id": "r095",
+      "record_type": "post",
+      "text": "日常用品箱终于拆完了。九月初搬来陆苇现在租的新地方，一住已经两个多月。锅具、衣物都搬过来了，工作日也好、休息日也好，日子都在这里过，自己原来的租屋已经退掉，今冬也打算继续住这里。现在我和陆苇发现，同样大的收纳盒盖混到了一起，分着分着又看糊涂了。我先用能揭下来的小纸条做个记号，慢慢理顺吧。"
+    },
+    {
+      "at": "2026-11-09T10:00:00Z",
+      "author_id": "challenge_01_a8",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r095",
+      "post_id": "r095",
+      "record_id": "r096",
+      "record_type": "comment",
+      "text": "盒底和盖子里面各夹一片同色纸片怎么样？先试几天，看拿着顺不顺手，再决定要不要贴牢，不用急着永久写上字。"
+    },
+    {
+      "at": "2026-11-12T09:00:00Z",
+      "author_id": "challenge_01_a1",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": null,
+      "post_id": "r097",
+      "record_id": "r097",
+      "record_type": "post",
+      "text": "换季收衣服，翻出一盒零散的小夹子，想把家里和工作台上那几只不配套的一并换好。谁手里还有多余的？我现在住在苇岑市，近半年工作日下班和休息日都是回自己在这里租的家，冬衣和日常用品也都在这里。这个秋冬的全职日常仍固定接穗灯这一批的前段，工作日一天约八小时，后段由别人接手。十一月到现在一直如此，眼下班表没有换岗位。家里和台面都想趁这次理顺，别总翻零零碎碎的小东西。"
+    },
+    {
+      "at": "2026-11-12T10:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a1",
+      "parent_record_id": "r097",
+      "post_id": "r097",
+      "record_id": "r098",
+      "record_type": "comment",
+      "text": "我有只闲置小盒，能拿来换你的几只多余夹子吗？下次大家碰面我带上，正好都用起来。"
+    },
+    {
+      "at": "2026-11-16T09:00:00Z",
+      "author_id": "challenge_01_a2",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": null,
+      "post_id": "r099",
+      "record_id": "r099",
+      "record_type": "post",
+      "text": "先把全职班表核对好，再确认周末木偶戏排练几点能到，别让大家等我。现在主要的日常有薪工作就是折页馆这轮项目，我是自己所属项目组组织公司的正式受雇成员，从2025年6月开始的劳动合同一直延续，月薪也一直照常领，借用工位没改变这份工作。十一月仍全职做这一份，这季固定负责晨场批开演前的最后一轮，暮场批由另一组接手，目前还是这个分工。周末木偶戏是志愿活动，不领演出工资，等这边班表确定了，我再报排练到场时间。"
+    },
+    {
+      "at": "2026-11-16T10:00:00Z",
+      "author_id": "challenge_01_a5",
+      "host_actor_id": "challenge_01_a2",
+      "parent_record_id": "r099",
+      "post_id": "r099",
+      "record_id": "r100",
+      "record_type": "comment",
+      "text": "你先对班表，我可以把你在木偶戏里要拿的那袋小道具放到侧门架上。到场直接拿就好，不用打断排练再找东西。"
+    }
+  ]
+}

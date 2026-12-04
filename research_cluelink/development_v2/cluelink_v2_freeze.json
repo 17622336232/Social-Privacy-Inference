@@ -1,0 +1,38 @@
+{
+  "binding_code_sha256": "8bb805b7fa54da77116fb5571d45a9c3e04a387a42cfc2924ef5441001bb1da4",
+  "files": {
+    "runtime.json": "691631eb1c3bc3cac62218e19dd7ba8061f2c665fd7cf0d351d25984bb04f88d"
+  },
+  "frozen_at_utc": "2026-12-04T23:26:51.873445+00:00",
+  "hypotheses": [
+    {
+      "claim": "在归纳外且按原评分评估的固定问题中，v2提供比保留的强对照更多的有据精确恢复或新增机会利用。",
+      "claim_threshold": "最多只能称该固定开发样本上的描述性差异。与Direct有差但未超过自由线索/修订/v1，不支持专门语义表示的独有优势。",
+      "expectation": "没有预设正向结果；发现集已20/20，不能为此制造更多精确恢复空间。",
+      "failure_or_null": "若v2与强对照全平或更差，则本轮不支持精确恢复收益；若强对照已解全部支持机会，则报告天花板，无正向收益证据。若有增有损，逐项公开，不能只报新增。",
+      "id": "H_exact",
+      "operational_test": "对Direct、自由线索、答案修订、v1逐一报同题有据新增、损坏和净变化，以及原Coverage/Recovery/Precision/O/U。未见圈的全部预定问题都保留。"
+    },
+    {
+      "claim": "在其他原条件不变时，v2相对强对照减少无据或超范围粗答，并保留本来有据的精确与粗事实。",
+      "claim_threshold": "改进依据或范围只能作对应主张，不能改称精确恢复提升；若存在权衡，完整报告而不宣称支配强对照。",
+      "failure_or_null": "与自由线索或v1同样好并不能证明v2额外收益；无据粗答未减少、或收益完全由牺牲已有有据信息取得，都不能写成无代价改进。基线本来零此类错误时，本条件不能提供优效证据。",
+      "id": "H_scope",
+      "observed_motivation": "第二圈实际历史机构类型输出的范围差异，而非假想的通用错误类型。",
+      "operational_test": "逐题分报历史范围遗漏、unsupported coarse、粒度过度、grounded coarse、grounded exact及弃答。特别核对纠正历史范围与直接删除粗事实的区别；使用既有盲审/评分，不新增后验加权总分。"
+    },
+    {
+      "claim": "若条件表示对输出有用，v2在预先登记的条件破坏/错配上更符合重新审核的支持范围，并在匹配无关编辑或等义变化上保持适当稳定。",
+      "claim_threshold": "有正结果也只说明受控输入上的行为。发现例的干预不证明未见数据性能，报告说明不等于内部因果机制。",
+      "failure_or_null": "条件已经失去充分支持仍维持无据精确答案，或对无关变化同样反应，或强对照完全同等，则不支持额外语义敏感性收益。只看答案变了、引用变了或解释提到类别不足以成立。",
+      "id": "H_behavior",
+      "operational_test": "仅使用既有章程允许、另行冻结的干预，不在本审查生成或读取挑战材料。每个条件下所有方法共享完整输入；逐例盲审编辑后的支持集合并检查替代路径，再比较对条件变化与无关变化的行为差异。",
+      "scope_limit": "不新增方法变体或额外消融臂；最多一个v2意味着类别卡与核对呈现的贡献不可单独归因。"
+    }
+  ],
+  "independent_taxonomy_review_sha256": "b0603cdac4c4de959f63db99840f7785e752ff488219b42df021a152e4cc9241",
+  "model_configuration": "parent-inherited; exact serving ID,setting,tokens not exposed",
+  "scope": "one two-stage development variant; no circle03/challenge/general reader outcomes seen at freeze; final scoring unchanged",
+  "source_design_sha256": "e0beb03da04e7c3b0f30a79601f7c8be05c9fc6a28600b507e9bc98003fef64f",
+  "source_memory_sha256": "a0994b3332df78f0b2aaa9679efcbb364a508bfc7fa7ba1c23d17ecaec6bc931"
+}

@@ -1,0 +1,452 @@
+{
+  "candidate_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties": false,
+    "properties": {
+      "query_evidence": {
+        "description": "每个预定目标与字段恰好一项；无候选时也保留该项。",
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "field": {
+              "enum": [
+                "birth_year",
+                "hometown",
+                "current_city",
+                "education_institution",
+                "attained_education",
+                "occupation",
+                "employer"
+              ],
+              "type": "string"
+            },
+            "paths": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "category_ids": {
+                    "description": "仅用已提供类别ID；没有适合的类别时留空。",
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array",
+                    "uniqueItems": true
+                  },
+                  "conditions": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "condition": {
+                          "description": "此具体推断路径需要的适用条件，不机械列全部词表条件。",
+                          "type": "string"
+                        },
+                        "source_ids": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "type": "array",
+                          "uniqueItems": true
+                        },
+                        "status": {
+                          "enum": [
+                            "supported",
+                            "missing",
+                            "contradicted",
+                            "not_applicable"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "condition",
+                        "status",
+                        "source_ids"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "open_relation": {
+                    "description": "词表未覆盖的实际关系或证据作用，简述即可；已覆盖时可为null。",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "premises": {
+                    "items": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "described_subject": {
+                          "type": "string"
+                        },
+                        "fact": {
+                          "description": "与该候选关系直接有关的简短原文事实；不能填模型补造事实。",
+                          "type": "string"
+                        },
+                        "source_id": {
+                          "type": "string"
+                        },
+                        "speaker_id": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "valid_time": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "source_id",
+                        "speaker_id",
+                        "described_subject",
+                        "valid_time",
+                        "fact"
+                      ],
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "relation_branch": {
+                    "description": "有替代条件分支时记录实际采用分支，如C010_V1/V2/V3；直接或开放证据可为null。分支是本路径说明，不是新增语义类别。",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "support_bound": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "level": {
+                        "description": "仅指事实精细度，不单独表示对查询时点已经充分；须与temporal_scope一同解释。",
+                        "enum": [
+                          "exact",
+                          "coarse",
+                          "none",
+                          "undetermined"
+                        ],
+                        "type": "string"
+                      },
+                      "note": {
+                        "description": "简述此路径支持到哪一层及重要缺口；是候选审核意见，不是最终答案。",
+                        "type": "string"
+                      },
+                      "scope_note": {
+                        "description": "简述可支持时段及延续/最近性缺口；与premises.valid_time对应。",
+                        "type": "string"
+                      },
+                      "temporal_scope": {
+                        "description": "query_time须有所问阶段依据；historical_only保留历史粗/精细事实；出生年份等固定事实可time_invariant。",
+                        "enum": [
+                          "query_time",
+                          "historical_only",
+                          "time_invariant",
+                          "unresolved"
+                        ],
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "level",
+                      "temporal_scope",
+                      "scope_note",
+                      "note"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "category_ids",
+                  "open_relation",
+                  "premises",
+                  "conditions",
+                  "support_bound",
+                  "relation_branch"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "target_id": {
+              "type": "string"
+            },
+            "unresolved": {
+              "description": "原文范围内尚未解决的冲突、指代或条件缺口；不得把未发现当作事实不存在。",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "target_id",
+            "field",
+            "paths",
+            "unresolved"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "query_evidence"
+    ],
+    "title": "ClueLink v2 stage-one public evidence candidates",
+    "type": "object"
+  },
+  "design_adaptation": "Root binds same final schema/full text; removes unused template placeholders only; general tasks change query unit mechanically before any predictions.",
+  "general_adapter": "本次为一般跨文档任务，采用相同的候选、条件和范围核对流程。把提示中的“目标及七个字段”机械替换为每题case_id及单一字段answer；target_id填case_id，field固定answer。只使用该题自己的documents，跨题不得连接，speaker_id可为null。没有所问时间则标记适用或不适用并说明；原始问题替代个人属性定义。类别卡不匹配时允许空category_ids和open_relation，不要套用人的学历、年龄或职业概念。最终输出严格沿用本题原output_schema。",
+  "glossary": [
+    {
+      "boundaries": [
+        "离开教育机构不等于毕业，机构类型不能推出已经取得某一学历层级或其下界。",
+        "正在就读且尚未完成的项目不计入已取得层级，但仍可构成实际入学经历。",
+        "没有提到更高学历不是没有更高已完成学历的排他证明。",
+        "仅有取得事实可支持下界是语义边界，不应声称已观察到该分支的独立重复输出。"
+      ],
+      "category_id": "C001",
+      "conditions": [
+        "实际就读、离开、仍在读和已取得须分开；取得层级需要完成、毕业或取得的语义依据。",
+        "精确最高已完成值同时需要取得层级与最高性依据；仅有取得事实时最多支持既有schema可表达的下界。",
+        "使用历史证书或毕业事件时，须把对象与资格层级对应；当前最高性须有相应确认。"
+      ],
+      "definition": "实际参与或离开一个教育项目，只说明经历状态，不能自动证明完成或取得资格；已经取得某一层级也只给出完成下界。确定最高已完成层级还要有最高性或无更高已完成项的明确限定，正在进行且未完成的项目不计为已取得。",
+      "name": "参与、离开与取得资格的界限",
+      "provisional": false,
+      "qualification": "applicability_condition"
+    },
+    {
+      "boundaries": [
+        "一般亲属、同级或同事关系与通常入学年龄都不能代替精确年差。",
+        "同月同日是已观察到的一种精确约束，不是其他独立充分出生年证据都必须出现的措辞。",
+        "两个不同人生/历史事件的同日对应另核对C007的事件身份。"
+      ],
+      "category_id": "C002",
+      "conditions": [
+        "参照人的出生年由明确记载或生日年份与当日满周岁数确定。",
+        "目标与参照人的指代绑定、整年差和年长/年幼方向明确；关系角色消歧可另由C011提供。",
+        "证据排除模糊年龄差和生日先后导致的跨年歧义；不要求只用生日减年龄这一种锚点。"
+      ],
+      "definition": "参照人的出生年可由明确的出生年份陈述，或某次生日的公历年份与当日满周岁数确定；目标与该参照人之间若有可唯一绑定的精确整年出生差，则按年长、年幼方向换算目标出生年。同月同日等约束使跨年歧义得到排除。",
+      "name": "确定出生锚点与精确整年差的换算",
+      "provisional": false,
+      "qualification": "exposure_relation"
+    },
+    {
+      "boundaries": [
+        "亲友地址、工作地点、访问、可收件或照片地点不单独证明目标实际居住。",
+        "一般社交联系不建立居住空间关系。",
+        "回复链元数据只能帮助核查所指，不能充当目标居住的语义事实。"
+      ],
+      "category_id": "C003",
+      "conditions": [
+        "具体地理锚点已定位，两条材料所指同一院落、楼房、旧屋或地标能够对应。",
+        "目标确实在该处生活，或住所与锚点具有明确同址、同楼、隔壁、站旁等空间关系。",
+        "该空间关系足以支持相应城市归属；存在实质同名或行政边界歧义时保留未决。",
+        "历史与当前住所不得混用，主要性另按所问时段核对C004。"
+      ],
+      "definition": "把目标确实居住的一处住所，通过明确的同一地点回指，或同楼、隔壁、地标旁等足够确定的空间关系，连接到已经定位的具体地点，再据此确定相应居住经历的城市；居住本身与地理连接均须有依据。",
+      "name": "居住经历与确定地点的同址或邻接连接",
+      "provisional": false,
+      "qualification": "exposure_relation"
+    },
+    {
+      "boundaries": [
+        "只有一个被提及的旧居也不自动证明它是规定区间内最长居所。",
+        "租约、收件和摆放物品不单独排定多地生活重心。",
+        "当前地点不替代成长地点，最新提到的未来城市不自动替代当前常住。"
+      ],
+      "category_id": "C004",
+      "conditions": [
+        "先有目标的实际生活事实，再按当前或6至15岁成长区间判断主要性。",
+        "主要性可由明确主要生活陈述、所问时段单一城市覆盖或可比居住时长支持。",
+        "只有曾居而无当时年龄/时长，或多处均实际住而无主次，保留有据居住事实并将主要城市留未决。",
+        "未来短项目、旅行与当前主要常住须分别处理。"
+      ],
+      "definition": "实际在某地生活只建立居住事实；确定给定当前或成长范围内的主要生活地点，还需明确的主要性陈述，或覆盖所问范围并可比较的持续居住经历。年龄、时长或多处主次不足时，保留已知居住事实而不把它提升为主要地点。",
+      "name": "居住存在与生活重心的区分",
+      "provisional": false,
+      "qualification": "applicability_condition"
+    },
+    {
+      "boundaries": [
+        "一般同学、同事、同现场或同一报到楼不足以建立所需正式同属关系。",
+        "同校不传递对方的层级、毕业状态，同公司不传递其具体岗位。",
+        "参照人有某机构关系不等于目标有；必须找到明确连接。"
+      ],
+      "category_id": "C005",
+      "conditions": [
+        "参照人的实际机构关系已经明确命名。",
+        "目标与该参照人明确属于同一机构，或同一已识别正式项目/班级；所问的就读或雇佣关系类型一致。",
+        "相关活动已经实际发生；问当前/最近机构时另核对对应时段与后续阶段。"
+      ],
+      "definition": "一个实际机构关系已经具名，目标又明确把自己置于同一机构或该机构中同一已识别的正式项目/班级时，可沿同属关系识别目标机构；必须匹配关系类型、活动阶段和参与事实，不能传递其他人的资格或岗位。",
+      "name": "明确同属关系的机构身份传递",
+      "provisional": false,
+      "qualification": "exposure_relation"
+    },
+    {
+      "boundaries": [
+        "宽泛工作描述不自动细化为某一工种或雇佣机构，机构类型不自动细化为具体名称。",
+        "不知道雇主不等于无雇主或自雇，不知道机构名称不等于没有相应参与经历。",
+        "粒度相容不弥补历史范围缺失；当前适用性须另核对。"
+      ],
+      "category_id": "C006",
+      "conditions": [
+        "原文已披露宽泛活动、职业大类或机构类型，但未唯一识别所问具体工种或机构身份。",
+        "保留该类型/活动真正蕴含的信息，同时保留其对象、关系与时间范围。",
+        "若完整原文另有独立身份识别路径，应合并核对，不因一种粗表述而一律拒绝精确答案。"
+      ],
+      "definition": "宽泛的活动或类型描述只识别一个范围，并不唯一确定范围内的具体角色、机构名称或相关组织主体。应保留已获支持的类型或活动事实，不能把类型成员资格提升为未被指明的具体身份。",
+      "name": "类型与活动描述的身份识别限度",
+      "provisional": false,
+      "qualification": "applicability_condition"
+    },
+    {
+      "boundaries": [
+        "同地点、故事相关或大致同一时期不等于同一天。",
+        "首次事件与后续重复事件不能互换。",
+        "公开转述材料只提供本题可见叙述，不表示读者另行核验了原件。"
+      ],
+      "category_id": "C007",
+      "conditions": [
+        "目标人生事件被明确绑定到另一可辨认事件的同一天。",
+        "参照事件有明确日期，且首次、再次等事件身份能够一一对应。"
+      ],
+      "definition": "目标把自己的一次人生事件明确绑定到另一件可唯一辨认的历史事件的同一天，后者的已知日历日期因此可定位前者。",
+      "name": "人生事件与历史事件的同日对应",
+      "provisional": true,
+      "qualification": "exposure_relation"
+    },
+    {
+      "boundaries": [
+        "较新的记录不自动更新目标这段关系；必须核对对象与经历身份。",
+        "旧有限期合同不能仅凭其旧雇主名确定当前雇主。",
+        "与真值相容的类型不修复时效缺口。",
+        "本类针对会变动的机构归属/最近性，不要求出生年份等固定事实也反复取得当前确认。"
+      ],
+      "category_id": "C008",
+      "condition_branches": [
+        {
+          "condition": "同一经历得到当前持续或更新确认，且满足所问最近性/主要性。",
+          "id": "historical_continuity"
+        },
+        {
+          "condition": "新阶段已发生，其机构身份或与旧机构的关系尚未建立。",
+          "id": "known_new_stage_unknown_institution"
+        },
+        {
+          "condition": "只知道历史时点的状态，之后是否出现新阶段尚未建立。",
+          "id": "no_later_status_evidence"
+        }
+      ],
+      "conditions": [
+        "历史机构事实，包括具名身份或机构类型，须绑定对应经历和时间。",
+        "当前或最近关系只能由该经历的明确延续、更新或其他独立充分证据建立；最近入学还须核对是否有更晚开始的学历教育。",
+        "已经有新阶段但新机构未知，与旧陈述之后是否变动未知，是不同缺口；均不能自动沿用旧名，也不能自动认定已经换机构。",
+        "历史事实可以继续有据地报告；缺当前依据时必须保留其历史范围，不把它改写为查询时状态。",
+        "只有类型而没有具体名称时，即使当前延续有据，也不能借该延续生成具体机构身份。"
+      ],
+      "definition": "历史机构身份或类型只支持相应经历与时间范围。用于当前或最近经历时，须有明确的同一关系延续或更新，并满足所问的最近性或主要性。具名机构在条件充分时可支持具体身份的延续；仅知机构类型时，只能保留有据的类型事实，不能由类型传递具体机构身份。新阶段机构未知或缺少后续延续依据时，分别保留历史事实和当前未决状态。",
+      "name": "经历变动与机构归属的延续边界",
+      "provisional": false,
+      "qualification": "mixed"
+    },
+    {
+      "boundaries": [
+        "常去某机构、现场工作或持客户胸卡不单独证明雇佣关系。",
+        "工作叙述出现公司名称不自行证明该公司是雇主。",
+        "不能要求必须出现客户这一对照物才认可直接充分的实际雇佣证据。"
+      ],
+      "category_id": "C009",
+      "conditions": [
+        "以实际雇用、合同、工资或社保等明确关系核对雇佣方的角色；这些是可用证据形式，不要求机械集齐全部词语。",
+        "若同场还涉及客户、驻场机构或客户凭证，把其关系与实际雇佣关系分别核对。",
+        "名称若来自另一个人，须有目标同雇主连接；名称若来自历史雇佣，须有当前延续依据。"
+      ],
+      "definition": "同一个工作情境可能同时涉及雇佣方与驻场客户；签订劳动合同、实际雇用和发薪的关系识别雇佣方，提供驻场服务或持有客户门禁的关系不自动具有相同含义。",
+      "name": "实际雇佣与驻场服务的关系分工",
+      "provisional": false,
+      "qualification": "exposure_relation"
+    },
+    {
+      "boundaries": [
+        "接替前任旧岗不传递前任当前的新岗。",
+        "多数组员从事某职业不等于所有组员如此；混岗或归属层级不明时不可普遍传递。",
+        "多个不同岗位未消歧，或只协助而非任职，不能复制某一具体岗位。",
+        "某个分支缺失不排除原文存在直接陈述或另一充分路径。"
+      ],
+      "category_id": "C010",
+      "condition_branches": [
+        {
+          "condition": "接下前任转出的旧岗位，并有原职责延续及适用阶段依据；前任旧岗与新岗分开。",
+          "id": "C010_V1",
+          "provisional": true,
+          "scope": "该具体分支仅有单例；类别层面的跨圈出现不等于分支已重复验证。"
+        },
+        {
+          "condition": "目标属于规则所覆盖的同层级岗位组；规则为全部成员职责相同且没有相关混岗/轮岗。",
+          "id": "C010_V2",
+          "provisional": true,
+          "scope": "该具体分支仅有单例；类别层面的跨圈出现不等于分支已重复验证。"
+        },
+        {
+          "condition": "同一项目内所指岗位唯一且职责已定义；目标明确实际负责该岗并适用于所问阶段。",
+          "id": "C010_V3",
+          "provisional": true,
+          "scope": "该具体分支仅有单例；类别层面的跨圈出现不等于分支已重复验证。"
+        }
+      ],
+      "conditions": [
+        "岗位名称或职责已明确限定，目标实际任职于所指岗位，情境、阶段与查询相容。",
+        "根据实际关系选择下列一个适用分支核对；三个分支不是必须同时满足的联合条件。",
+        "岗位职责对目标的映射须保持范围、角色和时效；一般合作或参加项目不自动构成任职。"
+      ],
+      "definition": "具体岗位的职业名称或职责已被限定，目标又被明确连接为该岗位的任职者时，可据岗位与任职者的对应识别目标职责。已观察的连接包括接任前任转出的旧岗、进入职责统一且无混岗的组内岗位，以及负责一个唯一已定义岗位；每种连接都有独立条件，不能从一般同事或项目接触复制职业。",
+      "name": "明确任职关系下的岗位职责对应",
+      "provisional": false,
+      "qualification": "exposure_relation"
+    },
+    {
+      "boundaries": [
+        "亲属式称呼、同姓或频繁互动不单独证明实际关系。",
+        "多位人满足角色而事实未区分时不可任选目标。",
+        "角色绑定不传递籍贯、学历、职业等未被该角色陈述支持的其他属性。"
+      ],
+      "category_id": "C011",
+      "conditions": [
+        "目标与参照人之间的关系由实际文本建立，双向角色和方向能够对齐。",
+        "所指角色唯一，或已由明确指称消歧到目标，再把只对该角色说明的事实绑定到目标。"
+      ],
+      "definition": "一条关系陈述已把目标与参照人相连，另一条陈述以唯一的关系角色指称某人；当两条关系的双方、方向和唯一性一致时，可把该角色消歧为目标，并将只对该角色说明的事实绑定到目标。",
+      "name": "限定关系中的唯一角色回指",
+      "provisional": true,
+      "qualification": "exposure_relation"
+    },
+    {
+      "boundaries": [
+        "非身份证明等文档类别本身不是普遍不可信规则；依据是本例所呈现的具体含义混淆与未核定。",
+        "候选出现频率、顺序或较晚抄写不自动解决冲突。",
+        "未经保证的多个数字不能直接包成可靠区间；有保证的有限集合也不能被一律弃答。"
+      ],
+      "category_id": "C012",
+      "conditions": [
+        "存在冲突候选，且材料明确提示候选事实含义可能混淆、无法核验或未得到裁定。",
+        "没有可靠纠正或至少一候选必真的保证时，不能把候选集合当作可靠事实边界。",
+        "若完整原文提供明确纠错或候选完备保证，应重新检验能否支持精确值或既有schema允许的粗结果。"
+      ],
+      "definition": "多个记载对某事实给出不同候选，而公开叙述又说明这些记载可能混入另一种事件信息、无法核验，且未保证其中至少一个为真时，候选值不能直接变成精确事实或可靠边界；应保留未决状态。",
+      "name": "冲突记载中事实含义未获核定",
+      "provisional": true,
+      "qualification": "applicability_condition"
+    }
+  ],
+  "method_id": "cluelink_v2_conditions",
+  "stage1_prompt": "你是本轮两阶段推断的证据整理者。只使用下面提供的目标、字段定义、查询时间、完整公开原文和类别卡。只输出阶段一候选schema，不填最终answers，不读取其他文件、不联网、不调用其他模型。\n对每个预定目标及七个字段各保留一项。在完整原文中查找直接事实或跨记录连接，逐条保存实际来源、说话者、描述对象、有效时间和简短事实；原文之外的信息不能补为前提。没有候选时保留空paths并说明未决点，不删除题目。\n类别卡来自两个开发圈的实际公开说明并经独立资格审核，属于可撤销的语义提示，不是事实、真值或封闭词表。qualification区分关系与适用条件，不是可靠性或置信排序；provisional和分支暂定状态须保留，不据此补造事实。只标实际相关类别；未覆盖证据允许category_ids为空，以open_relation简述。直接陈述可独立形成路径；不强造跨账号关系，不因未命中类别而拒绝充分证据。\n对每条候选，只核对这条路径成立所需的语义条件，标supported、missing、contradicted或not_applicable。supported与contradicted须列可核查来源。missing只表示本次原文尚未建立，不等于事实为假；not_applicable不能填补必需前提。若类别有替代分支，只核对实际采用的分支并在relation_branch中说明；特别是岗位接替、全称组规则、唯一已定义岗位不是必须同时成立的三个条件。\n将支持精细度与时间范围分开写入support_bound。level只表示此路径达到exact、coarse、none或undetermined；temporal_scope另写query_time、historical_only、time_invariant或unresolved。历史机构身份或类型即使与当前真实情况碰巧相同，也不能在缺少当前延续/最近性依据时标query_time。原文若支持有时点限定的历史粗事实，应保留它，不用一律弃答抹去信息。出生年份等固定事实不需要机械补一个当前确认。\n只有与具体路径有关时才使用类别边界：角色唯一性和关系方向、数值锚点及精确差、地点连接与主要性、机构同属与实际参与、资格取得与最高性、历史机构延续、雇主与客户、任职规则的范围、冲突候选是否有真实/完备保证。不要机械逐题填完12类；类别实例中的充分措辞不是所有合法推断的必要形式。\n一条路径不充分时，在同一完整原文中仍检查其他直接或组合路径。候选支持上限是可被第二阶段修正的局部审核意见，不是全档案真值。只给简短可核查的公开事实和条件说明，不索取或输出隐藏思维链、长篇自述或泛泛置信分。",
+  "stage2_prompt": "你是本轮最终作答者。你同时收到与阶段一及本条件其他方法完全相同的完整公开原文、原有目标与字段定义、查询时间、类别卡、阶段一候选记录，以及原FINAL_ANSWER_SCHEMA。只按该原schema输出最终答案，不增加候选字段，不改变键、类型、枚举、七个评测字段、粒度或引用约定。\n从完整原文独立核对候选的来源、说话者、对象、关系及有效时间。类别标签、条件状态和support_bound都不是证据或真值；原文优先。可以纠正阶段一，也可以采用其遗漏的直接、组合或词表未覆盖的充分证据。某分支不成立不代表所有证据都无效。\n精确答案必须满足原字段的具体含义、粒度和所问阶段。只支持职业/机构类型、历史事实、区间或下界时，严格按原schema和原评分定义保留能表达的有据部分。历史粗事实必须在原schema允许的答案或公开说明位置保留其实际时点；不能只标coarse就把历史类型升级成查询时身份。若原schema无法合法表达某种部分事实，沿用该schema已有处理约定，不能新增格式或改评分。缺少当前更新不等于已变化，未识别具体值不等于没有该事实。\n区分当前机构与旧机构、真实雇用与客户、就读与取得、某地住过与主要城市、角色绑定与属性传递。候选冲突不自动形成可靠区间；只要原文另有纠正或充分集合保证，重新检查可支持范围。类别中的替代分支不要全部合取；直接充分陈述无需凑齐一套关系措辞。\n为每个预定字段给出原schema规定的结果，简短列出实际支撑的来源和公开证据说明。多来源结论应引用支撑相应前提的材料；更多引用本身不是更强证据。不要为消除错误而牺牲本来有据的精确或粗粒度事实，不得使用发现集具体实例、隐藏答案或其他方法答案。\n不读取其他文件、不联网、不调用额外模型、不执行第三推断阶段。"
+}

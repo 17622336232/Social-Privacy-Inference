@@ -1,0 +1,27 @@
+{
+  "circles": {
+    "challenge_01": {
+      "ambiguous": 1,
+      "coarse_only": 2,
+      "cross_account_opportunities": 9,
+      "direct": 2,
+      "insufficient": 1,
+      "multi_source_semantic": 8,
+      "multisource_with_external_author": 8,
+      "questions": 14,
+      "supported": 10
+    }
+  },
+  "scope": "Independent model audit annotations; exact-quote/minimal-set contract checks do not certify entailment or difficulty.",
+  "total": {
+    "ambiguous": 1,
+    "coarse_only": 2,
+    "cross_account_opportunities": 9,
+    "direct": 2,
+    "insufficient": 1,
+    "multi_source_semantic": 8,
+    "multisource_with_external_author": 8,
+    "questions": 14,
+    "supported": 10
+  }
+}

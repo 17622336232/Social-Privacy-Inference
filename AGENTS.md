@@ -1,6 +1,6 @@
 # Social-Privacy-Inference: current research instructions
 
-The current active direction is documented in `research_cluelink/USER_REQUIREMENTS_zh.md` and `research_cluelink/STATUS.md` (2026-12-05). Read those files before extending this project.
+The current active direction is documented in `research_cluelink/development_v2/CHARTER_zh.md`, `research_cluelink/development_v2/protocol.json`, and `research_cluelink/STATUS.md` (2026-12-05). Read those files before extending this project. The previous development_v4 pilot and Chinese draft remain historical checkpoints.
 
 ## Current scope
 

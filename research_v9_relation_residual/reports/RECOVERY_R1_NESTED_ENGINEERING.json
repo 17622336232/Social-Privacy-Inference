@@ -1,0 +1,20 @@
+{
+  "status": "PASSED_NESTED_ENGINEERING_CHECKS_NOT_ACTUAL_MODEL_RESULTS",
+  "tests": 3,
+  "command": "python -m unittest discover -s tests -p 'test_recovery_r1_scenario_development.py' -v",
+  "three_fixture_worlds": true,
+  "unique_core_fit_subsets": 35,
+  "outer_prediction_calls": 18,
+  "no_new_readers": true,
+  "tested": [
+    "two-world nested-evaluation rejection",
+    "actual/fixture origin separation before fitting",
+    "inner core and outer gate label exclusion, all six arms, exact cache reuse and complete candidate preservation"
+  ],
+  "source_raw_sha256": {
+    "src/run_recovery_r1_scenario_development.py": "d3897bbf048e319dfbbf8e648ae742e18d8645a330875e1bfa052bef93baec14",
+    "tests/test_recovery_r1_scenario_development.py": "15d9d5995806617b57182a64b992a811f52d0139fb1732f24c1b453441b124df"
+  },
+  "actual_fits": 0,
+  "twenty_pp_claim": false
+}

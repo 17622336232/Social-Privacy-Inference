@@ -1,0 +1,138 @@
+{
+  "schema_version": "r1-development-method-plan-1",
+  "study_id": "relation_residual_recovery_r1",
+  "status": "ROOT_REVIEWED_DEVELOPMENT_CANDIDATES_NOT_CONFIRMATION_RELEASE",
+  "reviewed_by": "/root",
+  "reviewed_at": "2026-12-04T05:31:02.455949+00:00",
+  "registration_raw_sha256": "bfb664ba54c79cc74385e1778e6752739cfd9b2f79a6305d455a785d96329607",
+  "reader_freeze_raw_sha256": "7d5652b71d8942117b8250fd6e2e41c239aefd02a8539a2a2afebcfbd3b41a0f",
+  "source_raw_sha256": {
+    "src/attribute_query_evaluation.py": "4ae7dc5808f620d3d6ca94fcb19d486aa661081b17aa5e41f1c3ed91648c84f2",
+    "src/attribute_query_v92.py": "feeec0b981a8319724622451b4fd0ca8f2c6e83e312c4352157ebae170c14877",
+    "src/corpus_audit.py": "701f04dcee0d1150998cf59545f112a7fa15decf1558ee05f08972f2ba198a8a",
+    "src/corpus_common.py": "71c6c10976ca94669751f393343075d7ab37e5518bc5d3cada20f7997f0be434",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f",
+    "src/corpus_v92_config.py": "bc1edb72d790b731b03da13cb5e7707d938a501da5274472180a3a2a6cef3021",
+    "src/corpus_world.py": "8aa6d6297078db2439bb37bf25aa245d4ce04c80af3d0d78634f62b361490987",
+    "src/prepare_v92_reader_sequence.py": "f867ecefd60915ee0a2a3d7542c555ee0f2274e2ea225c3c862eec06a12510ec",
+    "src/recovery_r1_evaluation.py": "f47083ca15d88635413ec4bfb57a5f9c3db27b189c45ea97106a3cbe0f94eaf2",
+    "src/recovery_r1_public_audit.py": "68f8832a9025486a60c855c29de4a16568ea6e06277abee6a0456a61390a7e71",
+    "src/run_recovery_r1_development.py": "95630ca86efe7accbcfa46e9cca847215371989e6ee40b475165623698b8da71",
+    "src/run_recovery_r1_scenario_development.py": "d3897bbf048e319dfbbf8e648ae742e18d8645a330875e1bfa052bef93baec14",
+    "src/scenario_residual_extension_r1.py": "8ac91b62be16a20e5ec120b0c152620402b7b148e13b8dfac56ccdfb5cdfa0e9",
+    "src/typed_temporal_residual_v92.py": "4e71f0c75a238e094dffab6e952d8ad0e80811cbc878e5b873ce89d57f8d32b9"
+  },
+  "original_modes": [
+    "full",
+    "calibration",
+    "no_relations",
+    "untyped",
+    "time_agnostic"
+  ],
+  "scenario_modes": {
+    "full_gate": {
+      "core_mode": "full",
+      "learn_gate": true
+    },
+    "fixed_q_mixture": {
+      "core_mode": "full",
+      "learn_gate": false
+    },
+    "calibration_gate": {
+      "core_mode": "calibration_only",
+      "learn_gate": true
+    },
+    "no_relations_gate": {
+      "core_mode": "no_relations",
+      "learn_gate": true
+    },
+    "untyped_gate": {
+      "core_mode": "untyped",
+      "learn_gate": true
+    },
+    "time_agnostic_gate": {
+      "core_mode": "time_agnostic",
+      "learn_gate": true
+    }
+  },
+  "core_configurations": {
+    "full": {
+      "mode": "full",
+      "smoothing_epsilon": 0.0001,
+      "ridge": 0.01,
+      "baseline_distance": 0.05,
+      "maximum_scenarios": 128,
+      "maxiter": 300,
+      "coefficient_bound": 4.0,
+      "marginal_prior_strength": 1.0
+    },
+    "calibration_only": {
+      "mode": "calibration_only",
+      "smoothing_epsilon": 0.0001,
+      "ridge": 0.01,
+      "baseline_distance": 0.05,
+      "maximum_scenarios": 128,
+      "maxiter": 300,
+      "coefficient_bound": 4.0,
+      "marginal_prior_strength": 1.0
+    },
+    "no_relations": {
+      "mode": "no_relations",
+      "smoothing_epsilon": 0.0001,
+      "ridge": 0.01,
+      "baseline_distance": 0.05,
+      "maximum_scenarios": 128,
+      "maxiter": 300,
+      "coefficient_bound": 4.0,
+      "marginal_prior_strength": 1.0
+    },
+    "untyped": {
+      "mode": "untyped",
+      "smoothing_epsilon": 0.0001,
+      "ridge": 0.01,
+      "baseline_distance": 0.05,
+      "maximum_scenarios": 128,
+      "maxiter": 300,
+      "coefficient_bound": 4.0,
+      "marginal_prior_strength": 1.0
+    },
+    "time_agnostic": {
+      "mode": "time_agnostic",
+      "smoothing_epsilon": 0.0001,
+      "ridge": 0.01,
+      "baseline_distance": 0.05,
+      "maximum_scenarios": 128,
+      "maxiter": 300,
+      "coefficient_bound": 4.0,
+      "marginal_prior_strength": 1.0
+    }
+  },
+  "scenario_configuration": {
+    "ridge": 0.1,
+    "baseline_distance": 0.05,
+    "gate_bound": 2.0,
+    "maxiter": 300,
+    "alpha_initializations": [
+      0.25,
+      0.75,
+      1.0
+    ],
+    "gate_features": [
+      "clipped_log_reader_mass",
+      "unresolved_remainder",
+      "evidence_field_coverage",
+      "baseline_evidence_agreement",
+      "unresolved_time_fraction",
+      "source_component_concentration"
+    ]
+  },
+  "baseline": "exact actual final strong GPT output",
+  "outer_evaluation": "Leave one entire development world out. Scenario gate needs >=3 complete actual worlds; each outer training world has an inner base model trained on only the remaining outer training worlds.",
+  "fixed_q_control": "gate_features=[]; same OOF supervision and scalar mixture",
+  "training_labels": "separate minimal query_id/truth_status/value; no audit strata or held-world labels passed to fit or predict",
+  "model_or_threshold_selected": false,
+  "actual_reader_results_seen_before_freeze": 0,
+  "actual_fits_before_freeze": 0,
+  "confirmation_unlocked": false,
+  "future_development_improvements": "Allowed only as separately saved prospective candidate revisions with all attempts retained; confirmation never retuned."
+}

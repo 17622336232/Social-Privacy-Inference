@@ -1,0 +1,126 @@
+{
+  "report_version": "recovery-r1-evaluation-engineering-1",
+  "date": "2026-12-04",
+  "status": "NEW_IMPLEMENTATIONS_ENGINEERING_VERIFIED_NOT_ACTUAL_EXPERIMENT_RESULTS",
+  "recovery_provenance": "Missing historical helper bytes were not recovered or reconstructed as historical identity. These are explicitly new source files using preserved original finalizer/scorer/residual engine.",
+  "new_source_and_contract_raw_sha256": {
+    "src/recovery_r1_public_audit.py": "68f8832a9025486a60c855c29de4a16568ea6e06277abee6a0456a61390a7e71",
+    "src/recovery_r1_evaluation.py": "f47083ca15d88635413ec4bfb57a5f9c3db27b189c45ea97106a3cbe0f94eaf2",
+    "src/run_recovery_r1_development.py": "95630ca86efe7accbcfa46e9cca847215371989e6ee40b475165623698b8da71",
+    "tests/test_recovery_r1_evaluation.py": "97d4c646ef2f2d16f21e1888fb0b36f85afa860cfce32a933e16710d4f7980d1",
+    "tests/test_run_recovery_r1_development.py": "ec9b3c15485574212b8822810cca8135d7bfaaf1546f3951749122ffb24e7030",
+    "design/recovery_r1/EVALUATION_CONTRACT.md": "2c314b6759e65e03a0a63b5664cf2b59b90aec96030bc75c0bd7628c29dd68bd"
+  },
+  "unchanged_reused_source_raw_sha256": {
+    "src/prepare_v92_reader_sequence.py": "f867ecefd60915ee0a2a3d7542c555ee0f2274e2ea225c3c862eec06a12510ec",
+    "src/attribute_query_v92.py": "feeec0b981a8319724622451b4fd0ca8f2c6e83e312c4352157ebae170c14877",
+    "src/typed_temporal_residual_v92.py": "4e71f0c75a238e094dffab6e952d8ad0e80811cbc878e5b873ce89d57f8d32b9",
+    "src/corpus_audit.py": "701f04dcee0d1150998cf59545f112a7fa15decf1558ee05f08972f2ba198a8a",
+    "src/corpus_materialize.py": "08b90d89c88e76522bdb3dc6f17ef6d0f72ada69dc0296c8f5a45ee15298929f"
+  },
+  "validation": {
+    "new_tests_passed": 20,
+    "inherited_boundary_tests_passed": 43,
+    "distinct_test_cases_passed": 63,
+    "suites": [
+      {
+        "command": "python -m unittest discover -s tests -p 'test_recovery_r1_evaluation.py' -v",
+        "tests": 11,
+        "status": "PASS",
+        "last_observed_test_seconds": 1.619
+      },
+      {
+        "command": "python -m unittest discover -s tests -p 'test_run_recovery_r1_development.py' -v",
+        "tests": 9,
+        "status": "PASS",
+        "last_observed_test_seconds": 4.293
+      },
+      {
+        "command": "python -m unittest discover -s tests -p 'test_prepare_v92_reader_sequence.py' -q",
+        "tests": 6,
+        "status": "PASS"
+      },
+      {
+        "command": "python -m unittest discover -s tests -p 'test_attribute_query_v92.py' -q",
+        "tests": 14,
+        "status": "PASS"
+      },
+      {
+        "command": "python -m unittest discover -s tests -p 'test_typed_temporal_residual_v92.py' -q",
+        "tests": 23,
+        "status": "PASS"
+      }
+    ],
+    "evidence_boundaries": [
+      "Complete 50 x 7 independent-cell structure, exact archive/source IDs and enums; missing cells are never filled.",
+      "Original unreviewed truth retained even when independent public candidate differs; strict minimal fit-label schema rejects audit extras.",
+      "Raw audit, receipt, seal, selection and registration/query-chain mismatches are rejected.",
+      "Published R1 seal schema replacement and exact extension fields are reconstructed explicitly, not treated as arbitrary metadata.",
+      "Absent public audit yields unavailable observability rather than fabricated no-evidence cells; five strata remain separate.",
+      "Unknown-label named emissions make all-emission precision undefined; top-1 repair, break and unknown-truth counts remain separate.",
+      "Actual revalidation invokes the unchanged actual three-stage finalizer and rejects engineering-fixture jobs.",
+      "Raw-byte tampering is rejected before finalization or fitting; assembly receipt equality does not ignore extra metadata.",
+      "Whole-world LOO fit spies verify only other-world minimal labels reach fit, and no evaluation audit/label fields enter prediction packets.",
+      "All five fixed arms execute; all retained candidate coefficients and identity fallback remain explicit on forced optimizer failure.",
+      "Invalid joins/runs retain failed attempt artifacts and refuse overwrite."
+    ],
+    "fixtures_are_handwritten": true,
+    "actual_authored_study_actors_counted_from_tests": 0,
+    "actual_model_executions_in_this_validation": 0,
+    "actual_r1_performance_results_in_this_report": 0
+  },
+  "interfaces": {
+    "public_audit": [
+      "public_audit_contract()",
+      "validate_public_audit_cells(audit_input, audit_output)"
+    ],
+    "join": [
+      "join_public_review(artifacts, input_raw_sha256, purpose=\"actual\")",
+      "join_files(paths, output_dir)"
+    ],
+    "development": [
+      "prepare_manifest(registration_path, world_path_specs, output_path)",
+      "run_manifest(manifest_path, output_dir)"
+    ],
+    "fixture_only": "run_engineering_fixture_loo(worlds, output_dir, maxiter=20)",
+    "manifest_schema": "recovery-r1-actual-development-manifest-1",
+    "join_input_roles": 15,
+    "manifest_artifact_roles_per_world": 26,
+    "actual_allowed_allocations": [
+      "r1_w01",
+      "r1_w02",
+      "r1_w03",
+      "r1_w04",
+      "r1_w05"
+    ],
+    "actual_world_count_range": [
+      2,
+      5
+    ],
+    "fixed_modes": [
+      "full",
+      "calibration",
+      "no_relations",
+      "untyped",
+      "time_agnostic"
+    ],
+    "calibration_engine_mode": "calibration_only",
+    "threshold_grid": [
+      0.0,
+      0.5,
+      0.7,
+      0.9,
+      0.95
+    ],
+    "example_and_commands": "design/recovery_r1/EVALUATION_CONTRACT.md"
+  },
+  "remaining_limits": [
+    "No positive end-to-end actual-reader run was possible or claimed in this task; actual R1 authors, independent audits and three-stage reader artifacts must be supplied.",
+    "Model configuration and receipts are retained declarations, not independent provider attestation or proof of semantic reading.",
+    "Mechanical validation does not certify public entailment, exhaustive observability, realism, true labels or author/auditor judgment quality.",
+    "The evaluation join revalidates the exact public audit and all seal-bound core receipts; the separate corpus selector rechecks complete underlying private-consistency/author artifacts.",
+    "This runner restores diagnostic five-arm LOO utility. It does not implement a new residual extension, dense C1 scoring, method/threshold selection or confirmation release.",
+    "Development scores, including favorable fixture behavior, cannot establish a held-out non-regression guarantee or a twenty-percentage-point study improvement.",
+    "No source, artifact or result was pushed by this task."
+  ]
+}

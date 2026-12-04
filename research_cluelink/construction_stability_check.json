@@ -1,0 +1,16 @@
+{
+  "changed_after_registration": [
+    "audit-driven versioned repair command",
+    "audit receipt and freeze integrity checks",
+    "preserve first audit output",
+    "count malformed concrete emissions in E without removing them from N",
+    "reverify stored response receipts while scoring",
+    "add ClueLink versus unstructured paired counts",
+    "Chinese execution guide and 7 boundary/integrity/scoring tests"
+  ],
+  "current_code_sha256": "e5adb042ca53a3fd59b65e36a985f82c7c44b3c047b7839ec742b223aedd0790",
+  "matched_files": 6,
+  "original_registration_code_sha256": "4635d8a2eebca80bd835621de989ea4f0f842be9de8aa46a9ed1bd9e65be5fdd",
+  "source": "local unexecuted setup fixture; not an experimental dataset selection",
+  "unchanged_protocol_blueprints_author_packets_target_manifest": true
+}

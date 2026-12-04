@@ -1,3 +1,11 @@
+## 2026-12-05：新 ClueLink 实际先导，语言生成完成
+
+- 新管线和固定协议已实现，7 项关键测试通过。
+- 两个新鲜作者会话实际完成 24 角色、216 条中文记录；已构建 4 目标 × 7 字段和 S0/S1/S2。
+- 正在进行独立语义审核，尚无本轮推断效果数字。
+- 中文执行说明已加入 research_cluelink/EXECUTION_GUIDE_zh.md。
+- 本轮只使用既有登录工具会话，没有新增付费 API 调用。
+
 # Cross-account clue inference — current work, 2026-12-05
 
 The active direction is now mechanism-directed synthetic data, open clue discovery and clue-assisted inference over fixed S0/S1/S2 dossiers. The user requests an actual small development pilot, a Chinese ACL-layout paper, a plain Chinese execution guide, and timely GitHub checkpoints. See [current requirements](research_cluelink/USER_REQUIREMENTS_zh.md) and [current status](research_cluelink/STATUS.md).

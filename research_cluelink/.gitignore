@@ -1,0 +1,5 @@
+# Raw development run directories are local. Publish only an explicitly audited
+# subset into a separate release directory; never add whole runs with git -f.
+runs/
+__pycache__/
+*.pyc

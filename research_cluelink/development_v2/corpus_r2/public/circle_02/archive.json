@@ -1,0 +1,690 @@
+{
+  "actors": [
+    {
+      "actor_id": "circle_02_a1",
+      "display_name": "温知弦",
+      "handle": "xiannianyin"
+    },
+    {
+      "actor_id": "circle_02_a2",
+      "display_name": "蒲庭舟",
+      "handle": "tingzhou_draws"
+    },
+    {
+      "actor_id": "circle_02_a3",
+      "display_name": "温砚",
+      "handle": "yan_and_wheels"
+    },
+    {
+      "actor_id": "circle_02_a4",
+      "display_name": "施亦朵",
+      "handle": "yiduo_sounds"
+    },
+    {
+      "actor_id": "circle_02_a5",
+      "display_name": "陶问汀",
+      "handle": "wenting_binds"
+    },
+    {
+      "actor_id": "circle_02_a6",
+      "display_name": "宓雪衡",
+      "handle": "xueheng_routes"
+    },
+    {
+      "actor_id": "circle_02_a7",
+      "display_name": "栾泊年",
+      "handle": "bonian_rooftop"
+    },
+    {
+      "actor_id": "circle_02_a8",
+      "display_name": "姜弥",
+      "handle": "jiangmi_paper"
+    }
+  ],
+  "archive_start": "2023-01-01T00:00:00Z",
+  "circle_id": "circle_02",
+  "fictional": true,
+  "query_time": "2026-11-30T23:59:59Z",
+  "records": [
+    {
+      "at": "2023-04-02T06:50:00Z",
+      "author_id": "circle_02_a7",
+      "host_actor_id": "circle_02_a7",
+      "parent_record_id": null,
+      "post_id": "circle_02_r001",
+      "record_id": "circle_02_r001",
+      "record_type": "post",
+      "text": "退休以后常去社区菜园转转，这批豆苗总算长起来了。这周分盆多出两盆，有没有人拿耐阴植物来换？装苗的纸盒底下打过孔，来拿时最好再套个袋子，别一路滴水。"
+    },
+    {
+      "at": "2023-06-18T14:00:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": null,
+      "post_id": "circle_02_r002",
+      "record_id": "circle_02_r002",
+      "record_type": "post",
+      "text": "以前住过的芦岑市槐纹街那处房子，家里搬走后已经好多年不住了。翻旧照片看见拐角那家芝麻薄饼店，再看如今的店面，窗框都换了颜色。有人知道还能不能买到那种薄饼吗？突然很想吃。"
+    },
+    {
+      "at": "2023-06-19T06:50:00Z",
+      "author_id": "circle_02_a3",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": "circle_02_r002",
+      "post_id": "circle_02_r002",
+      "record_id": "circle_02_r003",
+      "record_type": "comment",
+      "text": "先把照片扫描一份吧，翻来翻去也安心些。塑料封套要是粘住边角，千万别硬揭，宁可先留在里面。"
+    },
+    {
+      "at": "2023-06-20T08:30:00Z",
+      "author_id": "circle_02_a4",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": "circle_02_r002",
+      "post_id": "circle_02_r002",
+      "record_id": "circle_02_r004",
+      "record_type": "comment",
+      "text": "我最爱那圈烤得稍微焦一点的边！你先找找，真找到这家店了叫我，我们一起去尝尝。"
+    },
+    {
+      "at": "2023-07-02T09:50:00Z",
+      "author_id": "circle_02_a5",
+      "host_actor_id": "circle_02_a5",
+      "parent_record_id": null,
+      "post_id": "circle_02_r005",
+      "record_id": "circle_02_r005",
+      "record_type": "post",
+      "text": "蒲庭舟，清装订桌翻出了你2019年本科毕业作品册的试印页，还想留着吗？那年我负责装订，还去参加了你的本科毕业礼，没想到这几页一直压在这里。边上有道浅胶痕，我可以重裁一下再给你，不另收费啦。"
+    },
+    {
+      "at": "2023-08-21T09:10:00Z",
+      "author_id": "circle_02_a1",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": null,
+      "post_id": "circle_02_r006",
+      "record_id": "circle_02_r006",
+      "record_type": "post",
+      "text": "替我亲弟弟温砚整理家里的旧录音，听来听去都是闲谈和厨房里的响动。爸妈只有我们姐弟两个，这回当姐姐的先来收拾。装录音的旧塑料盒卡扣断了，谁有尺寸差不多的闲盒子？我量好发你看看。"
+    },
+    {
+      "at": "2023-08-22T08:00:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": "circle_02_r006",
+      "post_id": "circle_02_r006",
+      "record_id": "circle_02_r007",
+      "record_type": "comment",
+      "text": "我有个空饼干盒，要不要先量给你看？断掉的卡扣还在吗，也留着吧，说不定比划尺寸时能派上用场。"
+    },
+    {
+      "at": "2023-08-22T09:00:00Z",
+      "author_id": "circle_02_a3",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": "circle_02_r006",
+      "post_id": "circle_02_r006",
+      "record_id": "circle_02_r008",
+      "record_type": "comment",
+      "text": "姐，厨房那段先别删，里面可能有水烧开的声音。帮我留一份，我想再听听，别把它全当杂声清掉了。"
+    },
+    {
+      "at": "2023-08-23T07:00:00Z",
+      "author_id": "circle_02_a4",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": "circle_02_r006",
+      "post_id": "circle_02_r006",
+      "record_id": "circle_02_r009",
+      "record_type": "comment",
+      "text": "我这儿有几个旧磁带空盒，盒脊黄了点，卡扣都还好。你要是不嫌旧就拿去，正好让它们再装点东西。"
+    },
+    {
+      "at": "2023-10-14T07:25:00Z",
+      "author_id": "circle_02_a3",
+      "host_actor_id": "circle_02_a3",
+      "parent_record_id": null,
+      "post_id": "circle_02_r010",
+      "record_id": "circle_02_r010",
+      "record_type": "post",
+      "text": "生日翻出了出生证明，上面写着1993年。家里只有一个姐姐，她整整比我早出生四年，公历生日却同月同日，所以从小经常共用一个蛋糕，少洗一个盘子。今年想切小块些，给明天来店里取车的人留一点。"
+    },
+    {
+      "at": "2023-10-15T08:00:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a3",
+      "parent_record_id": "circle_02_r010",
+      "post_id": "circle_02_r010",
+      "record_id": "circle_02_r011",
+      "record_type": "comment",
+      "text": "说起出生年份，我旧游泳馆会员纸表写1996，后来的手抄通讯录却写1997。都不是身份证明，家里当年可能把登记年混进去了。现在又没原件可核，真判不了哪份对，生日优惠券我先不选了。"
+    },
+    {
+      "at": "2023-10-15T09:10:00Z",
+      "author_id": "circle_02_a3",
+      "host_actor_id": "circle_02_a3",
+      "parent_record_id": "circle_02_r011",
+      "post_id": "circle_02_r010",
+      "record_id": "circle_02_r012",
+      "record_type": "comment",
+      "text": "那就先空着呗，一张优惠券不值得你来回改资料，越填越乱。等下次拿到原件，再一起处理就好。"
+    },
+    {
+      "at": "2024-09-02T09:00:00Z",
+      "author_id": "circle_02_a4",
+      "host_actor_id": "circle_02_a4",
+      "parent_record_id": null,
+      "post_id": "circle_02_r013",
+      "record_id": "circle_02_r013",
+      "record_type": "post",
+      "text": "给老照片补个位置：这座蓝窗旧院是枕川市鹭埠巷17号，就是街坊说的施外婆的院子。门牌核过了，照片拍的确实是这里。相册背面当初只写了门牌，住过附近的老邻居想要扫描件的，来认一认。"
+    },
+    {
+      "at": "2024-09-03T07:00:00Z",
+      "author_id": "circle_02_a1",
+      "host_actor_id": "circle_02_a4",
+      "parent_record_id": "circle_02_r013",
+      "post_id": "circle_02_r013",
+      "record_id": "circle_02_r014",
+      "record_type": "comment",
+      "text": "这是我外婆家呀，能给我一张清晰扫描件吗？我从六岁生日后一直住到十五岁生日过后，才跟着妈妈搬走；那九年主要都住这里，没在别处长住。尤其想把窗边那株树留下来，照片里能看清就太好了。"
+    },
+    {
+      "at": "2024-09-03T08:10:00Z",
+      "author_id": "circle_02_a4",
+      "host_actor_id": "circle_02_a4",
+      "parent_record_id": "circle_02_r014",
+      "post_id": "circle_02_r013",
+      "record_id": "circle_02_r015",
+      "record_type": "comment",
+      "text": "找到了，有一张没裁掉树梢的，原图给你！还记得施外婆常把多做的米糕放在窗边，看见这扇窗又馋了。"
+    },
+    {
+      "at": "2024-11-08T15:00:00Z",
+      "author_id": "circle_02_a8",
+      "host_actor_id": "circle_02_a8",
+      "parent_record_id": null,
+      "post_id": "circle_02_r016",
+      "record_id": "circle_02_r016",
+      "record_type": "post",
+      "text": "终于收工。温知弦，你这次从2024年11月续到2025年4月底的六个月续聘，今天我经办完啦，合同雇主、工资和社保都是苇舟声音技术有限公司。还有你的不锈钢杯，忘在桌角了，下回见面还你。"
+    },
+    {
+      "at": "2024-12-15T08:20:00Z",
+      "author_id": "circle_02_a5",
+      "host_actor_id": "circle_02_a5",
+      "parent_record_id": null,
+      "post_id": "circle_02_r017",
+      "record_id": "circle_02_r017",
+      "record_type": "post",
+      "text": "给自己的毕业证做了个布面封套。茉汀开放大学的成人本科课程终于读完，也毕业啦，这回装进去的是我自己的证。深蓝布还余一小块，够做两张书签，有人想要吗？"
+    },
+    {
+      "at": "2024-12-16T07:40:00Z",
+      "author_id": "circle_02_a4",
+      "host_actor_id": "circle_02_a5",
+      "parent_record_id": "circle_02_r017",
+      "post_id": "circle_02_r017",
+      "record_id": "circle_02_r018",
+      "record_type": "comment",
+      "text": "恭喜问汀拿到本科毕业证！自己的证配自己做的封套，真好看。余布书签给我留一张吧，我喜欢这个蓝。"
+    },
+    {
+      "at": "2024-12-16T09:10:00Z",
+      "author_id": "circle_02_a5",
+      "host_actor_id": "circle_02_a5",
+      "parent_record_id": "circle_02_r018",
+      "post_id": "circle_02_r017",
+      "record_id": "circle_02_r019",
+      "record_type": "comment",
+      "text": "给你留一张！缝边用浅灰还是米白？你选个颜色，我动针之前先等你一句话。"
+    },
+    {
+      "at": "2025-02-23T08:00:00Z",
+      "author_id": "circle_02_a7",
+      "host_actor_id": "circle_02_a7",
+      "parent_record_id": null,
+      "post_id": "circle_02_r020",
+      "record_id": "circle_02_r020",
+      "record_type": "post",
+      "text": "收拾旧教案才发现，好多纸只写了一面，整本扔掉可惜。想把空白的裁成小便签，有朋友用得上吗？原来的订书钉怕有锈，我先拆干净再给大家。"
+    },
+    {
+      "at": "2025-02-24T07:10:00Z",
+      "author_id": "circle_02_a5",
+      "host_actor_id": "circle_02_a7",
+      "parent_record_id": "circle_02_r020",
+      "post_id": "circle_02_r020",
+      "record_id": "circle_02_r021",
+      "record_type": "comment",
+      "text": "裁好的纸可以交给我，给你装成一小本一小本的便签。拆钉子的时候底下垫块硬片，别把桌面戳出印子。"
+    },
+    {
+      "at": "2025-06-08T08:45:00Z",
+      "author_id": "circle_02_a3",
+      "host_actor_id": "circle_02_a3",
+      "parent_record_id": null,
+      "post_id": "circle_02_r022",
+      "record_id": "circle_02_r022",
+      "record_type": "post",
+      "text": "铺里这辆买菜自行车的货架修好了。木箱里再垫些纸卡，菜篮就没那么晃，不过各位载重前先查查刹车，别光顾着塞菜。我还多出两片防滑垫，熟朋友想试的给你留着。"
+    },
+    {
+      "at": "2025-06-09T07:30:00Z",
+      "author_id": "circle_02_a1",
+      "host_actor_id": "circle_02_a3",
+      "parent_record_id": "circle_02_r022",
+      "post_id": "circle_02_r022",
+      "record_id": "circle_02_r023",
+      "record_type": "comment",
+      "text": "给姐留一片防滑垫！我那车刹车也有点异响，想让你帮忙听听。等店里不忙我再过去，不挤你手头的活。"
+    },
+    {
+      "at": "2025-06-09T08:20:00Z",
+      "author_id": "circle_02_a5",
+      "host_actor_id": "circle_02_a3",
+      "parent_record_id": "circle_02_r022",
+      "post_id": "circle_02_r022",
+      "record_id": "circle_02_r024",
+      "record_type": "comment",
+      "text": "这样修完方便多了。我运纸会在箱角垫点布，风大再加一条绑带，不然一路上老惦记着后面的箱子。"
+    },
+    {
+      "at": "2025-07-19T11:30:00Z",
+      "author_id": "circle_02_a4",
+      "host_actor_id": "circle_02_a4",
+      "parent_record_id": null,
+      "post_id": "circle_02_r025",
+      "record_id": "circle_02_r025",
+      "record_type": "post",
+      "text": "这场雨把露天电影浇得没了准信，还不知道放不放。我带来的折叠椅和面包已经挪到屋檐下，大家还等一会儿吗？晚到的先把纸袋套好，吃的不用再买，面包在这儿。"
+    },
+    {
+      "at": "2025-07-20T06:40:00Z",
+      "author_id": "circle_02_a7",
+      "host_actor_id": "circle_02_a4",
+      "parent_record_id": "circle_02_r025",
+      "post_id": "circle_02_r025",
+      "record_id": "circle_02_r026",
+      "record_type": "comment",
+      "text": "椅子记得撑开晾干，尤其铰链那儿容易藏水。别急着收起来，省得下回坐上去，裤子先替你发现它还没干。"
+    },
+    {
+      "at": "2025-07-20T08:50:00Z",
+      "author_id": "circle_02_a6",
+      "host_actor_id": "circle_02_a4",
+      "parent_record_id": "circle_02_r025",
+      "post_id": "circle_02_r025",
+      "record_id": "circle_02_r027",
+      "record_type": "comment",
+      "text": "昨天大家蹲在屋檐下分面包，我倒觉得也挺好。我顺手带回两只没人认领的纸袋，是谁的？别回去找半天。"
+    },
+    {
+      "at": "2025-09-08T13:10:00Z",
+      "author_id": "circle_02_a6",
+      "host_actor_id": "circle_02_a6",
+      "parent_record_id": null,
+      "post_id": "circle_02_r028",
+      "record_id": "circle_02_r028",
+      "record_type": "post",
+      "text": "今天在素湾设计大学办完2025级非全日制城市服务设计硕士周末班的新生报到和学历学籍登记，忙得团团转。教室在蓝帆楼二层，打印机还临时缺纸。备用纸已经放进讲台抽屉，下次谁方便带根延长线？插座实在不够。"
+    },
+    {
+      "at": "2025-09-09T07:15:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a6",
+      "parent_record_id": "circle_02_r028",
+      "post_id": "circle_02_r028",
+      "record_id": "circle_02_r029",
+      "record_type": "comment",
+      "text": "同班报到的人来认领一下！昨天咱俩在同一个新生报到处注册了硕士学历学籍，我也是这届周末班的正式学生。打印机缺纸时，正好把我多带的那沓续上了，没白背过来。"
+    },
+    {
+      "at": "2025-09-09T08:05:00Z",
+      "author_id": "circle_02_a6",
+      "host_actor_id": "circle_02_a6",
+      "parent_record_id": "circle_02_r029",
+      "post_id": "circle_02_r028",
+      "record_id": "circle_02_r030",
+      "record_type": "comment",
+      "text": "多亏你那沓纸救急，不然还得等。下回延长线我来带，讲台抽屉剩下的纸我也顺手整理一下，拿起来方便。"
+    },
+    {
+      "at": "2025-09-10T12:15:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": null,
+      "post_id": "circle_02_r031",
+      "record_id": "circle_02_r031",
+      "record_type": "post",
+      "text": "这月正式注册了2025级周末班的城市服务设计硕士学历项目，报到和学籍登记全办好了，已经入学，不是试听、短训或仅拟录取。接下来双周末上课，第一堂课前先理袋子：想借个轻便饭盒和不占桌面的小台灯，课程草图装防水袋。"
+    },
+    {
+      "at": "2025-09-11T07:40:00Z",
+      "author_id": "circle_02_a1",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": "circle_02_r031",
+      "post_id": "circle_02_r031",
+      "record_id": "circle_02_r032",
+      "record_type": "comment",
+      "text": "我有盏夹灯可以借你，不过电源线短，拿之前先量量桌沿。我离开最后实际读过的那所艺术类高校后，一直没再开始学历教育，只体验过两次不建学籍的开放课。看你收拾上课的东西，也想起自己理书包的时候了。"
+    },
+    {
+      "at": "2025-09-11T09:00:00Z",
+      "author_id": "circle_02_a6",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": "circle_02_r031",
+      "post_id": "circle_02_r031",
+      "record_id": "circle_02_r033",
+      "record_type": "comment",
+      "text": "咱俩这届周末班的正式硕士学历学籍都办妥了，接下来就看怎么把桌面腾出来吧。我带延长线，你的饭盒最好放下层架子，不然摊开东西就没地方了。"
+    },
+    {
+      "at": "2026-02-16T11:20:00Z",
+      "author_id": "circle_02_a8",
+      "host_actor_id": "circle_02_a8",
+      "parent_record_id": null,
+      "post_id": "circle_02_r034",
+      "record_id": "circle_02_r034",
+      "record_type": "post",
+      "text": "二月换到沐折视觉设计有限公司做人事，办公室纸箱刚拆完，标签纸倒比要用的多一大截。想留两个结实箱子装冬衣，大家一般挑哪种？其余箱子附近朋友需要就拿去，别都堆在这里。"
+    },
+    {
+      "at": "2026-02-17T07:40:00Z",
+      "author_id": "circle_02_a7",
+      "host_actor_id": "circle_02_a8",
+      "parent_record_id": "circle_02_r034",
+      "post_id": "circle_02_r034",
+      "record_id": "circle_02_r035",
+      "record_type": "comment",
+      "text": "挑箱底最完整的两个留着，装衣服也踏实。旧标签先撕干净吧，免得下次找东西看着标签翻错箱子。"
+    },
+    {
+      "at": "2026-04-12T07:30:00Z",
+      "author_id": "circle_02_a6",
+      "host_actor_id": "circle_02_a6",
+      "parent_record_id": null,
+      "post_id": "circle_02_r036",
+      "record_id": "circle_02_r036",
+      "record_type": "post",
+      "text": "想约大家走一段有树荫的步道，再找地方野餐。薄坐垫和折叠水壶我带，吃的少拿些，别一路背得气喘。谁方便留意一下返程公交末班几点？这个可别走着走着忘了。"
+    },
+    {
+      "at": "2026-04-13T06:55:00Z",
+      "author_id": "circle_02_a8",
+      "host_actor_id": "circle_02_a6",
+      "parent_record_id": "circle_02_r036",
+      "post_id": "circle_02_r036",
+      "record_id": "circle_02_r037",
+      "record_type": "comment",
+      "text": "薄纸巾和垃圾袋我来带。水果别一口气切太多，天气一热不好放，够大家分一点就行，也省得背着沉。"
+    },
+    {
+      "at": "2026-04-13T08:00:00Z",
+      "author_id": "circle_02_a3",
+      "host_actor_id": "circle_02_a6",
+      "parent_record_id": "circle_02_r036",
+      "post_id": "circle_02_r036",
+      "record_id": "circle_02_r038",
+      "record_type": "comment",
+      "text": "集合处有没有不挡通道的地方能停自行车？我想骑过去，会带根短锁，尽量把车放妥当，别妨碍大家走路。"
+    },
+    {
+      "at": "2026-10-28T13:10:00Z",
+      "author_id": "circle_02_a3",
+      "host_actor_id": "circle_02_a3",
+      "parent_record_id": null,
+      "post_id": "circle_02_r039",
+      "record_id": "circle_02_r039",
+      "record_type": "post",
+      "text": "收到一整箱柿子，还偏硬，屋里实在摆不下这么多，谁来分一点？我想先挑几个试着晾柿饼，又怕绳结一紧把果柄勒坏，有没有人一起琢磨怎么挂？"
+    },
+    {
+      "at": "2026-10-29T08:00:00Z",
+      "author_id": "circle_02_a4",
+      "host_actor_id": "circle_02_a3",
+      "parent_record_id": "circle_02_r039",
+      "post_id": "circle_02_r039",
+      "record_id": "circle_02_r040",
+      "record_type": "comment",
+      "text": "先把有伤的挑出来，别都混在箱里。我可以拿几个做甜品，不过整箱可接不住，我家也没那么多地方放。"
+    },
+    {
+      "at": "2026-10-29T09:30:00Z",
+      "author_id": "circle_02_a1",
+      "host_actor_id": "circle_02_a3",
+      "parent_record_id": "circle_02_r039",
+      "post_id": "circle_02_r039",
+      "record_id": "circle_02_r041",
+      "record_type": "comment",
+      "text": "我拿四个，给你腾点位置。那些还硬的别往纸袋里一封就忘了，放在能想起来看一眼的地方吧。"
+    },
+    {
+      "at": "2026-11-04T10:20:00Z",
+      "author_id": "circle_02_a1",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": null,
+      "post_id": "circle_02_r042",
+      "record_id": "circle_02_r042",
+      "record_type": "post",
+      "text": "原想工作日去拿砂锅，看来得请你留到周末了。五月起我一直在旧声组做一线，全职每周五天，主要收入就靠这份工作；刚确认的十一月排班排到月底，岗位也没轮换。最近在岚屿展览馆驻场，它只是项目客户。见面咱们约周末吧。"
+    },
+    {
+      "at": "2026-11-05T08:10:00Z",
+      "author_id": "circle_02_a5",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": "circle_02_r042",
+      "post_id": "circle_02_r042",
+      "record_id": "circle_02_r043",
+      "record_type": "comment",
+      "text": "砂锅给你留好了，周末来取完全可以，别赶。锅盖下面我垫了层纸，拿的时候托一下，别让盖子滑下来。"
+    },
+    {
+      "at": "2026-11-06T10:00:00Z",
+      "author_id": "circle_02_a6",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": "circle_02_r042",
+      "post_id": "circle_02_r042",
+      "record_id": "circle_02_r044",
+      "record_type": "comment",
+      "text": "我也想约周末。听说那家面包店要排好久，这次先跳过吧，我带两片吐司来，别把见面时间全用在排队上。"
+    },
+    {
+      "at": "2026-11-08T10:10:00Z",
+      "author_id": "circle_02_a4",
+      "host_actor_id": "circle_02_a4",
+      "parent_record_id": null,
+      "post_id": "circle_02_r045",
+      "record_id": "circle_02_r045",
+      "record_type": "post",
+      "text": "最近录音、剪辑、修复的材料又混着发了，提醒一下：旧声组一线全是音频修复师，只做历史声音材料的降噪、去爆音、断点修补；录音、剪辑、配乐和最终复核各归其他组。五月以来到本期交付都这样，没有混岗或轮岗。请别覆盖原始文件，压缩试听件另加个后缀，投递前看一眼。"
+    },
+    {
+      "at": "2026-11-10T07:10:00Z",
+      "author_id": "circle_02_a7",
+      "host_actor_id": "circle_02_a7",
+      "parent_record_id": null,
+      "post_id": "circle_02_r046",
+      "record_id": "circle_02_r046",
+      "record_type": "post",
+      "text": "今天去走了一遍茉汀市环线的石埠路站。东出口有坡道，出来就到带长凳的小广场，不用爬台阶。西出口还拦着临时围挡，推小车的邻居先走东侧，省得绕回去。"
+    },
+    {
+      "at": "2026-11-12T08:45:00Z",
+      "author_id": "circle_02_a8",
+      "host_actor_id": "circle_02_a8",
+      "parent_record_id": null,
+      "post_id": "circle_02_r047",
+      "record_id": "circle_02_r047",
+      "record_type": "post",
+      "text": "本月派驻和继续教育的报销资料又在返工：有表格把客户单位填成劳动合同单位，还有把在读学历勾成已经毕业的。发资料前麻烦对一下原始记录，图片别压到字都看不清。表格问题可以留言简单确认，具体票据我另外收。"
+    },
+    {
+      "at": "2026-11-13T07:20:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a8",
+      "parent_record_id": "circle_02_r047",
+      "post_id": "circle_02_r047",
+      "record_id": "circle_02_r048",
+      "record_type": "comment",
+      "text": "我那张把正在读的硕士勾成已取得了，麻烦改回来。到这个月，我完成的最高学历还是2019年毕业礼时取得的那一层，之后没有完成过更高层次的学历。现在这个硕士还在读，没毕业。"
+    },
+    {
+      "at": "2026-11-13T09:10:00Z",
+      "author_id": "circle_02_a1",
+      "host_actor_id": "circle_02_a8",
+      "parent_record_id": "circle_02_r047",
+      "post_id": "circle_02_r047",
+      "record_id": "circle_02_r049",
+      "record_type": "comment",
+      "text": "姜弥，我目前实际雇主还是你2024年11月经办那次续聘的同一家公司，之后每次续签都留在那儿，没换过劳动关系。本月工资和社保仍由它承担，也是我现在唯一的主要雇主，岚屿展览馆只是项目客户。那几张模糊凭据我重扫，晚些交清晰版。"
+    },
+    {
+      "at": "2026-11-13T10:00:00Z",
+      "author_id": "circle_02_a8",
+      "host_actor_id": "circle_02_a8",
+      "parent_record_id": "circle_02_r049",
+      "post_id": "circle_02_r047",
+      "record_id": "circle_02_r050",
+      "record_type": "comment",
+      "text": "重扫时记得把每页四个角都留全，顺序照纸票排就行。这样看得清也对得上，不用再为缺个边角补拍一轮。"
+    },
+    {
+      "at": "2026-11-14T10:30:00Z",
+      "author_id": "circle_02_a6",
+      "host_actor_id": "circle_02_a6",
+      "parent_record_id": null,
+      "post_id": "circle_02_r051",
+      "record_id": "circle_02_r051",
+      "record_type": "post",
+      "text": "循迹二期的数据接口我这边告一段落，交接时再对一下：现场设计岗只有一人，就是公共空间导视设计师，管标识位置、命名层级、方向箭头和无障碍寻路规则，不接广告平面图或施工，一期到二期职责没变。改过的数据文件请标版本，免得现场印出旧箭头。问题周一集中提就好。"
+    },
+    {
+      "at": "2026-11-16T09:40:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": null,
+      "post_id": "circle_02_r052",
+      "record_id": "circle_02_r052",
+      "record_type": "post",
+      "text": "循迹二期快交付了，谁有防眩台灯借我试试样张？灯下一照老反光。这周实在抽不开身，三月起现场设计岗一直是我负责，十一月底也不调岗，每周五天全职，主要收入就靠它。客户来访胸卡还跟员工日常通行卡混到一起，报销和调休也得找人事核对。"
+    },
+    {
+      "at": "2026-11-17T08:00:00Z",
+      "author_id": "circle_02_a5",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": "circle_02_r052",
+      "post_id": "circle_02_r052",
+      "record_id": "circle_02_r053",
+      "record_type": "comment",
+      "text": "我有防眩灯，可以借你，回头给你送过去。要比较的样张先平放着吧，别卷进筒里，拿出来还得等它摊平。"
+    },
+    {
+      "at": "2026-11-18T07:40:00Z",
+      "author_id": "circle_02_a7",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": "circle_02_r052",
+      "post_id": "circle_02_r052",
+      "record_id": "circle_02_r054",
+      "record_type": "comment",
+      "text": "我还有条旧灯带，如果只是想比较暖色和白色的光，也可以临时带过去试试，看你需不需要。"
+    },
+    {
+      "at": "2026-11-18T10:25:00Z",
+      "author_id": "circle_02_a8",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": "circle_02_r052",
+      "post_id": "circle_02_r052",
+      "record_id": "circle_02_r055",
+      "record_type": "comment",
+      "text": "庭舟，我核过你的记录了：从今年三月正式入职到现在，实际雇佣你的始终是沐折视觉设计有限公司，劳动合同、工资和社保都在这家，也是你目前唯一的主要雇主。客户胸卡不会改变劳动关系。十一月调休已经在公司记录里给你补好啦。"
+    },
+    {
+      "at": "2026-11-21T08:30:00Z",
+      "author_id": "circle_02_a1",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": null,
+      "post_id": "circle_02_r056",
+      "record_id": "circle_02_r056",
+      "record_type": "post",
+      "text": "周末来吃砂锅饭吧，每人自带一只耐热碗！今年五月搬到雾津市后，我主要就住这儿，本月也还是长期住这里，除了短差，平日周末都回来，接下来一个月没搬家计划。要送盆栽的放心拿来，窗边能先放着。"
+    },
+    {
+      "at": "2026-11-22T06:30:00Z",
+      "author_id": "circle_02_a7",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": "circle_02_r056",
+      "post_id": "circle_02_r056",
+      "record_id": "circle_02_r057",
+      "record_type": "comment",
+      "text": "那我带一小盆耐阴的给你，先放窗边正合适。托盘能接一点水，可别装满，端起来一晃就漫出来了。"
+    },
+    {
+      "at": "2026-11-22T09:30:00Z",
+      "author_id": "circle_02_a8",
+      "host_actor_id": "circle_02_a1",
+      "parent_record_id": "circle_02_r056",
+      "post_id": "circle_02_r056",
+      "record_id": "circle_02_r058",
+      "record_type": "comment",
+      "text": "我来！带两只耐热碗，再拿块厚布垫着热锅。甜品还缺不缺？你先说一声，我好准备。"
+    },
+    {
+      "at": "2026-11-24T11:50:00Z",
+      "author_id": "circle_02_a5",
+      "host_actor_id": "circle_02_a5",
+      "parent_record_id": null,
+      "post_id": "circle_02_r059",
+      "record_id": "circle_02_r059",
+      "record_type": "post",
+      "text": "新开这罐胶把薄纸弄得直卷边，这几天想找朋友用废纸试试稀释比例。珍贵的书先别拿来，别跟着冒险。桌上有棉线和两种厚度的纸，来玩的话顺便缝一本小册也行。"
+    },
+    {
+      "at": "2026-11-25T07:20:00Z",
+      "author_id": "circle_02_a6",
+      "host_actor_id": "circle_02_a5",
+      "parent_record_id": "circle_02_r059",
+      "post_id": "circle_02_r059",
+      "record_id": "circle_02_r060",
+      "record_type": "comment",
+      "text": "我带几张废打印纸过去。每张背面先记一笔加了多少水吧，等晾完再比，不然一摞起来就分不清哪张是哪次的了。"
+    },
+    {
+      "at": "2026-11-25T08:10:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a2",
+      "parent_record_id": "circle_02_r033",
+      "post_id": "circle_02_r031",
+      "record_id": "circle_02_r061",
+      "record_type": "comment",
+      "text": "隔了一年多回来交代一下：我还在读咱们2025年一起报到的同一个硕士学历项目，从那次入学到本月没再开始任何别的学历教育，这个也还没毕业。借来的夹灯仍在用，饭盒倒坏了一个扣子，想找同款配上，有人见过吗？"
+    },
+    {
+      "at": "2026-11-25T09:40:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a5",
+      "parent_record_id": "circle_02_r059",
+      "post_id": "circle_02_r059",
+      "record_id": "circle_02_r062",
+      "record_type": "comment",
+      "text": "给我留一小段不容易散开的棉线吧，我想试着缝一本巴掌大的小册。大本的先不挑战，能把这小本缝齐就开心。"
+    },
+    {
+      "at": "2026-11-29T07:05:00Z",
+      "author_id": "circle_02_a2",
+      "host_actor_id": "circle_02_a7",
+      "parent_record_id": "circle_02_r046",
+      "post_id": "circle_02_r046",
+      "record_id": "circle_02_r063",
+      "record_type": "comment",
+      "text": "以后还按石埠路站旁那间租屋收件就行，我从今年六月起主要一直住这儿，平日周末通常都在这里睡，刚续租到2027年五月，仍是常住处。明年二月去雾津只是做两周短项目，之后还回来，不搬走。灯带已卷好装回盒里，我送回给你，还是和下一件包裹一起寄？"
+    },
+    {
+      "at": "2026-11-29T09:15:00Z",
+      "author_id": "circle_02_a7",
+      "host_actor_id": "circle_02_a7",
+      "parent_record_id": "circle_02_r063",
+      "post_id": "circle_02_r046",
+      "record_id": "circle_02_r064",
+      "record_type": "comment",
+      "text": "灯带不急着用，你先留着，别专门为这点东西跑一趟。下回散步碰见，再顺手带给我就好。"
+    }
+  ]
+}

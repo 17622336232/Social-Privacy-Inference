@@ -46,7 +46,9 @@ def make_packet(proto, dossiers, arm, stage, intermediate=None):
         if arm=='free_clues': instructions.append('你还获得前一阶段的自由线索。结合完整原文重新核对，可以否定中间线索或自行补充原文证据。')
         elif arm=='answer_revision': instructions.append('你还获得同配置模型对同一原文的首次答案。请独立全面复核，可保留、纠正或补充答案，特别检查遗漏的组合支持、错误归属、时间适用性和过度具体。完整原文都在下方，不受首答限制。')
         elif arm=='cluelink_v1': instructions.append('你还获得结构化候选。用完整原文核查人物、连接前提、时间与事实状态，处理冲突和重复来源。可以拒绝候选或补充原文证据；候选不是权威答案。')
-    job={'job_type':'isolated_reader','arm':arm,'stage':stage,'instructions':instructions,'field_definitions':proto['field_definitions'],
+    circles={t.rsplit('_a',1)[0] for t in targets}
+    if len(circles)!=1: raise ValueError('Reader packets must stay within one fictional circle')
+    job={'job_type':'isolated_reader','circle_id':next(iter(circles)),'arm':arm,'stage':stage,'instructions':instructions,'field_definitions':proto['field_definitions'],
          'target_ids':targets,'view':dossiers[0]['view'],'archive_start':dossiers[0]['archive_start'],'query_time':dossiers[0]['query_time'],
          'people':dossiers[0]['people'],'records':dossiers[0]['records'],'output_schema':schema,
          'input_policy':'Only records in this packet are visible evidence; no private or inferred author plan is provided.'}
@@ -76,7 +78,8 @@ def jobs(run):
       'prompts_sha256':hashlib.sha256(json.dumps(COMMON,ensure_ascii=False).encode()).hexdigest(),
       'jobs':{str(Path(x).relative_to(run)):p.sha(x) for x in out},'stage2_policy':'same full original text plus actual preceding output',
       'answer_revision_first_stage':'exact retained Direct output; one additional actual call, two logical stages',
-      'configuration':proto['reader_configuration'],'all_outputs_retained':True,'sampling_based_on_reader_errors':False})
+      'configuration':proto['reader_configuration'],'budget_unit':'fresh isolated inference stage/session; provider API request and token counts are not exposed',
+      'all_outputs_retained':True,'sampling_based_on_reader_errors':False})
     return {'jobs':out}
 
 def validate_output(job,obj):

@@ -386,7 +386,8 @@ def freeze(run, min_supported=10, min_multisource=6):
             raise ValueError(f"Research-suitability hold for {c}: {dict(counts)}")
     write(run / "reports/quality_report.json", q)
     files = [run / "protocol.json"]
-    if (run / "registration.json").exists(): files.append(run / "registration.json")
+    for optional in ["registration.json", "revision_manifest.json"]:
+        if (run / optional).exists(): files.append(run / optional)
     for folder in ["private/worlds", "private/latent_audits", "public", "views", "jobs/public_audit", "audits"]:
         files.extend(sorted((run / folder).rglob("*.json")))
     files.append(run / "reports/quality_report.json")

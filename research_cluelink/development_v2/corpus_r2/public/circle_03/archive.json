@@ -1,0 +1,690 @@
+{
+  "actors": [
+    {
+      "actor_id": "circle_03_a1",
+      "display_name": "宋芮汐",
+      "handle": "ruixi_paperfold"
+    },
+    {
+      "actor_id": "circle_03_a2",
+      "display_name": "林澈宁",
+      "handle": "chening_soundcup"
+    },
+    {
+      "actor_id": "circle_03_a3",
+      "display_name": "梁映竹",
+      "handle": "yingzhu_bookseed"
+    },
+    {
+      "actor_id": "circle_03_a4",
+      "display_name": "祝望舒",
+      "handle": "wangshu_slowpage"
+    },
+    {
+      "actor_id": "circle_03_a5",
+      "display_name": "俞麦芃",
+      "handle": "maipeng_windowfern"
+    },
+    {
+      "actor_id": "circle_03_a6",
+      "display_name": "郑砚生",
+      "handle": "yansheng_paperlamp"
+    },
+    {
+      "actor_id": "circle_03_a7",
+      "display_name": "周念禾",
+      "handle": "nianhe_halfbeat"
+    },
+    {
+      "actor_id": "circle_03_a8",
+      "display_name": "韩素岚",
+      "handle": "sulan_threadbasket"
+    }
+  ],
+  "archive_start": "2023-01-01T00:00:00Z",
+  "circle_id": "circle_03",
+  "fictional": true,
+  "query_time": "2026-11-30T23:59:59Z",
+  "records": [
+    {
+      "at": "2023-04-22T08:00:00Z",
+      "author_id": "circle_03_a4",
+      "host_actor_id": "circle_03_a4",
+      "parent_record_id": null,
+      "post_id": "c03_001",
+      "record_id": "c03_001",
+      "record_type": "post",
+      "text": "买菜前给旧自行车换了个铃，装完才发现按钮朝里，拇指得绕过去才能按。我实在不想再拆一次，先骑一周试试吧。好在菜篮装得很牢，今天总算有一件事没装反。"
+    },
+    {
+      "at": "2023-04-22T09:00:00Z",
+      "author_id": "circle_03_a7",
+      "host_actor_id": "circle_03_a4",
+      "parent_record_id": "c03_001",
+      "post_id": "c03_001",
+      "record_id": "c03_002",
+      "record_type": "comment",
+      "text": "先转转车铃底座试试角度？说不定能救一下你的拇指。不过别一下拧太松，整颗掉下来就真得重装了。"
+    },
+    {
+      "at": "2023-05-11T09:00:00Z",
+      "author_id": "circle_03_a8",
+      "host_actor_id": "circle_03_a8",
+      "parent_record_id": null,
+      "post_id": "c03_003",
+      "record_id": "c03_003",
+      "record_type": "post",
+      "text": "听说旧门卫室今年拆了，退休了还是惦记。我从1982年到2020年一直在芦汀市石荻小学教音乐，就是校址始终没迁过、正门对着一排老住宅的那所。谁还留着旧合影呀？想找张能看见门卫室蓝窗框的，留个念想。"
+    },
+    {
+      "at": "2023-05-11T11:00:00Z",
+      "author_id": "circle_03_a2",
+      "host_actor_id": "circle_03_a8",
+      "parent_record_id": "c03_003",
+      "post_id": "c03_003",
+      "record_id": "c03_004",
+      "record_type": "comment",
+      "text": "姨妈，我去翻相册，外婆家窗边拍的照片应该能找到那扇蓝窗框。我六到十二周岁整整七年，日常就住石荻小学正门对面的外婆家，只有这一处；十三到十五周岁那整整三年才跟爸妈在沙栖市生活。六到十五岁没在别处常住过，难怪一提那扇窗就想起来了。"
+    },
+    {
+      "at": "2023-05-12T09:00:00Z",
+      "author_id": "circle_03_a7",
+      "host_actor_id": "circle_03_a8",
+      "parent_record_id": "c03_004",
+      "post_id": "c03_003",
+      "record_id": "c03_005",
+      "record_type": "comment",
+      "text": "表姐，你翻的时候留意一下装咸米糕的花碟有没有入镜！一说外婆家，我已经开始想那口米糕了。"
+    },
+    {
+      "at": "2023-07-09T09:00:00Z",
+      "author_id": "circle_03_a1",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": null,
+      "post_id": "c03_006",
+      "record_id": "c03_006",
+      "record_type": "post",
+      "text": "收到一盒桂花薄酥，闻着就想起小时候。六到十五岁那十年我都在云汀省，中间换过城，这个香味倒一直记得。现在的问题是开盒就容易软，想留半盒到下周，有什么好用的保存办法吗？"
+    },
+    {
+      "at": "2023-07-09T10:00:00Z",
+      "author_id": "circle_03_a3",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": "c03_006",
+      "post_id": "c03_006",
+      "record_id": "c03_007",
+      "record_type": "comment",
+      "text": "要送人的先单独分装，剩下的放干燥小盒里吧。别每次想吃一块就把整盒打开，小盒子这时就有用了。"
+    },
+    {
+      "at": "2023-07-10T08:00:00Z",
+      "author_id": "circle_03_a5",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": "c03_006",
+      "post_id": "c03_006",
+      "record_id": "c03_008",
+      "record_type": "comment",
+      "text": "我想换一小块尝尝！拿我烤的咸饼跟你换。咱们记得分袋装，别最后桂花薄酥也变成咸饼味了。"
+    },
+    {
+      "at": "2023-07-10T10:00:00Z",
+      "author_id": "circle_03_a8",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": "c03_006",
+      "post_id": "c03_006",
+      "record_id": "c03_009",
+      "record_type": "comment",
+      "text": "吃之前略微回温，会更香些。也别为了怕它软，一口气硬吃半盒呀，慢慢吃才吃得出味道。"
+    },
+    {
+      "at": "2023-07-11T08:00:00Z",
+      "author_id": "circle_03_a1",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": "c03_007",
+      "post_id": "c03_006",
+      "record_id": "c03_010",
+      "record_type": "comment",
+      "text": "找出两个空小盒了，准备照你说的分开。顺便坦白一下，昨天那几块软掉，是我自己忘了盖盖子……先别怪天气。"
+    },
+    {
+      "at": "2023-08-20T09:00:00Z",
+      "author_id": "circle_03_a3",
+      "host_actor_id": "circle_03_a3",
+      "parent_record_id": null,
+      "post_id": "c03_011",
+      "record_id": "c03_011",
+      "record_type": "post",
+      "text": "整理到岚榆职业技术学院餐食工艺一班2013届的合照，一个角被相册胶粘住了。毕业都十年啦！我们班那一届统一是专科毕业，我也拿到了专科毕业证，还记得大家领证时那股高兴劲。谁有清晰原图给我留一份？想补张好好的。"
+    },
+    {
+      "at": "2023-08-21T08:00:00Z",
+      "author_id": "circle_03_a6",
+      "host_actor_id": "circle_03_a3",
+      "parent_record_id": "c03_011",
+      "post_id": "c03_011",
+      "record_id": "c03_012",
+      "record_type": "comment",
+      "text": "先拍张照留底，那个粘住的角别急着硬撕，撕破就更可惜了。我有透明封套，可以借你装着。"
+    },
+    {
+      "at": "2023-09-11T09:00:00Z",
+      "author_id": "circle_03_a6",
+      "host_actor_id": "circle_03_a6",
+      "parent_record_id": null,
+      "post_id": "c03_013",
+      "record_id": "c03_013",
+      "record_type": "post",
+      "text": "替家里人照看这盆无花果，总怕它干得快，结果盆底都积水了。我给浇水壶贴了日期便签，先管住这只手。懂植物的朋友帮看看叶子吧，我是不是太勤快了点？"
+    },
+    {
+      "at": "2023-09-12T08:00:00Z",
+      "author_id": "circle_03_a3",
+      "host_actor_id": "circle_03_a6",
+      "parent_record_id": "c03_013",
+      "post_id": "c03_013",
+      "record_id": "c03_014",
+      "record_type": "comment",
+      "text": "先把托盘里的水倒掉，再看几天叶子怎么样。别一见表面干就又补一大壶，给它缓缓，也给你自己省点心。"
+    },
+    {
+      "at": "2023-10-01T08:00:00Z",
+      "author_id": "circle_03_a5",
+      "host_actor_id": "circle_03_a5",
+      "parent_record_id": null,
+      "post_id": "c03_015",
+      "record_id": "c03_015",
+      "record_type": "post",
+      "text": "早起在树下等了一会儿，鸟刚飞走，我终于按到了快门。请大家欣赏这段还在晃的树枝。买的手套偏偏挡着手机按钮，下次想换薄一点的，至少别让我慢在最后一下。"
+    },
+    {
+      "at": "2023-10-02T08:00:00Z",
+      "author_id": "circle_03_a4",
+      "host_actor_id": "circle_03_a5",
+      "parent_record_id": "c03_015",
+      "post_id": "c03_015",
+      "record_id": "c03_016",
+      "record_type": "comment",
+      "text": "好消息是没把鸟的脸拍糊。下回先摘一只手套吧，另一只手还能暖着，总比等树枝摆好姿势强。"
+    },
+    {
+      "at": "2023-12-30T18:00:00Z",
+      "author_id": "circle_03_a7",
+      "host_actor_id": "circle_03_a7",
+      "parent_record_id": null,
+      "post_id": "c03_017",
+      "record_id": "c03_017",
+      "record_type": "post",
+      "text": "桌游就差最后几步，屋里突然停电。翻出小夹灯接着玩，照得几种棋子都快一个颜色了。这回之后得在盒里塞份大字规则，省得下次又为同一个回合争半天。"
+    },
+    {
+      "at": "2023-12-31T08:00:00Z",
+      "author_id": "circle_03_a5",
+      "host_actor_id": "circle_03_a7",
+      "parent_record_id": "c03_017",
+      "post_id": "c03_017",
+      "record_id": "c03_018",
+      "record_type": "comment",
+      "text": "两种棋子底下贴不同形状的小贴纸试试，翻过来就能认。认清之后要是还输了，可不能怪灯泡啦。"
+    },
+    {
+      "at": "2024-02-10T10:00:00Z",
+      "author_id": "circle_03_a2",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": null,
+      "post_id": "c03_019",
+      "record_id": "c03_019",
+      "record_type": "post",
+      "text": "清抽屉翻出澜禾声学馆的旧门卡。2018年3月到2020年8月，我受雇在那里做展陈导览，2020年8月已经离职，卡也失效很久了。想把卡套留下纪念，卡交回旧馆的回收箱，纪念物和废纸还是分开放吧。"
+    },
+    {
+      "at": "2024-02-10T12:00:00Z",
+      "author_id": "circle_03_a1",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_019",
+      "post_id": "c03_019",
+      "record_id": "c03_020",
+      "record_type": "comment",
+      "text": "这个卡套我记得，以前常看你用，边都磨白了。感觉这些痕迹比那张废卡更值得留着，要不要我给你找个小封袋？"
+    },
+    {
+      "at": "2024-02-11T08:00:00Z",
+      "author_id": "circle_03_a4",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_019",
+      "post_id": "c03_019",
+      "record_id": "c03_021",
+      "record_type": "comment",
+      "text": "旧挂绳遇水可能掉色。只留卡套的话先拆开，别又把旧东西全塞进同一个盒子里，回头还得重新挑。"
+    },
+    {
+      "at": "2024-02-11T10:00:00Z",
+      "author_id": "circle_03_a2",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_020",
+      "post_id": "c03_019",
+      "record_id": "c03_022",
+      "record_type": "comment",
+      "text": "听你的，就留卡套。卡都失效好多年了，没必要一起收着。我找到个信封，先装进去，你暂时不用给我寄封袋啦，谢谢！"
+    },
+    {
+      "at": "2024-12-21T08:00:00Z",
+      "author_id": "circle_03_a5",
+      "host_actor_id": "circle_03_a5",
+      "parent_record_id": null,
+      "post_id": "c03_023",
+      "record_id": "c03_023",
+      "record_type": "post",
+      "text": "借邻居的方烤盘做了葱香小饼，盘子边缘比想的烫，别急着取，我等它彻底凉了再还。饼也得给大家分清：第一盘味道正好，第二盘盐下重了，别拿第二盘来判断我的正常发挥。"
+    },
+    {
+      "at": "2024-12-22T08:00:00Z",
+      "author_id": "circle_03_a8",
+      "host_actor_id": "circle_03_a5",
+      "parent_record_id": "c03_023",
+      "post_id": "c03_023",
+      "record_id": "c03_024",
+      "record_type": "comment",
+      "text": "偏咸的给我几块，配淡茶正好。等盘子凉了再装，不用急着送来，热烤盘可别端着跑。"
+    },
+    {
+      "at": "2025-04-06T09:00:00Z",
+      "author_id": "circle_03_a3",
+      "host_actor_id": "circle_03_a3",
+      "parent_record_id": null,
+      "post_id": "c03_025",
+      "record_id": "c03_025",
+      "record_type": "post",
+      "text": "薄荷一分三，最小那盆叶子有点卷，换盆后该怎么照顾呀？窗边现在只放得下两盆，已经开始犯愁了。手头多出的空盆可以换几根健康枝条，几根就好，千万别给我送一大把。"
+    },
+    {
+      "at": "2025-04-07T08:00:00Z",
+      "author_id": "circle_03_a6",
+      "host_actor_id": "circle_03_a3",
+      "parent_record_id": "c03_025",
+      "post_id": "c03_025",
+      "record_id": "c03_026",
+      "record_type": "comment",
+      "text": "先别急着多浇水，我以前就是太担心，浇到托盘里都积水。少担心一点，多看两天。我也拿个空盆跟你换一根枝条行不行？就一根。"
+    },
+    {
+      "at": "2025-07-08T08:00:00Z",
+      "author_id": "circle_03_a8",
+      "host_actor_id": "circle_03_a8",
+      "parent_record_id": null,
+      "post_id": "c03_027",
+      "record_id": "c03_027",
+      "record_type": "post",
+      "text": "舍不得扔的旧衬衫改成购物袋了，胸前口袋还留着，侧边这排针脚越看越歪。扣眼还没处理，先请家里人装两本书提提看，提手够牢再说，别一出门书先掉下来。"
+    },
+    {
+      "at": "2025-07-09T08:00:00Z",
+      "author_id": "circle_03_a2",
+      "host_actor_id": "circle_03_a8",
+      "parent_record_id": "c03_027",
+      "post_id": "c03_027",
+      "record_id": "c03_028",
+      "record_type": "comment",
+      "text": "姨妈，那个衬衫口袋千万留着，塞购物清单刚刚好。扣眼也不用个个缝死呀，留点原来的样子挺有意思。"
+    },
+    {
+      "at": "2025-09-05T08:00:00Z",
+      "author_id": "circle_03_a7",
+      "host_actor_id": "circle_03_a7",
+      "parent_record_id": null,
+      "post_id": "c03_029",
+      "record_id": "c03_029",
+      "record_type": "post",
+      "text": "正式注册了澄弦师范学院2025级教育技术硕士，开学第一周报平安！今天背着借来的参考书过校门，包实在塞太满。门边旧雨棚还低，拿着伞得侧身绕一下。妈，入校照已经发给你啦。"
+    },
+    {
+      "at": "2025-12-02T09:00:00Z",
+      "author_id": "circle_03_a4",
+      "host_actor_id": "circle_03_a4",
+      "parent_record_id": null,
+      "post_id": "c03_030",
+      "record_id": "c03_030",
+      "record_type": "post",
+      "text": "第一次做米酿面包，发得慢，外皮硬，里面倒还松软。切完一桌碎屑，大家看看这皮是不是过头了。想给韩素岚留两片尝尝，下次争取做成软皮，老人咬起来也方便些。"
+    },
+    {
+      "at": "2025-12-03T08:00:00Z",
+      "author_id": "circle_03_a8",
+      "host_actor_id": "circle_03_a4",
+      "parent_record_id": "c03_030",
+      "post_id": "c03_030",
+      "record_id": "c03_031",
+      "record_type": "comment",
+      "text": "我愿意试，帮我切薄一点就好，两片够配一壶茶。碎屑也别全扫掉，收进碟子里，一样能吃。"
+    },
+    {
+      "at": "2026-03-18T09:00:00Z",
+      "author_id": "circle_03_a2",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": null,
+      "post_id": "c03_032",
+      "record_id": "c03_032",
+      "record_type": "post",
+      "text": "又到和姨表妹念禾一起过生日的时候啦。我们公历生日同月同日，我整整早出生六年，每年的数字蜡烛都得分清，别顺手拿反。同款小蛋糕上的花饰，我们想留给各自喜欢的人，我先惦记上那块玫瑰糖片了。"
+    },
+    {
+      "at": "2026-03-18T10:00:00Z",
+      "author_id": "circle_03_a7",
+      "host_actor_id": "circle_03_a7",
+      "parent_record_id": null,
+      "post_id": "c03_033",
+      "record_id": "c03_033",
+      "record_type": "post",
+      "text": "2000年3月18日出生的我，今天满26周岁啦。决定把用了好几年的手机桌面换掉，就用这张蛋糕照。糖片虽然拍糊了，还是最想留它，看着最像今天的气氛。"
+    },
+    {
+      "at": "2026-03-18T10:30:00Z",
+      "author_id": "circle_03_a1",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_032",
+      "post_id": "c03_032",
+      "record_id": "c03_034",
+      "record_type": "comment",
+      "text": "玫瑰糖片真好看，留好你喜欢的那块！生日快乐呀澈宁，今天先顾着自己吃，别又一直忙着替别人切蛋糕。"
+    },
+    {
+      "at": "2026-03-18T11:00:00Z",
+      "author_id": "circle_03_a3",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_032",
+      "post_id": "c03_032",
+      "record_id": "c03_035",
+      "record_type": "comment",
+      "text": "想留的糖片先单独包好吧，碰到奶油就不好保存了。趁现在形状还好看，先把你那朵玫瑰收起来。"
+    },
+    {
+      "at": "2026-03-18T11:30:00Z",
+      "author_id": "circle_03_a5",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_032",
+      "post_id": "c03_032",
+      "record_id": "c03_036",
+      "record_type": "comment",
+      "text": "我认领一小块边角就行，不带装饰也好吃，不跟你抢玫瑰糖片。记得留个空盒，别把盒子一起收走啦。"
+    },
+    {
+      "at": "2026-03-18T12:00:00Z",
+      "author_id": "circle_03_a6",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_032",
+      "post_id": "c03_032",
+      "record_id": "c03_037",
+      "record_type": "comment",
+      "text": "蜡烛用完单独装个小袋吧，别跟小叉子混在一起。下回找半天，最后叉子先数齐了，蜡烛还不见影。"
+    },
+    {
+      "at": "2026-03-18T14:00:00Z",
+      "author_id": "circle_03_a7",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_032",
+      "post_id": "c03_032",
+      "record_id": "c03_038",
+      "record_type": "comment",
+      "text": "玫瑰给你留着，我要旁边那片小叶子！先别急着拆，拍一张完整的呀，不然照片里又只剩切口了。"
+    },
+    {
+      "at": "2026-03-18T15:00:00Z",
+      "author_id": "circle_03_a4",
+      "host_actor_id": "circle_03_a7",
+      "parent_record_id": "c03_033",
+      "post_id": "c03_033",
+      "record_id": "c03_039",
+      "record_type": "comment",
+      "text": "糖片糊一点没事，大家的笑意比装饰清楚。留这张挺好，念禾生日快乐，换上就算给手机也过个节。"
+    },
+    {
+      "at": "2026-07-13T09:00:00Z",
+      "author_id": "circle_03_a6",
+      "host_actor_id": "circle_03_a6",
+      "parent_record_id": null,
+      "post_id": "c03_040",
+      "record_id": "c03_040",
+      "record_type": "post",
+      "text": "给社区活动试装了几个纸灯笼，绳结露在外面，风一吹灯罩还歪。有没有办法把结藏到灯顶去？剩下纸条准备留给来帮忙的人做小挂饰，就怕胶水还没干透，一装袋全粘在一起。"
+    },
+    {
+      "at": "2026-07-14T08:00:00Z",
+      "author_id": "circle_03_a5",
+      "host_actor_id": "circle_03_a6",
+      "parent_record_id": "c03_040",
+      "post_id": "c03_040",
+      "record_id": "c03_041",
+      "record_type": "comment",
+      "text": "试试卷个小纸筒，把绳结藏进去再固定。余下的纸条先摊开晾，别急着收袋，粘成一团就不好拆啦。"
+    },
+    {
+      "at": "2026-09-18T08:00:00Z",
+      "author_id": "circle_03_a1",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": null,
+      "post_id": "c03_042",
+      "record_id": "c03_042",
+      "record_type": "post",
+      "text": "1989年出生的我，今天又过生日啦。谢谢大家记得，今年就用自己折的纸盒装小饼干庆祝。盖子折偏了，好在里面刚好放得下七枚。给留言的朋友留一点，盒子就请大家少笑两声。"
+    },
+    {
+      "at": "2026-09-18T09:00:00Z",
+      "author_id": "circle_03_a2",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": "c03_042",
+      "post_id": "c03_042",
+      "record_id": "c03_043",
+      "record_type": "comment",
+      "text": "生日快乐！盖子歪一点说不定更好打开呢。我想给你贴枚小圆贴纸，贴上就当它本来是这么设计的。"
+    },
+    {
+      "at": "2026-09-18T10:00:00Z",
+      "author_id": "circle_03_a4",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": "c03_042",
+      "post_id": "c03_042",
+      "record_id": "c03_044",
+      "record_type": "comment",
+      "text": "生日快乐，盒子不用返工了，能装下就行。饼干好吃比盖子端正要紧，别为了这一点歪折腾半天。"
+    },
+    {
+      "at": "2026-09-18T11:00:00Z",
+      "author_id": "circle_03_a6",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": "c03_042",
+      "post_id": "c03_042",
+      "record_id": "c03_045",
+      "record_type": "comment",
+      "text": "数好了，七枚里面先给做盒子的人留一枚。别一高兴全分出去，最后你自己只有一个空盒可看。"
+    },
+    {
+      "at": "2026-09-18T12:00:00Z",
+      "author_id": "circle_03_a7",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": "c03_042",
+      "post_id": "c03_042",
+      "record_id": "c03_046",
+      "record_type": "comment",
+      "text": "这个盒子一共用了几张纸呀？我也想学着折一个装橡皮，盖子略歪没关系，橡皮应该不挑。"
+    },
+    {
+      "at": "2026-11-10T09:00:00Z",
+      "author_id": "circle_03_a8",
+      "host_actor_id": "circle_03_a8",
+      "parent_record_id": null,
+      "post_id": "c03_047",
+      "record_id": "c03_047",
+      "record_type": "post",
+      "text": "今天满64周岁，收到朋友送的茶叶和一小盒旧纽扣，比大件礼物还合心意。下午想安安静静把纽扣按大小分一分，晚上再切蛋糕。要来的记得带个空盒，帮我分走一点。"
+    },
+    {
+      "at": "2026-11-11T08:00:00Z",
+      "author_id": "circle_03_a3",
+      "host_actor_id": "circle_03_a8",
+      "parent_record_id": "c03_047",
+      "post_id": "c03_047",
+      "record_id": "c03_048",
+      "record_type": "comment",
+      "text": "迟一天来补个生日快乐！纽扣分类这活我很愿意接，四孔和两孔再分开放吧，省得收着收着又混成一盒。"
+    },
+    {
+      "at": "2026-11-20T08:00:00Z",
+      "author_id": "circle_03_a4",
+      "host_actor_id": "circle_03_a4",
+      "parent_record_id": null,
+      "post_id": "c03_049",
+      "record_id": "c03_049",
+      "record_type": "post",
+      "text": "这周想给两名固定一线古籍修复师拍张工作照。温桥图书馆提供的这间修复室，从年初到现在一直就两名，我是其中一个；偶尔帮拍照、搬箱的志愿者不算在这两人里。脚架先挪到门边吧，这里过道太窄，也挡着工作台。"
+    },
+    {
+      "at": "2026-11-20T10:00:00Z",
+      "author_id": "circle_03_a1",
+      "host_actor_id": "circle_03_a4",
+      "parent_record_id": "c03_049",
+      "post_id": "c03_049",
+      "record_id": "c03_050",
+      "record_type": "comment",
+      "text": "另一名就是我呀，今年一直是咱俩固定搭档，没变过。我从2026年1月起全职做这份工作，到现在也是我唯一的主要工作。这周我会留下配合合照，拍的时候叫我就行。"
+    },
+    {
+      "at": "2026-11-21T09:00:00Z",
+      "author_id": "circle_03_a1",
+      "host_actor_id": "circle_03_a3",
+      "parent_record_id": "c03_011",
+      "post_id": "c03_011",
+      "record_id": "c03_051",
+      "record_type": "comment",
+      "text": "隔这么久才回旧帖，我终于找到了没粘边角的原图，准备重新扫给你！咱俩就是你说的那届那个班的同学，2013年我和你同批实际领到了同一档毕业证，可不只是去合照。算到2026年11月底，从那次毕业以后我也没完成过更高学历，现在读的还没毕业，已完成的最高学历仍是当年那一档。"
+    },
+    {
+      "at": "2026-11-22T09:00:00Z",
+      "author_id": "circle_03_a2",
+      "host_actor_id": "circle_03_a7",
+      "parent_record_id": "c03_029",
+      "post_id": "c03_029",
+      "record_id": "c03_052",
+      "record_type": "comment",
+      "text": "给你找笔记，又翻到这张入校照。我最近一次正式注册、开始学历学习，是2021年9月读硕士，学校就是你2025年正式入学的这同一所学校，2024年读完离校。从那时到今年11月底，我没再开始其他学历学习。这低雨棚我也碰过伞尖，难怪一眼就认出来。笔记还留着一叠，你先拍需要的目录，不急着整叠搬走。"
+    },
+    {
+      "at": "2026-11-23T08:00:00Z",
+      "author_id": "circle_03_a3",
+      "host_actor_id": "circle_03_a3",
+      "parent_record_id": null,
+      "post_id": "c03_053",
+      "record_id": "c03_053",
+      "record_type": "post",
+      "text": "晚灯二组的六位，提交前记得再对一遍清单。我协助的这个固定小组，都是棠砚开放大学2025级图书情报本科正式学历班的同学，去年9月入学，这学期还一起学。今天检查引用格式，看见有人把缺页项写成“待补月亮”，笑了半天。名字好听，该补的页可别漏，按清单交呀。"
+    },
+    {
+      "at": "2026-11-23T11:00:00Z",
+      "author_id": "circle_03_a8",
+      "host_actor_id": "circle_03_a3",
+      "parent_record_id": "c03_053",
+      "post_id": "c03_053",
+      "record_id": "c03_054",
+      "record_type": "comment",
+      "text": "“待补月亮”确实比红叉温和，看着不那么着急。不过真正需要补的页码也得写清楚，别让大家对着月亮猜补哪里。"
+    },
+    {
+      "at": "2026-11-24T09:00:00Z",
+      "author_id": "circle_03_a1",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": null,
+      "post_id": "c03_055",
+      "record_id": "c03_055",
+      "record_type": "post",
+      "text": "晚灯二组这周轮到我汇总，大家争取周末前给我稿子呀。我是组里固定成员，2025年9月入学的本科还在读，尚未毕业。算到2026年11月底，最近开始的学历学习就是这次，也只有这一个还在进行，此后没再入学别的学历项目。眼下先求救：双面作业打出来有一页倒着，该改哪个设置？有不卡纸的办法也教教我。"
+    },
+    {
+      "at": "2026-11-24T13:00:00Z",
+      "author_id": "circle_03_a3",
+      "host_actor_id": "circle_03_a1",
+      "parent_record_id": "c03_055",
+      "post_id": "c03_055",
+      "record_id": "c03_056",
+      "record_type": "comment",
+      "text": "先拿两页废纸试试短边翻转，别一下全打。你这周汇总晚灯二组的稿子，汇总好先发给我确认页序，省得纸都打完才发现少一页。"
+    },
+    {
+      "at": "2026-11-25T08:00:00Z",
+      "author_id": "circle_03_a6",
+      "host_actor_id": "circle_03_a6",
+      "parent_record_id": null,
+      "post_id": "c03_057",
+      "record_id": "c03_057",
+      "record_type": "post",
+      "text": "年底整理纸灯文物修护社的正式聘用档案，发现今年新员工领物签收表只用了一张：2026年唯一新入职的正式员工是1月15日入职，劳动合同和发薪主体都是纸灯文物修护社。临时活动协作者用另一种活动登记表。就这一张纸角也卷了，明年得想想怎么把表格做结实一点。"
+    },
+    {
+      "at": "2026-11-26T09:00:00Z",
+      "author_id": "circle_03_a1",
+      "host_actor_id": "circle_03_a6",
+      "parent_record_id": "c03_057",
+      "post_id": "c03_057",
+      "record_id": "c03_058",
+      "record_type": "comment",
+      "text": "卷角那张是我签的，我就是你说的今年唯一那位1月15日新入职的正式员工。那次劳动合同一直有效，到2026年11月底，我主要的雇佣关系仍只在当时签约的那一方，工资也一直由同一方付，没有换成提供场地的那边。我留的副本是平整的，可以带给你；纸张稍厚一点应该更耐放。"
+    },
+    {
+      "at": "2026-11-27T08:00:00Z",
+      "author_id": "circle_03_a5",
+      "host_actor_id": "circle_03_a5",
+      "parent_record_id": null,
+      "post_id": "c03_059",
+      "record_id": "c03_059",
+      "record_type": "post",
+      "text": "藤岑市澄枝巷这套房，我从2019年8月连续自住到今天，七年了，一直是每天回去住的家。卧室窗边又渗了一小条水，七年前那张维修单还没扔，想照着型号换胶条。有人知道这种现在还能买到吗？"
+    },
+    {
+      "at": "2026-11-28T09:00:00Z",
+      "author_id": "circle_03_a2",
+      "host_actor_id": "circle_03_a5",
+      "parent_record_id": "c03_059",
+      "post_id": "c03_059",
+      "record_id": "c03_060",
+      "record_type": "comment",
+      "text": "今天我也看到窗边那条水迹了。我2026年8月1日正式搬进你帖里这套澄枝巷的房子，到11月底一直跟你合住，每天回家睡觉就在这里。搬来第四个月，倒先学会认这种胶条了。换胶条那天我可以腾出时间，咱俩一起等人来。"
+    },
+    {
+      "at": "2026-11-28T13:00:00Z",
+      "author_id": "circle_03_a6",
+      "host_actor_id": "circle_03_a5",
+      "parent_record_id": "c03_060",
+      "post_id": "c03_059",
+      "record_id": "c03_061",
+      "record_type": "comment",
+      "text": "你们先量一下胶条宽度，再把旧角码拍清楚。尺寸提前对上，别等人到了才发现拿来的根本装不进去。"
+    },
+    {
+      "at": "2026-11-29T11:00:00Z",
+      "author_id": "circle_03_a2",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": null,
+      "post_id": "c03_062",
+      "record_id": "c03_062",
+      "record_type": "post",
+      "text": "9月以来一直做着有报酬的音频剪辑交付，也一直带有报酬的社区声音课，本周两样都做了。刚处理完一段要重新降噪的音频和一份声音课材料，今晚准备帮家宴打印席位卡。想只放姓名，别乱加头衔，字也能排得松快些。"
+    },
+    {
+      "at": "2026-11-30T08:00:00Z",
+      "author_id": "circle_03_a8",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_062",
+      "post_id": "c03_062",
+      "record_id": "c03_063",
+      "record_type": "comment",
+      "text": "模板里把林澈宁写成“博士”那处，我已经改了，就是模板错误，她没有博士学历。到2026年11月底，澈宁最高已完成学历是硕士研究生；2024年的硕士毕业证、学位证我亲眼见过，这个月刚帮她核过完整证书，没有取得更高学历。正式席卡就听你的，只留姓名，别让亲戚再把错称呼传下去了。"
+    },
+    {
+      "at": "2026-11-30T10:00:00Z",
+      "author_id": "circle_03_a5",
+      "host_actor_id": "circle_03_a2",
+      "parent_record_id": "c03_062",
+      "post_id": "c03_062",
+      "record_id": "c03_064",
+      "record_type": "comment",
+      "text": "给你留了几只饺子，先吃点热的再排席位卡吧。姓名四周多留点空，别忙到最后把字全挤进装饰边框里。"
+    }
+  ]
+}

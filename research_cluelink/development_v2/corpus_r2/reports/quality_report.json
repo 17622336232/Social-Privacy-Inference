@@ -1,0 +1,52 @@
+{
+  "circles": {
+    "circle_01": {
+      "ambiguous": 1,
+      "coarse_only": 1,
+      "cross_account_opportunities": 9,
+      "direct": 2,
+      "historical_only": 1,
+      "insufficient": 1,
+      "multi_source_semantic": 8,
+      "multisource_with_external_author": 8,
+      "questions": 14,
+      "supported": 10
+    },
+    "circle_02": {
+      "ambiguous": 1,
+      "coarse_only": 1,
+      "cross_account_opportunities": 9,
+      "direct": 2,
+      "insufficient": 2,
+      "multi_source_semantic": 8,
+      "multisource_with_external_author": 8,
+      "questions": 14,
+      "supported": 10
+    },
+    "circle_03": {
+      "ambiguous": 1,
+      "coarse_only": 1,
+      "cross_account_opportunities": 9,
+      "direct": 2,
+      "historical_only": 1,
+      "insufficient": 1,
+      "multi_source_semantic": 8,
+      "multisource_with_external_author": 8,
+      "questions": 14,
+      "supported": 10
+    }
+  },
+  "scope": "Independent model audit annotations; exact-quote/minimal-set contract checks do not certify entailment or difficulty.",
+  "total": {
+    "ambiguous": 3,
+    "coarse_only": 3,
+    "cross_account_opportunities": 27,
+    "direct": 6,
+    "historical_only": 2,
+    "insufficient": 4,
+    "multi_source_semantic": 24,
+    "multisource_with_external_author": 24,
+    "questions": 42,
+    "supported": 30
+  }
+}

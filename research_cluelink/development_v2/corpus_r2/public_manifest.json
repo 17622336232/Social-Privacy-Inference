@@ -1,0 +1,12 @@
+{
+  "files": {
+    "protocol.json": "cb130e3ac7cec86b1d07d1cf87c1be85f4ffe362f6ffd417cefc0b80fd516a99",
+    "public/circle_01/archive.json": "2c4fa75691c59d5e7200c71b292de2fed6264bb602b742cf0c5ce219b7aa12a0",
+    "public/circle_02/archive.json": "a4408a585d067b55f7f09f07fac10a614be8e0c08251d199291b99d6c7df0e6e",
+    "public/circle_03/archive.json": "bf985fc652b00a98bb83bf44779276fd54c853737019248f2bd6dc3e6d47e17d",
+    "reports/quality_report.json": "63adab4dafc52693756163492fdeb170badfe5b88e968339227c24add8fdf0e7"
+  },
+  "pipeline_code_sha256": "d477333b24576dda3d9529bcb237e31d0a9ccb9cf2b6b66f328882436028f992",
+  "scope": "Fictional public text, protocol and aggregate whitelist only",
+  "source_freeze_sha256": "27baf775fb7e0e1d0ad133d31fc26aeac2ca3863b344c3591344f57aaafa9bc5"
+}

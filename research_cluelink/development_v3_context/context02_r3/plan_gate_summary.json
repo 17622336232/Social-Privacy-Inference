@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "cases": 12,
+  "passed_checks": 108,
+  "reviewed_facts": 64,
+  "distinct_binding_units": 4,
+  "audit_sha256": "90bb54f9102210816eb49db014ce676b9d1a33f02556b6531455d6ccf5099346",
+  "actual_packets": 0,
+  "actual_surface_records": 0,
+  "method_readers": 0,
+  "scope": "Pre-language plan gate only. Found sufficient sets4or5 are upper bounds; exact minima remain diagnostic uncertainty.",
+  "decision": "Eligible for actual local packet planning, followed by independent whole-packet audit before language."
+}

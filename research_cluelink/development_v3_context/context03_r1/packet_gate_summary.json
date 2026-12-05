@@ -1,0 +1,30 @@
+{
+  "revision_id": "context03_r1",
+  "same_world_not_independent_circle": true,
+  "status": "passed",
+  "actual_review_sessions": 1,
+  "fresh_context": true,
+  "review_output_sha256": "a351e640b89377e568768a72fbfcd5919d5883ef4864ae066669fed4b045e59f",
+  "coverage": {
+    "actors": 20,
+    "profile_fields": 140,
+    "life_history_events": 166,
+    "episodes": 64,
+    "source_facts": 242,
+    "packets": 8,
+    "record_permissions": 320
+  },
+  "checks": 48,
+  "passed_checks": 48,
+  "blocking": 0,
+  "notes": 7,
+  "surface_jobs_created": 8,
+  "surface_authorization": true,
+  "actual_surface_authors_started": 3,
+  "actual_surface_authors_complete_at_summary": 0,
+  "actual_public_text_records_at_summary": 0,
+  "actual_method_reader_stages": 0,
+  "interpretation": "Full permission review permits isolated actual writing; public support, naturalness, shortcut and method difficulty remain unmeasured. Original failed review is retained. The 11-leaf time revision changed no profile values or permitted facts.",
+  "model": "parent-inherited; exact serving ID, effort, token count and provider API requests not exposed",
+  "privacy": "Aggregate execution evidence only; no private profiles, permitted facts, hidden answers or raw review text."
+}

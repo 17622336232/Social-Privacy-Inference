@@ -50,6 +50,8 @@ Direct、自由两阶段、答案修订与v3四臂共享最终字段、原文、
 
 ## 文献依据
 
+执行注记（2026-12-05）：context01实际文字未通过构建门槛；context02首份计划也未通过。context02_r1已完成保持人物和真值不变的实际修订，正在独立计划审核。现行构建要求与冻结方法未因这些失败而改变。关于“支持集内部最小性”和“全档关键来源”的独立方法学建议及未来文字审核模板尚未登记启用，不追溯改写原失败。
+
 - LongMemEval，ICLR 2025，§3.2：将事实作为实际任务会话中的附带信息，并以人工筛改和证据核查保障质量；完整历史与证据会话诊断有助于分开寻找和理解。https://proceedings.iclr.cc/paper_files/paper/2025/file/d813d324dbf0598bbdc9c8e79740ed01-Paper-Conference.pdf
 - NoLiMa，ICML 2025：降低问题与证据的词面捷径，同时保持短上下文关联可解；不是无约束添加混淆。https://proceedings.mlr.press/v267/modarressi25a.html
 - LoCoMo，ACL 2024：人物、时间事件和记忆驱动长程交流；其人工质量保障不能由本轮模型审核自动替代。https://aclanthology.org/2024.acl-long.747/

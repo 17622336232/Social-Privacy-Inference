@@ -1,0 +1,26 @@
+{
+  "stage": "world_and_communication_design_complete",
+  "circle_id": "context03",
+  "actual_fresh_world_sessions": 1,
+  "complete_outputs": 2,
+  "actors": 20,
+  "private_truth_cells": 140,
+  "life_history_events": 166,
+  "communication_episodes": 64,
+  "planned_source_facts": 242,
+  "local_packet_jobs_prepared": 4,
+  "actual_permission_packets_completed": 0,
+  "actual_public_records": 0,
+  "actual_public_support_audits": 0,
+  "actual_method_reader_sessions": 0,
+  "author_estimated_supported_questions": 19,
+  "planned_budget": {
+    "posts": 64,
+    "comments": 256,
+    "total_records": 320
+  },
+  "construction_risks_retained": 13,
+  "blueprint_sha256": "539ce01f1327abc8c17842eca8b9f08889b0026e341ddee14d0b314e0c593010",
+  "episode_plan_sha256": "e193d56dc79124da54f4ddb8dba244a2719208948e345cd4b896ace3a56297ac",
+  "scope": "Actual private world generation, not public language, independent quality approval or method performance. Estimated support is not audited support. No private values or expected answers are published."
+}

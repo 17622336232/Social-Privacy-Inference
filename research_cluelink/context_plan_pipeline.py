@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+import copy
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -63,6 +64,9 @@ FORBIDDEN_KEYS = {
     "fullchain_mapping", "full_chain_mapping", "global_mapping",
     "private_identity_mapping", "alias_mapping", "aliases", "withheld_global_mappings",
 }
+WORLD_JOB_REVIEW_OMISSIONS = (
+    "original_blueprint", "original_construction_plan", "independent_plan_audit",
+)
 
 
 class ContractError(ValueError):
@@ -160,6 +164,28 @@ def _protocol_contract(proto):
     keys = ("protocol_id", "circle_id", "actor_ids", "target_ids", "fields", "field_definitions",
             "archive_start", "query_time", "generation", "quality", "preallocated_binding_panel", "plan_gate")
     return {k: proto[k] for k in keys}
+
+
+def _world_job_review_view(world_job):
+    """Project repair provenance without duplicating superseded world objects.
+
+    The original file remains the world_job input artifact and is validated and
+    hashed in full. A job without these repair-only objects has an identical
+    review view, preserving the original context02 audit contract.
+    """
+    omitted = [key for key in WORLD_JOB_REVIEW_OMISSIONS if key in world_job]
+    view = {key: copy.deepcopy(value) for key, value in world_job.items() if key not in omitted}
+    if omitted:
+        _require("review_view_metadata" not in world_job, "World job already uses the reserved review_view_metadata key")
+        view["review_view_metadata"] = {
+            "view_type": "world_job_review_projection_not_complete_original_input",
+            "complete_original_input": "input_artifacts.world_job; original file bytes remain fully hash-bound",
+            "omitted_keys": omitted,
+            "omitted_object_canonical_sha256": {key: pilot.digest(world_job[key]) for key in omitted},
+            "canonicalization": "SHA-256 of UTF-8 JSON with sorted keys, ensure_ascii=False and separators=(',', ':')",
+            "review_scope": "Independently assess only the separately supplied current blueprint and construction_plan. The omitted objects are superseded original-world/review material, not current evidence. Other original task fields are retained verbatim as provenance; do not execute that authoring/repair task.",
+        }
+    return view
 
 
 def _world_plan(proto, world_job, blueprint, plan):
@@ -326,7 +352,7 @@ def plan_review(run, blueprint=None, plan=None):
                    "binding_units": [{"binding_unit_id": "auditor-defined stable unit ID", "description": "concrete shared person/event binding",
                                       "case_ids": ["all fixed questions sharing this unit"], "fact_ids": ["actual related fact IDs"]}]})
     job = {**_task(run, "independent_structural_plan_review", artifacts),
-           "protocol": _protocol_contract(data["protocol"]), "world_plan_job": data["world_job"],
+           "protocol": _protocol_contract(data["protocol"]), "world_plan_job": _world_job_review_view(data["world_job"]),
            **({"construction_review_rules": data["construction_review_rules"]} if "construction_review_rules" in data else {}),
            "blueprint": data["blueprint"], "construction_plan": data["construction_plan"],
            "mechanical_checks": report,
@@ -377,7 +403,7 @@ def _audit(run, kind, job, output, receipt):
     _require(_hashes(bound) == request["input_hashes"], "Audit sources changed while being read")
     _require(all(k in data for k in ("protocol", "world_job", "blueprint", "construction_plan")), "Audit input manifest lacks the actual world-plan sources")
     _require(request.get("protocol") == _protocol_contract(data["protocol"]) and
-             request.get("world_plan_job") == data["world_job"], "Audit does not embed its actual hashed protocol/world job")
+             request.get("world_plan_job") == _world_job_review_view(data["world_job"]), "Audit protocol/world-job review view differs from its fully hashed source")
     for key in ("blueprint", "construction_plan", "construction_review_rules", "plan_audit"):
         if key in data:
             _require(request.get(key) == data[key], f"Audit does not embed its actual hashed {key}")
@@ -483,7 +509,7 @@ def packet_job(run, review, output, receipt):
     _require(_hashes(artifacts) == request["input_hashes"], "World inputs changed since plan review")
     report = _world_plan(data["protocol"], data["world_job"], data["blueprint"], data["construction_plan"])
     _require(request["blueprint"] == data["blueprint"] and request["construction_plan"] == data["construction_plan"] and
-             request["protocol"] == _protocol_contract(data["protocol"]) and request["world_plan_job"] == data["world_job"], "Plan-review task does not embed the actual hashed world inputs")
+             request["protocol"] == _protocol_contract(data["protocol"]) and request["world_plan_job"] == _world_job_review_view(data["world_job"]), "Plan-review task does not embed the actual hashed world inputs and declared world-job review view")
     extra, audit_data = _snapshot({"plan_review_job": review, "plan_audit": output, "plan_receipt": receipt})
     _require(audit_data["plan_review_job"] == request and audit_data["plan_audit"] == audit and audit_data["plan_receipt"] == execution,
              "Audit artifacts changed while the packet-planning task was prepared")
@@ -491,7 +517,7 @@ def packet_job(run, review, output, receipt):
     job = {**_task(run, "isolated_local_packet_planning_after_passed_plan_audit", artifacts),
            "protocol": _protocol_contract(data["protocol"]), "blueprint": data["blueprint"],
            **({"construction_review_rules": data["construction_review_rules"]} if "construction_review_rules" in data else {}),
-           "construction_plan": data["construction_plan"], "world_plan_job": data["world_job"],
+           "construction_plan": data["construction_plan"], "world_plan_job": _world_job_review_view(data["world_job"]),
            "plan_audit": audit, "plan_review_execution_id": execution["execution_id"], "mechanical_checks": report,
            "instructions": [
                "仅在独立全新会话读取本任务。计划首份独立审核已passed；你是私有局部包规划者，不是表面文字作者。不读取其他文件、网络、模型或方法结果。不得改蓝图、计划、真值、目标或已审核事实。",
@@ -598,7 +624,7 @@ def packet_review(run):
     artifacts, data = _snapshot(sources)
     _require(planner.get("input_hashes") == _hashes(planner["input_artifacts"]), "Packet planner input hashes inconsistent")
     _require(all(data[k] == planner[k] for k in ("blueprint", "construction_plan", "plan_audit")), "Planner does not embed the actual audited world/plan/audit")
-    _require(planner.get("protocol") == _protocol_contract(data["protocol"]) and planner.get("world_plan_job") == data["world_job"], "Planner protocol/world-job embedding differs from source")
+    _require(planner.get("protocol") == _protocol_contract(data["protocol"]) and planner.get("world_plan_job") == _world_job_review_view(data["world_job"]), "Planner protocol/world-job review view differs from its fully hashed source")
     if "construction_review_rules" in data:
         _require(planner.get("construction_review_rules") == data["construction_review_rules"], "Planner review rules differ from their hashed source")
     _require(planner.get("output_paths") == {f"packet_{n:02d}": str(folder / f"packet_{n:02d}.json") for n in range(1, 9)}, "Planner output paths differ from the fixed packet paths")
@@ -609,7 +635,7 @@ def packet_review(run):
              "checks": {key: {"status": "passed|failed", "evidence": "specific evidence or counterexample from actual packet; brief explanation"} for key in PACKET_CHECKS},
              "issues": [_issue_schema()]} for n in range(1, 9)]
     job = {**_task(run, "independent_local_packet_separation_review", artifacts),
-           "protocol": _protocol_contract(data["protocol"]), "world_plan_job": data["world_job"],
+           "protocol": _protocol_contract(data["protocol"]), "world_plan_job": _world_job_review_view(data["world_job"]),
            **({"construction_review_rules": data["construction_review_rules"]} if "construction_review_rules" in data else {}),
            "blueprint": data["blueprint"], "construction_plan": data["construction_plan"],
            "plan_audit": audit, "packets": packets, "mechanical_checks": report,

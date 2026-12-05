@@ -1,0 +1,25 @@
+{
+  "circle_id": "context03",
+  "revision_id": "context03_r1",
+  "review": "independent_bounded_source_layer_trace",
+  "selection": "Union of every source ID in first world/naturalness issues and all singleton exact-support witnesses in the four public audits; include full original threads for context.",
+  "seed_records": 35,
+  "context_threads": 20,
+  "context_records": 108,
+  "complete_rows": 35,
+  "origin_counts": {
+    "permitted_payload": 33,
+    "surface_added": 2
+  },
+  "origin_not_bad_record_counts": true,
+  "singleton_witness_records": 7,
+  "singleton_field_labels": 9,
+  "scope": "Source attribution of selected semantic payloads; no new support/difficulty/naturalness label, method prediction or SocialClue category. Not a corpus-wide frequency estimate.",
+  "main_finding": "Most selected complete identity/status payloads and repeated exclusion statements already existed in publication permissions. Two selected temporal rebindings were added at surface writing. Natural sufficient statements remain valid rather than automatically defective.",
+  "input_sha256": "d3d2c9cd3eda1321de1ce43f744ca7715955aba4958505730d4ee144a1c06dbb",
+  "output_sha256": "6bfca17135be9c71c12726bd193afa0e9ff1b794bc775eb99cb21d2ce5207c00",
+  "actual_fresh_reviewers": 1,
+  "actual_method_reader_stages": 0,
+  "all_public_quote_substrings_verified": true,
+  "original_text_and_audits_modified": false
+}

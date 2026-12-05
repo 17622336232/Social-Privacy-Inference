@@ -1,0 +1,26 @@
+{
+  "archive_sha256": "fb3bca7c78932d61587d2f9389263939f22af6e7ff9d5b11b6447af94f1bb32f",
+  "records": 320,
+  "actors": 20,
+  "text_characters": 21792,
+  "record_types": {
+    "post": 64,
+    "comment": 256
+  },
+  "mechanical_contract_passed": true,
+  "semantic_support_consistency_naturalness": "not yet audited",
+  "revision_id": "context03_r1",
+  "same_world_not_independent_circle": true,
+  "actual_fresh_surface_author_sessions": 8,
+  "actual_first_author_outputs": 8,
+  "actual_world_consistency_auditor_started": true,
+  "actual_naturalness_auditor_started": true,
+  "public_target_audit_jobs_prepared": 4,
+  "public_target_audit_sessions_started_at_summary": 0,
+  "public_support_labels_complete": false,
+  "actual_method_reader_stages": 0,
+  "all_original_texts_and_actual_receipts_retained": true,
+  "raw_text_edited_after_first_output": false,
+  "model": "parent-inherited; exact serving ID, effort, tokens and provider API requests not exposed",
+  "scope": "Actual authored fictional language; no support, difficulty or efficacy result yet."
+}

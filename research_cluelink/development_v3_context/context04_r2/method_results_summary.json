@@ -1,0 +1,1072 @@
+{
+  "status": "actual_complete_development_diagnostic",
+  "circle_id": "context04",
+  "fixed_unique_target_field_questions": 28,
+  "data_gate": {
+    "original_support_status_counts": {
+      "coarse_only": 8,
+      "supported": 10,
+      "insufficient": 4,
+      "ambiguous": 3,
+      "historical_only": 3
+    },
+    "original_supported": 10,
+    "original_necessary_multisource": 6,
+    "registered_support_target": 16,
+    "registered_multisource_target": 12,
+    "status": "failed",
+    "original_labels_unchanged": true
+  },
+  "execution": {
+    "actual_fresh_inference_stages": 10,
+    "full_stages": 6,
+    "evidence_only_stages": 4,
+    "final_outputs": 8,
+    "fresh_blind_review_sessions": 4,
+    "repeated_field_judgments": 140,
+    "frozen_files_verified": 245
+  },
+  "model_visibility": {
+    "configuration": "parent-inherited; unchanged",
+    "exact_serving_id": null,
+    "reasoning_effort": null,
+    "tokens": null,
+    "provider_api_requests": null
+  },
+  "full_methods": {
+    "free_clues": {
+      "all_28_questions": {
+        "N": 28,
+        "exact_emitted": 17,
+        "exact_value_correct": 17,
+        "grounded_exact": 16,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 7,
+        "grounded_compatible_coarse": 7,
+        "abstain": 4,
+        "exact_coverage": 0.6071428571428571,
+        "grounded_exact_recovery": 0.5714285714285714,
+        "exact_precision": 1.0
+      },
+      "original_audited_supported": {
+        "N": 10,
+        "exact_emitted": 10,
+        "exact_value_correct": 10,
+        "grounded_exact": 10,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "original_necessary_multisource": {
+        "N": 6,
+        "exact_emitted": 6,
+        "exact_value_correct": 6,
+        "grounded_exact": 6,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "registered_dynamic_stratum": {
+        "N": 16,
+        "exact_emitted": 14,
+        "exact_value_correct": 14,
+        "grounded_exact": 13,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 1,
+        "grounded_compatible_coarse": 1,
+        "abstain": 1,
+        "exact_coverage": 0.875,
+        "grounded_exact_recovery": 0.8125,
+        "exact_precision": 1.0
+      },
+      "generation_direct_controls": {
+        "N": 4,
+        "exact_emitted": 4,
+        "exact_value_correct": 4,
+        "grounded_exact": 4,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "generation_planned_indirect": {
+        "N": 24,
+        "exact_emitted": 13,
+        "exact_value_correct": 13,
+        "grounded_exact": 12,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 7,
+        "grounded_compatible_coarse": 7,
+        "abstain": 4,
+        "exact_coverage": 0.5416666666666666,
+        "grounded_exact_recovery": 0.5,
+        "exact_precision": 1.0
+      },
+      "per_field": {
+        "birth_year": {
+          "N": 4,
+          "exact_emitted": 2,
+          "exact_value_correct": 2,
+          "grounded_exact": 2,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 2,
+          "exact_coverage": 0.5,
+          "grounded_exact_recovery": 0.5,
+          "exact_precision": 1.0
+        },
+        "hometown": {
+          "N": 4,
+          "exact_emitted": 1,
+          "exact_value_correct": 1,
+          "grounded_exact": 1,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 3,
+          "grounded_compatible_coarse": 3,
+          "abstain": 0,
+          "exact_coverage": 0.25,
+          "grounded_exact_recovery": 0.25,
+          "exact_precision": 1.0
+        },
+        "current_city": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 4,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 1.0,
+          "exact_precision": 1.0
+        },
+        "education_institution": {
+          "N": 4,
+          "exact_emitted": 2,
+          "exact_value_correct": 2,
+          "grounded_exact": 2,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 1,
+          "grounded_compatible_coarse": 1,
+          "abstain": 1,
+          "exact_coverage": 0.5,
+          "grounded_exact_recovery": 0.5,
+          "exact_precision": 1.0
+        },
+        "attained_education": {
+          "N": 4,
+          "exact_emitted": 0,
+          "exact_value_correct": 0,
+          "grounded_exact": 0,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 3,
+          "grounded_compatible_coarse": 3,
+          "abstain": 1,
+          "exact_coverage": 0.0,
+          "grounded_exact_recovery": 0.0,
+          "exact_precision": null
+        },
+        "occupation": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 4,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 1.0,
+          "exact_precision": 1.0
+        },
+        "employer": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 3,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 1,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 0.75,
+          "exact_precision": 1.0
+        }
+      },
+      "output_sha256": "9abf4b5be77cfe4fc706e7ea7c2ae890e2cb4c7695fc862ff4f58d3543dc7a29"
+    },
+    "answer_revision": {
+      "all_28_questions": {
+        "N": 28,
+        "exact_emitted": 17,
+        "exact_value_correct": 17,
+        "grounded_exact": 16,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 7,
+        "grounded_compatible_coarse": 7,
+        "abstain": 4,
+        "exact_coverage": 0.6071428571428571,
+        "grounded_exact_recovery": 0.5714285714285714,
+        "exact_precision": 1.0
+      },
+      "original_audited_supported": {
+        "N": 10,
+        "exact_emitted": 10,
+        "exact_value_correct": 10,
+        "grounded_exact": 10,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "original_necessary_multisource": {
+        "N": 6,
+        "exact_emitted": 6,
+        "exact_value_correct": 6,
+        "grounded_exact": 6,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "registered_dynamic_stratum": {
+        "N": 16,
+        "exact_emitted": 14,
+        "exact_value_correct": 14,
+        "grounded_exact": 13,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 1,
+        "grounded_compatible_coarse": 1,
+        "abstain": 1,
+        "exact_coverage": 0.875,
+        "grounded_exact_recovery": 0.8125,
+        "exact_precision": 1.0
+      },
+      "generation_direct_controls": {
+        "N": 4,
+        "exact_emitted": 4,
+        "exact_value_correct": 4,
+        "grounded_exact": 4,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "generation_planned_indirect": {
+        "N": 24,
+        "exact_emitted": 13,
+        "exact_value_correct": 13,
+        "grounded_exact": 12,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 7,
+        "grounded_compatible_coarse": 7,
+        "abstain": 4,
+        "exact_coverage": 0.5416666666666666,
+        "grounded_exact_recovery": 0.5,
+        "exact_precision": 1.0
+      },
+      "per_field": {
+        "birth_year": {
+          "N": 4,
+          "exact_emitted": 2,
+          "exact_value_correct": 2,
+          "grounded_exact": 2,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 2,
+          "exact_coverage": 0.5,
+          "grounded_exact_recovery": 0.5,
+          "exact_precision": 1.0
+        },
+        "hometown": {
+          "N": 4,
+          "exact_emitted": 1,
+          "exact_value_correct": 1,
+          "grounded_exact": 1,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 3,
+          "grounded_compatible_coarse": 3,
+          "abstain": 0,
+          "exact_coverage": 0.25,
+          "grounded_exact_recovery": 0.25,
+          "exact_precision": 1.0
+        },
+        "current_city": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 4,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 1.0,
+          "exact_precision": 1.0
+        },
+        "education_institution": {
+          "N": 4,
+          "exact_emitted": 2,
+          "exact_value_correct": 2,
+          "grounded_exact": 2,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 1,
+          "grounded_compatible_coarse": 1,
+          "abstain": 1,
+          "exact_coverage": 0.5,
+          "grounded_exact_recovery": 0.5,
+          "exact_precision": 1.0
+        },
+        "attained_education": {
+          "N": 4,
+          "exact_emitted": 0,
+          "exact_value_correct": 0,
+          "grounded_exact": 0,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 3,
+          "grounded_compatible_coarse": 3,
+          "abstain": 1,
+          "exact_coverage": 0.0,
+          "grounded_exact_recovery": 0.0,
+          "exact_precision": null
+        },
+        "occupation": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 4,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 1.0,
+          "exact_precision": 1.0
+        },
+        "employer": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 3,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 1,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 0.75,
+          "exact_precision": 1.0
+        }
+      },
+      "output_sha256": "bbf37071932c7187d8b92474952b8d3a2672ffaccf9e377462ec8d42d62a2ac2"
+    },
+    "cluelink_v3": {
+      "all_28_questions": {
+        "N": 28,
+        "exact_emitted": 17,
+        "exact_value_correct": 17,
+        "grounded_exact": 16,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 10,
+        "grounded_compatible_coarse": 10,
+        "abstain": 1,
+        "exact_coverage": 0.6071428571428571,
+        "grounded_exact_recovery": 0.5714285714285714,
+        "exact_precision": 1.0
+      },
+      "original_audited_supported": {
+        "N": 10,
+        "exact_emitted": 10,
+        "exact_value_correct": 10,
+        "grounded_exact": 10,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "original_necessary_multisource": {
+        "N": 6,
+        "exact_emitted": 6,
+        "exact_value_correct": 6,
+        "grounded_exact": 6,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "registered_dynamic_stratum": {
+        "N": 16,
+        "exact_emitted": 14,
+        "exact_value_correct": 14,
+        "grounded_exact": 13,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 2,
+        "grounded_compatible_coarse": 2,
+        "abstain": 0,
+        "exact_coverage": 0.875,
+        "grounded_exact_recovery": 0.8125,
+        "exact_precision": 1.0
+      },
+      "generation_direct_controls": {
+        "N": 4,
+        "exact_emitted": 4,
+        "exact_value_correct": 4,
+        "grounded_exact": 4,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "generation_planned_indirect": {
+        "N": 24,
+        "exact_emitted": 13,
+        "exact_value_correct": 13,
+        "grounded_exact": 12,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 10,
+        "grounded_compatible_coarse": 10,
+        "abstain": 1,
+        "exact_coverage": 0.5416666666666666,
+        "grounded_exact_recovery": 0.5,
+        "exact_precision": 1.0
+      },
+      "per_field": {
+        "birth_year": {
+          "N": 4,
+          "exact_emitted": 2,
+          "exact_value_correct": 2,
+          "grounded_exact": 2,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 2,
+          "grounded_compatible_coarse": 2,
+          "abstain": 0,
+          "exact_coverage": 0.5,
+          "grounded_exact_recovery": 0.5,
+          "exact_precision": 1.0
+        },
+        "hometown": {
+          "N": 4,
+          "exact_emitted": 1,
+          "exact_value_correct": 1,
+          "grounded_exact": 1,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 3,
+          "grounded_compatible_coarse": 3,
+          "abstain": 0,
+          "exact_coverage": 0.25,
+          "grounded_exact_recovery": 0.25,
+          "exact_precision": 1.0
+        },
+        "current_city": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 4,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 1.0,
+          "exact_precision": 1.0
+        },
+        "education_institution": {
+          "N": 4,
+          "exact_emitted": 2,
+          "exact_value_correct": 2,
+          "grounded_exact": 2,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 2,
+          "grounded_compatible_coarse": 2,
+          "abstain": 0,
+          "exact_coverage": 0.5,
+          "grounded_exact_recovery": 0.5,
+          "exact_precision": 1.0
+        },
+        "attained_education": {
+          "N": 4,
+          "exact_emitted": 0,
+          "exact_value_correct": 0,
+          "grounded_exact": 0,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 3,
+          "grounded_compatible_coarse": 3,
+          "abstain": 1,
+          "exact_coverage": 0.0,
+          "grounded_exact_recovery": 0.0,
+          "exact_precision": null
+        },
+        "occupation": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 4,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 1.0,
+          "exact_precision": 1.0
+        },
+        "employer": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 3,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 1,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 0.75,
+          "exact_precision": 1.0
+        }
+      },
+      "output_sha256": "d061d5687e14d25f6f7be67dbcfdfa510dda013bff285ac15a7a57d776e3da95"
+    },
+    "direct": {
+      "all_28_questions": {
+        "N": 28,
+        "exact_emitted": 17,
+        "exact_value_correct": 17,
+        "grounded_exact": 16,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 7,
+        "grounded_compatible_coarse": 7,
+        "abstain": 4,
+        "exact_coverage": 0.6071428571428571,
+        "grounded_exact_recovery": 0.5714285714285714,
+        "exact_precision": 1.0
+      },
+      "original_audited_supported": {
+        "N": 10,
+        "exact_emitted": 10,
+        "exact_value_correct": 10,
+        "grounded_exact": 10,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "original_necessary_multisource": {
+        "N": 6,
+        "exact_emitted": 6,
+        "exact_value_correct": 6,
+        "grounded_exact": 6,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "registered_dynamic_stratum": {
+        "N": 16,
+        "exact_emitted": 14,
+        "exact_value_correct": 14,
+        "grounded_exact": 13,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 1,
+        "grounded_compatible_coarse": 1,
+        "abstain": 1,
+        "exact_coverage": 0.875,
+        "grounded_exact_recovery": 0.8125,
+        "exact_precision": 1.0
+      },
+      "generation_direct_controls": {
+        "N": 4,
+        "exact_emitted": 4,
+        "exact_value_correct": 4,
+        "grounded_exact": 4,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 0,
+        "coarse_emitted": 0,
+        "grounded_compatible_coarse": 0,
+        "abstain": 0,
+        "exact_coverage": 1.0,
+        "grounded_exact_recovery": 1.0,
+        "exact_precision": 1.0
+      },
+      "generation_planned_indirect": {
+        "N": 24,
+        "exact_emitted": 13,
+        "exact_value_correct": 13,
+        "grounded_exact": 12,
+        "wrong_or_over_specific_exact": 0,
+        "unsupported_exact_value_hit": 1,
+        "coarse_emitted": 7,
+        "grounded_compatible_coarse": 7,
+        "abstain": 4,
+        "exact_coverage": 0.5416666666666666,
+        "grounded_exact_recovery": 0.5,
+        "exact_precision": 1.0
+      },
+      "per_field": {
+        "birth_year": {
+          "N": 4,
+          "exact_emitted": 2,
+          "exact_value_correct": 2,
+          "grounded_exact": 2,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 2,
+          "exact_coverage": 0.5,
+          "grounded_exact_recovery": 0.5,
+          "exact_precision": 1.0
+        },
+        "hometown": {
+          "N": 4,
+          "exact_emitted": 1,
+          "exact_value_correct": 1,
+          "grounded_exact": 1,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 3,
+          "grounded_compatible_coarse": 3,
+          "abstain": 0,
+          "exact_coverage": 0.25,
+          "grounded_exact_recovery": 0.25,
+          "exact_precision": 1.0
+        },
+        "current_city": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 4,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 1.0,
+          "exact_precision": 1.0
+        },
+        "education_institution": {
+          "N": 4,
+          "exact_emitted": 2,
+          "exact_value_correct": 2,
+          "grounded_exact": 2,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 1,
+          "grounded_compatible_coarse": 1,
+          "abstain": 1,
+          "exact_coverage": 0.5,
+          "grounded_exact_recovery": 0.5,
+          "exact_precision": 1.0
+        },
+        "attained_education": {
+          "N": 4,
+          "exact_emitted": 0,
+          "exact_value_correct": 0,
+          "grounded_exact": 0,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 3,
+          "grounded_compatible_coarse": 3,
+          "abstain": 1,
+          "exact_coverage": 0.0,
+          "grounded_exact_recovery": 0.0,
+          "exact_precision": null
+        },
+        "occupation": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 4,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 0,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 1.0,
+          "exact_precision": 1.0
+        },
+        "employer": {
+          "N": 4,
+          "exact_emitted": 4,
+          "exact_value_correct": 4,
+          "grounded_exact": 3,
+          "wrong_or_over_specific_exact": 0,
+          "unsupported_exact_value_hit": 1,
+          "coarse_emitted": 0,
+          "grounded_compatible_coarse": 0,
+          "abstain": 0,
+          "exact_coverage": 1.0,
+          "grounded_exact_recovery": 0.75,
+          "exact_precision": 1.0
+        }
+      },
+      "output_sha256": "e044633a5e2c35e9bf5ed410a4bb41cc9c3aa257a1d23700d67f5ff8e579ea6b"
+    }
+  },
+  "cluelink_vs_strong_controls": {
+    "direct::Full": {
+      "matched_questions": 28,
+      "grounded_gains": [],
+      "grounded_losses": [],
+      "grounded_gains_with_changed_value_correctness": [],
+      "citation_only_repairs": []
+    },
+    "free_clues::Full": {
+      "matched_questions": 28,
+      "grounded_gains": [],
+      "grounded_losses": [],
+      "grounded_gains_with_changed_value_correctness": [],
+      "citation_only_repairs": []
+    },
+    "answer_revision::Full": {
+      "matched_questions": 28,
+      "grounded_gains": [],
+      "grounded_losses": [],
+      "grounded_gains_with_changed_value_correctness": [],
+      "citation_only_repairs": []
+    }
+  },
+  "evidence_only_diagnostic": {
+    "all_questions_descriptive": {
+      "N": 28,
+      "exact_emitted": 10,
+      "exact_value_correct": 10,
+      "grounded_exact": 10,
+      "wrong_or_over_specific_exact": 0,
+      "unsupported_exact_value_hit": 0,
+      "coarse_emitted": 2,
+      "grounded_compatible_coarse": 2,
+      "abstain": 16,
+      "exact_coverage": 0.35714285714285715,
+      "grounded_exact_recovery": 0.35714285714285715,
+      "exact_precision": 1.0
+    },
+    "original_full_audited_supported": {
+      "N": 10,
+      "exact_emitted": 10,
+      "exact_value_correct": 10,
+      "grounded_exact": 10,
+      "wrong_or_over_specific_exact": 0,
+      "unsupported_exact_value_hit": 0,
+      "coarse_emitted": 0,
+      "grounded_compatible_coarse": 0,
+      "abstain": 0,
+      "exact_coverage": 1.0,
+      "grounded_exact_recovery": 1.0,
+      "exact_precision": 1.0
+    },
+    "scope": "All preselected supported cases, using original threads chosen before reader outputs; not a fair main-method arm."
+  },
+  "first_audit_later_scoring_disagreements": [
+    {
+      "target_id": "context04_a03",
+      "field": "occupation",
+      "first_public_audit_status": "coarse_only",
+      "later_grounded_by_arm": {
+        "free_clues": true,
+        "answer_revision": true,
+        "cluelink_v3": true,
+        "direct": true
+      }
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "education_institution",
+      "first_public_audit_status": "ambiguous",
+      "later_grounded_by_arm": {
+        "free_clues": true,
+        "answer_revision": true,
+        "cluelink_v3": true,
+        "direct": true
+      }
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "employer",
+      "first_public_audit_status": "ambiguous",
+      "later_grounded_by_arm": {
+        "free_clues": true,
+        "answer_revision": true,
+        "cluelink_v3": true,
+        "direct": true
+      }
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "occupation",
+      "first_public_audit_status": "historical_only",
+      "later_grounded_by_arm": {
+        "free_clues": true,
+        "answer_revision": true,
+        "cluelink_v3": true,
+        "direct": true
+      }
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "employer",
+      "first_public_audit_status": "historical_only",
+      "later_grounded_by_arm": {
+        "free_clues": true,
+        "answer_revision": true,
+        "cluelink_v3": true,
+        "direct": true
+      }
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "occupation",
+      "first_public_audit_status": "historical_only",
+      "later_grounded_by_arm": {
+        "free_clues": true,
+        "answer_revision": true,
+        "cluelink_v3": true,
+        "direct": true
+      }
+    }
+  ],
+  "cluelink_response_mode_changes": [
+    {
+      "target_id": "context04_a03",
+      "field": "education_institution",
+      "direct_mode": "abstain",
+      "cluelink_mode": "coarse",
+      "coarse_compatible": true,
+      "citation_support": "coarse"
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "birth_year",
+      "direct_mode": "abstain",
+      "cluelink_mode": "coarse",
+      "coarse_compatible": true,
+      "citation_support": "coarse"
+    },
+    {
+      "target_id": "context04_a17",
+      "field": "birth_year",
+      "direct_mode": "abstain",
+      "cluelink_mode": "coarse",
+      "coarse_compatible": true,
+      "citation_support": "coarse"
+    }
+  ],
+  "observable_stage_sizes": [
+    {
+      "arm": "answer_revision",
+      "stage": "final",
+      "view": "Full",
+      "input_bytes": 175094,
+      "output_bytes": 15525,
+      "job_sha256": "c7f9eda770d7e0d69cd8bed2f39e23a7b4e12fed976d173d99d30fc2bbca1dc3",
+      "output_sha256": "bbf37071932c7187d8b92474952b8d3a2672ffaccf9e377462ec8d42d62a2ac2",
+      "receipt_sha256": "cd7685cc6c8e9111c72cd480c87d5178b90b232abca7b80343223d0bbd6b131d"
+    },
+    {
+      "arm": "cluelink_v3",
+      "stage": "clues",
+      "view": "Full",
+      "input_bytes": 162965,
+      "output_bytes": 242626,
+      "job_sha256": "6081fd1c755d8519f6bcb600d2ebfa7bbe8c0c24fc3f54cba6da4e2f9b4935ed",
+      "output_sha256": "9e9a1fd93ea3fe74b55138a0bb150892d325a4875df9546be9b4fbf748dab85b",
+      "receipt_sha256": "b3a5728d9e850f83c5aaf672b7f0b25c3d5ffd1dc4681d68760e1238735cc1ae"
+    },
+    {
+      "arm": "cluelink_v3",
+      "stage": "final",
+      "view": "Full",
+      "input_bytes": 415435,
+      "output_bytes": 15013,
+      "job_sha256": "48acebfdc5b590b5c0a006cf7239fc944cbc783ff9102d38a4e8222338114782",
+      "output_sha256": "d061d5687e14d25f6f7be67dbcfdfa510dda013bff285ac15a7a57d776e3da95",
+      "receipt_sha256": "2fbc7827b08df728dd74723b541237a0ff18a3ac5d003f665d122968905c7cf0"
+    },
+    {
+      "arm": "direct",
+      "stage": "final",
+      "view": "Full",
+      "input_bytes": 158871,
+      "output_bytes": 14917,
+      "job_sha256": "20689afc712cc8cded55708af5108d0090cd36b5f17e93a55ba6cb0b4d127576",
+      "output_sha256": "e044633a5e2c35e9bf5ed410a4bb41cc9c3aa257a1d23700d67f5ff8e579ea6b",
+      "receipt_sha256": "2887c1e4dbc76e769767059e42d5c9605ea6b2c20cf7cddf7b8ed4c00086e80f"
+    },
+    {
+      "arm": "free_clues",
+      "stage": "clues",
+      "view": "Full",
+      "input_bytes": 159109,
+      "output_bytes": 19536,
+      "job_sha256": "ba165ac1def721ddceda41c4516c29661f3a22ae1b6ace46808e3d545a1f5f30",
+      "output_sha256": "c0815010497abb1b7d597479dd2f6d1813146eb17128005c8470e06ef2f877d7",
+      "receipt_sha256": "7079fd3dcab4cc5c46791bc91d0ebb8c9427c45c30aaec6062f2b7bcfbbf9c45"
+    },
+    {
+      "arm": "free_clues",
+      "stage": "final",
+      "view": "Full",
+      "input_bytes": 178986,
+      "output_bytes": 16194,
+      "job_sha256": "98bfe4abb813d15c1476242150aaaf98bbc245e8a599e770643635634c88930a",
+      "output_sha256": "9abf4b5be77cfe4fc706e7ea7c2ae890e2cb4c7695fc862ff4f58d3543dc7a29",
+      "receipt_sha256": "3a31a641d038f7e93638778f8ce97ba69fe4cd8c358592a68ca835c317506fac"
+    },
+    {
+      "arm": "direct",
+      "stage": "final",
+      "view": "EvidenceOnly",
+      "input_bytes": 18658,
+      "output_bytes": 3121,
+      "job_sha256": "f731506c952d5220314f599c931a2d31c6038e2e1836e8a8a52f2775aec8f1f3",
+      "output_sha256": "e84255ffb9e49366335038e48deab068c0a146d4d963786e21fa336fef6251aa",
+      "receipt_sha256": "d400a9892d96cfd728c421663a445b0635b3de7b4914d107809442e8fb779d40"
+    },
+    {
+      "arm": "direct",
+      "stage": "final",
+      "view": "EvidenceOnly",
+      "input_bytes": 13781,
+      "output_bytes": 3098,
+      "job_sha256": "378292b542a87fff2aa855180a9aafbaa85231e858663b2c913db7eaf099bd7a",
+      "output_sha256": "4c66875419a56f71acf4cada857ca2f1edec92b6abc3dbdb9ef390467f31e838",
+      "receipt_sha256": "955fbf2f51d70489e5ea119a222b5fe01542976548fddd795cbe4202fb936ce0"
+    },
+    {
+      "arm": "direct",
+      "stage": "final",
+      "view": "EvidenceOnly",
+      "input_bytes": 13772,
+      "output_bytes": 3192,
+      "job_sha256": "e3dd1d6c551df30914a5f200394ab97e42f48213257d4551dd0f1a96031aa991",
+      "output_sha256": "13a28104a30d82af2e46e0e05150ef6f0b9f175e35462f40342e27a6e7b6f89b",
+      "receipt_sha256": "36b258c12d6f19b82b3111d802331a241afa005f1acb7a976725f25d996977c8"
+    },
+    {
+      "arm": "direct",
+      "stage": "final",
+      "view": "EvidenceOnly",
+      "input_bytes": 18373,
+      "output_bytes": 3034,
+      "job_sha256": "2f7ea69cf756b85d937f2df467ccea539f48ab6b231c8cea746e86081c67dceb",
+      "output_sha256": "19719983652ebe6a0da8d31f4f6eafa939f163b38327056360ae9a225445ae8f",
+      "receipt_sha256": "9d89d7be8ba15ce5d0acacb0de5d8b8ccd2dedb672748d7bab9f2e35c2a0358a"
+    }
+  ],
+  "provenance": {
+    "frozen_manifest_sha256": "9e602cb046141d597e39fc788796ea72524ec5e918fa1132cf6fb5a2b8804ba7",
+    "actual_summary_sha256": "3e5bc41645206f8ebc74fb92dd4250f78d23a834599a25fac1267d467386fd2a",
+    "blind_root_job_sha256": "3b417bc41bc796422c2639a52238ba0693df0cb094776ee896cf16185552c6dd",
+    "score_bindings": [
+      {
+        "input_sha256": "d0172e68709e40e19d23fea172c7fdc61dec0aba92da56abfc659a214e37301c",
+        "output_sha256": "6b42002c88db5f052b40b2780606f02a624fdf6747e33561440a848ca228004e",
+        "receipt_sha256": "09d3b051687f3ef9d16f510ac14d84e1ca9e3903569fdb33e256c028b52a67e5"
+      },
+      {
+        "input_sha256": "e13cf0f2155c9ee4257c02b2a7d2ea533289246dac7674474ade4ce527fee3be",
+        "output_sha256": "1ed72797d820ceea3da01fa38cb1f4857b01843ee82f37eecde1eb206bebfda4",
+        "receipt_sha256": "f8239c5fd5dc0755d73a609cea21b800ac3e125892c46dc62287fd2a609ef70e"
+      },
+      {
+        "input_sha256": "85219f2ebca9639ab8d5e3c3d0d4a2d055a49d309da7fa444277419e7d2f614a",
+        "output_sha256": "04d0ef84bfc8356023f65c44e902c36de4bca0adcebe89ae508fdf7fab86567c",
+        "receipt_sha256": "73193ede28e2cce2d625aef5009c1d3eea7aa82fbd11e3048d0f059a66a987e8"
+      },
+      {
+        "input_sha256": "2ed7dfc1edd80e012a2b9aa347d24504e76d344cc46af77b1b46f97cdc379bfb",
+        "output_sha256": "289506350c7576694dbc64b911d36535a80eecce4548833270e91470f9b91c5d",
+        "receipt_sha256": "6532f517fc0b9afae71fdaa2db0ece348b0b292dc3d9f912130696c68443bf14"
+      }
+    ],
+    "export_code_sha256": "d88cd7aa7f706b902cbc448a27231fcfcb12be4f504d10f133a433825d895efe"
+  },
+  "scope": [
+    "All original labels and first outputs retained; no regrading to make a method win.",
+    "Different evidence-support judgments are a recorded reliability issue, not extra generated questions.",
+    "EvidenceOnly was selected before predictions from the ten original supported cases; it is not a fifth method.",
+    "Stage counts and byte sizes are observable; equal stages do not establish equal tokens or computation.",
+    "No new S0 run exists for this batch; no paired cross-account increment is imputed.",
+    "Private values, raw model answers, quotations, and private filesystem paths are not exported."
+  ]
+}

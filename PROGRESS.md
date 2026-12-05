@@ -1,3 +1,9 @@
+# 2026-12-05：context04_r2完整四方法与140项盲评完成，精确收益仍为零
+
+实际Full六阶段、四EvidenceOnly、八份最终首答及四fresh盲评全部完成，245冻结文件再次核验未变。四方法均17/28值正确、16/28按本次盲评有据、1无据命中；原10充分和6必要多源全部被Direct恢复，ClueLink相对全部三个强对照的精确新增、损坏及引用修复均0。v3多三项很弱coarse，且存在最终提示对单侧界的强调差异，不能归因于结构表示。六个首审非充分字段与后来引用审核出现尺度分歧，首审和failed保持不改。见[完整实际结果](research_cluelink/development_v3_context/context04_r2/RESULTS_zh.md)及[聚合/哈希](research_cluelink/development_v3_context/context04_r2/method_results_summary.json)。已完成独立实际属性咨询，新的数据难度/方法机制专家咨询实际进行中；据完整负结果继续下一事前小样本，不扩量、不改本批错题。
+
+---
+
 # 2026-12-05：context04_r2六项实际文字审核完成，冻结并启动完整四臂诊断
 
 两项全量质量首审均passed、0阻断，保留8注记；四目标公开首审全部完成，28问10充分（4直接6多来源）、8粗粒度、3历史、3歧义、4不足。主目标16/12均failed；六项组合见证仅5项跨作者。全部36引文已核，10充分值与私有真值相容。见[实际验收及预测前诊断](research_cluelink/development_v3_context/context04_r2/TEXT_GATE_zh.md)。已按事前条件作唯一完整构建诊断分支，实际冻结245文件，SHA9e602cb046141d597e39fc788796ea72524ec5e918fa1132cf6fb5a2b8804ba7；3个初始Full会话已派发，完整6阶段及4个EvidenceOnly不随Direct输赢取消。尚无汇总方法成绩，不扩量、不改本批28问或评分。

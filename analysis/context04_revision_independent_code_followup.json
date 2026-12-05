@@ -1,0 +1,201 @@
+{
+  "review_kind": "independent_bounded_code_followup",
+  "reviewer_task": "/root/context04_revision_code_review",
+  "created_at_host_utc": "2026-12-05T12:33:48.852838+00:00",
+  "status": "passed_bounded_followup",
+  "status_reason": "限定复核的B1、B2和实际附加字段schema兼容三项均已解决；本结论限于所列代码SHA的静态路径及针对性纯内存验证，不是实际source-snapshot、派生审核或作者放行结果。",
+  "reviewed_code_sha256": "c42678cbade6e30da13f4d34ecc1fe5a78853a1a3d539fc4c8916c8e67ac0a51",
+  "completed_coder_followup_sha256": "af7a31d7b464a5e03078258dcf004e0f559408b511a35d7e7faf9e28ff531659",
+  "original_independent_review_preserved": {
+    "path": "/workspace/scratch/ed7fdedcf224/analysis/context04_revision_independent_code_review.json",
+    "sha256": "53939087bbd737e717feb296e39db90d3a1748fdedc73fc098e043d2600daf3d",
+    "status_remains": "blocked",
+    "overwritten": false
+  },
+  "input_files": [
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context04_integrity_revision.py",
+      "sha256": "c42678cbade6e30da13f4d34ecc1fe5a78853a1a3d539fc4c8916c8e67ac0a51",
+      "bytes": 48452,
+      "read_scope": "full_text_static_followup"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/analysis/context04_revision_code_followup.md",
+      "sha256": "af7a31d7b464a5e03078258dcf004e0f559408b511a35d7e7faf9e28ff531659",
+      "bytes": 9630,
+      "read_scope": "full_text_completed_coder_report"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/analysis/context04_actual_review_optional_schema.json",
+      "sha256": "dc7727a514023f27be66dd46df1b07e357d3c7f6329907282a667aa4da6511fc",
+      "bytes": 2675,
+      "read_scope": "full_text_types_and_keys_only"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context_indirect_construction.py",
+      "sha256": "941d770a4a4c4f547f0ba8ef05f85a44697de6f544030653bf0faeacb0b1abda",
+      "bytes": 42973,
+      "read_scope": "previous_static_review_reused_and_AST_helpers_extracted"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context_development.py",
+      "sha256": "358c57ea87700fe994bcb466a6d69b00a7e07535fc67d9e9ccac7a6627ac3e5e",
+      "bytes": 12719,
+      "read_scope": "previous_exclusive_write_review_reused_hash_rechecked"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context03_time_revision.py",
+      "sha256": "9faaf042cd7ee4d62fdc2c0e690c18962d1fbe4ab4c61bb592d57cb338acf992",
+      "bytes": 30979,
+      "read_scope": "previous_encoding_helper_review_reused_hash_rechecked"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/analysis/context04_revision_independent_code_review.json",
+      "sha256": "53939087bbd737e717feb296e39db90d3a1748fdedc73fc098e043d2600daf3d",
+      "bytes": 14351,
+      "read_scope": "original_first_review_hash_rechecked_unchanged"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/analysis/context04_revision_code_report.md",
+      "sha256": "bb12685d7a15f09be41c81b4493b403212ef30713e7c330734b9210bb3c94f82",
+      "bytes": 15692,
+      "read_scope": "original_coder_report_hash_rechecked_unchanged"
+    }
+  ],
+  "scope": [
+    "B1: 已存在首答先独占封存，receipt可后到但仅能绑定同一个首答",
+    "B2: 外部计划destination_run绑定唯一规范绝对目录，prepare一次创建",
+    "实际additive-schema兼容: 明确可选键/类型、核心64项不放宽、生活史ID来自所给blueprint、world issues计入阻断并去重、原字节不清洗"
+  ],
+  "resolved_items": [
+    {
+      "id": "B1",
+      "resolved": true,
+      "status": "resolved_in_reviewed_code",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 581,
+          "end_line": 620
+        },
+        {
+          "file": "research_cluelink/context_development.py",
+          "start_line": 22,
+          "end_line": 27
+        }
+      ],
+      "static_evidence": "第588—597行只要求审核job、output和preparation存在，先以c.write独占保存FIRST_OUTPUT并比较首答字节哈希；第598行之后才要求receipt。后到receipt在第599—606行以FIRST_RECEIPT独占绑定既有输出锚。真正收据角色、fresh、会话独立性、路径和输入/输出哈希检查仍在第608—619行；failed仍由第620行拒绝。",
+      "checks": [
+        "内存模拟缺receipt：首答锚已写入，receipt锚尚未写入，然后按预期拒绝。",
+        "在同一内存场景替换输出：在receipt解析前因首答变化拒绝。",
+        "恢复同一原输出并提供后到的占位字节：正确建立receipt锚并到达验证哨兵；没有解析或声称认证实际receipt。"
+      ],
+      "boundary": "仍是交接入口首次观察到的输出保护，不能证明此前未记录的替换不存在；该边界已由coder报告明确。"
+    },
+    {
+      "id": "B2",
+      "resolved": true,
+      "status": "resolved_in_reviewed_code",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 384,
+          "end_line": 404
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 469,
+          "end_line": 481
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 524,
+          "end_line": 545
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 551,
+          "end_line": 566
+        }
+      ],
+      "static_evidence": "destination_run已成为外部计划精确必需键，要求绝对路径且字符串与规范化run完全一致，location同时拒绝符号链接。prepare在该唯一目录不存在时才以mkdir(exist_ok=False)创建。verify和surface_jobs复用registered_plan；派生manifest也保留同一destination_run。",
+      "checks": [
+        "内存计划的精确目标目录能走到source snapshot验证哨兵；同一计划字节和SHA传入另一目录时，在读取快照前拒绝。",
+        "内存模拟原登记目标已存在：prepare在来源验证前拒绝，未创建或覆盖文件。"
+      ],
+      "boundary": "结论针对同一已登记计划的另一目录重放；没有扩展到全项目任意新计划授权、不可变存储或删除目录后的外部行为。"
+    },
+    {
+      "id": "ADDITIVE_SCHEMA",
+      "resolved": true,
+      "status": "resolved_for_supplied_optional_shape_and_core_gate",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 132,
+          "end_line": 285
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 288,
+          "end_line": 348
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 617,
+          "end_line": 620
+        }
+      ],
+      "static_evidence": [
+        "shape使用必需键子集和明确可选键上界；已接纳去值schema中的五个顶层可选字段、world三项可选字段、packet episode_evidence和issue_id，未把任意额外字段设为开放。",
+        "life-history source IDs取自传入blueprint.life_histories[].events[].event_id，非根据任意ID正则猜测；source_state传入其实际已绑定blueprint。",
+        "全局、world_review和packet的issues统一处理。有issue_id按ID去重，无ID按来源集合/原因/修复说明去重；任何blocking出现均保留，后续note不能覆盖。",
+        "20人/64情境/各包全部记录及8包8项检查的核心条件保留；all_passed仍要求世界/包/总状态passed、64项passed、无blocking。可选actor或episode中声明失败还会额外阻止通过。",
+        "task_input和coverage/clock等可选说明与所给真实输入的路径、哈希、字节数、计数、ID及时间相核对；不会以说明表替代核心检查。",
+        "审核解析函数不写入或清洗源输出；source_state保留raw tree，后续完整来源副本仍写入原字节。原status作为返回值原样保留。"
+      ],
+      "checks": [
+        "完整可选形状的纯内存软件fixture被接纳，核心仍为64项通过，调用前后输入序列化字节一致。",
+        "独立构造的59/64 failed软件fixture保留failed、5项失败和3个去重blocking；生活史ID只来自该fixture自己的blueprint；重复出现在全局/world/packet不重复计数，输入未被修改。",
+        "仅world中出现blocking、其后packet同issue_id为note的fixture仍阻止all_passed。",
+        "不存在于所给blueprint的生活史ID被拒绝。"
+      ],
+      "boundary": "真实原稿仅由主控报告其状态并提供去值schema；本审查没有读取真实值、真实计数注释、时间换算或receipt，因此不宣称实际source-snapshot已经成功。真实附加内容若与原输入/核心结论矛盾，代码仍会拒绝，这不属于清洗首答的理由。"
+    }
+  ],
+  "software_verification": {
+    "method": "从指定SHA模块的AST提取所需函数，在纯内存对象与文件映射上执行；只使用指定依赖的text/ids/number及CHECKS。未导入或运行完整研究模块。",
+    "completed_result_groups": 9,
+    "result": "all_targeted_checks_passed",
+    "source_validation_stubbed_in_file_flow_checks": true,
+    "receipt_check_stop_point": "actual receipt parsing之前的显式哨兵；占位字节明确为software placeholder，未被当作实际收据",
+    "plan_check_stop_point": "source snapshot验证之前的显式哨兵；只验证目标绑定和既有目录拒绝",
+    "schema_fixture_scope": "只用于验证给定结构和核心门槛的内存软件对象；不是科研世界、审核结果、模型首答或实际receipt",
+    "tests_persisted": false,
+    "real_runs_created": 0,
+    "real_models_called": 0,
+    "real_receipts_created": 0,
+    "real_author_jobs_created": 0
+  },
+  "actual_research_status": {
+    "provenance": "root提供，未由本审查读取私有运行独立验证",
+    "original_first_audit_status": "failed",
+    "original_packet_checks_passed": 59,
+    "original_packet_checks_total": 64,
+    "original_blocking_issues": 3,
+    "original_bytes_and_actual_receipt": "root报告已原字节保留且实际receipt已记录",
+    "source_snapshot_or_prepare_executed_by_this_review": false,
+    "derived_review_or_author_dispatch_authorized_by_this_report": false
+  },
+  "unresolved_blocking_findings_in_requested_followup_scope": 0,
+  "limitations": [
+    "本次仅复核三项指定修改，未重开首次广泛审查或泛化攻击测试；coder报告中的软件断言未被冒称全部由本审查重复执行。",
+    "未读取private_runs、隐藏原始世界、实际首审或诊断内容；未联网、未调用其他模型或子代理，未创建真实/临时研究run或实际receipt。",
+    "没有执行真实source-snapshot、prepare、verify、surface-jobs或assemble。纯内存调用中的文件来源验证被显式替换，因此不认证真实来源或可运行的完整流程。",
+    "只读取主控提供的可选字段类型和键名；结构相容不等于已证明真实可选数值均通过一致性验证。",
+    "本地SHA、独占创建和操作者声明型receipt不是provider签名，不认证底层模型调用、实际隔离或不可变存储。",
+    "没有修改代码、原首份报告、原协议、方法或任何研究文件；本次唯一持久写入是指定路径的首份独立followup JSON。",
+    "代码复核通过不改变原科学首审failed结论，不构成新的64项语义审核、公开文字支持审核或方法效果结果。"
+  ],
+  "completion": "限定复核完成；到此停止。"
+}

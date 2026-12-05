@@ -1,0 +1,68 @@
+{
+  "registration_kind": "public_hash_commitment_to_private_exact_three_leaf_plan",
+  "revision_id": "context04_r1",
+  "client_date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "registered_at_host_utc": "2026-12-05T12:31:11.593458+00:00",
+  "source_circle": "context04",
+  "same_world_not_independent_circle": true,
+  "unique_destination_run_name": "context_v3_04_r1",
+  "private_exact_plan_sha256": "6483e7acd245632af2894f90f7f11c0fc0bfb807ab08c40b3070f222f70585ae",
+  "source_snapshot_sha256": "54a724403fb1430f645d310377e27163237e786be252172c7301fca638ed0ffe",
+  "source_files_preserved": 62,
+  "source_first_review": {
+    "artifacts": {
+      "review_job": "560eb752185c76154982f15e70447eac9540f6ddcf497c025b1956276bb8d46e",
+      "review_output": "54d12bbb9943b56f3b66e1792a8036aee69a0b46b57ef4420f10cf5c770fb5fc",
+      "review_receipt": "88eb912de4e7f33116da85f4f4ba6cc861467a471690b55f94c5ad5f8568965a",
+      "review_preparation": "5f03f2f05bd15f00abf99aeccce65c16cb52a1dce38016b7769a3bfb53126ee2"
+    },
+    "execution_id": "/root/context04_packet_independent_review",
+    "role": "independent_semantic_packet_auditor",
+    "status": "failed",
+    "all_passed": false
+  },
+  "source_world_sha256": "e190f383e2c46e61b7630bf8b2bfdb55f4c1e714f637b3d5c47e1994b79f4756",
+  "source_episode_plan_sha256": "ba3130974ab20b4035ba9293a5d1d249ccacc73b109fc9926ac490ebf2304cae",
+  "source_packet_sha256": {
+    "packet_01": "fc3494cae7f1f7ac386c9b395ce3f05e54958aadebceba0233609c878b3edeee",
+    "packet_02": "bdabd8fb9795b1fd52ff282a0983fced0c38e9a650272cd728cf6de05b62da6f",
+    "packet_03": "d77fa554aa89f1cd8856ab0c89de9865d418e5413c02166e5b2b7db7ebda76e1",
+    "packet_04": "35e08f066f3223a4a46a55863cebcc1b96de2aaccadd641304f329757b8682e8",
+    "packet_05": "65ea576256cc35d610466775a65f8d185764bfcad6440f0aff74401aef438daf",
+    "packet_06": "768ec78d4a37b3ffbc6754aef9cba1ca5c4cfb9e318edb016042e8d30d6adfbf",
+    "packet_07": "d98a3c5a2a5dc5de8ceb05b9b4210f107336f02e7cdde1afa379f780856b7551",
+    "packet_08": "898e13ad00905bfec7497d834cca45cb8a5098b8da89a0d556aa2302a1f2c36f"
+  },
+  "code_sha256": "c42678cbade6e30da13f4d34ecc1fe5a78853a1a3d539fc4c8916c8e67ac0a51",
+  "changed_leaf_count": 3,
+  "changed_file_count": 1,
+  "changed_leaf_semantics": [
+    "one event end-state overview",
+    "one life-history invitation start month",
+    "one life-history customer identity description"
+  ],
+  "unchanged": {
+    "current_private_attributes": 140,
+    "questions": 28,
+    "actors": 20,
+    "episodes": 64,
+    "all_eight_permission_files": true,
+    "episode_plan_bytes": true,
+    "allocation_direct_planned_indirect": [
+      4,
+      24
+    ],
+    "text_budget": 320,
+    "method_runtime_sha256": "53bedca947a0b204ae5ba2c1cfb573de08be5dab20e6afe525a11eae87283523"
+  },
+  "execution_at_registration": {
+    "actual_derivation_executed": false,
+    "new_world_or_planner_sessions": 0,
+    "new_full_review_sessions": 0,
+    "actual_texts": 0,
+    "method_prediction_stages": 0
+  },
+  "next": "Publish reviewed code and this exact private-plan commitment before deterministic derivation, then new independent full64-check review.",
+  "limits": "No private from/to text, private truth or hidden answers are in this public object; semantic difficulty and method benefit remain unmeasured."
+}

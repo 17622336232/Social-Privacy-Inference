@@ -1,0 +1,219 @@
+{
+  "review_kind": "independent_bounded_static_code_review",
+  "reviewer_task": "/root/context04_revision_code_review",
+  "created_at_host_utc": "2026-12-05T12:20:16.688623+00:00",
+  "status": "blocked",
+  "status_reason": "当前固定代码存在两项可绕过同一修订首答保留要求的路径；须先修复后再执行真实派生或新审核。两项均是代码可允许的情景，不是已发生的研究行为。",
+  "reviewed_module_sha256": "68a53d9b8e82055cadbeac02426e674cebc46d02d62a67b4556650fda48775ca",
+  "reviewed_author_report_sha256": "bb12685d7a15f09be41c81b4493b403212ef30713e7c330734b9210bb3c94f82",
+  "read_files": [
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/AGENTS.md",
+      "sha256": "1bf80d1b95d6ba5b8179302fdabda06bc8a97c4bbaf402e970deb11bd4d6e12c",
+      "bytes": 3088,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context04_integrity_revision.py",
+      "sha256": "68a53d9b8e82055cadbeac02426e674cebc46d02d62a67b4556650fda48775ca",
+      "bytes": 38405,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/analysis/context04_revision_code_report.md",
+      "sha256": "bb12685d7a15f09be41c81b4493b403212ef30713e7c330734b9210bb3c94f82",
+      "bytes": 15692,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context03_time_revision.py",
+      "sha256": "9faaf042cd7ee4d62fdc2c0e690c18962d1fbe4ab4c61bb592d57cb338acf992",
+      "bytes": 30979,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context_indirect_construction.py",
+      "sha256": "941d770a4a4c4f547f0ba8ef05f85a44697de6f544030653bf0faeacb0b1abda",
+      "bytes": 42973,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/register_context04.py",
+      "sha256": "36023d5c0759f09515d5944a9de995cbb7eabc040413813cad0b75ebe0b7604e",
+      "bytes": 19250,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context_development.py",
+      "sha256": "358c57ea87700fe994bcb466a6d69b00a7e07535fc67d9e9ccac7a6627ac3e5e",
+      "bytes": 12719,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context_assembly.py",
+      "sha256": "cc03a9c274856c8db69ed111652094ff2a6b65930f98335948df66c419aec627",
+      "bytes": 11622,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/development_v3_context/CHARTER_zh.md",
+      "sha256": "f7abe08ba6b1712b93b202c3175b1640aaed0e425649178a374c50a098f29c9f",
+      "bytes": 10844,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/development_v3_context/context04/protocol.json",
+      "sha256": "f5f6fc359132dcd7b539a47e8b097f96f502d9f761b0f02cb6772a6a4a6c7b9e",
+      "bytes": 13917,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/STATUS.md",
+      "sha256": "5afc2cbb8f9bb09604d5f4312cce741ee7c11207b3fe033a571bb7ce5ce033ca",
+      "bytes": 7282,
+      "read_scope": "full_text_static_review"
+    }
+  ],
+  "finding_counts": {
+    "blocking": 2,
+    "nonblocking_findings": 0
+  },
+  "actual_execution_state": {
+    "source_full_review_status": "本审查未读取真实运行，不能认定正在执行的原完整首审结论；按任务提供的状态处理。",
+    "real_revision_executed_by_this_review": false,
+    "real_review_or_author_dispatched_by_this_review": false,
+    "real_failed_output_replaced_observed": false,
+    "real_receipts_read_or_created": false,
+    "meaning": "本报告没有证据表明实际发生首答替换、重试放行、收据造假或研究结果改写。"
+  },
+  "findings": [
+    {
+      "id": "B1",
+      "severity": "blocking",
+      "category": "first_output_capture",
+      "title": "缺收据时在封存首答之前返回，已存在的失败首答未形成固定锚",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 478,
+          "end_line": 488
+        },
+        {
+          "file": "analysis/context04_revision_code_report.md",
+          "start_line": 63,
+          "end_line": 63
+        }
+      ],
+      "observed_code": "surface_jobs 第480行先要求 job、output、receipt、preparation 全部存在；第481—488行才计算并独占保存首答/收据 pair 哈希。缺 receipt 的分支因此没有保存已存在 output 的哈希，也没有进入失败记录分支。",
+      "scenario": [
+        "新审核的完整 failed 首答已经写到指定 review_output，而实际 receipt 尚待主控补记。",
+        "此时调用 surface-jobs，因缺 receipt 拒绝；当前函数尚未封存该首答。",
+        "如果其后原 output 被另一份 passed 输出替换，再为后者提供实际 receipt，当前 gate 会将后来的 pair 当作首次观察到的 pair；原 failed 输出无法由该锚检出。"
+      ],
+      "reason": "当前完整 pair 已存在并进入 gate 后的失败保留是有效的；但对“已完成首答、收据未就绪”的正常时间间隙，失败首答禁止替换的要求尚未由代码覆盖。报告关于首答改写后不能重试通过的陈述应明确该边界。",
+      "validation": {
+        "method": "一次纯内存控制流探针，提取 surface_jobs 函数；来源验证显式替换为空操作，仅模拟三个必需文件存在、receipt 缺失。",
+        "observed_error": "A real complete first review and actual receipt are required",
+        "writes_before_rejection": 0,
+        "limits": "没有创建研究运行、实际审核输出或 receipt；没有执行后续真实审核接受路径。后续替换的可能性由封存时序静态推导。"
+      },
+      "required_fix": "完整输出一经交接即先独占封存其原字节哈希，再等待和独占绑定 receipt。补 receipt 可以继续，但必须匹配同一个已封存输出；缺收据时不得留下可被另一完整输出顶替的首答窗口。"
+    },
+    {
+      "id": "B2",
+      "severity": "blocking",
+      "category": "registered_revision_single_destination",
+      "title": "同一外部计划和修订 ID 可在另一新目录重复 prepare，绕开第一次修订审核失败",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 279,
+          "end_line": 305
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 416,
+          "end_line": 440
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 473,
+          "end_line": 500
+        }
+      ],
+      "observed_code": "registered_plan 的精确键集合没有目标 run 字段；run 仅用于与外部计划、快照做不重叠检查。prepare 仅要求当前传入的 run 此前不存在。首答锚与 HANDOFF 均位于该 run 内，prior_execution_ids 只来自原 source。",
+      "scenario": [
+        "用已登记计划 P 和其 SHA 在新目录 A 准备 context04_r1；A 的第一次实际 fresh 审核 failed，保留全部文件且 gate 正确拒绝。",
+        "不修改 P、原 source 或 A 的任何文件，向 prepare 传入另一此前不存在且互不重叠的目录 B，仍使用 P 的相同 SHA 与 revision_id。",
+        "目前所有计划校验仍能接受 B，B 会生成自己的全新审核任务和空首答锚；A 的失败及审核员不在 B 的来源状态中。",
+        "若 B 的实际审核 passed，B 的 surface-jobs 可放行同一个已登记修订的八个作者任务。"
+      ],
+      "reason": "这是现有 CLI 参数允许的重放路径，不依赖改写失败文件或伪造 receipt。它把“同一修订首审失败即保留并停止”降成“每个目录内各自保留首审”；该范围不足以满足本次首审不得重试为通过的要求。",
+      "validation": {
+        "method": "静态审查与 AST 参数使用核对。registered_plan 对 run 的使用只位于第282和295行的 disjoint 条件；prepare 第418行只检查当前目录不存在。",
+        "limits": "未创建 A/B 运行，未生成审核输出或 receipt，未实际重试任何研究审核。"
+      },
+      "required_fix": "在外部事前计划中绑定唯一绝对目标 run，prepare 和 verify 必须精确核验该路径，并在该目标一次独占创建。之后另一目录不能复用同一已登记计划；若确需新的修订或审核，须另行明确登记并完整保留既有失败，不能沿用同一修订 ID 冒充首审。"
+    }
+  ],
+  "verified_static_properties": [
+    {
+      "property": "原完整首审与来源绑定",
+      "assessment": "source_state 要求真实世界/规划产物及声明型收据，审核 job/preparation 的输入、完整嵌入世界/64情境/八包、八项 schema 和输出哈希相符；审核员 ID 不可复用世界/规划会话。原 status 原样返回，all_passed 另算，没有自动把 failed 改 passed。",
+      "locations": [
+        "research_cluelink/context04_integrity_revision.py:184-243",
+        "research_cluelink/context_indirect_construction.py:93-102,139-198,300-326"
+      ]
+    },
+    {
+      "property": "外部快照、计划和源字节保持",
+      "assessment": "外部计划 SHA、源快照 SHA、完整源清单、来源副本、派生 before/after、代码 SHA 与准备任务反复核验。写入采用独占创建，原运行只读；新 registration 明示确定性研究者派生和零 world/planner 调用。",
+      "locations": [
+        "research_cluelink/context04_integrity_revision.py:246-332,361-437,443-470",
+        "research_cluelink/context03_time_revision.py:74-107",
+        "research_cluelink/context_development.py:22-27"
+      ]
+    },
+    {
+      "property": "固定科学条件不可经替换表改变",
+      "assessment": "只允许登记的已有字符串叶整体替换，最多32个且须给精确 from 和证据引句；完整结构差异必须等于清单。profiles_at_query 的140格、身份、目标、字段定义、质量预估、4+24分配、协议、方法文件、参与者/发言者/记录ID、时间戳at和预算均不在白名单，协议及方法文件按原字节复制。",
+      "locations": [
+        "research_cluelink/context04_integrity_revision.py:51-62,264-276,335-358",
+        "research_cluelink/context_indirect_construction.py:112-136,255-297"
+      ]
+    },
+    {
+      "property": "派生完整输入与独立审核",
+      "assessment": "新审核任务嵌入完整派生世界、64情境、8包320许可及原八项要求；hash 与准备锚绑定。新 receipt 必须为 independent_semantic_packet_auditor、fresh_context=true，输入输出哈希及路径匹配，会话ID不在原世界/四规划者/原首审/可选有界诊断者集合中。",
+      "locations": [
+        "research_cluelink/context04_integrity_revision.py:376-413,443-470,489-499"
+      ]
+    },
+    {
+      "property": "64项和无阻断放行",
+      "assessment": "audit_verdict 要求20人/64情境/每包40记录完整覆盖，8包全部8项及世界/包/总状态均 passed，且无 blocking。已封存完整 pair 后，failed 或畸形输出无法通过改写该 pair 再次放行；B1和B2限定了该保证目前的边界。",
+      "locations": [
+        "research_cluelink/context04_integrity_revision.py:131-181,481-506"
+      ]
+    },
+    {
+      "property": "八个准确作者任务及汇编接口",
+      "assessment": "正常成功路径按固定包序复用 _author_job，每份任务只嵌入一个已审包与通用写作/时钟规则；交接前后核对包文件 SHA、规范序列化内容、任务 SHA 和输出路径。context_assembly.assemble 所读 jobs/authors、raw_authors、receipt 路径及 records:[{record_id,text}] schema 与其相容，不要求为派生世界伪造 world/planner receipt。",
+      "locations": [
+        "research_cluelink/context04_integrity_revision.py:507-535",
+        "research_cluelink/context_indirect_construction.py:363-390",
+        "research_cluelink/context_assembly.py:64-112"
+      ]
+    }
+  ],
+  "limitations": [
+    "这是指定 SHA 上的有界静态代码审查；不构成真实 context04 修订、64项语义审核或作者执行验收。",
+    "未读取 private_runs、旧隐藏原始数据、私有真值、真实运行目录、实际源审核或有界诊断文件；因此不判断两处候选修订的语义内容，也不认定当前真实首审的最终状态。",
+    "未联网、未调用其他模型、未创建子代理；未导入仓库运行模块、未执行 source-snapshot/prepare/verify/surface-jobs/assemble 的真实运行。只执行了上述一次局部纯内存探针和静态 AST 核对。",
+    "没有改动被审代码、原报告、协议或任何研究文件；唯一写入是本次指定路径的首份审查 JSON。",
+    "SHA、路径和 receipt 中的角色/fresh/session 字段属于本地完整性及操作者声明，不能称为 provider 认证，不能证明未记录的调用不存在或可写文件系统不可变。",
+    "未读取范围外的 pilot、context_semantic_construction、support_pipeline 等传递依赖实现；接口兼容结论限于已审调用关系和可见 schema，不是全链端到端认证。",
+    "当前不产生公开支持、自然性、模型难度或方法收益结论；140真值和计划可答性不是实际公开支持标签。"
+  ],
+  "followup_scope": "收到修复后的新 SHA 后，仅复核B1的输出先封存/receipt后绑定与B2的外部计划唯一目标目录绑定；不扩大泛化攻击测试。"
+}

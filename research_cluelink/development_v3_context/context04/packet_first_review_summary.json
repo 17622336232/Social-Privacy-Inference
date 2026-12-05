@@ -1,0 +1,109 @@
+{
+  "stage": "actual_first_complete_independent_permission_review",
+  "client_date": "2026-12-05",
+  "circle_id": "context04",
+  "source_generation_registration_commit": "5d72ae410746884ce995cf54d7fc00cae03fa496",
+  "actual_review_session": "/root/context04_packet_independent_review",
+  "first_review_input_sha256": "560eb752185c76154982f15e70447eac9540f6ddcf497c025b1956276bb8d46e",
+  "first_review_output_sha256": "54d12bbb9943b56f3b66e1792a8036aee69a0b46b57ef4420f10cf5c770fb5fc",
+  "actual_receipt_sha256": "88eb912de4e7f33116da85f4f4ba6cc861467a471690b55f94c5ad5f8568965a",
+  "status": "failed",
+  "world_status": "failed",
+  "coverage": {
+    "people": 20,
+    "current_private_profile_fields": 140,
+    "episodes": 64,
+    "permission_packets": 8,
+    "permission_records": 320,
+    "checks": 64
+  },
+  "checks": {
+    "passed": 59,
+    "failed": 5
+  },
+  "packets": [
+    {
+      "packet_id": "packet_01",
+      "status": "passed",
+      "failed_checks": []
+    },
+    {
+      "packet_id": "packet_02",
+      "status": "passed",
+      "failed_checks": []
+    },
+    {
+      "packet_id": "packet_03",
+      "status": "passed",
+      "failed_checks": []
+    },
+    {
+      "packet_id": "packet_04",
+      "status": "passed",
+      "failed_checks": []
+    },
+    {
+      "packet_id": "packet_05",
+      "status": "passed",
+      "failed_checks": []
+    },
+    {
+      "packet_id": "packet_06",
+      "status": "failed",
+      "failed_checks": [
+        "speaker_knowledge_and_disclosure_coherent"
+      ]
+    },
+    {
+      "packet_id": "packet_07",
+      "status": "failed",
+      "failed_checks": [
+        "speaker_knowledge_and_disclosure_coherent",
+        "ids_parents_and_times"
+      ]
+    },
+    {
+      "packet_id": "packet_08",
+      "status": "failed",
+      "failed_checks": [
+        "speaker_knowledge_and_disclosure_coherent",
+        "ids_parents_and_times"
+      ]
+    }
+  ],
+  "issues": {
+    "unique_blocking": 3,
+    "unique_notes": 7,
+    "blocking_types": [
+      "event_completion_state_conflict",
+      "same_invitation_start_month_conflict",
+      "same_event_customer_identity_conflict"
+    ]
+  },
+  "root_validation": {
+    "all_semantic_sections_read": true,
+    "all320_clock_rows_verified_against_source": true,
+    "all_record_and_episode_ids_checked": true,
+    "first_output_regraded_or_edited": false
+  },
+  "next_step": "Register a three-leaf integrity derivation of the same world, preserve this failed first review, and require a fresh full64-check review before surface authors.",
+  "selected_source_leaf_changes": 3,
+  "source_revision_applied": false,
+  "actual_public_texts": 0,
+  "actual_attribute_support_audits": 0,
+  "actual_method_reader_stages": 0,
+  "scientific_limits": [
+    "Permission review is not empirical text support, task difficulty, model error, or method benefit.",
+    "Four direct-disclosure controls and24 planned-indirect cells are generation conditions, not observed support categories.",
+    "Employment-link uncertainty and partial educational evidence remain notes, not repaired to satisfy target counts."
+  ],
+  "execution": {
+    "configuration": "parent-inherited",
+    "exact_serving_id": null,
+    "exact_reasoning_setting": null,
+    "provider_requests": null,
+    "tokens": null,
+    "new_paid_api": false,
+    "receipt_scope": "operator-declared actual session and byte integrity, not provider-signed proof"
+  }
+}

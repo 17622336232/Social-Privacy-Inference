@@ -1,3 +1,11 @@
+# 2026-12-05：context04真实全量首审失败，确定三处最小背景事实修订
+
+完整独立首审覆盖20人、140格、64情境、320条许可及64项检查，实际59通过、5失败，世界与总体均为failed；3项独立阻断分别是事件结束状态、邀请起始月份和客户身份矛盾，另7项注记。主控核读全部语义证据，并机械核对320行时钟和完整覆盖；真实首答及收据原样保留。见[完整阶段结论](research_cluelink/development_v3_context/context04/PACKET_GATE_zh.md)与[聚合](research_cluelink/development_v3_context/context04/packet_first_review_summary.json)。
+
+主控依据实际首审回查来源，确定同一世界的三叶一致性修订，完整外部清单与[具体计划哈希](research_cluelink/development_v3_context/context04_r1/registration.json)已登记；当前尚未派生，随后重新完整审核。140格当前真值、28问、4/24分配、全部许可、情境计划、320条预算和冻结方法均保持。旧学历材料及雇佣连接等注记保留，不为配额补证明。当前本批实际文字和方法读者仍为0，不能把许可检查当作难度或收益。
+
+---
+
 # 2026-12-05：context04八包320条许可首稿完成，完整独立审核执行中
 
 四个实际独立规划会话已完成8包320条发表许可，64根帖位置与256评论位置、首稿哈希和真实收据均保留。登记交接程序已实际通过完整结构及输入来源核对，新独立审核正在覆盖20人、64情境与八包共64项语义检查。许可不是实际文字，当前本批方法读者仍为0。见[规划阶段摘要](research_cluelink/development_v3_context/context04/packet_planning_summary.json)。

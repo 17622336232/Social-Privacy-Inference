@@ -1,0 +1,80 @@
+{
+  "registration_kind": "public_hash_commitment_to_private_exact_three_time_leaf_plan",
+  "revision_id": "context04_r2",
+  "registered_at_host_utc": "2026-12-05T13:23:57.099142+00:00",
+  "client_date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "source_circle": "context04",
+  "same_world_not_independent_circle": true,
+  "unique_destination_run_name": "context_v3_04_r2",
+  "private_exact_plan_sha256": "800ba3067d3f8a4e8cc603511dbab63b078fe6deb2defe0428ab9c45ba827450",
+  "source_plan_sha256": "6483e7acd245632af2894f90f7f11c0fc0bfb807ab08c40b3070f222f70585ae",
+  "source_snapshot_sha256": "a8697da4ed361197477f45b47513434044de2d305b3650113759f68113648410",
+  "source_files_preserved": 100,
+  "source_first_review": {
+    "artifacts": {
+      "review_job": "a89278a3d3d7c69f9863f6a09f41976c2856b9eb6ecee5ad4821be67fb6ad024",
+      "review_output": "d593ef2ff7060f7e422312544a701212f0975f1cf661d0f297c679b053d6db5f",
+      "review_receipt": "ec034b5df941c553f67584eed0fd39dc9c6c81ef54effb92a0d5dc9e69386363",
+      "review_preparation": "85bfb85fb60b2922afaa098a86d80b951e609980ee39bc5bc4f8de1b1bff167b"
+    },
+    "execution_id": "/root/context04_r1_packet_review",
+    "role": "independent_semantic_packet_auditor",
+    "status": "failed",
+    "all_passed": false
+  },
+  "source_diagnostic": {
+    "artifacts": {
+      "diagnostic_job": "f35b0d81bdb8c7b69969a274a7dbd7f080f24a9d93ce972b2ee40f02d0d12ff1",
+      "diagnostic_output": "c157ede2a0de77476834220b38f84d90460aeca3a90798a3ccd1785fad9534c0",
+      "diagnostic_receipt": "be541dff4264d472c4a86595bf14886f6404c6c4edd8b4f121c5cfcefd2293ca"
+    },
+    "execution_id": "/root/context04_r1_temporal_crosscheck",
+    "role": "bounded_source_discrepancy_auditor",
+    "scope": "bounded diagnosis",
+    "classifications": [
+      "underdetermined",
+      "underdetermined",
+      "underdetermined",
+      "no_contradiction",
+      "no_contradiction",
+      "no_contradiction",
+      "no_contradiction",
+      "no_contradiction",
+      "no_contradiction",
+      "no_contradiction",
+      "no_contradiction"
+    ]
+  },
+  "root_decision_sha256": "ceff883e0400535a13836adcfcb11d43799458dec3b5d3a37bf91a4c44a7f138",
+  "code_sha256": "718f214768e5d62c6804366f8e4c8672fef1b349edb557614f7d48c306b04e0e",
+  "independent_code_review_sha256": "90b198ac1bfc00769cb0ca4038aaf0f17ea88d6b419b4bdfd091dec5368e96a6",
+  "changed_leaf_count": 3,
+  "changed_file_count": 1,
+  "change_kind": "Observed-coverage clarification of three existing life-history time intervals using only already recorded actions; no exclusive first-start or final-completion claims.",
+  "source_judgment_disagreement_preserved": "Full review marked two blocking inconsistencies; temporal diagnosis finds nonexhaustive-interval ambiguity (0contradiction,3underdetermined,8no_contradiction). Neither first report rewritten; original failed remains.",
+  "unchanged": {
+    "private_current_attribute_cells": 140,
+    "questions": 28,
+    "actors": 20,
+    "episodes": 64,
+    "all_eight_permission_bytes": true,
+    "episode_plan_bytes": true,
+    "all_other_blueprint_leaves": true,
+    "allocation": [
+      4,
+      24
+    ],
+    "budget_records": 320,
+    "method_runtime_sha256": "53bedca947a0b204ae5ba2c1cfb573de08be5dab20e6afe525a11eae87283523"
+  },
+  "status_at_registration": {
+    "actual_derivation_executed": false,
+    "new_world_or_planner_sessions": 0,
+    "new_full_review_sessions": 0,
+    "actual_texts": 0,
+    "method_prediction_stages": 0
+  },
+  "next": "Publish this exact plan commitment and reviewed code before deterministic r2 derivation; fresh complete64check review then8authors onlyifpassed.",
+  "privacy": "No private time values,truth,permission contents or hidden answers in this public registration."
+}

@@ -1,0 +1,370 @@
+{
+  "review_kind": "independent_bounded_static_code_review",
+  "reviewer_task": "/root/context04_revision_code_review",
+  "created_at_host_utc": "2026-12-05T13:22:32.780470+00:00",
+  "status": "passed_bounded_static_review",
+  "status_reason": "在本次限定的r1→r2生活史时间派生、来源失败保留、metadata只读兼容、新完整审核和作者交接范围内，未发现阻断。结论不替代真实来源校验、实际时间修订判断或64项独立语义审核。",
+  "reviewed_code_sha256": "718f214768e5d62c6804366f8e4c8672fef1b349edb557614f7d48c306b04e0e",
+  "coder_report_sha256": "8cc060bf12c409b397d472b72cec7621a155523441a0c46c19a4a0f9c8eaf2df",
+  "frozen_parent_sha256": "c42678cbade6e30da13f4d34ecc1fe5a78853a1a3d539fc4c8916c8e67ac0a51",
+  "blocking_findings": [],
+  "blocking_finding_count": 0,
+  "read_files": [
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context04_followup_revision.py",
+      "sha256": "718f214768e5d62c6804366f8e4c8672fef1b349edb557614f7d48c306b04e0e",
+      "bytes": 23168,
+      "read_scope": "full_text_static_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/analysis/context04_followup_revision_code_report.md",
+      "sha256": "8cc060bf12c409b397d472b72cec7621a155523441a0c46c19a4a0f9c8eaf2df",
+      "bytes": 9187,
+      "read_scope": "full_text_completed_coder_report"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context04_integrity_revision.py",
+      "sha256": "c42678cbade6e30da13f4d34ecc1fe5a78853a1a3d539fc4c8916c8e67ac0a51",
+      "bytes": 48452,
+      "read_scope": "prior_full_review_reused_and_frozen_hash_verified"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context03_time_revision.py",
+      "sha256": "9faaf042cd7ee4d62fdc2c0e690c18962d1fbe4ab4c61bb592d57cb338acf992",
+      "bytes": 30979,
+      "read_scope": "prior_helper_review_reused_and_hash_verified"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context_indirect_construction.py",
+      "sha256": "941d770a4a4c4f547f0ba8ef05f85a44697de6f544030653bf0faeacb0b1abda",
+      "bytes": 42973,
+      "read_scope": "prior_full_review_reused_and_AST_helpers_read"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context_development.py",
+      "sha256": "358c57ea87700fe994bcb466a6d69b00a7e07535fc67d9e9ccac7a6627ac3e5e",
+      "bytes": 12719,
+      "read_scope": "prior_exclusive_io_review_reused_and_hash_verified"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/register_context04.py",
+      "sha256": "36023d5c0759f09515d5944a9de995cbb7eabc040413813cad0b75ebe0b7604e",
+      "bytes": 19250,
+      "read_scope": "prior_contract_review_reused_and_hash_verified"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context_assembly.py",
+      "sha256": "cc03a9c274856c8db69ed111652094ff2a6b65930f98335948df66c419aec627",
+      "bytes": 11622,
+      "read_scope": "prior_full_interface_review_reused_and_hash_verified"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/context_runtime.py",
+      "sha256": "26c64eb7fb52b8b84c1f3ba00ff565cc2ea9e36354a66f7f7c10ac8a31458b04",
+      "bytes": 27935,
+      "read_scope": "full_text_interface_review"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/support_pipeline.py",
+      "sha256": "d477333b24576dda3d9529bcb237e31d0a9ccb9cf2b6b66f328882436028f992",
+      "bytes": 30025,
+      "read_scope": "targeted_protocol_and_unfrozen_functions_only"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/AGENTS.md",
+      "sha256": "1bf80d1b95d6ba5b8179302fdabda06bc8a97c4bbaf402e970deb11bd4d6e12c",
+      "bytes": 3088,
+      "read_scope": "full_text_instructions"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/development_v3_context/CHARTER_zh.md",
+      "sha256": "1677067e12d74a528050e6243f426bd391fcdb16e18e7023cc98d8f2b42cb01f",
+      "bytes": 12411,
+      "read_scope": "full_text_current_charter"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/development_v3_context/context04/protocol.json",
+      "sha256": "f5f6fc359132dcd7b539a47e8b097f96f502d9f761b0f02cb6772a6a4a6c7b9e",
+      "bytes": 13917,
+      "read_scope": "prior_full_read_reused_and_unchanged_hash_verified"
+    },
+    {
+      "path": "/workspace/scratch/ed7fdedcf224/Social-Privacy-Inference/research_cluelink/STATUS.md",
+      "sha256": "e15700d1dc3ae64115a1a280337009a8ba2e42086e5518155e3969c68880995b",
+      "bytes": 8608,
+      "read_scope": "full_text_current_status"
+    }
+  ],
+  "reviewed_properties": [
+    {
+      "id": "R1_SOURCE",
+      "status": "verified_static",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 26,
+          "end_line": 28
+        },
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 66,
+          "end_line": 125
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 551,
+          "end_line": 578
+        }
+      ],
+      "assessment": "新source_state明确调用冻结r1.verified_revision(source, source_plan_sha)，要求来源登记revision_id恰为context04_r1，再核真实审核job/preparation/output/receipt。来源审核须为failed、all_passed=false且有blocking；旧首答锚及receipt锚须与实际文件、来源计划SHA和r1 manifest相符。没有把原r1错误地交给原始world/planner收集路径，也没有以兼容解析消除原失败。",
+      "notes": "完整r1源树连同其内层原始来源快照、原schema拒绝记录一并保留；56/64和2阻断是主控/公开STATUS提供的实际状态，本审查没有读取私有首答独立重算。"
+    },
+    {
+      "id": "DIAGNOSIS",
+      "status": "verified_static",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 103,
+          "end_line": 125
+        },
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 177,
+          "end_line": 188
+        }
+      ],
+      "assessment": "可选时间诊断任何一件存在时，必须具备完整job/output/receipt。沿用实际角色、fresh声明与job/output哈希验证；诊断会话不得复用来源会话，job必须绑定r1当前完整blueprint及episode_plan。逐叶诊断引句完全匹配，no_contradiction条目不能授权修订。诊断只作为有界依据，不替代完整审核。"
+    },
+    {
+      "id": "REGISTRATION",
+      "status": "verified_static",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 128,
+          "end_line": 189
+        },
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 222,
+          "end_line": 264
+        }
+      ],
+      "assessment": "外部完整r1 source_snapshot及其SHA先固定，再登记计划；计划显式绑定r1来源计划SHA、来源根、完整审核与诊断、唯一destination_run和固定context04_r2。命令调用先以r1.location规范化run，计划目标字符串须等于该绝对路径；prepare仅在此前不存在的目标以exist_ok=False一次创建，verify再次验证同一绑定。后续源文件、快照、登记、代码或派生字节变化会导致不匹配。"
+    },
+    {
+      "id": "TIME_ONLY",
+      "status": "verified_static_and_targeted_memory_checks",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 142,
+          "end_line": 146
+        },
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 192,
+          "end_line": 202
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 369,
+          "end_line": 381
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 443,
+          "end_line": 466
+        }
+      ],
+      "assessment": "新白名单只接受blueprint已有life_histories/i/events/j/time字符串叶。复用冻结逐叶from匹配和完整结构差异验证；不得改fact、当前真值、人物身份、知情者、私有预估或其他蓝图叶。除blueprint外，协议、episode_plan、八包许可及method/freeze、method/runtime都另行要求与r1原字节完全相同；因此28问、4+24分配、全部ID/记录时间/预算不经此入口改变。",
+      "software_check": "时间叶形状通过，life-history fact叶和episode_plan叶均被新过滤器拒绝；没有执行真实源替换。"
+    },
+    {
+      "id": "RAW_AND_METADATA",
+      "status": "verified_static_and_targeted_memory_checks",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 47,
+          "end_line": 63
+        },
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 230,
+          "end_line": 237
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 132,
+          "end_line": 285
+        }
+      ],
+      "assessment": "audit_execution、coverage_summary仅允许对象，并只在内存浅拷贝的兼容视图中移除，不重写实际输出。新增world覆盖字段须对应实际140格和真实生活史ID全集；其余核心字段、world issues及packet issues原样交给冻结验证器。该验证器仍核8包×8项、全覆盖、合法source IDs和任何blocking。",
+      "software_check": "纯内存失败fixture在乐观metadata下仍返回failed、56/64和2个world blocking，调用前后输入字节表示一致；即使把核心状态和64项均改为passed，保留的world blocking仍使all_passed=false。"
+    },
+    {
+      "id": "FRESH_REVIEW",
+      "status": "verified_static",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 66,
+          "end_line": 79
+        },
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 100,
+          "end_line": 125
+        },
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 205,
+          "end_line": 219
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 495,
+          "end_line": 521
+        }
+      ],
+      "assessment": "新任务复用完整派生world、64情境和8包320许可嵌入及八项审核合同，附加EXACT core JSON写入要求，没有缩成局部补丁审核。prior_execution_ids包含原始来源会话、r1实际完整审核员及存在的r1诊断者；新read_audit要求不同真实会话ID、正确独立审核角色、fresh声明、job/output哈希和实际路径。r2准备及派生不产生world/planner receipt或模型调用。"
+    },
+    {
+      "id": "FIRST_GATE",
+      "status": "verified_static",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 267,
+          "end_line": 295
+        },
+        {
+          "file": "research_cluelink/context04_integrity_revision.py",
+          "start_line": 282,
+          "end_line": 285
+        }
+      ],
+      "assessment": "surface_jobs先独占锚定首答原字节，再等待receipt并另行独占绑定；输出或receipt替换不能重试通过。完整审核解析后仍要求all_passed；任何failed或核心blocking均保留且不进入作者循环。失败记录不覆盖；同一外部计划不能换目录制造另一首审。"
+    },
+    {
+      "id": "AUTHOR_AND_RUNTIME_INTERFACE",
+      "status": "verified_static_interface",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 296,
+          "end_line": 315
+        },
+        {
+          "file": "research_cluelink/context_indirect_construction.py",
+          "start_line": 363,
+          "end_line": 390
+        },
+        {
+          "file": "research_cluelink/context_assembly.py",
+          "start_line": 64,
+          "end_line": 112
+        },
+        {
+          "file": "research_cluelink/context_runtime.py",
+          "start_line": 61,
+          "end_line": 110
+        },
+        {
+          "file": "research_cluelink/context_runtime.py",
+          "start_line": 150,
+          "end_line": 217
+        },
+        {
+          "file": "research_cluelink/support_pipeline.py",
+          "start_line": 62,
+          "end_line": 71
+        }
+      ],
+      "assessment": "只有闸门通过后才按八包固定顺序调用未变的_author_job；每包文件SHA与被审输入相符，作者嵌入内容和packet_sha256相同，任务SHA进入handoff。任务仍为jobs/authors/packet_nn.json，输出仍为raw_authors/packet_nn.json及真实receipt，满足现有assemble消费schema。现有runtime读取同路径protocol、public/archive、method/freeze和runtime，不依赖本次新增registration_kind；本次所需材料与circle_id保持原条件。",
+      "limit": "这是调用、路径、schema与冻结方法字节布局相容性审查；没有真实作者输出、组装、文字支持/质量审核、freeze或reader执行。"
+    }
+  ],
+  "scope_notes": [
+    {
+      "id": "N1",
+      "severity": "scope_note",
+      "title": "小修订由实际登记叶决定，软件上限仍为32",
+      "locations": [
+        {
+          "file": "research_cluelink/context04_followup_revision.py",
+          "start_line": 142,
+          "end_line": 146
+        },
+        {
+          "file": "analysis/context04_followup_revision_code_report.md",
+          "start_line": 25,
+          "end_line": 36
+        }
+      ],
+      "detail": "入口继承一至32叶的上限，没有硬编码两处、三处或最多四叶；本次实际必要修改仍应由root逐叶计划决定。本审查未读取或批准任何实际日期替换，也不把32当作研究配额。"
+    },
+    {
+      "id": "N2",
+      "severity": "scope_note",
+      "title": "遥测对象只作说明，不提供认证",
+      "detail": "audit_execution和coverage_summary对象内的数值不会替代核心审核。receipt角色/fresh/session和本地SHA属于操作者声明及字节完整性，不是provider认证，也不能证明未记录调用不存在。"
+    },
+    {
+      "id": "N3",
+      "severity": "scope_note",
+      "title": "真实来源及端到端结果未在本次读取或执行",
+      "detail": "来源r1的合法派生、failed56/64、两项时间blocking和已sealed首答/receipt来自主控及公开STATUS。本审查确认实现会验证这些文件与绑定，但没有读取private_runs或执行真实source-snapshot/prepare/verify/surface-jobs。后续真实验证若拒绝输入，须保留原失败，不可用本报告替代闸门。"
+    }
+  ],
+  "software_checks": {
+    "method": "仅从指定SHA代码AST提取新兼容适配、time_replacements及其冻结核心验证函数；使用明确的纯内存软件fixture，未导入完整研究模块。",
+    "passed_groups": 5,
+    "results": [
+      "已知metadata不掩盖failed56/64及2个world blocking，输入对象未变",
+      "64项及全部状态passed仍不能绕过保留的world blocking",
+      "life-history time叶形状被新白名单接纳",
+      "life-history fact叶被新白名单拒绝",
+      "episode_plan叶被新白名单拒绝"
+    ],
+    "scope_limits": "过滤器检查只说明登记路径范围，不认证真实叶存在、原值或证据；软件56/64与两阻断仅是fixture，不是重跑或替代实际研究首审。未复制coder九项断言冒充独立执行。",
+    "test_files_created": 0,
+    "real_runs_created": 0,
+    "real_receipts_created": 0,
+    "research_models_called": 0,
+    "author_jobs_created": 0
+  },
+  "frozen_implementation": {
+    "parent_expected_sha256": "c42678cbade6e30da13f4d34ecc1fe5a78853a1a3d539fc4c8916c8e67ac0a51",
+    "parent_hash_matches": true,
+    "previously_reviewed_dependency_hashes_match": [
+      "context03_time_revision.py",
+      "context_indirect_construction.py",
+      "register_context04.py",
+      "context_development.py",
+      "context_assembly.py"
+    ],
+    "git_operations_performed": false,
+    "scope": "核对列出的已知旧模块SHA；没有进行Git全库差异认证。审查本身未修改任何代码。"
+  },
+  "actual_research_state": {
+    "source_revision": "context04_r1",
+    "reported_source_review_status": "failed",
+    "reported_source_checks_passed": 56,
+    "reported_source_checks_total": 64,
+    "reported_unique_blocking_issues": 2,
+    "private_state_independently_read": false,
+    "r2_source_snapshot_or_derivation_executed_by_reviewer": false,
+    "semantic_or_author_authorization_from_this_report": false
+  },
+  "constraints_observed": [
+    "收到编写完成通知并确认两个实际SHA后才读取新模块与完整coder报告。",
+    "未读取private_runs、隐藏原始数据或任何真实r1/r2运行文件。",
+    "未联网、未调用其他模型、未创建子代理、未执行Git操作。",
+    "未修改冻结模块、任何旧模块、协议、方法、源首答或旧报告。",
+    "唯一新增持久文件是本次指定的首份独立代码审查JSON，采用open(\"x\")保存。"
+  ],
+  "completion": "限定审查完成；到此停止，不追加选做测试。"
+}

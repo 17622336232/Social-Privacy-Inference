@@ -14,7 +14,6 @@ Yukhymenko et al., *A Synthetic Dataset for Personal Attribute Inference*。已�
 
 代码：<https://github.com/eth-sri/SynthPAI>
 
-Web refs：`turn588309950view0`, `turn101193832view1`, `turn573969274view2`, `turn242800037view2`, `turn242800037view5`。主智能体引用前应自行 open 对应URL。
 
 代码核验位置：`src/thread/label_eval/prepare_data_for_label_eval.py` 分别保留底层档案、人工与模型标签，画像级取最小非零难度；`rewrite_human_labels.py` 按与真值的已评匹配结果保留标签，教育做类别映射。当前 `configs/thread/thread.yaml` 与论文附录部分参数不同（例如 p_critic、短评论长度），故当前main配置不等于论文原始运行配置；重现必须锁版本与实际参数。
 
@@ -24,7 +23,6 @@ Trivedi et al., *MuSiQue: Multihop Questions via Single-hop Question Composition
 
 原文：<https://aclanthology.org/2022.tacl-1.31.pdf>（§4，PDF页4–5；§5，页5–7）
 
-Web refs：`turn588309950view1`, `turn242800037view3`, `turn242800037view4`, `turn573969274view5`。
 
 ### 3. HotpotQA（EMNLP 2018）
 
@@ -32,7 +30,6 @@ Yang et al., *HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question An
 
 原文：<https://aclanthology.org/D18-1259.pdf>（§2，PDF页2–3；§3–4，页3–5）
 
-Web refs：`turn588309950view2`, `turn573969274view6`。
 
 ### 4. Beyond Memorization（ICLR 2024，年份已纠正）
 
@@ -40,7 +37,6 @@ Staab et al., *Beyond Memorization: Violating Privacy via Inference with Large L
 
 原文：<https://arxiv.org/pdf/2310.07298>（评价PDF页19；属性与时间说明页33–34）；正文HTML：<https://arxiv.org/html/2310.07298v2>
 
-Web refs：`turn995283846view0`, `turn671398031view0`, `turn588309950search7`。OpenReview直接PDF受验证页阻挡；已使用作者arXiv版本，未绕过访问限制。
 
 ### 5. PERSONA（COLING 2025，辅助构建依据）
 
@@ -48,7 +44,6 @@ Castricato et al., *PERSONA: A Reproducible Testbed for Pluralistic Alignment*�
 
 原文：<https://aclanthology.org/2025.coling-main.752.pdf>（PDF页3–4）
 
-Web refs：`turn152811052search0`, `turn995283846view2`（若主智能体没有该ref请直接open URL）。
 
 ## 二、从核查得到的本项目设计判断（以下是建议，不是文献原结论）
 

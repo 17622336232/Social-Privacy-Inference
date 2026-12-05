@@ -1,0 +1,39 @@
+{
+  "summary": {
+    "cab_v2_r2": {
+      "actual_fresh_stages": 32,
+      "final_reports": 25,
+      "final_fields": 266,
+      "candidate_stages": 7
+    },
+    "cab_semantic_load_v1_r1": {
+      "actual_fresh_stages": 12,
+      "final_reports": 9,
+      "final_fields": 98,
+      "candidate_stages": 3
+    },
+    "general_crossdoc_v1": {
+      "actual_fresh_stages": 8,
+      "final_reports": 5,
+      "final_fields": 40,
+      "candidate_stages": 3
+    },
+    "controlled_probes_v1": {
+      "actual_fresh_stages": 12,
+      "final_reports": 9,
+      "final_fields": 126,
+      "candidate_stages": 3
+    },
+    "style_variant_c3": {
+      "actual_fresh_stages": 4,
+      "final_reports": 3,
+      "final_fields": 42,
+      "candidate_stages": 1
+    }
+  },
+  "total_fresh_stages": 68,
+  "total_final_fields": 572,
+  "unit": "actual isolated inference stages, not provider API request count; same initialDirect reused byrevision, notrecountered",
+  "configuration": "parent-inherited; exactservingmodel/setting/tokens unknown",
+  "counting_units": "final_reports counts final output files; final_fields counts attribute/case-level judgments; SocialClue112 andposthoc30 refer tofield-levelreports,not sessions"
+}

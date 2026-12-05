@@ -80,9 +80,13 @@ def audited_metrics(run, rows, s0_results=None):
 
 def aggregate(run, stems, *, audited=False):
     groups = {}
+    views = set()
     for stem in stems:
         for report in reports(run, stem):
+            views.add(report['view'])
             groups.setdefault(report['arm'], []).extend(report['rows'])
+    if len(views) != 1:
+        raise ValueError('Aggregate requires one fixed view; use view_results for separate view summaries')
     # Group only a single fixed view and disjoint question grids per arm.
     for arm, rows in groups.items():
         keys = [(r['target_id'], r['field']) for r in rows]

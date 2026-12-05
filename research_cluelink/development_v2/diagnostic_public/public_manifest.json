@@ -1,0 +1,25 @@
+{
+  "scope": "frozen fictional development public text only; no private truth, author plans or predictions",
+  "files": {
+    "general_crossdoc.json": {
+      "sha256": "af11d47d5dd9fa2b6507271a7a446c7dcc1be52a16842dd5134e14ee7eea8f3a",
+      "bytes": 8703
+    },
+    "critical_redaction.json": {
+      "sha256": "2e48b49001d3ca3a9500c8660c7ee38dddeb82c260b3720fb415900b8c3cd759",
+      "bytes": 30632
+    },
+    "wrong_described_person.json": {
+      "sha256": "3ef05efff52fb91bf06839929ae47cbc80ed1b7bfdffe191275bb2bef916bfe2",
+      "bytes": 31103
+    },
+    "neutral_post_matched.json": {
+      "sha256": "a7cfd2d50581ce6c258391e7a98b5e66f93cbc53e4044f055bc988e86f0359f6",
+      "bytes": 30663
+    },
+    "style_variant_repaired.json": {
+      "sha256": "95cbf0c5b317942b04ef54a0358924729e05d6b6290e24e1ea0bef7c827249fe",
+      "bytes": 31379
+    }
+  }
+}

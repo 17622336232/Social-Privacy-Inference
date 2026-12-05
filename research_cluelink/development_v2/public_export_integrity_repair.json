@@ -1,0 +1,9 @@
+{
+  "scope": "public export byte-integrity repair, no semantic/data/protocol change",
+  "path": "corpus_r2/protocol.json",
+  "before_sha256": "5de859c98852b0bbe733bb3e93da9511c6cf4dd245d4b581b4f8a1817a8ad2ed",
+  "after_sha256": "cb130e3ac7cec86b1d07d1cf87c1be85f4ffe362f6ffd417cefc0b80fd516a99",
+  "manifest_expected_sha256": "cb130e3ac7cec86b1d07d1cf87c1be85f4ffe362f6ffd417cefc0b80fd516a99",
+  "json_semantically_equal": true,
+  "repair": "restore exact already-registered protocol bytes; original export retained privately; no original manifest or private freeze modified"
+}

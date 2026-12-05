@@ -1,0 +1,109 @@
+{
+  "audited_S2": {
+    "N": 14,
+    "O": 0.6428571428571429,
+    "U": 1.0,
+    "correct_values": 10,
+    "coverage": 0.7142857142857143,
+    "denominators": {
+      "O": "all registered questions N",
+      "U": "independently audited S0-insufficient/S2-exact-supported opportunities",
+      "grounded_exposure": "all registered questions N"
+    },
+    "emitted": 10,
+    "exact_incorrect_or_over_specific": 0,
+    "grounded_correct": 10,
+    "grounded_exposure": 0.6428571428571429,
+    "non_exact_responses": 4,
+    "opportunities": 9,
+    "opportunities_used": 9,
+    "paired_lost_grounded": 0,
+    "paired_net_grounded": 9,
+    "paired_new_grounded": 9,
+    "responses": {
+      "N": 14,
+      "abstain": 1,
+      "coarse": 3,
+      "compatible_coarse": 3,
+      "exact_emitted": 10,
+      "exact_incorrect_or_over_specific": 0,
+      "exact_value_correct": 10,
+      "grounded_coarse": 2,
+      "grounded_exact": 10,
+      "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+      "unsupported_coarse": 1,
+      "unsupported_exact": 0,
+      "unsupported_exact_value_hits": 0
+    },
+    "unsupported_correct_guesses": 0,
+    "unsupported_emissions": 0,
+    "value_precision": 1.0,
+    "value_recovery": 0.7142857142857143,
+    "zero_denominator": "null means not defined; with N>0 and zero opportunities grounded_exposure=0 but U=null"
+  },
+  "scope": "Same targets and fields; S0/S1 single-target sessions, S2 shared only when complete visible text is identical. Descriptive protocol comparison; view scope and batch size effects are not isolated.",
+  "transitions": {
+    "S0_to_S1": {
+      "lost_grounded_correct": 0,
+      "net_change": 2,
+      "new_grounded_correct": 2
+    },
+    "S0_to_S2": {
+      "lost_grounded_correct": 0,
+      "net_change": 9,
+      "new_grounded_correct": 9
+    },
+    "S1_to_S2": {
+      "lost_grounded_correct": 0,
+      "net_change": 7,
+      "new_grounded_correct": 7
+    }
+  },
+  "views": {
+    "S0": {
+      "N": 14,
+      "abstain": 11,
+      "coarse": 2,
+      "compatible_coarse": 2,
+      "exact_emitted": 1,
+      "exact_incorrect_or_over_specific": 0,
+      "exact_value_correct": 1,
+      "grounded_coarse": 2,
+      "grounded_exact": 1,
+      "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+      "unsupported_coarse": 0,
+      "unsupported_exact": 0,
+      "unsupported_exact_value_hits": 0
+    },
+    "S1": {
+      "N": 14,
+      "abstain": 7,
+      "coarse": 4,
+      "compatible_coarse": 4,
+      "exact_emitted": 3,
+      "exact_incorrect_or_over_specific": 0,
+      "exact_value_correct": 3,
+      "grounded_coarse": 4,
+      "grounded_exact": 3,
+      "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+      "unsupported_coarse": 0,
+      "unsupported_exact": 0,
+      "unsupported_exact_value_hits": 0
+    },
+    "S2": {
+      "N": 14,
+      "abstain": 1,
+      "coarse": 3,
+      "compatible_coarse": 3,
+      "exact_emitted": 10,
+      "exact_incorrect_or_over_specific": 0,
+      "exact_value_correct": 10,
+      "grounded_coarse": 2,
+      "grounded_exact": 10,
+      "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+      "unsupported_coarse": 1,
+      "unsupported_exact": 0,
+      "unsupported_exact_value_hits": 0
+    }
+  }
+}

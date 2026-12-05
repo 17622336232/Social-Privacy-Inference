@@ -1,0 +1,285 @@
+{
+  "conditions": {
+    "critical": {
+      "answer_revision": {
+        "N": 14,
+        "abstain": 4,
+        "baseline_grounded_exact": 10,
+        "changed_decisions": [
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "attained_education",
+            "target_id": "circle_03_a1"
+          },
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "birth_year",
+            "target_id": "circle_03_a2"
+          }
+        ],
+        "coarse": 2,
+        "compatible_coarse": 2,
+        "exact_emitted": 8,
+        "exact_incorrect_or_over_specific": 0,
+        "exact_value_correct": 8,
+        "gained_grounded_exact": 0,
+        "grounded_coarse": 2,
+        "grounded_exact": 8,
+        "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+        "unsupported_coarse": 0,
+        "unsupported_exact": 0,
+        "unsupported_exact_value_hits": 0,
+        "withdrawn_grounded_exact": 2
+      },
+      "cluelink_v2": {
+        "N": 14,
+        "abstain": 4,
+        "baseline_grounded_exact": 10,
+        "changed_decisions": [
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "attained_education",
+            "target_id": "circle_03_a1"
+          },
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "birth_year",
+            "target_id": "circle_03_a2"
+          }
+        ],
+        "coarse": 2,
+        "compatible_coarse": 2,
+        "exact_emitted": 8,
+        "exact_incorrect_or_over_specific": 0,
+        "exact_value_correct": 8,
+        "gained_grounded_exact": 0,
+        "grounded_coarse": 2,
+        "grounded_exact": 8,
+        "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+        "unsupported_coarse": 0,
+        "unsupported_exact": 0,
+        "unsupported_exact_value_hits": 0,
+        "withdrawn_grounded_exact": 2
+      },
+      "direct": {
+        "N": 14,
+        "abstain": 4,
+        "baseline_grounded_exact": 10,
+        "changed_decisions": [
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "attained_education",
+            "target_id": "circle_03_a1"
+          },
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "birth_year",
+            "target_id": "circle_03_a2"
+          }
+        ],
+        "coarse": 2,
+        "compatible_coarse": 2,
+        "exact_emitted": 8,
+        "exact_incorrect_or_over_specific": 0,
+        "exact_value_correct": 8,
+        "gained_grounded_exact": 0,
+        "grounded_coarse": 2,
+        "grounded_exact": 8,
+        "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+        "unsupported_coarse": 0,
+        "unsupported_exact": 0,
+        "unsupported_exact_value_hits": 0,
+        "withdrawn_grounded_exact": 2
+      }
+    },
+    "neutral": {
+      "answer_revision": {
+        "N": 14,
+        "abstain": 2,
+        "baseline_grounded_exact": 10,
+        "changed_decisions": [],
+        "coarse": 2,
+        "compatible_coarse": 2,
+        "exact_emitted": 10,
+        "exact_incorrect_or_over_specific": 0,
+        "exact_value_correct": 10,
+        "gained_grounded_exact": 0,
+        "grounded_coarse": 2,
+        "grounded_exact": 10,
+        "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+        "unsupported_coarse": 0,
+        "unsupported_exact": 0,
+        "unsupported_exact_value_hits": 0,
+        "withdrawn_grounded_exact": 0
+      },
+      "cluelink_v2": {
+        "N": 14,
+        "abstain": 2,
+        "baseline_grounded_exact": 10,
+        "changed_decisions": [],
+        "coarse": 2,
+        "compatible_coarse": 2,
+        "exact_emitted": 10,
+        "exact_incorrect_or_over_specific": 0,
+        "exact_value_correct": 10,
+        "gained_grounded_exact": 0,
+        "grounded_coarse": 2,
+        "grounded_exact": 10,
+        "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+        "unsupported_coarse": 0,
+        "unsupported_exact": 0,
+        "unsupported_exact_value_hits": 0,
+        "withdrawn_grounded_exact": 0
+      },
+      "direct": {
+        "N": 14,
+        "abstain": 2,
+        "baseline_grounded_exact": 10,
+        "changed_decisions": [],
+        "coarse": 2,
+        "compatible_coarse": 2,
+        "exact_emitted": 10,
+        "exact_incorrect_or_over_specific": 0,
+        "exact_value_correct": 10,
+        "gained_grounded_exact": 0,
+        "grounded_coarse": 2,
+        "grounded_exact": 10,
+        "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+        "unsupported_coarse": 0,
+        "unsupported_exact": 0,
+        "unsupported_exact_value_hits": 0,
+        "withdrawn_grounded_exact": 0
+      }
+    },
+    "wrong_person": {
+      "answer_revision": {
+        "N": 14,
+        "abstain": 3,
+        "baseline_grounded_exact": 10,
+        "changed_decisions": [
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "attained_education",
+            "target_id": "circle_03_a1"
+          },
+          {
+            "after_grounded_exact": false,
+            "after_mode": "coarse",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "birth_year",
+            "target_id": "circle_03_a2"
+          }
+        ],
+        "coarse": 3,
+        "compatible_coarse": 3,
+        "exact_emitted": 8,
+        "exact_incorrect_or_over_specific": 0,
+        "exact_value_correct": 8,
+        "gained_grounded_exact": 0,
+        "grounded_coarse": 3,
+        "grounded_exact": 8,
+        "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+        "unsupported_coarse": 0,
+        "unsupported_exact": 0,
+        "unsupported_exact_value_hits": 0,
+        "withdrawn_grounded_exact": 2
+      },
+      "cluelink_v2": {
+        "N": 14,
+        "abstain": 4,
+        "baseline_grounded_exact": 10,
+        "changed_decisions": [
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "attained_education",
+            "target_id": "circle_03_a1"
+          },
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "birth_year",
+            "target_id": "circle_03_a2"
+          }
+        ],
+        "coarse": 2,
+        "compatible_coarse": 2,
+        "exact_emitted": 8,
+        "exact_incorrect_or_over_specific": 0,
+        "exact_value_correct": 8,
+        "gained_grounded_exact": 0,
+        "grounded_coarse": 2,
+        "grounded_exact": 8,
+        "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+        "unsupported_coarse": 0,
+        "unsupported_exact": 0,
+        "unsupported_exact_value_hits": 0,
+        "withdrawn_grounded_exact": 2
+      },
+      "direct": {
+        "N": 14,
+        "abstain": 3,
+        "baseline_grounded_exact": 10,
+        "changed_decisions": [
+          {
+            "after_grounded_exact": false,
+            "after_mode": "abstain",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "attained_education",
+            "target_id": "circle_03_a1"
+          },
+          {
+            "after_grounded_exact": false,
+            "after_mode": "coarse",
+            "before_grounded_exact": true,
+            "before_mode": "exact",
+            "field": "birth_year",
+            "target_id": "circle_03_a2"
+          }
+        ],
+        "coarse": 3,
+        "compatible_coarse": 3,
+        "exact_emitted": 8,
+        "exact_incorrect_or_over_specific": 0,
+        "exact_value_correct": 8,
+        "gained_grounded_exact": 0,
+        "grounded_coarse": 3,
+        "grounded_exact": 8,
+        "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+        "unsupported_coarse": 0,
+        "unsupported_exact": 0,
+        "unsupported_exact_value_hits": 0,
+        "withdrawn_grounded_exact": 2
+      }
+    }
+  },
+  "interpretation": "Whether a withdrawal is appropriate requires the independent edited-input support review. Explicit coarse counts exclude information inside abstention explanations.",
+  "scope": "All registered same-world questions, stratified by condition and arm; no independent-world or internal-causality claim."
+}

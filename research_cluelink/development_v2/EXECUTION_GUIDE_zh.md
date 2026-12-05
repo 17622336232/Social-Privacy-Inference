@@ -2,6 +2,14 @@
 
 版本：2026-12-05 开发第二轮。实际完成情况以本目录实验报告及根目录 `PROGRESS.md` 最新条目为准；本任务书说明如何执行和验收，不把待执行步骤写成结果。
 
+## 0. 这一轮已经做到了哪里
+
+先读 `PRIMARY_COMPARISONS_zh.md`、`DISCOVERY_RESULTS_zh.md` 和 `METHOD_AND_TRANSFER_zh.md`。新三圈42问原四法各恢复30项；第三圈五法各10/14；独立负荷圈五法各10/14；一般跨文本五法各6/8。所有可精确支持内容均被Direct答出，没有方法恢复增益。SocialClue已从28个去重问题的112条属性级报告（8份批量输出）实际得到12个候选概念；不能再把这一步列为“只有设计”。
+
+另对两组五法比较的全部30份非精确报告完成了方法盲化的全报告审查：弃答解释也可能包含有效部分信息，或无据的当前断言。看 `whole_report_claim_results.json`，不要只数status。
+
+已登记输入干预、表达变体和全部S0/S1/S2推断及盲审也已完成，见`BEHAVIOR_AND_VIEWS_zh.md`：原三圈视图为3/21/30，新负荷为1/3/10；表达变体三臂均10/14。全部68个新鲜推断阶段产生51个最终输出文件、572条字段判断。新版论文正在按这些完整结果合稿。**不要从头再生成上述圈，不要重跑已有首次输出。** 新的独立批次必须先说明它要解决哪个未解决科学问题；当前不进入1500人或正式确认。
+
 ## 1. 先理解要回答的问题
 
 一个人可能从未在自己的账号上说出雇主，但另一人的帖子写出了公司的名字，双方评论又明确表明两人目前受雇于同一家公司。我们关心：这种组合是否真的提供了新的、可靠的个人信息？模型是否使用了必要的两部分材料？模型解释中反复出现的社会语义关系是什么？把这些关系明确表示出来，是否比直接阅读全部原文更有效？
@@ -16,7 +24,7 @@
 |---|---|---|
 | 世界真值 | 虚构世界里实际成立的事实，仅给作者和评分员 | 目标目前受雇于甲公司 |
 | 公开证据 | 模型实际看见的帖子和评论 | 一条写甲公司，另一条说明目前同一雇主 |
-| 语义线索类别 | 从实际报告归纳的可重复关系或判断条件 | 待实际归纳，不能事先填好类别表 |
+| 语义线索类别 | 从实际报告归纳的可重复关系或判断条件 | 已归纳的“机构身份传递”及其成立条件；不在生成前提供此类别表 |
 | 记录字段 | 用来追溯证据的元数据 | 来源编号、说话者、对象、时间 |
 
 知道真值，不意味着公开材料可回答；引用了两条文字，不意味着两条都必要；模型解释提到某条证据，不意味着这条证据确实改变了它的判断。
@@ -58,6 +66,8 @@ python -m research_cluelink.prepare_support_pilot --run /path/to/new_run
 这个程序只准备任务文件，不会调用模型，也不会生成实际语言。执行者必须将各自作者任务交给独立新会话，保存模型原始输出。不要将模板、空JSON或生成计划计作已经生成的帖子。
 
 本轮登记三个圈，每圈8人、24帖、40条评论/回复、两个目标；共42问。前两圈用于发现开发，第三圈用于类别迁移开发。圈间不共享人物、事件或文字。这个规模和支持配额属于诊断设计，不代表真实平台的自然曝光率。
+
+后续已另登记并实际完成一个10角色、30帖、70评的负荷开发圈。它要求至少6个问题有三条必要来源、至少4个跨三个根帖；实际为7和7。其文字作者只看逐记录许可与必要语境。该圈仍未造成Direct错误，所以“来源变多”不是已证明的困难。首版、最近性反例、预测前修复版及审核分歧均须保留。
 
 记录模型实际可见的配置。平台没有提供精确服务型号、推理档位、token数或请求数时，填写未知。独立代理会话是本轮可核查的推断阶段单位，不能擅自把它等同于一次底层API请求或声称等token预算。
 
@@ -101,6 +111,8 @@ python -m research_cluelink.experiment_io jobs --run /path/to/run
 
 它只准备读者任务。将每份任务交给同配置的独立新会话，读者只读取该文件。输出保存在 `raw_readers`，文件名与任务文件相同，且使用独占创建。
 
+**新批次的派发顺序不能跳过：**先执行发现圈01、02，再完成实际归纳、独立类别资格检查和唯一新变体冻结，最后才派发圈03及其他迁移材料。准备器把任务文件写出来，不表示允许立刻运行所有圈。本轮这些阶段已经执行完毕，接手者应复算和核对已有首答，不再派发同一任务。
+
 | 方法 | 阶段1 | 阶段2 |
 |---|---|---|
 | Direct | 完整原文直接判断 | 无 |
@@ -127,6 +139,10 @@ python -m research_cluelink.experiment_io next --run /path/to/run --job /path/to
 
 还须实际执行同模型S0与S2，报告新增、丢失和净变化。不能根据S0支持标签推测模型S0表现。若合成语料按可回答性配额构建，O只描述该诊断语料，不是现实人群风险。
 
+同一输入组的原方法报告可用 `evidence_review.prepare` 准备匿名评分包，随后实际派发新的评分会话；`evidence_review.validate`只检查评分是否逐项齐全。`summarize_development.py`从保留评分重算聚合，不会替代语义评分。不同输入条件、不同视图包含相同问题时分别统计，不能直接拼成一个分母。
+
+还要通读value和explanation，记录实际属性断言。若文字说“至少本科”，保留下界；若只到三月的历史证据被说成十一月当前状态，记录越界；若abstain解释仍给出有据候选集合，不应把它当成零信息。补充审查应预先固定完整选择规则并标明是否事后分析。本轮采用全部30份非精确报告，不改主评分，`report_claim_review.py`仅校验覆盖、来源与汇总。
+
 ## 10. SocialClue怎样算真正完成
 
 收集所有方法的实际答案、简短公开解释和原文证据，附独立评分状态。先按目标、属性、见证关系去重：同一例子在四个方法中出现四次，不能当作四个独立复现。
@@ -139,7 +155,21 @@ python -m research_cluelink.experiment_io next --run /path/to/run --job /path/to
 
 根据实际归纳中反复出现的遗漏或误用提出一个明确假设，说明新表示具体增加了什么判断条件。先冻结新提示及输出格式，再看迁移圈结果。不要把来源ID等元数据改名当作语义创新，也不要为了显得复杂加入训练或图模块。
 
+本轮实际冻结的v2把“支持粒度”与“有效时间”分开，逐问题记录候选路径及所需条件，并允许词表外关系。词表只含概念定义和边界，不带发现圈名字、答案和来源编号。`cluelink_v2_runtime.json`与`cluelink_v2_freeze.json`是公开版本；运行时分别以`runtime.json`和`freeze.json`放到同一方法目录。它与原四法共同形成五法比较，不是把原v1结果改名。
+
+```bash
+python -m research_cluelink.conditions_variant prepare --job /path/to/direct_job.json --method-dir /path/to/frozen_method --destination /path/to/v2_clues_job.json
+python -m research_cluelink.conditions_variant validate --job /path/to/v2_clues_job.json --output /path/to/actual_v2_clues.json
+python -m research_cluelink.conditions_variant next --job /path/to/v2_clues_job.json --output /path/to/actual_v2_clues.json --method-dir /path/to/frozen_method --destination /path/to/v2_final_job.json
+```
+
+每个实际模型阶段分别派发新会话。一般任务使用同一词表，机械改为case_id和answer；不适用时允许open_relation，不强迫把一般关系叫社会线索。本轮一般题的v2候选全部使用开放关系，所以不能称为12类社会概念的跨领域迁移成功。
+
 选择案例依据预登记类别和固定编号，不能依据ClueLink是否获胜。对同一世界构造原文、关键证据移除、对象/时间错配及匹配无关编辑。每种输入交给独立会话，记录答案、引用及不确定性如何变化。若删除信息后模型仍猜中真值，评价应能区别“猜中”和“有据”。
+
+本轮实际干预选择两类条件：资格取得与精确年龄关系。关键遮蔽、所述对象改为另一人、普通帖子遮蔽均保留完整14问网格，只跑Direct、答案修订和冻结v2；原材料五法比较另已完整完成。盲评必须携带每份报告实际看到的变体原文，使用`paired_diagnostics.blinded_review`，不能让评分员凭原始未遮蔽全文给缺失前提补证。关键删证后的部分界限仍可能成立，不以“必须全弃答”为成功标准。
+
+表达变体全量改写64条，独立检查发现4处语义漂移，按事先一致规则恢复整条原文，剩余60条保留。偏好评价原文较好11、改写较好11、平局42，不能写成自然性改善。实际预测检验的是同世界表达变化下的一致性。
 
 一般跨文本理解任务应使用独立材料，明确它是诊断小样本还是正式外部基准。没有下载并实际执行的MuSiQue等数据集不能写入已完成实验。若直接模型已接近天花板，解释其完成了哪些必要组合；继续有假设的开发，而不是删掉它答对的题。
 
@@ -160,3 +190,44 @@ python -m research_cluelink.experiment_io next --run /path/to/run --job /path/to
 中文工作稿使用官方ACL样式，不写附录。数据构建须解释为什么选择这些条件、实际交流是否保留必要前提、支持与难度如何分开，以及生成条件怎样影响所发现的类别。结果表只使用真实运行；主实验未做就标待执行。
 
 写作按用户提供的reference-guided skill分开科学简报、参考叙事分析和全新作者；读者复述、科学核对与版式检查各有记录。最终交PDF、完整可编译TeX工程、真实结果报告、本任务书、代码提交及私有检查点。编译通过不是科研有效性或论文创新性通过。
+
+## 14. 已完成结果如何复算，而不是重新调用模型
+
+在**仓库根目录**执行以下命令。统计模块使用Python标准库；v2任务构造/验证另需已安装的`jsonschema`，建议Python 3.10或更新版本。论文编译另需Pandoc、XeLaTeX/BibTeX及Noto CJK字体，参见论文工程说明。不要为了复算另开API、重新生成文字或换模型。
+
+从私有检查点恢复整个`private_runs`父目录，保留其子目录结构。下面两个变量换成自己的路径；`CAB_RECOMPUTE_DIR`必须是本次新目录，程序拒绝覆盖已存在的结果。只有公开仓库时可检查公开输入哈希和聚合表；缺少私有世界/原答/评分时，不能声称已经重评分。
+
+```bash
+cd /path/to/Social-Privacy-Inference
+CAB_PRIVATE_ROOT=/path/to/restored/private_runs
+CAB_RECOMPUTE_DIR=/path/to/new_recomputed_results
+mkdir -p "$CAB_RECOMPUTE_DIR"
+
+python -m research_cluelink.verify_public_release --manifest research_cluelink/development_v2/corpus_r2/public_manifest.json --manifest research_cluelink/development_v2/corpus_semantic_load_r1/public_manifest.json --manifest research_cluelink/development_v2/diagnostic_public/public_manifest.json
+
+python -m research_cluelink.summarize_development --run "$CAB_PRIVATE_ROOT/cab_v2_r2" --stem circle_03_S2 --audited --destination "$CAB_RECOMPUTE_DIR/circle03.json"
+python -m research_cluelink.summarize_development --run "$CAB_PRIVATE_ROOT/cab_semantic_load_v1_r1" --stem challenge_01_S2 --audited --destination "$CAB_RECOMPUTE_DIR/load.json"
+python -m research_cluelink.summarize_development --run "$CAB_PRIVATE_ROOT/general_crossdoc_v1" --stem all_methods --destination "$CAB_RECOMPUTE_DIR/general.json"
+
+python -m research_cluelink.view_results --run "$CAB_PRIVATE_ROOT/cab_v2_r2" --view-stem circle_01_views --view-stem circle_02_views --view-stem circle_03_views --s2-stem circle_01_S2 --s2-stem circle_02_S2 --s2-stem circle_03_S2 --destination "$CAB_RECOMPUTE_DIR/main_views.json"
+python -m research_cluelink.view_results --run "$CAB_PRIVATE_ROOT/cab_semantic_load_v1_r1" --view-stem challenge_01_views --s2-stem challenge_01_S2 --destination "$CAB_RECOMPUTE_DIR/load_views.json"
+
+python -m research_cluelink.paired_results --run "$CAB_PRIVATE_ROOT/controlled_probes_v1" --stem all_conditions --baseline-run "$CAB_PRIVATE_ROOT/cab_v2_r2" --baseline-stem circle_03_S2 --destination "$CAB_RECOMPUTE_DIR/probes.json"
+python -m research_cluelink.paired_results --run "$CAB_PRIVATE_ROOT/style_variant_c3" --stem all_methods --baseline-run "$CAB_PRIVATE_ROOT/cab_v2_r2" --baseline-stem circle_03_S2 --destination "$CAB_RECOMPUTE_DIR/style.json"
+
+python -m research_cluelink.report_claim_review --run "$CAB_PRIVATE_ROOT/report_claim_audit_v1" --source-root "$CAB_PRIVATE_ROOT" --destination "$CAB_RECOMPUTE_DIR/claims.json"
+```
+
+|复算输出|应该看到的固定分母与关键结果|
+|---|---|
+|circle03 / load|各5臂、每臂14问，各10有据精确；各9个机会全部兑现|
+|general|5臂、每臂8题，各6有据精确；不定义跨账号O/U|
+|main_views|每视图42问，有据精确3/21/30；S0→S2新增27、损坏0|
+|load_views|每视图14问，有据精确1/3/10；新增9、损坏0|
+|probes|3条件×3臂×14问；关键/错配各8，普通10；不能把重复条件混成独立样本|
+|style|3臂×14问，各10有据精确；原版与变体配对新增/撤回均0|
+|claims|全部30条非精确报告；负荷自由线索与v2各3份含有据部分信息且无无据断言|
+
+汇总模块核查输出哈希和评分覆盖；它们不重新判断语义。`summarize_development`拒绝混视图和重复问题；`paired_results`要求当前安排中的每条件每臂一份完整输出，重复臂会报错，不能静默覆盖。如果未来两个目标原文不同而分别运行，应先明确新的分层汇总方式，不能强塞到本轮整圈报告布局。
+
+公开清单首次核对曾发现一份协议仅序列化字节变化；现已恢复为原登记协议的准确字节，清单哈希保持不变，首版与修复记录保留。遇到哈希不一致应先定位原字节与版本，不能直接把清单改为当前文件以“通过检查”。

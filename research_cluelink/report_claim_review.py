@@ -46,7 +46,7 @@ def validate(job, result):
     return True
 
 
-def summarize(run):
+def summarize(run, source_root=None):
     run = Path(run)
     job, review = p.read(run/'input.json'), p.read(run/'first_output.json')
     validate(job, review)
@@ -54,7 +54,10 @@ def summarize(run):
     groups = {}
     for row in review['reviews']:
         binding = mapping[row['report_id']]
-        raw = Path(binding['output_path'])
+        original = Path(binding['output_path'])
+        # Hash-bound sibling runs can be restored under a different workspace.
+        root = Path(source_root) if source_root is not None else run.parent
+        raw = root/original.parent.parent.name/'raw_readers'/original.name
         if p.sha(raw) != binding['output_sha256']:
             raise ValueError('Source report changed after audit registration')
         reader = p.read(raw.parent.parent/'jobs/readers'/raw.name)
@@ -78,8 +81,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--run', required=True)
     ap.add_argument('--destination', required=True)
+    ap.add_argument('--source-root', help='Parent directory of restored source runs; defaults to audit-run parent')
     a = ap.parse_args()
-    result = summarize(a.run)
+    result = summarize(a.run, a.source_root)
     p.write(a.destination, result)
     print(json.dumps(result, ensure_ascii=False, indent=2))
 

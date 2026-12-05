@@ -1,0 +1,29 @@
+{
+  "status": "failed",
+  "stage": "actual_first_permission_packet_audit",
+  "input_sha256": "0224519d91fdf44d95d61631e4bf769a8691c7347227024c227ac57257517a94",
+  "output_sha256": "9f09ac63b868f24e1d03b4eeebdf8c59684395de7782687d9ad44f08da23b1cf",
+  "receipt_sha256": "064286602e58a1f3534212ecd5cc48c61f17a320df5d65d0f69116770cfa27e3",
+  "actual_fresh_auditor_sessions": 1,
+  "permission_records_reviewed": 320,
+  "packet_status_counts": {
+    "passed": 4,
+    "failed": 4
+  },
+  "check_status_counts": {
+    "passed": 44,
+    "failed": 4
+  },
+  "sufficient_permitted_sets_found": 12,
+  "record_and_thread_lower_bound_counterexamples": 12,
+  "account_lower_bound_counterexamples": 8,
+  "account_lower_bound_uncertified": 4,
+  "source_count_scope": "Counterexamples allowed by the actual permissions. Actual public language was not generated; not measured text shortcuts or model results.",
+  "mechanical_gate_rejection": [
+    "The first independent audit did not pass; preserve the failed output, do not construct or repair through this gate"
+  ],
+  "surface_authorization": false,
+  "actual_surface_records": 0,
+  "actual_method_inference_stages": 0,
+  "decision": "Retain all eight first permission packets and failed audit. Start a separately registered new world with semantic relationship attribution rather than named-handler chains; leave old criteria/results unchanged."
+}

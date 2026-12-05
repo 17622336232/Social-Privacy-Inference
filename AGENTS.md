@@ -1,11 +1,11 @@
 # Social-Privacy-Inference: current research instructions
 
-The current active direction is documented in `research_cluelink/development_v2/CHARTER_zh.md`, `research_cluelink/development_v2/protocol.json`, and `research_cluelink/STATUS.md` (2026-12-05). Read those files before extending this project. The previous development_v4 pilot and Chinese draft remain historical checkpoints.
+The current active continuation is documented in `research_cluelink/development_v3_context/CHARTER_zh.md`, `research_cluelink/development_v3_context/context04/protocol.json`, and `research_cluelink/STATUS.md` (2026-12-05). Read those files before extending this project. Also read `research_cluelink/development_v2/CHARTER_zh.md` and `research_cluelink/development_v2/protocol.json` when interpreting the completed earlier experiments. The previous development_v4 pilot and older Chinese drafts remain historical checkpoints.
 
 ## Current scope
 
 - Build a mechanism-directed synthetic social-text benchmark for cross-account attribute inference. Dataset construction is part of the research contribution and must serve the declared clue-discovery and clue-assisted-inference questions.
-- Use all commenters within a fixed observation boundary; compare target-only S0, conversations S1, and commenter-history S2. Retain complete original S2 material in both stages of the main method and matched controls.
+- Use all commenters within a fixed observation boundary. The completed earlier studies compare target-only S0, conversations S1, and commenter-history S2 and retain complete original S2 material in both method stages and matched controls. The current context development instead uses a predeclared complete 20-account Full archive, shared by all arms; report it separately from S0/S1/S2 and do not invent missing target-only measurements.
 - Develop SocialClue as descriptive open clue induction and ClueLink as source/subject/time/status-aware candidate extraction followed by inference. The induced taxonomy is not a compulsory inference menu.
 - Validate a small development corpus with actual isolated model runs before scaling. Check both that valid clues exist and whether their use improves inference over strong controls. Preserve all outcomes, including zero or negative gains; do not change frozen evaluation data to select wins.
 - The user requests a Chinese paper and a plain Chinese execution guide that another researcher can follow. Preserve the official ACL layout as far as Chinese typesetting permits and explain any CJK-specific adaptation.

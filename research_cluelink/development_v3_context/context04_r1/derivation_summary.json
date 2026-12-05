@@ -1,0 +1,48 @@
+{
+  "stage": "actual_deterministic_three_leaf_derivation_and_new_full_review_dispatch",
+  "revision_id": "context04_r1",
+  "same_world_not_independent_circle": true,
+  "registration_commit_before_actual_derivation": "249923958c48077923b36864c72fa3304888beeb",
+  "registered_plan_sha256": "6483e7acd245632af2894f90f7f11c0fc0bfb807ab08c40b3070f222f70585ae",
+  "code_sha256": "c42678cbade6e30da13f4d34ecc1fe5a78853a1a3d539fc4c8916c8e67ac0a51",
+  "source_files_preserved": 62,
+  "source_first_review_status": "failed",
+  "changed_leaf_count": 3,
+  "changed_file_count": 1,
+  "derived_blueprint_sha256": "be687df06441f2ab3d08060223a38eecba10538569259ed3377433162d2d5f39",
+  "episode_plan_and_all_eight_permission_files_byte_unchanged": true,
+  "current_private_attribute_fields_unchanged": 140,
+  "fixed_questions_unchanged": 28,
+  "fixed_disclosure_conditions_unchanged": [
+    4,
+    24
+  ],
+  "new_world_or_planner_model_sessions": 0,
+  "new_world_or_planner_receipts": 0,
+  "new_full_review": {
+    "actual_session": "/root/context04_r1_packet_review",
+    "status": "running_no_result_at_this_record",
+    "job_sha256": "a89278a3d3d7c69f9863f6a09f41976c2856b9eb6ecee5ad4821be67fb6ad024",
+    "required_coverage": {
+      "people": 20,
+      "fields": 140,
+      "episodes": 64,
+      "packets": 8,
+      "permissions": 320,
+      "checks": 64
+    }
+  },
+  "actual_texts": 0,
+  "actual_support_audits": 0,
+  "actual_method_prediction_stages": 0,
+  "surface_authorization": false,
+  "conditional_construction_diagnostic_registered_before_actual_text": {
+    "addendum_sha256": "ec9605ca97fd99ece625d9e1983b3219b4858cf13ac9bc5ab4c644e9174d2597",
+    "main_targets_unchanged": [
+      16,
+      12
+    ],
+    "branch_eligibility_not_yet_observed": true
+  },
+  "limits": "Actual source integrity repair and dispatch only; no new semantic pass,text support,difficulty or method efficacy claimed."
+}

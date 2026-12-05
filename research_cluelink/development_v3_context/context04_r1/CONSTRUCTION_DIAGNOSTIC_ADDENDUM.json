@@ -1,0 +1,101 @@
+{
+  "addendum_id": "context04_r1_conditional_construction_diagnostic_v1",
+  "registered_by": "root",
+  "registered_at_host_utc": "2026-12-05T12:44:50.602283+00:00",
+  "client_date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "status_at_registration": "before_actual_surface_text_and_any_method_prediction; new full permission review running",
+  "eligible_fixed_run": "context_v3_04_r1",
+  "circle_id": "context04",
+  "source_protocol_sha256": "f5f6fc359132dcd7b539a47e8b097f96f502d9f761b0f02cb6772a6a4a6c7b9e",
+  "source_protocol_bytes_unchanged": true,
+  "existing_rule": "The original protocol mentions a separately registered Direct-only construction diagnostic below the16/12main target.",
+  "explicit_prospective_change": "Permit one complete four-arm construction diagnostic for this fixed batch when only opportunity-count targets fail, after all substantive quality/interpretability conditions pass. This does not retroactively rewrite the original rule.",
+  "scientific_reason": "Support and source counts cannot establish actual Direct difficulty or whether visible clue processing repairs or damages an opportunity. Testing all strong controls once prevents selecting extra arms after seeing a Direct mistake and avoids repeated construction without empirical difficulty evidence.",
+  "method_runtime_sha256": "53bedca947a0b204ae5ba2c1cfb573de08be5dab20e6afe525a11eae87283523",
+  "independent_method_review": {
+    "actual_session": "/root/context04_pilot_gate_review",
+    "report_sha256": "fdffef71baebe3033f91c17b2524ea9cab5ea2631b360ae5c5e317bf28d4e562",
+    "public_path": "analysis/context04_pilot_gate_methodology_review.md",
+    "scope": "methodological advice based on public project records, not data quality or experimental approval; root adopts this prospective branch"
+  },
+  "main_quality_targets_unchanged": {
+    "supported": 16,
+    "necessary_multisource": 12,
+    "world_and_naturalness_no_unresolved_blocking": true
+  },
+  "prerequisites_for_any_reader_branch": [
+    "complete new64-check permission audit passed before all eight isolated authors",
+    "complete first320-record actual archive, all28questions and private truth preserved",
+    "actual world consistency and public naturalness audits completed with no unresolved blocking",
+    "four distinct public support audits complete all28fields; labels and concrete support fixed before predictions",
+    "supported claims checked for consistency with fixed truth; unresolved support disagreement explicitly retained and not certified as supported",
+    "same full archive/order/questions/tools/configuration across arms, no truth or audit-answer leakage",
+    "all original data,first outputs,actual receipts,code and this addendum hash frozen before first reader"
+  ],
+  "branches": [
+    {
+      "condition": "all prerequisites and supported>=16 and necessary_multisource>=12",
+      "execution": "original four-arm main comparison plus preregistered EvidenceOnly diagnostic",
+      "main_gate": "passed_if_all_other_requirements_pass"
+    },
+    {
+      "condition": "all prerequisites and either opportunity target unmet, with at least one confirmed supported necessary-multisource question",
+      "execution": "one complete all28-question four-arm construction diagnostic plus preregistered EvidenceOnly diagnostic",
+      "main_gate": "failed",
+      "restriction": "Not an accepted benchmark/main efficacy result or permission to expand; nonempty mechanism opportunity is an existence condition, not a replacement quality threshold."
+    },
+    {
+      "condition": "any unresolved substantive quality/interpretability blocker, or no confirmed supported necessary-multisource opportunity",
+      "execution": "no four-arm diagnostic under this addendum; preserve construction failure and diagnose before a new registered development version",
+      "main_gate": "failed_or_pending"
+    }
+  ],
+  "full_comparison": {
+    "arms": [
+      "direct",
+      "free_clues",
+      "answer_revision",
+      "cluelink_v3"
+    ],
+    "all_questions": 28,
+    "same_frozen_method_definitions": true,
+    "fresh_stages": 6,
+    "reuse_actual_direct_for_revision": true,
+    "execute_all_arms_once_after_branch_decision": true,
+    "never_trigger_remaining_arms_based_on_direct_score": true,
+    "no_unregistered_chunk_calls": true,
+    "no_new_paid_api": true,
+    "exact_serving_id": null,
+    "exact_reasoning_setting": null,
+    "provider_requests": null,
+    "tokens": null
+  },
+  "evidence_only": {
+    "existing_selection_rule": "For each of all4targets, union every independently exact-supported support set, expand to its complete original threads and ancestors before any prediction.",
+    "actual_tasks_planned": 4,
+    "same_existing_runtime_builder": true,
+    "empty_support_target": "Record zero evaluable opportunity and NA supported recovery; preserve the existing empty-evidence job/output if any, do not invent evidence.",
+    "not_an_arm_advantage": true,
+    "never_select_after_direct_errors": true,
+    "inference_limit": "Full-vs-EvidenceOnly can support a source-search/context explanation but does not isolate a unique causal mechanism."
+  },
+  "required_reporting": [
+    "all28fixed rows,all four methods,all first outputs and failures",
+    "same preprediction support labels/denominators for every method",
+    "all28,confirmed supported subset,necessary-multisource subset,predeclared16dynamic fields,4/24generation conditions versus observed support",
+    "exact value correctness separately from correct-and-grounded; unsupported private-value hits separately",
+    "paired gains and damage versusDirect,free two-stage andanswer revision; citation-only repair not recovered attribute",
+    "coarse bounds,historical information,ambiguity,abstention and false assertions preserved",
+    "record/thread/speaking-account counts separately; no unmeasured S0-to-Full increment",
+    "112four-arm final judgments are28questions under repeated conditions,not independent sample size",
+    "postprediction audit corrections separately logged with original labels/results retained"
+  ],
+  "stop_and_continue_rule": "Complete the registered once-through arms and diagnostics regardless of wins or losses. Use full results to revise generation-level hypotheses only in a new separately registered development version; do not edit frozen items/prompts, retry for a win, drop failures or expand to1500.",
+  "not_claimed": [
+    "current text quality passed",
+    "any current Direct error",
+    "any current ClueLink advantage",
+    "formal independent test or authorized real-world validation completed"
+  ]
+}

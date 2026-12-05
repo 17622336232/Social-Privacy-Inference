@@ -8,13 +8,15 @@
 
 ## 先看这些最新文件
 
-1. [当前章程](development_v3_context/CHARTER_zh.md)、[context04构建方案](development_v3_context/context04/DESIGN_zh.md)和[当前执行任务书](development_v3_context/context04/EXECUTION_zh.md)：正在解决充分证据下的实际理解难度；新世界、64情境及8包320条许可已完成，完整独立首审实际59/64项通过但有3项阻断；三处最小事实修订已登记、待派生及新审，尚无本批实际文字或方法结果。
+1. [当前章程](development_v3_context/CHARTER_zh.md)、[context04构建方案](development_v3_context/context04/DESIGN_zh.md)和[当前执行任务书](development_v3_context/context04/EXECUTION_zh.md)：正在解决充分证据下的实际理解难度；新世界、64情境及8包320条许可已完成，完整独立首审实际59/64项通过但有3项阻断；三处最小事实修订已实际执行、完整新审正在进行，尚无本批实际文字或方法结果。
 2. [数据构建与实际修复](development_v2/DATA_BUILD_REPORT_zh.md)：原三圈42问；新负荷圈见方法报告。七字段定义与8目标实际支持见[属性验证](development_v2/ATTRIBUTE_VALIDATION_zh.md)。
 3. [发现结果与SocialClue](development_v2/DISCOVERY_RESULTS_zh.md)：28个去重问题、112份实际报告、12个候选概念的资格及演变。
 4. [冻结v2与迁移开发](development_v2/METHOD_AND_TRANSFER_zh.md)：两阶段方法与第三圈比较。
 5. [完整主比较及全报告审查](development_v2/PRIMARY_COMPARISONS_zh.md)：新负荷、一般任务及状态之外的真实差异。
 6. [参考论文对照](development_v2/REFERENCE_COMPARISON_zh.md)：已有贡献、完成程度及尚缺证据。
 7. [前期中文实验执行任务书](development_v2/EXECUTION_GUIDE_zh.md)：前期三圈、发现和控制实验的操作记录；当前新增工作按第1项的新任务书接续。
+
+另在本批文字及预测前登记[一次完整构建诊断](development_v3_context/context04_r1/CONSTRUCTION_DIAGNOSTIC_zh.md)，仅数量目标不足且实质质量通过时执行全28问强对照，主门槛仍failed；不继承为已完成实验。
 
 ## 本轮论文与工程
 
@@ -32,7 +34,7 @@ SocialClue实际完成两批开放归纳，10类更新到12类；独立资格审
 
 ## 下一阶段如何判断
 
-前期支持质量已改善，实质精确推理余量与ClueLink独立收益仍未成立。当前context04将人物真实知识与当次可发表内容分开，在同预算内安排有真实用途的平行事务；完整世界、事件计划与320条许可已实际生成，首份全量审核发现3项具体背景事实冲突，已确定最小修订范围，后续仍需完整新审、真实文字和强对照验证。原始预估、开发指示、源材料差异和首稿均保留，不把构建计划当作难度或方法成功；不按方法输赢删题，不把低可回答率当难度，不直接扩至1500人。
+前期支持质量已改善，实质精确推理余量与ClueLink独立收益仍未成立。当前context04将人物真实知识与当次可发表内容分开，在同预算内安排有真实用途的平行事务；完整世界、事件计划与320条许可已实际生成，首份全量审核发现3项具体背景事实冲突，三叶修订已实际执行，完整新审正在进行，后续接续真实文字和强对照验证。原始预估、开发指示、源材料差异和首稿均保留，不把构建计划当作难度或方法成功；不按方法输赢删题，不把低可回答率当难度，不直接扩至1500人。
 
 正式独立评测需先冻结抽样与评价、获得可记录的模型配置、独立质量证据和可解释的研究空间。真实核验只使用明确授权的静态材料，目前未提供此类材料。不得开展第三方账号采集。
 

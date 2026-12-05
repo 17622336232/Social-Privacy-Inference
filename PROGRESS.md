@@ -1,3 +1,11 @@
+# 2026-12-05：三叶修订已实际执行，新全审启动，并事前登记构建诊断分支
+
+公开提交`249923958c48077923b36864c72fa3304888beeb`先于实际派生。三处背景事实已按登记替换，原62文件完整保留；140格当前真值、28问、全部许可、情境计划及方法不变。新的独立会话现已实际启动完整64项重审，当前仍无本批实际文字或方法预测。
+
+依据[独立方法意见](analysis/context04_pilot_gate_methodology_review.md)，另在文字和预测前登记[一次完整四臂构建诊断](research_cluelink/development_v3_context/context04_r1/CONSTRUCTION_DIAGNOSTIC_zh.md)。原协议只提到数量不足时的Direct单臂；本补充明确新增完整强对照分支，16／12主门槛和原协议字节不改。只有实际世界、自然性和实验完整性均无阻断、仅机会数量不足且仍有充分必要多来源对象时才启动，全部28问及四臂一次完成，主门槛仍failed。未解决的语义矛盾或泄漏仍阻断；不能据此扩量或宣称方法有效。
+
+---
+
 # 2026-12-05：context04真实全量首审失败，确定三处最小背景事实修订
 
 完整独立首审覆盖20人、140格、64情境、320条许可及64项检查，实际59通过、5失败，世界与总体均为failed；3项独立阻断分别是事件结束状态、邀请起始月份和客户身份矛盾，另7项注记。主控核读全部语义证据，并机械核对320行时钟和完整覆盖；真实首答及收据原样保留。见[完整阶段结论](research_cluelink/development_v3_context/context04/PACKET_GATE_zh.md)与[聚合](research_cluelink/development_v3_context/context04/packet_first_review_summary.json)。

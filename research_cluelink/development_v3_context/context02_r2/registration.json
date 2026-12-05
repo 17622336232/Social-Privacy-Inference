@@ -1,0 +1,41 @@
+{
+  "protocol_sha256": "8c255cbb3043d5cc56ef7c363579a3afef314522f4618ac54f2172e5a0cd14ab",
+  "world_job_sha256": "907adfa860155afa894914787f6d6790f22744a5c4ac1a9e5965ae4556d1eb01",
+  "construction_review_rules_sha256": "d16d1c1ca36329ae67da0c738afce75bfe081d2d0260ad8378dfce82454600b3",
+  "method_runtime_sha256": "53bedca947a0b204ae5ba2c1cfb573de08be5dab20e6afe525a11eae87283523",
+  "source_r1_audit_sha256": "fac741c5a0d6c38d332de8006dc8a457487627b2c7246c9a48f6cd1f188cbb8b",
+  "repair_jobs": {
+    "knowledge": {
+      "path": "/workspace/scratch/ed7fdedcf224/private_runs/context_v3_02_r2/jobs/repairs/knowledge.json",
+      "sha256": "daf5bf5ff011c31ef335e28a279b2759ccb872d79793cd855df4b66192b4d425"
+    },
+    "support": {
+      "path": "/workspace/scratch/ed7fdedcf224/private_runs/context_v3_02_r2/jobs/repairs/support.json",
+      "sha256": "b51acb0acc88ba86d1b9e02b51ff5596a46bb0a09d2d27cf033e954b1b125fb3"
+    }
+  },
+  "source_artifacts": {
+    "blueprint": {
+      "path": "/workspace/scratch/ed7fdedcf224/private_runs/context_v3_02_r1/private/world/blueprint.json",
+      "sha256": "aad0a7284bac0c241e6880fe3a507bbc6f49e6d3922431e4e7799d32c7446637"
+    },
+    "construction_plan": {
+      "path": "/workspace/scratch/ed7fdedcf224/private_runs/context_v3_02_r1/private/world/construction_plan.json",
+      "sha256": "7e6a8970181b8400c147f2ea653922ea7730567601dc3efafdbb1df62ede403f"
+    },
+    "independent_r1_audit": {
+      "path": "/workspace/scratch/ed7fdedcf224/private_runs/context_v3_02_r1/raw_quality/plan.json",
+      "sha256": "fac741c5a0d6c38d332de8006dc8a457487627b2c7246c9a48f6cd1f188cbb8b"
+    },
+    "construction_review_rules": {
+      "path": "/workspace/scratch/ed7fdedcf224/private_runs/context_v3_02_r2/construction_review_rules.json",
+      "sha256": "d16d1c1ca36329ae67da0c738afce75bfe081d2d0260ad8378dfce82454600b3"
+    }
+  },
+  "parent_truth_canonical_sha256": "c1c6d9bf6f03ece6cbb5498e6fe4aece756e7872456f6c9c9ac9a8c21d13b3e7",
+  "repair_started": false,
+  "actual_surface_records": 0,
+  "method_reader_sessions": 0,
+  "registered_at_host_utc": "2026-12-05T07:31:35.243827+00:00",
+  "note": "Same-world construction-policy and annotation revision. Not new independent data, no difficulty improvement or model performance claimed."
+}

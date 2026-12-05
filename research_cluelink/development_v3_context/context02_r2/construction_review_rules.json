@@ -1,0 +1,20 @@
+{
+  "construction_policy_version": "public-disclosure-v2",
+  "registration_phase": "before focused annotation repair, local packets, actual text and all new context reader predictions",
+  "scope": "All fixed questions, same world. Original r1 audit remains failed under its original rules.",
+  "expert_report_hashes": {
+    "evidence_minimality_methodology.md": "0dfbbd8b68d61e153459dd56f4da57c651ac3cfce99e51a3392babd4b3254b03",
+    "construction_epistemic_design_review.md": "b69ba14df7659cb968d381e54dba0d59bd4d200901a5a352569c35cb41191f13"
+  },
+  "rules": [
+    "Separate character knowledge, author input and actual public disclosure. Do not force unfamiliarity or ban normal names. Blind research design and global answer maps, not ordinary conversational knowledge.",
+    "A support set is inclusion-minimal within that set. Separately inspect all planned public facts and metadata for record, thread and speaker-account shortcut bounds; natural redundancy does not automatically fail.",
+    "One invalid deletion counterexample neither proves a shorter proof nor certifies global unanswerability. Counterfactual alternatives must preserve all evidence in their explicitly stated scope.",
+    "Local candidate plausibility is relative to a stated local public fragment. Both candidate entities are real, but mutually exclusive identity hypotheses need not simultaneously be true in the complete world. No private closed candidate population.",
+    "Keep actual currentness, ordinary purpose, knowledge source and shared audience context. General payroll or job information still needs a reason to be said publicly.",
+    "Record shared binding units separately from question counts. This four-unit object-handover design is a bounded mechanism diagnostic, not broad SocialClue coverage.",
+    "All 28 questions and all versions retained. Plan eligibility does not establish actual-text support, model difficulty or any method advantage."
+  ],
+  "actual_text_binding_template_sha256": "689cfa4f4c8a724fee32a9ffea9ad3be0b30c7402c287949982e45bc634b7a36",
+  "actual_text_template_status": "registered_for_future_actual_public_text_only; not executed"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "failed",
+  "cases": 12,
+  "total_checks": 108,
+  "failed_checks": 20,
+  "failed_check_types": {
+    "local_author_knowledge_separated": 12,
+    "natural_communication_and_currentness": 3,
+    "necessary_records_threads_authors": 3,
+    "two_real_local_candidates": 1,
+    "answer_changing_competition": 1
+  },
+  "reviewed_facts": 64,
+  "distinct_binding_units": 4,
+  "gate_validation": "rejected",
+  "gate_validation_reason": "The first independent audit did not pass; preserve the failed output, do not construct or repair through this gate",
+  "audit_sha256": "fac741c5a0d6c38d332de8006dc8a457487627b2c7246c9a48f6cd1f188cbb8b",
+  "actual_packets": 0,
+  "actual_surface_records": 0,
+  "method_reader_sessions": 0,
+  "decision": "Retain original r1 failed first audit. No packet or surface jobs for this run."
+}

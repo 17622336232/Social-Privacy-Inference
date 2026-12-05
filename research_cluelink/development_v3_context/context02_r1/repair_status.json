@@ -1,5 +1,5 @@
 {
-  "phase": "actual_first_repair_complete_independent_plan_audit_running",
+  "phase": "actual_first_repair_and_independent_failed_plan_audit_complete",
   "actors": 20,
   "private_truth_values": 140,
   "identities_and_truth_exactly_equal_parent": true,
@@ -8,7 +8,7 @@
   "planned_main_facts": 64,
   "planned_records": 320,
   "mechanical_structure": "passed_structure_only",
-  "semantic_plan_status": "pending_independent_first_audit",
+  "semantic_plan_status": "failed_original_r1_rules",
   "actual_packets": 0,
   "actual_surface_records": 0,
   "method_reader_sessions": 0,
@@ -16,12 +16,16 @@
     "blueprint": "aad0a7284bac0c241e6880fe3a507bbc6f49e6d3922431e4e7799d32c7446637",
     "construction_plan": "7e6a8970181b8400c147f2ea653922ea7730567601dc3efafdbb1df62ede403f",
     "revision_change_log": "3c241eed22c0365494c1ba191f91526d00afbd2bcd0edad338bb99b333a4ac56",
-    "independent_plan_review_job": "37edb8732cbde943b32f07563140acf87de11a0f4c912a30214b9521937fd931"
+    "independent_plan_review_job": "37edb8732cbde943b32f07563140acf87de11a0f4c912a30214b9521937fd931",
+    "independent_plan_audit": "fac741c5a0d6c38d332de8006dc8a457487627b2c7246c9a48f6cd1f188cbb8b"
   },
   "unresolved_risks": [
     "genuine local knowledge separation",
     "full archive deletion witness validity",
     "some identity bindings and ordinary communication naturalness"
   ],
-  "preservation": "Original failed plan and audit retained; repaired first draft and actual patch retained privately. No performance claim."
+  "preservation": "Original failed plan and audit retained; repaired first draft and actual patch retained privately. No performance claim.",
+  "first_audit_failed_checks": 20,
+  "first_audit_total_checks": 108,
+  "next_step": "Preserve r1. Separate prospectively registered r2 construction policy and focused annotation repair; do not run packets on r1."
 }

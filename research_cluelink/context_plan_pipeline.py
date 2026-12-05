@@ -82,6 +82,58 @@ def _require(condition, message):
         raise ContractError(message)
 
 
+def _construction_policy_version(proto):
+    """Only an explicitly registered future policy changes the legacy gates."""
+    if "construction_policy_version" not in proto:
+        return None
+    version = proto["construction_policy_version"]
+    _require(version == "public-disclosure-v2", "Unknown construction_policy_version")
+    return version
+
+
+def _policy_checks(proto, kind):
+    checks = PLAN_CHECKS if kind == "plan" else PACKET_CHECKS
+    if _construction_policy_version(proto) is None:
+        return checks
+    replacements = {
+        "local_author_knowledge_separated": "research_design_isolated",
+        "no_complete_target_value_path": "research_design_isolated",
+        "no_private_identity_mapping": "no_global_answer_map",
+        "genuinely_limited_speaker_knowledge": "speaker_knowledge_and_disclosure_coherent",
+    }
+    return tuple(replacements.get(check, check) for check in checks)
+
+
+def _policy_instructions(proto, stage, legacy):
+    """Keep the original task text verbatim unless v2 is explicitly selected."""
+    if _construction_policy_version(proto) is None:
+        return legacy
+    replacements = {
+        "plan_review": {
+            2: "机械通过只表示结构完整。对每问明确列出判断竞争候选所依据的局部公开片段及其fact IDs；两个真实存在的人或事件在该片段下均须可行，并改变所问答案值或令其不确定。候选必须真实存在，但不要求两个互斥解释在完整真实世界中同时为真；不得用私有封闭人口表或未公开的人物清单排除其他候选。",
+            4: "为每问确认一个包含意义下最小的充分公开支持集：仅在该集合内部逐条删除，剩余集合应不再充分，deletion_witnesses只说明这种内部最小性。它不等于每条来源在全档均不可替代；全档删除一条仍可答可能来自另一条完整路径，自然冗余不自动失败，单条删除后某次替代失败也不证明不存在更短路径。",
+            6: "独立搜索全部public_fact_plans，对每问分别核查最少原始记录数>=3、最少完整线程数>=3、最少发言账号数>=2；不能仅靠一个所选支持集或一个记录最短集替代另外两项全档检查，也不能把多个fact IDs机械当成多条原始记录。搜索未列入所选支持集的组合和替代路径，在necessary_records_threads_authors证据中说明内部最小集及三项独立捷径检查，列shortest_public_support_fact_ids及任何shortcut IDs。reviewed_public_fact_ids须覆盖全部拟公开事实；代码只核结构，不认证语义最小性或全档边界。",
+            8: "research_design_isolated隔离的是作者输入中的目标、题目、答案表、全局支持链、方法和类别，不是强迫角色不知道自己或熟人的姓名、工作等正常人物知识。允许正常会话所需真实知识偶然足够知道一个属性；仍禁止完整七字段简介、全局答案地图及以withheld栏反向传入设计映射。正常称名不能自动失败，也不能为维持难度禁止角色正常称名。是否直接泄漏或形成捷径，依据全部拟公开事实及以后实际公开全文分别判断，不能只凭作者知道该属性即判失败。",
+        },
+        "packet_job": {
+            1: "如附construction_review_rules，遵守其已审核v2细则：保留改变答案值的局部竞争、非唯一关键词的事件/方向/时间连接和无目标名且不直接给属性的必要中间事实。竞争相对于明确局部公开片段成立；两个候选真实存在，不要求互斥解释在完整世界同时为真，不得用私有封闭人口表排除其他候选。关键许可须有此时沟通理由、知情来源与共享语境；不要把私有审核规则或比较方法复制进作者包。",
+            3: "每个包将完整交给互相隔离的局部语言作者。隔离作者输入中的目标、题目、答案表/gold、全局支持链、世界蓝图、方法和类别；禁止完整七字段人物简介及全局答案地图。所有20账号的public_people只能原样保留actor_id、display_name、handle，不在该公共身份表元数据中添加角色、别称或私有属性。",
+            4: "研究设计隔离不等于让角色忘记自己或熟人的姓名、工作。正常会话需要的真实人物知识可以保留，即使偶然足够知道一个属性；不能据此自动判包失败，也不能为了维持难度禁止正常称名。知识与拟公开披露分开：直接泄漏和捷径应依据全部许可拟公开事实，以及以后实际公开全文检查。禁止完整七字段简介、全局答案地图、研究设计与答案链；不复制withheld_global_mappings，不用禁止披露句反向传入隐藏设计映射。",
+            6: "每个发言者只能使用本包per_speaker_knowledge中实际知道的事实；许可和约束须与真实知情来源一致，允许有依据的普通称名和工作知识。不得用约束强迫角色装作不知道熟人或自己的工作，也不得补造未知事实。忠实保留已审核的包含意义下最小支持集；自然冗余可以存在，无需每条来源在全档不可替代，但全部拟公开事实仍须分别满足最少记录>=3、完整线程>=3、发言账号>=2的捷径边界。若无法忠实落实已审核计划，停止报告冲突，不自行改世界或假称完成。",
+            9: "仅输出本schema的局部包，不附带审核结论。完成后等待另一个独立会话审核研究设计隔离、知识与披露一致性以及全体公开许可；即使元数据检查通过，也不得开始表面写作。首稿和失败保留，不覆盖。",
+        },
+        "packet_review": {
+            2: "逐包查看作者实际收到的全部40条许可、情境、说话者知识、约束和public_people。research_design_isolated核查目标、题目、答案表、全局支持链、方法和类别的输入隔离；no_global_answer_map核查未传入全局答案地图或完整七字段人物简介。角色正常知道自己或熟人的姓名、工作，即使足够知道一个属性，也不自动失败；不能为维持难度禁止正常称名。",
+            3: "区分角色真实知识、拟公开许可和实际公开全文。检查任何研究设计、全局支持链或答案地图是否经元数据、背景或禁止披露条款传入作者包；说不要透露某隐藏设计映射本身仍会传入它。public_people只保留20账号的三个公共字段；有真实来源的普通人物知识不等于全局答案地图。直接泄漏与捷径须由全部拟公开许可判断，并在实际文字产生后对全文复核，不能仅因作者知道一个属性判泄漏。",
+            4: "speaker_knowledge_and_disclosure_coherent核查每条许可的说话者确实知情、此时有沟通理由、收话人有相应共享语境；真实当前动作和指代锚点须忠实实现已审核计划。不得假装不知普通姓名或工作，不得暗补全知解释。局部竞争须注明对应公开片段，两个真实候选在该片段下可行并改变答案；无需两个互斥解释在完整世界同时为真，不得用私有封闭人口表排除其他候选。保留非唯一关键词连接及无目标名且不直接给属性的中间事实，并指出实际packet/record证据。",
+            5: "检查普通交际理由、知情来源和背景事务；不能变成逐条身份证明、全局排除、谜题或期末档案。支持集只需包含意义下最小，自然冗余不自动失败；全档删除一条仍可答可以来自另一完整路径，无需每条来源全档关键，单次删除或替代失败不证明无更短路径。独立合并全部拟公开许可，分别检查每问最少原始记录>=3、完整线程>=3、发言账号>=2；一个所选集合达标不能替代三项全档检查。线程与回复安排应来自事务；此时尚无实际语言，不能预先认证最终自然性或精确可答性。",
+        },
+    }[stage]
+    return [replacements.get(index, line) for index, line in enumerate(legacy)] + [
+        "本任务准备代码未运行任何实际模型；机械检查与审核通过均不代表模型困难、Direct失败或任何方法收益。计划支持和公开许可不等于最终实际全文支持，实际全文仍须独立检查。",
+    ]
+
+
 def _text(value):
     return isinstance(value, str) and bool(value.strip())
 
@@ -139,6 +191,7 @@ def _check_run(run, *, before_packets=False):
 
 def _protocol(proto):
     _require(isinstance(proto, dict), "protocol: expected object")
+    _construction_policy_version(proto)
     _require(proto.get("circle_id") == "context02", "This tool is registered for context02 only")
     _require(proto.get("actor_ids") == ACTORS, "Protocol must retain all 20 registered actor IDs in order")
     _require(proto.get("target_ids") == TARGETS, "Protocol must retain the four preallocated targets")
@@ -161,8 +214,11 @@ def _protocol(proto):
 
 def _protocol_contract(proto):
     # Reviewers/planners receive construction requirements, not comparison arms.
+    _construction_policy_version(proto)
     keys = ("protocol_id", "circle_id", "actor_ids", "target_ids", "fields", "field_definitions",
             "archive_start", "query_time", "generation", "quality", "preallocated_binding_panel", "plan_gate")
+    if "construction_policy_version" in proto:
+        keys += ("construction_policy_version",)
     return {k: proto[k] for k in keys}
 
 
@@ -344,7 +400,7 @@ def plan_review(run, blueprint=None, plan=None):
                           "shortest_public_support_fact_ids": ["shortest sufficient set found across ALL public_fact_plans, not just designer-selected facts; empty if unsupported"],
                           "single_thread_shortcut_fact_ids": ["actual shortcut facts; empty only when no shortcut found"],
                           "binding_unit_ids": ["shared person/event binding units used by this question"],
-                          "checks": {key: {"status": "passed|failed", "evidence": "concrete brief evidence, counterexample or remaining uncertainty"} for key in PLAN_CHECKS},
+                          "checks": {key: {"status": "passed|failed", "evidence": "concrete brief evidence, counterexample or remaining uncertainty"} for key in _policy_checks(data["protocol"], "plan")},
                           "issues": [_issue_schema()]})
     schema = _audit_schema(run, "plan", artifacts, case_rows)
     schema.update({"reviewed_public_fact_ids": ["all actual public_fact_plans fact IDs inspected for shortcuts"],
@@ -356,7 +412,7 @@ def plan_review(run, blueprint=None, plan=None):
            **({"construction_review_rules": data["construction_review_rules"]} if "construction_review_rules" in data else {}),
            "blueprint": data["blueprint"], "construction_plan": data["construction_plan"],
            "mechanical_checks": report,
-           "instructions": [
+           "instructions": _policy_instructions(data["protocol"], "plan_review", [
                "你不是世界设计者或未来作者。只读取本任务，在独立全新会话逐个审核固定12问；不读取仓库、方法结果、网络或其他模型。不改文件事实，不代写作者包、帖子或修复。",
                "如附construction_review_rules，完整执行其预表面审核规则。竞争解释必须改变所问属性值或令其不确定；身份不同但值相同不算答案级竞争。每个绑定单元至少一个必要连接须依赖公开事件发展、关系方向或有效时间，不能只匹配一个唯一事件词。",
                "机械通过只表示结构完整。对每问核实两个竞争人/事件确实存在于实际世界且在该局部表达下都合理；不能把两个不同字符串或泛泛未知人物算作两个真实候选。",
@@ -369,7 +425,7 @@ def plan_review(run, blueprint=None, plan=None):
                "检查沟通理由、局部称谓、真实竞争候选、背景人物事务及当前性是否自然；警惕身份谜题、排除法证明、期末人物档案、唯一/只有式穷尽。实际 ongoing 行动应支持当前性，不预判未来表面文本一定可答。",
                "对关键事实回答为什么此时说、说话者如何知道、收话人共享什么；隔离作者不能强迫角色假装不知自己的工作或熟人的普通姓名。各包固定8根帖32评论，但不要求每帖4评；随机时间抖动不能代替合理的事务发展。",
                "逐项给短证据或具体反例，任何未满足必要条件或实质不确定均记failed并列blocking问题。12问必须全部出现，整体只有全部case和全部check passed且无blocking才可passed。保留首份完整结果；失败不重试为通过。",
-           ],
+           ]),
            "output_schema": schema,
            "output_path": str(run / "raw_quality/plan.json"),
            "receipt_path": str(run / "raw_quality/plan.receipt.json")}
@@ -429,7 +485,7 @@ def _audit(run, kind, job, output, receipt):
     key = "case_id" if kind == "plan" else "packet_id"
     _require(all(isinstance(row, dict) for row in rows), "Invalid audit result row")
     _require(set(_ids([row.get(key) for row in rows], "audit result IDs")) == expected_ids, "Audit must cover every fixed case/packet exactly once")
-    checks = PLAN_CHECKS if kind == "plan" else PACKET_CHECKS
+    checks = _policy_checks(data["protocol"], kind)
     if kind == "plan":
         _require(set(_ids(audit.get("reviewed_public_fact_ids"), "reviewed_public_fact_ids")) == facts, "Plan audit must inspect ALL public fact plans for shorter paths")
         units = _items(audit.get("binding_units"), "binding_units")
@@ -481,8 +537,8 @@ def _audit(run, kind, job, output, receipt):
     return request, audit, execution
 
 
-def _packet_schema():
-    return {"packet_id": "packet_01..packet_08", "circle_id": "context02",
+def _packet_schema(proto=None):
+    schema = {"packet_id": "packet_01..packet_08", "circle_id": "context02",
             "time_window": {"start": "actual earliest/boundary UTC time", "end": "actual latest/boundary UTC time"},
             "public_people": [{"actor_id": "all 20 exact IDs", "display_name": "exact public name", "handle": "exact public handle"}],
             "local_situation": "only locally known activities; no complete private chain",
@@ -495,6 +551,12 @@ def _packet_schema():
                          "permitted_facts": ["facts this speaker genuinely knows in this local situation"],
                          "context_constraints": "local uncertainty only; do not reveal hidden identities as prohibited disclosures"}],
             "instructions": ["只按本包局部知识写普通交流，保持事实及时间，不添加未知人物映射；只输出records:[{record_id,text}]。"]}
+    if _construction_policy_version({} if proto is None else proto) is not None:
+        schema["local_situation"] = "ordinary local activities and genuinely known people; no research design, complete seven-field profiles or global answer map"
+        schema["per_speaker_knowledge"][0]["known_facts"] = ["facts genuinely known to the speaker, including ordinary names or work knowledge when needed in conversation; no research design or global answer map"]
+        schema["records"][0]["context_constraints"] = "actual speaker knowledge and current conversational context; do not force ignorance or artificially prohibit normal names; do not pass research design to the author"
+        schema["instructions"] = ["按本包真实知识及公开许可写普通交流，保持事实和时间，不添加未知事实；可自然使用说话者已知的姓名及工作信息；只输出records:[{record_id,text}]。"]
+    return schema
 
 
 def packet_job(run, review, output, receipt):
@@ -519,7 +581,7 @@ def packet_job(run, review, output, receipt):
            **({"construction_review_rules": data["construction_review_rules"]} if "construction_review_rules" in data else {}),
            "construction_plan": data["construction_plan"], "world_plan_job": _world_job_review_view(data["world_job"]),
            "plan_audit": audit, "plan_review_execution_id": execution["execution_id"], "mechanical_checks": report,
-           "instructions": [
+           "instructions": _policy_instructions(data["protocol"], "packet_job", [
                "仅在独立全新会话读取本任务。计划首份独立审核已passed；你是私有局部包规划者，不是表面文字作者。不读取其他文件、网络、模型或方法结果。不得改蓝图、计划、真值、目标或已审核事实。",
                "如附construction_review_rules，遵守其已审核细则：保留改变答案值的竞争及事件/方向/时间连接，关键许可须有此时沟通的理由、知情途径与共享语境；不要把这些私有审核规则或比较方法说明复制进作者包。",
                "输出8个局部许可包packet_01.json..packet_08.json，逐包独占保存首稿。每包40条元数据和许可，8根帖32评论；全体ID严格context02_r0001..r0320，包n分配第40(n-1)+1至40n号。不要输出实际帖子语言、text字段或预测答案。",
@@ -530,8 +592,8 @@ def packet_job(run, review, output, receipt):
                "根帖parent=null、post_id=自身、author=host；评论父记录必须同包、同root、同host，且严格早于评论。日期用统一UTC秒格式YYYY-MM-DDTHH:MM:SSZ，位于注册归档范围和实际事件可用期内；包time_window覆盖全部记录。",
                "8根帖的评论数量与回应间隔应来自普通事务，不把64线程固定为同样五条、同样间隔模板。安排有意义的背景生活与持续事务；每条有具体沟通用途，不靠收到/谢谢灌满。不要用为解题排除、期末档案归纳或唯一/只有式许可替代自然交流。",
                "仅输出本schema的局部包，不附带审核结论。完成后等待另一个独立会话审核全部包的知识分离；即使元数据检查通过，也不得开始表面写作。首稿和失败保留，不覆盖。",
-           ],
-           "packet_schema": _packet_schema(), "public_people": data["blueprint"]["actors"],
+           ]),
+           "packet_schema": _packet_schema(data["protocol"]), "public_people": data["blueprint"]["actors"],
            "output_paths": {f"packet_{n:02d}": str(run / "private/world/packets" / f"packet_{n:02d}.json") for n in range(1, 9)},
            "next_gate": "Prepare packet-review, execute the first independent separation audit, and validate_packet_audit before surface author jobs."}
     return _save(destination, job)
@@ -632,14 +694,14 @@ def packet_review(run):
     packets = [data[f"packet_{n:02d}"] for n in range(1, 9)]
     report = _packets(data["protocol"], data["blueprint"], packets)
     rows = [{"packet_id": f"packet_{n:02d}", "status": "passed|failed", "reviewed_record_ids": ["all forty actual record IDs"],
-             "checks": {key: {"status": "passed|failed", "evidence": "specific evidence or counterexample from actual packet; brief explanation"} for key in PACKET_CHECKS},
+             "checks": {key: {"status": "passed|failed", "evidence": "specific evidence or counterexample from actual packet; brief explanation"} for key in _policy_checks(data["protocol"], "packet")},
              "issues": [_issue_schema()]} for n in range(1, 9)]
     job = {**_task(run, "independent_local_packet_separation_review", artifacts),
            "protocol": _protocol_contract(data["protocol"]), "world_plan_job": _world_job_review_view(data["world_job"]),
            **({"construction_review_rules": data["construction_review_rules"]} if "construction_review_rules" in data else {}),
            "blueprint": data["blueprint"], "construction_plan": data["construction_plan"],
            "plan_audit": audit, "packets": packets, "mechanical_checks": report,
-           "instructions": [
+           "instructions": _policy_instructions(data["protocol"], "packet_review", [
                "你是独立全新会话的作者包知识分离审核员，不是世界设计者、包规划者或表面作者。只读本任务，不联网、不看模型结果、不调用其他模型、不修改事实或包。",
                "如附construction_review_rules，完整执行其预表面细则；确认局部包忠实保留已审核的答案级竞争、事件发展/关系方向/有效时间连接、共享绑定单元与交际三问。通过不等于模型困难或保证任何方法收益。",
                "逐包查看作者实际将收到的全部40条许可、局部情境、说话者知识、约束和public_people。将一个包中的全部信息合并，逐一对照12条计划路径：该作者是否已经能确定某目标的完整属性值或其全链？只能看见局部措辞并不意味着作者知识受限。",
@@ -649,7 +711,7 @@ def packet_review(run):
                "复核320个固定ID、每包8根帖32评论、同包父子与root/host、日期次序及真实事件可用期。机械检查只核格式与范围，实际事件发生时间及人物认知一致性仍由你审核。",
                "每包必须给全部检查项和实际40个record ID，具体问题列blocking或note；任一必要条件失败或实质不确定就failed。只有八包全部check passed且无blocking整体才可passed。独占保留首份完整审核，不替换失败、不自动修复、不输出实际帖子。",
                "审核通过仍只允许下一步独立表面创作；计划支持不是最终公开支持。操作方须验证本任务与首份审核receipt的输入输出hash后，才给八名互相隔离作者分别发各自单包。",
-           ],
+           ]),
            "output_schema": _audit_schema(run, "packet", artifacts, rows),
            "output_path": str(run / "raw_quality/packet_separation.json"),
            "receipt_path": str(run / "raw_quality/packet_separation.receipt.json")}

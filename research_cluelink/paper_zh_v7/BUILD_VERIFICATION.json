@@ -1,0 +1,93 @@
+{
+  "version": "v7",
+  "created_at_utc": "2026-12-05T11:36:43.385823+00:00",
+  "scope": "Bounded evidence synchronization and actual local build; final independent review and page-by-page visual inspection remain with principal investigator.",
+  "scientific_state": "PRE_SUBMISSION_DRAFT",
+  "style_state": "STYLE_LIMITED",
+  "candidate_sha256": "569d2f50fba09de998e6d5c398f57937eb76a5ad06a64d71a25eca01e78ccfe7",
+  "main_tex_sha256": "69035d5753d43f91fa2e4a13f8c411a03258c89be71f6f9c5bcf8634ca50b9ac",
+  "pdf_sha256": "57df0bb38334c76264f752e10348b8ddb40df26605a7d978b274fbc632326bbb",
+  "pdf_bytes": 516155,
+  "page_count": 17,
+  "tables": 15,
+  "figures": 2,
+  "bibliography_entries": 11,
+  "appendix": false,
+  "build_command": "python scripts/build_local.py",
+  "conversion_command": "python scripts/typeset_from_markdown.py manuscript.md",
+  "engine": "XeLaTeX + BibTeX + xdvipdfmx",
+  "xelatex_passes": 3,
+  "network_used": false,
+  "global_system_changes": false,
+  "preamble_byte_identical_to_v6": true,
+  "preamble_sha256": "390dca5c32378253a895736f45dcf4f9b521bc93c9020db85282c8e87c5467d6",
+  "official_style_sha256": {
+    "acl.sty": "615a6437c6fe9b04b017e66f7249b7d0723e3e95e0eebdf494a9a104d0688e22",
+    "acl_natbib.bst": "e788f8ac6bc1a814923bddaa7725a1e0ee61e25abd21154cf4547aee5fc321fc"
+  },
+  "unchanged_from_v6": {
+    "acl.sty": "615a6437c6fe9b04b017e66f7249b7d0723e3e95e0eebdf494a9a104d0688e22",
+    "acl_natbib.bst": "e788f8ac6bc1a814923bddaa7725a1e0ee61e25abd21154cf4547aee5fc321fc",
+    "references.bib": "d8f2c2102fd5b5b78b6cae9302d53e912483d08037f4ddb0fb80e50554564c5d",
+    "xeCJK.sty": "561b592d1b81bc679df56ab02e63cd85b8970f8a2ccaf234851a45db31f54301",
+    "xeCJK.cfg": "3932a7c92bcebc82842f678a6e54ad26883877eb5df29241450ee51c2d02836b",
+    "ctexhook.sty": "377d46f8e1a61bcf8693b16c2d7862e644747e7a5700a6224e8502be4f0cd0a0",
+    "scripts/build_local.py": "ffb58b3b841f18346cdc9504e74a70b4f4dca5ad94ff7fc5a7477588ad9256b3",
+    "scripts/make_figures.py": "c405074cdb529cd3510d051f8d390eaad11e7dff366b56b117310036d1ab3861",
+    "figures/construction.pdf": "8e090f2c0ace19a0729768df956281ddf7c04177882c5f6574defde69345b908",
+    "figures/construction.png": "b2339ea699a4b74fe2ee6bc99a5e6c32554a7e96a4242c9245cd036215e7fca3",
+    "figures/framework.svg": "d023eaa7bc643337bf7f77b0f5a98197aa39f09280933540627e465a3076febc",
+    "figures/construction.svg": "4e88a6dad1edd9ce5721065103607276deac2826dc238715b33992bfe024e037",
+    "figures/framework.pdf": "f5dc3e2c2b1a480bdca92f2618aa45a88b8f18d96cd37d727615e62f193b320f",
+    "figures/framework.png": "ed6a59bcc860386b600824d715267f25d861bf3f11fe487229afd0b430472ddf"
+  },
+  "v6_all_manifest_sources_and_pdf_unchanged": true,
+  "evidence_source_sha256": {
+    "development_v3_context/CHARTER_zh.md": "c0adcfc54fbe1cc90536ce9de212aeb20b950a3b52d50c82d4be850b6b31b144",
+    "development_v3_context/context03_r1/GATE_zh.md": "c54df158bf08a4d6fe659eb5ce5871374a789e1652463506f3f666af78bee372",
+    "development_v3_context/context03_r1/actual_text_gate_summary.json": "ec59a44a8c8a771426014b05d846a34ad647575b422e59f2e5f52644b63fcb19",
+    "development_v3_context/context03_r1/construction_trace_summary.json": "4f12e5c5f323aa34ac6e9f491906dd50f5a01126b0a2e78d2a7e5f33e521d574",
+    "development_v3_context/context04/DESIGN_zh.md": "cf98724522e967b8d3934dc42bdba996e33a548932dcf006eaba91febe108cb6",
+    "development_v3_context/context04/protocol.json": "f5f6fc359132dcd7b539a47e8b097f96f502d9f761b0f02cb6772a6a4a6c7b9e"
+  },
+  "log_checks": {
+    "overfull": false,
+    "missing_characters": false,
+    "undefined_citations": false,
+    "warnings_and_underfull": [
+      "LaTeX Warning: You have requested package `xeCJK',",
+      "Underfull \\vbox (badness 10000) has occurred while \\output is active []",
+      "Underfull \\vbox (badness 10000) has occurred while \\output is active []",
+      "Underfull \\vbox (badness 4582) has occurred while \\output is active []",
+      "Underfull \\vbox (badness 10000) has occurred while \\output is active []",
+      "Underfull \\vbox (badness 3758) has occurred while \\output is active []",
+      "Underfull \\hbox (badness 10000) in paragraph at lines 335--335",
+      "Underfull \\hbox (badness 10000) in paragraph at lines 335--335",
+      "Underfull \\vbox (badness 10000) has occurred while \\output is active []",
+      "Underfull \\vbox (badness 10000) has occurred while \\output is active []",
+      "Underfull \\hbox (badness 10000) in paragraph at lines 459--459",
+      "Underfull \\vbox (badness 4846) has occurred while \\output is active []",
+      "Underfull \\vbox (badness 10000) has occurred while \\output is active []",
+      "Underfull \\hbox (badness 1728) in paragraph at lines 6--11",
+      "Underfull \\hbox (badness 5133) in paragraph at lines 84--90",
+      "Underfull \\hbox (badness 1762) in paragraph at lines 93--100"
+    ],
+    "package_warning_full": "LaTeX Warning: You have requested package `xeCJK',\n               but the package provides `[unknown]'."
+  },
+  "text_presence_checks": [
+    "new four subsections",
+    "new actual counts",
+    "context04 waiting evidence"
+  ],
+  "visual_inspection": {
+    "performed_by_this_agent": false,
+    "pending": "Principal investigator final page-by-page visual check"
+  },
+  "clean_rebuild": {
+    "performed_in_separate_directory": false,
+    "scope": "Initial v7 compile started without copied v6 build_runtime or auxiliary files; later two local rebuilds included wording clarifications. No separate clean-rebuild equivalence test claimed."
+  },
+  "review_independence": "Informed bounded reviser; not independent blinded full-manuscript review.",
+  "main_method_results_added": 0,
+  "new_categories_added": 0
+}

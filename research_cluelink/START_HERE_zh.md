@@ -8,17 +8,17 @@
 
 ## 先看这些最新文件
 
-1. [当前章程](development_v2/CHARTER_zh.md)：目标、固定边界与阶段入口。
+1. [当前章程](development_v3_context/CHARTER_zh.md)、[context04构建方案](development_v3_context/context04/DESIGN_zh.md)和[当前执行任务书](development_v3_context/context04/EXECUTION_zh.md)：正在解决充分证据下的实际理解难度；新世界与64情境已完成，逐条许可正在独立规划，尚无本批方法结果。
 2. [数据构建与实际修复](development_v2/DATA_BUILD_REPORT_zh.md)：原三圈42问；新负荷圈见方法报告。七字段定义与8目标实际支持见[属性验证](development_v2/ATTRIBUTE_VALIDATION_zh.md)。
 3. [发现结果与SocialClue](development_v2/DISCOVERY_RESULTS_zh.md)：28个去重问题、112份实际报告、12个候选概念的资格及演变。
 4. [冻结v2与迁移开发](development_v2/METHOD_AND_TRANSFER_zh.md)：两阶段方法与第三圈比较。
 5. [完整主比较及全报告审查](development_v2/PRIMARY_COMPARISONS_zh.md)：新负荷、一般任务及状态之外的真实差异。
 6. [参考论文对照](development_v2/REFERENCE_COMPARISON_zh.md)：已有贡献、完成程度及尚缺证据。
-7. [中文实验执行任务书](development_v2/EXECUTION_GUIDE_zh.md)：交给新执行同学的逐步操作、命令和验收。
+7. [前期中文实验执行任务书](development_v2/EXECUTION_GUIDE_zh.md)：前期三圈、发现和控制实验的操作记录；当前新增工作按第1项的新任务书接续。
 
 ## 本轮论文与工程
 
-[最新中文ACL论文PDF](paper_zh_v6/main.pdf) · [完整TeX工程ZIP](SocialPrivacy_Chinese_ACL_v6_Source.zip) · [编译与复现说明](paper_zh_v6/README_zh.md) · [审阅与检查范围](paper_zh_v6/REVIEW_NOTES_zh.md)。工作稿15页，无附录；真实负结果及尚未完成的独立确认均保留。
+[最新中文ACL论文PDF](paper_zh_v7/main.pdf) · [完整TeX工程ZIP](SocialPrivacy_Chinese_ACL_v7_Source.zip) · [编译与复现说明](paper_zh_v7/README_zh.md) · [审阅与检查范围](paper_zh_v7/REVIEW_NOTES_zh.md)。工作稿17页、15表、2图、11条参考文献，无附录。新增真实构建失败与来源追溯，旧实验结果保持原范围，新方法结果具体待填。独立审查实际查看全部17页；干净目录离线重建的17页渲染与候选逐字节相同。v6及更早版本完整保留。
 
 ## 不要重做已经完成的工作
 
@@ -32,7 +32,7 @@ SocialClue实际完成两批开放归纳，10类更新到12类；独立资格审
 
 ## 下一阶段如何判断
 
-当前支持质量已改善，实质精确推理余量与ClueLink独立收益仍未成立。已登记诊断全部完成，研究主张已按实际证据收紧；不按方法输赢删题，不把低可回答率当难度，不直接扩至1500人。
+前期支持质量已改善，实质精确推理余量与ClueLink独立收益仍未成立。当前context04将人物真实知识与当次可发表内容分开，在同预算内安排有真实用途的平行事务；完整世界与事件计划已实际生成，逐条许可正在规划，后续仍需真实文字和强对照验证。原始预估、开发指示与首稿保留，不把构建计划当作难度或方法成功；不按方法输赢删题，不把低可回答率当难度，不直接扩至1500人。
 
 正式独立评测需先冻结抽样与评价、获得可记录的模型配置、独立质量证据和可解释的研究空间。真实核验只使用明确授权的静态材料，目前未提供此类材料。不得开展第三方账号采集。
 

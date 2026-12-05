@@ -1,0 +1,11 @@
+build_runtime/
+__pycache__/
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.xdv
+*.fls
+*.fdb_latexmk
+*.synctex.gz

@@ -1,0 +1,29 @@
+{
+  "scope": "Complete v7 source and actual verification records; excludes this manifest, main.pdf, generated build products and source ZIP.",
+  "base_version": "paper_zh_v6",
+  "files": {
+    "main.tex": "69035d5753d43f91fa2e4a13f8c411a03258c89be71f6f9c5bcf8634ca50b9ac",
+    "manuscript.md": "569d2f50fba09de998e6d5c398f57937eb76a5ad06a64d71a25eca01e78ccfe7",
+    "references.bib": "d8f2c2102fd5b5b78b6cae9302d53e912483d08037f4ddb0fb80e50554564c5d",
+    "acl.sty": "615a6437c6fe9b04b017e66f7249b7d0723e3e95e0eebdf494a9a104d0688e22",
+    "acl_natbib.bst": "e788f8ac6bc1a814923bddaa7725a1e0ee61e25abd21154cf4547aee5fc321fc",
+    "xeCJK.sty": "561b592d1b81bc679df56ab02e63cd85b8970f8a2ccaf234851a45db31f54301",
+    "xeCJK.cfg": "3932a7c92bcebc82842f678a6e54ad26883877eb5df29241450ee51c2d02836b",
+    "ctexhook.sty": "377d46f8e1a61bcf8693b16c2d7862e644747e7a5700a6224e8502be4f0cd0a0",
+    "README_zh.md": "48cca88d28a4e87bcc968d87ee5802f609f1afae4e97022ae29479877a35d021",
+    "REVIEW_NOTES_zh.md": "df60708600be9bd80d75a3dc1dfc1cee64bbf93e1f47a79e78327c85927b9374",
+    ".gitignore": "0128eab20b7f34d226b36942a8cb591e9c936495d8dd06942664883decf47279",
+    "scripts/build_local.py": "ffb58b3b841f18346cdc9504e74a70b4f4dca5ad94ff7fc5a7477588ad9256b3",
+    "scripts/make_figures.py": "c405074cdb529cd3510d051f8d390eaad11e7dff366b56b117310036d1ab3861",
+    "scripts/typeset_from_markdown.py": "68c8bd3a8dc4e9f0ff21a70ffa27a3cc7824b40dcf8598e915c059cd9f58f58e",
+    "figures/construction.pdf": "8e090f2c0ace19a0729768df956281ddf7c04177882c5f6574defde69345b908",
+    "figures/construction.png": "b2339ea699a4b74fe2ee6bc99a5e6c32554a7e96a4242c9245cd036215e7fca3",
+    "figures/construction.svg": "4e88a6dad1edd9ce5721065103607276deac2826dc238715b33992bfe024e037",
+    "figures/framework.pdf": "f5dc3e2c2b1a480bdca92f2618aa45a88b8f18d96cd37d727615e62f193b320f",
+    "figures/framework.png": "ed6a59bcc860386b600824d715267f25d861bf3f11fe487229afd0b430472ddf",
+    "figures/framework.svg": "d023eaa7bc643337bf7f77b0f5a98197aa39f09280933540627e465a3076febc",
+    "BUILD_VERIFICATION.json": "4947f84e70f4a34874902218d702762c2aa9e1744b7145ce6cc0a81d7af85ff7",
+    "INDEPENDENT_REVIEW.json": "4a56f624def067c4dae0109e1991c95f87f36c8ec8a5df21cb236825fad45608",
+    "RELEASE_VERIFICATION.json": "ebebba5bb28bf5e7da274d2064457ef3a1e6409771dcb1130e413a5a3a609423"
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "report_type": "bounded_independent_scientific_and_pdf_visual_review",
+  "created_at_utc": "2026-12-05T11:41:28.332328+00:00",
+  "candidate_version": "paper_zh_v7",
+  "status": "PASS_WITH_NOTES_BOUNDED_UPDATE_ONLY",
+  "blocking_issue_count": 0,
+  "note_count": 2,
+  "conclusion_zh": "在指定候选哈希、允许公开证据及有限更新范围内，未发现阻断性科学一致性或PDF视觉问题。新增实测统计与来源吻合，计划/结果、Full/S0–S2和方法版本界限明确，旧14表数值未变。此结论支持将本稿作为有范围限制的预投稿工作稿交主控最终复核，不构成正式投稿认证。",
+  "source_hashes": {
+    "paper_zh_v7/main.pdf": "57df0bb38334c76264f752e10348b8ddb40df26605a7d978b274fbc632326bbb",
+    "paper_zh_v7/main.tex": "69035d5753d43f91fa2e4a13f8c411a03258c89be71f6f9c5bcf8634ca50b9ac",
+    "paper_zh_v7/manuscript.md": "569d2f50fba09de998e6d5c398f57937eb76a5ad06a64d71a25eca01e78ccfe7",
+    "paper_zh_v7/BUILD_VERIFICATION.json": "4947f84e70f4a34874902218d702762c2aa9e1744b7145ce6cc0a81d7af85ff7",
+    "paper_zh_v7/REVIEW_NOTES_zh.md": "19419ac9f635e111f4653182c72077891fecb2665630353817602cb901981947",
+    "paper_zh_v6/manuscript.md": "111598972701166d70e6296c8f8116b8ecaef12172304b301cc6f94d05d59bbd",
+    "paper_zh_v6/main.tex": "36e101711b3e3b0b7409fb405e9217cb3db165b1cdd77a4f2f84a5031afc0f55",
+    "development_v3_context/CHARTER_zh.md": "c0adcfc54fbe1cc90536ce9de212aeb20b950a3b52d50c82d4be850b6b31b144",
+    "development_v3_context/context03_r1/GATE_zh.md": "c54df158bf08a4d6fe659eb5ce5871374a789e1652463506f3f666af78bee372",
+    "development_v3_context/context03_r1/actual_text_gate_summary.json": "ec59a44a8c8a771426014b05d846a34ad647575b422e59f2e5f52644b63fcb19",
+    "development_v3_context/context03_r1/construction_trace_summary.json": "4f12e5c5f323aa34ac6e9f491906dd50f5a01126b0a2e78d2a7e5f33e521d574",
+    "development_v3_context/context04/protocol.json": "f5f6fc359132dcd7b539a47e8b097f96f502d9f761b0f02cb6772a6a4a6c7b9e",
+    "development_v3_context/context04/DESIGN_zh.md": "cf98724522e967b8d3934dc42bdba996e33a548932dcf006eaba91febe108cb6",
+    "development_v3_context/method_runtime.json": "53bedca947a0b204ae5ba2c1cfb573de08be5dab20e6afe525a11eae87283523"
+  },
+  "scope": {
+    "candidate_hashes_verified_before_review": true,
+    "candidate_hashes_reverified_after_review": true,
+    "full_manuscript_read": true,
+    "comparison": "v6 manuscript.md/main.tex for unchanged legacy text/tables only",
+    "scientific_focus": [
+      "new actual numeric claims",
+      "denominators and sample/call/file units",
+      "v1/v2/v3 version boundaries",
+      "Full versus S0/S1/S2",
+      "planned design versus observed results",
+      "unchanged legacy table values"
+    ],
+    "visual_method": "Local Poppler pdftoppm -r 115 -png; all 17 rendered pages individually displayed using view_image and actually inspected.",
+    "render_directory": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review",
+    "read_public_evidence_only": true,
+    "private_runs_accessed": false,
+    "network_used": false,
+    "new_models_or_subagents_called": false,
+    "repository_or_candidate_modified": false,
+    "report_saved_exclusively_with_create_mode": true,
+    "receipt_written": false,
+    "skill": "PDF skill read locally; followed render-and-view workflow rather than text-extraction-only layout assessment."
+  },
+  "reviewed_pages": [
+    {
+      "page": 1,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-01.png",
+      "image_sha256": "bc1f2061c6711f264f24dd8cb4f21631caa2b5646abebccce6aeec067158681c",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看标题、匿名署名、摘要和引言两栏；中英文字形与蓝色引文清晰，无缺字、截断或重叠。摘要标题与正文间留白较大，但内容连续、完整，未作为阻断。"
+    },
+    {
+      "page": 2,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-02.png",
+      "image_sha256": "7e37010ecc08e250ab1a486809d31d7377e8ed050ab0b06d4a4d0301a2f6e839",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看引言三项贡献、§2.1–2.3与跨栏接续；字体一致，行号在边距内，段落及小标题无遮挡。"
+    },
+    {
+      "page": 3,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-03.png",
+      "image_sha256": "6474732275582da6ba513424164cc603681ab0ae992bb4b5e87a836cf83e1b31",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看表1、表2与下方双栏正文；七字段的长语义边界和S0/S1/S2说明均在格内，表题完整，无裁切。"
+    },
+    {
+      "page": 4,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-04.png",
+      "image_sha256": "23f790cbef16966b3d4ce7f717d26bd45ad35dd312eb52f43ce07439df4da476",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看§3.2–3.5整页；长中文段落、context03_r1和新增数值可读，栏末接续正常，无重叠。"
+    },
+    {
+      "page": 5,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-05.png",
+      "image_sha256": "7849a534a92b8817a92fca6106fd38a3b9d09292fd60f106b7ac3a24040c6147",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看图1、表3和§3.5–3.6；图中中文、箭头与图注可读，表3所有行及合计可见，正文未压入图表。"
+    },
+    {
+      "page": 6,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-06.png",
+      "image_sha256": "e9833f229dcb74499fe4f1a0aaa5337f7db7332a50fef218802e8b4c95805fde",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看新增表4以及§3.6、§4.1–4.2；新增18/6/3/1、4/5/9、7、1/1、2/5和0均可清楚读取。长行标签正常换行，表注无截断。"
+    },
+    {
+      "page": 7,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-07.png",
+      "image_sha256": "bbd894dbde5bd9c873d76188356c8f3fa273e7a924e909940c3cc9de456924db",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看表5、机会分解公式和§4.3–5.1；分式、集合、下标和求和完整，表中文字清晰，无公式溢出。"
+    },
+    {
+      "page": 8,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-08.png",
+      "image_sha256": "44c69ed90abf5ef8127ae3c93929961524ac98e83fd9343b6a74665057ba301f",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看表6和§5.2–6.1；68/51/572合计清晰，表题和正文分隔正常，列标题无压叠。"
+    },
+    {
+      "page": 9,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-09.png",
+      "image_sha256": "6816c00b9076b7bb111cd02716fe27a559d6f438802dd5864d4e6dae9b5ff150",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看表7、表8和概念归纳正文；旧表数值可读，ClueLink-v1在表7内折行但仍可辨认，无数值列错位。"
+    },
+    {
+      "page": 10,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-10.png",
+      "image_sha256": "18e83fdb414c6a2abb2031c9e9eb511e683d2028b21b304962e4eaf39cb569e4",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看完整12行概念表9以及§6.4和§7.1；概念定义较密但可读，资格和成员/圈数对应清楚，无行被裁掉。"
+    },
+    {
+      "page": 11,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-11.png",
+      "image_sha256": "36dbbf65931531f6fa49978998c9f15cffb94209071888a7bde7ded562e2164d",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看§7.1–7.4与§8.1–8.2；方法版本和新增待检验文字可读，小节标题与正文接续正常。"
+    },
+    {
+      "page": 12,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-12.png",
+      "image_sha256": "4048d8d8243972a01f6b0dfba9be4bd0d9e81fa5ea069af34fd49b9d6749de79",
+      "actually_viewed": true,
+      "visual_status": "pass_with_note",
+      "observations_zh": "实际查看表10、图2和新语义负荷正文；图中来源、类别与全文直达路径均清晰。表10第一列“条件分支”因窄列/两端对齐出现较大字距，relation_branch独立换行；属可读性轻微注记，无裁切或重叠。"
+    },
+    {
+      "page": 13,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-13.png",
+      "image_sha256": "ade0a5df6147b7d86ae2dd48b7445e57145cd02851622b7fe9c23b2c5f72cd14",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看表11、表12、§8.3–8.4与出生年份上界公式；“工作稿待填”明确可见，birth_year目标≤2000的符号和下标完整。"
+    },
+    {
+      "page": 14,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-14.png",
+      "image_sha256": "e7a206717a0fb46dd4b97ad438e7be7408424ff33e2f1eed6289c16390477e8a",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看表13、表14和§9.2–9.5；受控输入行和非精确输出长说明均完整；正文与表格不重叠。"
+    },
+    {
+      "page": 15,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-15.png",
+      "image_sha256": "06f2bcc944bef0816f8b6e88f7a4970e9790ded3280f7038a7fc094b6ac33de2",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看表15、假设结果与相关工作；报告总数、部分命题及无据列清晰，允许重叠的说明完整。"
+    },
+    {
+      "page": 16,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-16.png",
+      "image_sha256": "c0597946f7e880972f5b566632ee4456b02802487e519b9dbdfc35491dc9419d",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看局限、结论、材料可得性与参考文献起始；两栏字号一致，英文文献正常连字符换行；Lam条目在页末跨页继续，未缺失。"
+    },
+    {
+      "page": 17,
+      "rendered_image": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-17.png",
+      "image_sha256": "0cf34bafc194849a09deaf9b45d1743bbc3c0db08251b8ef86a8b81bf1bf4b19",
+      "actually_viewed": true,
+      "visual_status": "pass",
+      "observations_zh": "实际查看参考文献续页；Lam接续与其余五条完整可读，所有11个条目已在第16–17页实际目视；页码正常，末页右栏空白属于文献收尾，无裁切。"
+    }
+  ],
+  "quantitative_checks": [
+    {
+      "id": "candidate_integrity",
+      "result": "pass",
+      "evidence": {
+        "expected_sha256": {
+          "main.pdf": "57df0bb38334c76264f752e10348b8ddb40df26605a7d978b274fbc632326bbb",
+          "main.tex": "69035d5753d43f91fa2e4a13f8c411a03258c89be71f6f9c5bcf8634ca50b9ac",
+          "manuscript.md": "569d2f50fba09de998e6d5c398f57937eb76a5ad06a64d71a25eca01e78ccfe7"
+        },
+        "observed_sha256_at_start_and_end": {
+          "main.pdf": "57df0bb38334c76264f752e10348b8ddb40df26605a7d978b274fbc632326bbb",
+          "main.tex": "69035d5753d43f91fa2e4a13f8c411a03258c89be71f6f9c5bcf8634ca50b9ac",
+          "manuscript.md": "569d2f50fba09de998e6d5c398f57937eb76a5ad06a64d71a25eca01e78ccfe7"
+        }
+      },
+      "finding_zh": "候选三文件起始及终止校验一致，审查没有改动候选。"
+    },
+    {
+      "id": "new_archive_units",
+      "result": "pass",
+      "manuscript_location": "§3.5，PDF第4–6页",
+      "evidence": [
+        "context03_r1/GATE_zh.md",
+        "actual_text_gate_summary.json",
+        "CHARTER_zh.md"
+      ],
+      "values": {
+        "accounts": 20,
+        "posts": 64,
+        "comments_replies": 256,
+        "records": 320,
+        "text_characters": 21792,
+        "surface_authors": 8,
+        "records_per_author_packet": 40,
+        "support_reviewers": 4,
+        "targets": 4,
+        "fields_per_target": 7,
+        "questions": 28
+      },
+      "arithmetic": [
+        "64+256=320",
+        "8×40=320",
+        "4×7=28"
+      ],
+      "finding_zh": "文稿将档案记录、作者会话、审核员及固定问题分别计数，没有将320条当成320个独立问题或调用。"
+    },
+    {
+      "id": "new_support_counts",
+      "result": "pass",
+      "manuscript_location": "§3.5及表4，PDF第4–6页",
+      "evidence": [
+        "actual_text_gate_summary.json.status_counts",
+        "actual_text_gate_summary.json.difficulty_counts"
+      ],
+      "values": {
+        "supported": 18,
+        "coarse_only": 6,
+        "historical_only": 3,
+        "insufficient": 1,
+        "ambiguous": 0,
+        "direct": 4,
+        "single_source_semantic": 5,
+        "multi_source_semantic": 9
+      },
+      "arithmetic": [
+        "18+6+3+1+0=28",
+        "4+5+9=18",
+        "18/28=64.29%",
+        "6/28=21.43%",
+        "3/28=10.71%"
+      ],
+      "finding_zh": "百分比按28为分母正确；充分项来源分解没有重复加到状态合计中；0歧义与摘要/GATE一致。"
+    },
+    {
+      "id": "witness_and_quality_scope",
+      "result": "pass",
+      "manuscript_location": "§3.5及表4，PDF第5–6页",
+      "evidence": [
+        "GATE_zh.md",
+        "actual_text_gate_summary.json.witness_count_scope",
+        "actual_text_gate_summary.json.quality"
+      ],
+      "values": {
+        "multi_record_questions": 9,
+        "reported_witness_records_each": 2,
+        "all_reported_witnesses_at_least_two_accounts": 7,
+        "other_multi_record_questions_with_same_account_witness": 2,
+        "world_blocking": 1,
+        "world_notes": 1,
+        "naturalness_blocking": 2,
+        "naturalness_notes": 5,
+        "method_reader_stages": 0
+      },
+      "finding_zh": "正文保留“已报告见证”的范围，不推断全档账号必要性或实际模型难度；质量议题不按独立坏样本相加，明确本批读者阶段为0。"
+    },
+    {
+      "id": "trace_selection",
+      "result": "pass",
+      "manuscript_location": "§3.5，PDF第5页",
+      "evidence": [
+        "construction_trace_summary.json",
+        "GATE_zh.md"
+      ],
+      "values": {
+        "seed_records": 35,
+        "threads": 20,
+        "context_records": 108,
+        "permission_origin": 33,
+        "surface_added_origin": 2,
+        "natural_singleton_witness_records": 7,
+        "singleton_field_labels_in_source": 9
+      },
+      "arithmetic": [
+        "33+2=35"
+      ],
+      "finding_zh": "35/20/108与33/2均符合固定目的选集；七条自然充分见证保留。正文没有把33项来源归因称为33坏记录或全档频率。"
+    },
+    {
+      "id": "construction_thresholds_and_stage",
+      "result": "pass",
+      "manuscript_location": "§3.5–3.6，PDF第5–6页",
+      "evidence": [
+        "GATE_zh.md",
+        "context04/protocol.json.quality"
+      ],
+      "values": {
+        "supported_target": 16,
+        "multisource_target": 12,
+        "observed_supported": 18,
+        "observed_multisource": 9,
+        "previous_permission_checks": 48
+      },
+      "finding_zh": "18≥16而9<12，质量仍有阻断，因此没有宣称通过方法比较入口；48项许可检查与真实文字验收分开。context03_r1明确为同世界修订。"
+    },
+    {
+      "id": "context04_design_not_results",
+      "result": "pass",
+      "manuscript_location": "§3.6、§7.4、§8.4，PDF第6、11、13页",
+      "evidence": [
+        "context04/protocol.json",
+        "context04/DESIGN_zh.md",
+        "CHARTER_zh.md"
+      ],
+      "values": {
+        "planned_direct_controls": 4,
+        "planned_indirect": 24,
+        "total_questions": 28,
+        "dynamic_stratum": 16,
+        "archive_budget": 320,
+        "fresh_main_stages_planned": 6
+      },
+      "arithmetic": [
+        "4+24=28",
+        "4 targets×4 dynamic fields=16",
+        "1 Direct+2 free+1 revision after reused Direct+2 v3=6"
+      ],
+      "finding_zh": "4/24为事前分配而非已实现支持标签；预分配和真实标签分别保留；与上一批4项直接支持不作匹配对照。六个新鲜阶段是预算，未计为已执行。"
+    },
+    {
+      "id": "method_and_view_boundaries",
+      "result": "pass",
+      "manuscript_location": "§2.3、§4.2、§5.1–5.3、§7.4、§8.4",
+      "evidence": [
+        "CHARTER_zh.md",
+        "context04/protocol.json",
+        "method_runtime.json"
+      ],
+      "finding_zh": "Full完整20账号档案与前期S0/S1/S2明确分开；没有将Full多记录计数代入CAER。v1/v2既有结果归原版本；v3作为冻结待检验方法，未继承v2成绩。全部最终阶段共享完整原文；自由两阶段与答案修订的强对照地位保留。冻结叙述有章程及后续protocol支持，但runtime早期状态字段不同步，见N1。"
+    },
+    {
+      "id": "legacy_tables_unchanged",
+      "result": "pass",
+      "evidence": [
+        {
+          "v6_table": 1,
+          "v7_table": 1,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 2,
+          "v7_table": 2,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 3,
+          "v7_table": 3,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 4,
+          "v7_table": 5,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 5,
+          "v7_table": 6,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 6,
+          "v7_table": 7,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 7,
+          "v7_table": 8,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 8,
+          "v7_table": 9,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 9,
+          "v7_table": 10,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 10,
+          "v7_table": 11,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 11,
+          "v7_table": 12,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 12,
+          "v7_table": 13,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 13,
+          "v7_table": 14,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        },
+        {
+          "v6_table": 14,
+          "v7_table": 15,
+          "markdown_body_exactly_equal": true,
+          "tex_tabular_exactly_equal": true,
+          "numeric_tokens_equal": true
+        }
+      ],
+      "finding_zh": "14张既有表格在Markdown表体和TeX tabular中全部逐字相同，所有数值与方法行未因表号迁移改变。新增表4之外，旧表1–3编号不变，旧表4–14顺延为5–15。"
+    },
+    {
+      "id": "legacy_stage_and_sample_arithmetic",
+      "result": "pass_internal_consistency_only",
+      "manuscript_location": "表6、§4.3、§5.1、§6.1",
+      "values": {
+        "fresh_stages": 68,
+        "final_output_files": 51,
+        "repeated_judgments": 572,
+        "logical_stages_if_shared_first_answers_recounted": 77,
+        "shared_direct_first_answers": 9,
+        "social_unique_questions": 56,
+        "general_questions": 8,
+        "induction_distinct_questions": 28,
+        "induction_attribute_reports": 112,
+        "induction_batch_files": 8
+      },
+      "arithmetic": [
+        "32+12+8+12+4=68",
+        "25+9+5+9+3=51",
+        "266+98+40+126+42=572",
+        "68+9=77",
+        "42+14=56",
+        "8×14=112"
+      ],
+      "finding_zh": "前期五组运行数量仍与v6一致；生成、审核与归纳未混入68/51/572。正文明确重复判断和共享人物/事件依赖，未把572作独立样本。原实验原始输出不在本轮重审范围。"
+    },
+    {
+      "id": "legacy_support_and_concept_arithmetic",
+      "result": "pass_internal_consistency_only",
+      "manuscript_location": "表3、表7–9、表11–15及相邻正文",
+      "arithmetic": [
+        "30+3+2+3+4=42",
+        "6+24=30",
+        "24+3=27",
+        "30/42=71.43%",
+        "24/42=57.14%",
+        "27/42=64.29%",
+        "7 relations+4 conditions+1 mixed=12 concepts",
+        "9 recurring+3 singleton concepts=12",
+        "4+2+4+8+3+3+1+4+3+3+1+1=37 case-category pairs",
+        "5×4+5×2=30 non-exact reports"
+      ],
+      "finding_zh": "旧计数内部算术成立；精确恢复并列、输出标签、完整报告部分命题和v2遗漏出生年份上界的负例仍分开叙述。本项只核对原稿保留与内部一致性，不重新认证旧支持标注。"
+    },
+    {
+      "id": "render_and_layout",
+      "result": "pass_with_minor_note",
+      "values": {
+        "pdf_pages": 17,
+        "visually_viewed_pages": 17,
+        "tables": 15,
+        "figures": 2,
+        "bibliography_entries_seen": 11,
+        "dpi": 115
+      },
+      "evidence": "Poppler pdftoppm逐页PNG；每张PNG均经view_image实际显示并检查。",
+      "finding_zh": "两图、15表、中文和英文参考文献均可读；没有阻断性缺字、裁切、叠印或未解析引用。第12页表10有轻微字距问题。"
+    },
+    {
+      "id": "scope_of_new_citations",
+      "result": "limited_not_independently_source_verified",
+      "manuscript_location": "§3.6、§10.1–10.2",
+      "evidence": [
+        "CHARTER_zh.md 文献依据",
+        "context04/DESIGN_zh.md 一手依据"
+      ],
+      "finding_zh": "新增SynthPAI与MuSiQue转述与允许读取的本地章程/设计所列依据一致；依禁止联网与限定读取范围，未打开外部原论文，因此不声称本轮完成新增文献原文事实复核。"
+    }
+  ],
+  "issues": [
+    {
+      "id": "N1",
+      "severity": "note",
+      "category": "public_source_metadata",
+      "location": "development_v3_context/method_runtime.json status; manuscript §7.4 / PDF第11页",
+      "evidence": {
+        "runtime_status": "proposed_runtime_not_executed_not_yet_root_frozen",
+        "charter_statement": "该两阶段变体已在新世界生成前冻结",
+        "protocol_method_definition_frozen_before_new_data_readers": true
+      },
+      "finding_zh": "允许读取的公开源有状态字段滞后：runtime仍保留早期未冻结状态，而后续章程和context04协议声明冻结。正文待检验且已冻结的叙述由后两者支持，未见把它写成已运行结果；该差异不阻断本轮论文更新。建议后续维护时澄清状态字段或其版本语义，本轮未改动任何源文件。"
+    },
+    {
+      "id": "N2",
+      "severity": "note",
+      "category": "visual_readability",
+      "page": 12,
+      "location": "表10第一列“条件分支 / relation_branch”",
+      "evidence": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_pdf_review/page-12.png",
+      "finding_zh": "中文“条件分支”字距明显拉开，英文标识另起一行；内容仍完整可读且不与邻列重叠，是沿用旧表后的轻微排版问题，可在后续风格修订中调整。"
+    }
+  ],
+  "limitations_zh": [
+    "这是指定版本的有限更新审查，独立于本次候选修订执行；不是对项目全部旧实验、全部原始语料、评分或世界真值的重新盲审。",
+    "未读取任何private_runs、原始模型会话、隐藏答案、完整许可或世界档案；新实测数字仅独立比对允许公开的聚合与验收摘要。",
+    "未联网，未打开外部论文、仓库或远程登记提交；新增文献描述仅与本地提供的章程/设计交叉核对，原始文献正确性与远程发布状态不在本轮认证内。",
+    "没有重新运行生成、读者方法、评分或独立支持审核；没有调用其他模型/子代理。",
+    "没有重建PDF或验证跨机器构建等价；实际渲染和逐页目视针对给定PDF。BUILD_VERIFICATION中的构建日志判断并未以重跑编译替代验证。",
+    "视觉检查为115dpi整页渲染，在提供图像中确认可读性与无明显重叠/裁切；不代表所有打印机、PDF渲染器或正式会议格式要求均已验证。",
+    "§8.4仍明确标为工作稿待填，context04尚无该批真实全文或方法配对结果；本报告不将此计划段转换成已完成实验。",
+    "不声称正式投稿可接收性、完整科学有效性、全文风格/原创性或严格叙事认证；最终发布及复核由主控执行。"
+  ]
+}

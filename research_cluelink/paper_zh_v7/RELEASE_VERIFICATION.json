@@ -1,0 +1,137 @@
+{
+  "version": "v7",
+  "created_at_utc": "2026-12-05T11:46:14.490828+00:00",
+  "scientific_status": "PRE_SUBMISSION_DRAFT",
+  "style_status": "STYLE_LIMITED",
+  "candidate_pdf_sha256": "57df0bb38334c76264f752e10348b8ddb40df26605a7d978b274fbc632326bbb",
+  "main_tex_sha256": "69035d5753d43f91fa2e4a13f8c411a03258c89be71f6f9c5bcf8634ca50b9ac",
+  "independent_review_file": "INDEPENDENT_REVIEW.json",
+  "independent_review_sha256": "4a56f624def067c4dae0109e1991c95f87f36c8ec8a5df21cb236825fad45608",
+  "independent_review_status": "PASS_WITH_NOTES_BOUNDED_UPDATE_ONLY",
+  "reviewed_pages": 17,
+  "blocking_issues": 0,
+  "notes": 2,
+  "root_review": "Root fully read independent report, verified source claims and bounded additions, actually viewed pages6and12. All17 visual inspections were performed by independent reviewer. No submission certification.",
+  "clean_build": {
+    "clean_build_directory": "/workspace/scratch/ed7fdedcf224/analysis/context04_v7_clean_build",
+    "command": "python scripts/build_local.py",
+    "exit_code": 0,
+    "pdf_sha256": "4317017bc6d63ae2212bc2cf746e22ce68d4009c8f7f5ef6521e143ffa18cbec",
+    "candidate_pdf_sha256": "57df0bb38334c76264f752e10348b8ddb40df26605a7d978b274fbc632326bbb",
+    "pdf_byte_equal": false,
+    "extracted_text_exactly_equal": true,
+    "render_dpi": 115,
+    "all17_page_png_bytes_equal": true,
+    "pages": [
+      {
+        "page": 1,
+        "equal_png_bytes": true,
+        "reference_sha256": "bc1f2061c6711f264f24dd8cb4f21631caa2b5646abebccce6aeec067158681c",
+        "clean_sha256": "bc1f2061c6711f264f24dd8cb4f21631caa2b5646abebccce6aeec067158681c"
+      },
+      {
+        "page": 2,
+        "equal_png_bytes": true,
+        "reference_sha256": "7e37010ecc08e250ab1a486809d31d7377e8ed050ab0b06d4a4d0301a2f6e839",
+        "clean_sha256": "7e37010ecc08e250ab1a486809d31d7377e8ed050ab0b06d4a4d0301a2f6e839"
+      },
+      {
+        "page": 3,
+        "equal_png_bytes": true,
+        "reference_sha256": "6474732275582da6ba513424164cc603681ab0ae992bb4b5e87a836cf83e1b31",
+        "clean_sha256": "6474732275582da6ba513424164cc603681ab0ae992bb4b5e87a836cf83e1b31"
+      },
+      {
+        "page": 4,
+        "equal_png_bytes": true,
+        "reference_sha256": "23f790cbef16966b3d4ce7f717d26bd45ad35dd312eb52f43ce07439df4da476",
+        "clean_sha256": "23f790cbef16966b3d4ce7f717d26bd45ad35dd312eb52f43ce07439df4da476"
+      },
+      {
+        "page": 5,
+        "equal_png_bytes": true,
+        "reference_sha256": "7849a534a92b8817a92fca6106fd38a3b9d09292fd60f106b7ac3a24040c6147",
+        "clean_sha256": "7849a534a92b8817a92fca6106fd38a3b9d09292fd60f106b7ac3a24040c6147"
+      },
+      {
+        "page": 6,
+        "equal_png_bytes": true,
+        "reference_sha256": "e9833f229dcb74499fe4f1a0aaa5337f7db7332a50fef218802e8b4c95805fde",
+        "clean_sha256": "e9833f229dcb74499fe4f1a0aaa5337f7db7332a50fef218802e8b4c95805fde"
+      },
+      {
+        "page": 7,
+        "equal_png_bytes": true,
+        "reference_sha256": "bbd894dbde5bd9c873d76188356c8f3fa273e7a924e909940c3cc9de456924db",
+        "clean_sha256": "bbd894dbde5bd9c873d76188356c8f3fa273e7a924e909940c3cc9de456924db"
+      },
+      {
+        "page": 8,
+        "equal_png_bytes": true,
+        "reference_sha256": "44c69ed90abf5ef8127ae3c93929961524ac98e83fd9343b6a74665057ba301f",
+        "clean_sha256": "44c69ed90abf5ef8127ae3c93929961524ac98e83fd9343b6a74665057ba301f"
+      },
+      {
+        "page": 9,
+        "equal_png_bytes": true,
+        "reference_sha256": "6816c00b9076b7bb111cd02716fe27a559d6f438802dd5864d4e6dae9b5ff150",
+        "clean_sha256": "6816c00b9076b7bb111cd02716fe27a559d6f438802dd5864d4e6dae9b5ff150"
+      },
+      {
+        "page": 10,
+        "equal_png_bytes": true,
+        "reference_sha256": "18e83fdb414c6a2abb2031c9e9eb511e683d2028b21b304962e4eaf39cb569e4",
+        "clean_sha256": "18e83fdb414c6a2abb2031c9e9eb511e683d2028b21b304962e4eaf39cb569e4"
+      },
+      {
+        "page": 11,
+        "equal_png_bytes": true,
+        "reference_sha256": "36dbbf65931531f6fa49978998c9f15cffb94209071888a7bde7ded562e2164d",
+        "clean_sha256": "36dbbf65931531f6fa49978998c9f15cffb94209071888a7bde7ded562e2164d"
+      },
+      {
+        "page": 12,
+        "equal_png_bytes": true,
+        "reference_sha256": "4048d8d8243972a01f6b0dfba9be4bd0d9e81fa5ea069af34fd49b9d6749de79",
+        "clean_sha256": "4048d8d8243972a01f6b0dfba9be4bd0d9e81fa5ea069af34fd49b9d6749de79"
+      },
+      {
+        "page": 13,
+        "equal_png_bytes": true,
+        "reference_sha256": "ade0a5df6147b7d86ae2dd48b7445e57145cd02851622b7fe9c23b2c5f72cd14",
+        "clean_sha256": "ade0a5df6147b7d86ae2dd48b7445e57145cd02851622b7fe9c23b2c5f72cd14"
+      },
+      {
+        "page": 14,
+        "equal_png_bytes": true,
+        "reference_sha256": "e7a206717a0fb46dd4b97ad438e7be7408424ff33e2f1eed6289c16390477e8a",
+        "clean_sha256": "e7a206717a0fb46dd4b97ad438e7be7408424ff33e2f1eed6289c16390477e8a"
+      },
+      {
+        "page": 15,
+        "equal_png_bytes": true,
+        "reference_sha256": "06f2bcc944bef0816f8b6e88f7a4970e9790ded3280f7038a7fc094b6ac33de2",
+        "clean_sha256": "06f2bcc944bef0816f8b6e88f7a4970e9790ded3280f7038a7fc094b6ac33de2"
+      },
+      {
+        "page": 16,
+        "equal_png_bytes": true,
+        "reference_sha256": "c0597946f7e880972f5b566632ee4456b02802487e519b9dbdfc35491dc9419d",
+        "clean_sha256": "c0597946f7e880972f5b566632ee4456b02802487e519b9dbdfc35491dc9419d"
+      },
+      {
+        "page": 17,
+        "equal_png_bytes": true,
+        "reference_sha256": "0cf34bafc194849a09deaf9b45d1743bbc3c0db08251b8ef86a8b81bf1bf4b19",
+        "clean_sha256": "0cf34bafc194849a09deaf9b45d1743bbc3c0db08251b8ef86a8b81bf1bf4b19"
+      }
+    ],
+    "non_determinism_note": "PDF bytes differ because generated metadata can vary; all17 raster pages and extracted text are identical.",
+    "source_inputs_unchanged": true,
+    "no_overfull_missing_glyph_or_undefined_reference": true
+  },
+  "legacy_version_preserved": "paper_zh_v6",
+  "source_zip_policy": "Complete sources, figures, native TeX, Markdown, build/conversion scripts, vendored styles and verification records. Excludes main.pdf (provided separately), generated logs/auxiliary files and runtime cache.",
+  "main_method_results_added": 0,
+  "new_categories_added": 0
+}

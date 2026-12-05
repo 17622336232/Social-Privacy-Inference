@@ -1,0 +1,32 @@
+{
+  "stage": "actual_first_independent_packet_review_complete",
+  "circle_id": "context03",
+  "status": "failed",
+  "world_review_status": "failed",
+  "reviewed_actors": 20,
+  "reviewed_episodes": 64,
+  "reviewed_permission_records": 320,
+  "packet_statuses": {
+    "packet_01": "passed",
+    "packet_02": "passed",
+    "packet_03": "passed",
+    "packet_04": "failed",
+    "packet_05": "passed",
+    "packet_06": "passed",
+    "packet_07": "passed",
+    "packet_08": "passed"
+  },
+  "checks": {
+    "passed": 46,
+    "failed": 2
+  },
+  "unique_blocking_mechanisms": 1,
+  "blocking_scope": "One background breakfast coordination episode: event date, local clock/UTC relation and prospective stage not fixed sufficiently for local authors. No particular timezone conflict was assumed proven.",
+  "source_job_sha256": "669f1cf5bc3a9a2e411f5f25a355bc95c237aa12ec376bdbeb058b99b57d3758",
+  "first_output_sha256": "2eb7bd66b8cfd62631791ba3ea30980a445de728e9998a106998ccad51382c7d",
+  "actual_source_gate_rejected": true,
+  "actual_surface_author_jobs": 0,
+  "actual_public_text_records": 0,
+  "actual_reader_stages": 0,
+  "scope": "Original failed review and all data retained. This is a prelanguage quality result, not public support, difficulty or method performance."
+}

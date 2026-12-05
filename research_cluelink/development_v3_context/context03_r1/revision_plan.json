@@ -1,0 +1,53 @@
+{
+  "revision_id": "context03_r1",
+  "source_circle_id": "context03",
+  "same_world_not_independent_circle": true,
+  "registration_stage": "before_deterministic_revision_and_new_review",
+  "source_audit_job_sha256": "669f1cf5bc3a9a2e411f5f25a355bc95c237aa12ec376bdbeb058b99b57d3758",
+  "source_first_audit_sha256": "2eb7bd66b8cfd62631791ba3ea30980a445de728e9998a106998ccad51382c7d",
+  "affected_episode": "context03_e32",
+  "affected_record_ids": [
+    "context03_r0157",
+    "context03_r0158",
+    "context03_r0159",
+    "context03_r0160"
+  ],
+  "local_timezone_scope": "This background episode only: UTC+08:00",
+  "breakfast_local_date": "2024-12-07",
+  "breakfast_local_times": [
+    "09:00",
+    "10:30"
+  ],
+  "volunteer_rest_local_date": "2024-12-07",
+  "volunteer_return_to_existing_work_local_date": "2024-12-08",
+  "coordination_stage": "prospective before either breakfast session; no completed washing or delivery added",
+  "corrected_episode_utc_window": {
+    "start": "2024-12-06T23:10:00Z",
+    "end": "2024-12-07T00:00:00Z"
+  },
+  "corrected_record_utc_times": {
+    "context03_r0157": "2024-12-06T23:10:00Z",
+    "context03_r0158": "2024-12-06T23:25:00Z",
+    "context03_r0159": "2024-12-06T23:40:00Z",
+    "context03_r0160": "2024-12-06T23:55:00Z"
+  },
+  "allowed_derived_changes": [
+    "blueprint communication_episodes[e32].time only",
+    "episode_plan episodes[e32].time_window and shared_context only",
+    "packet04 e32 paragraph in shared_conversational_context",
+    "packet04 four listed record at fields",
+    "packet04 r0158/r0160 context_constraints clarifying fixed dates/clock and no invented completion"
+  ],
+  "fixed_without_change": [
+    "all20 identities and140 private values",
+    "all166 life-history events",
+    "all242 source_facts",
+    "all episode/record participants,purposes,budgets,IDs,parents,hosts and permitted_facts",
+    "all other7 permission packets as exact bytes",
+    "all28 questions,dynamic16,16supported/12necessary-multisource goals",
+    "existing4methods,runtime,score and observation/presentation policy"
+  ],
+  "preparation_calls_new_models": 0,
+  "required_new_review": "Fresh independent full20/64/320 review using exactly the same six semantic criteria; source world/planners/reviewer may not serve as reviewer. Any first failed result retained.",
+  "current_status": "registered_only_revision_code_in_progress_no_R1_created_no_new_review_or_text"
+}

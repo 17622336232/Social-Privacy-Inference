@@ -1,0 +1,20 @@
+{
+  "protocol_sha256": "154683fdb5614d382ec8c2c64d50fd670a413ce2808beb12b755059a75ef3bdc",
+  "world_job_sha256": "275d9ccdc7033622907c238c7fb9850b31c66ccf6dc0ebe5be5f0df646f5e304",
+  "construction_review_rules_sha256": "2778844925c256ef76c8df4ce9fd8c48a9cb83537ac49779d948247648dd6993",
+  "method_runtime_sha256": "53bedca947a0b204ae5ba2c1cfb573de08be5dab20e6afe525a11eae87283523",
+  "source_v2_audit_sha256": "f7f214c669b5de1326d7fd7fa8b9914d9e5841fe95a27c02a7511a56e702bef5",
+  "carried_world_plan_hashes": {
+    "blueprint": "aad0a7284bac0c241e6880fe3a507bbc6f49e6d3922431e4e7799d32c7446637",
+    "construction_plan": "6028bc0991b16a2eb6e1fd5555a67a53c6d596f38a1ea3a796349bd95b277c5f"
+  },
+  "carryover_manifest_sha256": "705b73d45a4dde4175730169fc9cd95f1a3d5cd3ea82b44a7df251efa4d551a1",
+  "new_world_generation_sessions": 0,
+  "new_annotation_patch_sessions": 0,
+  "review_started": false,
+  "actual_packets": 0,
+  "actual_surface_records": 0,
+  "method_reader_sessions": 0,
+  "registered_at_host_utc": "2026-12-05T07:57:36.775354+00:00",
+  "note": "All identities, truths, life histories, public propositions, placements, questions and frozen methods unchanged. Original failures retained. Criterion change is not a data or performance improvement."
+}

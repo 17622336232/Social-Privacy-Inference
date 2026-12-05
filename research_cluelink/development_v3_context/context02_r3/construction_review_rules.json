@@ -1,0 +1,22 @@
+{
+  "construction_policy_version": "public-disclosure-bounds-v3",
+  "registration_phase": "before criterion-only review, any author packets, actual text or new context reader predictions",
+  "scope": "All12 fixed binding questions, all28 retained. Same r2 world/plan bytes. Original r2 first audit remains failed under v2.",
+  "expert_report_hashes": {
+    "evidence_minimality_methodology.md": "0dfbbd8b68d61e153459dd56f4da57c651ac3cfce99e51a3392babd4b3254b03",
+    "construction_epistemic_design_review.md": "b69ba14df7659cb968d381e54dba0d59bd4d200901a5a352569c35cb41191f13"
+  },
+  "rules": [
+    "Separate character knowledge, author input and actual public disclosure. Do not force unfamiliarity or ban normal names. Blind research design and global answer maps, not ordinary conversational knowledge.",
+    "Confirm public sufficiency and independently certify minimum records>=3, complete threads>=3, speaker accounts>=2 across all planned facts and metadata. Exact inclusion-minimal support and individual endpoint redundancy are diagnostic annotations; unresolved exact minimality alone is not a blocker when sufficiency and all three lower bounds are independently certified. Unresolved sufficiency or any lower bound remains blocking.",
+    "Found sufficient set sizes are upper bounds, not exact minima. Report justified intervals and unresolved endpoints. Natural redundancy does not automatically fail; no need for every source to be globally critical. Invalid counterexamples do not prove shorter sufficient paths.",
+    "Local candidate plausibility is relative to a stated local public fragment. Both candidate entities are real, but mutually exclusive identity hypotheses need not simultaneously be true in the complete world. No private closed candidate population.",
+    "Keep actual currentness, ordinary purpose, knowledge source and shared audience context. General payroll or job information still needs a reason to be said publicly.",
+    "Record shared binding units separately from question counts. This four-unit object-handover design is a bounded mechanism diagnostic, not broad SocialClue coverage.",
+    "All 28 questions and all versions retained. Plan eligibility does not establish actual-text support, model difficulty or any method advantage."
+  ],
+  "actual_text_binding_template_sha256": "689cfa4f4c8a724fee32a9ffea9ad3be0b30c7402c287949982e45bc634b7a36",
+  "actual_text_template_status": "registered_for_future_actual_public_text_only; not executed",
+  "why_now": "The actual v2 first audit independently certified all12 support connections and all three lower bounds, while exact support minimality remained unresolved for2occupations. The preliminary exact-minimality requirement was stricter than the research need. This is a recorded development criterion correction before actual text/model outcomes, not a rescore or data selection.",
+  "source_v2_audit_sha256": "f7f214c669b5de1326d7fd7fa8b9914d9e5841fe95a27c02a7511a56e702bef5"
+}

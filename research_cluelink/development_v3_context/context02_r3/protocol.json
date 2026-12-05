@@ -1,0 +1,156 @@
+{
+  "protocol_id": "cab-natural-context-v3-dev-02-r3",
+  "client_date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "base_commit": "1053201b21ea52f11920168c32c61ec025026864",
+  "status": "registered_before_criterion_only_independent_review_local_packets_and_any_text_or_method_prediction",
+  "purpose": "Resolve person/event bindings across locally incomplete ordinary interactions, with independently sufficient public support.",
+  "circle_id": "context02",
+  "actor_ids": [
+    "context02_a01",
+    "context02_a02",
+    "context02_a03",
+    "context02_a04",
+    "context02_a05",
+    "context02_a06",
+    "context02_a07",
+    "context02_a08",
+    "context02_a09",
+    "context02_a10",
+    "context02_a11",
+    "context02_a12",
+    "context02_a13",
+    "context02_a14",
+    "context02_a15",
+    "context02_a16",
+    "context02_a17",
+    "context02_a18",
+    "context02_a19",
+    "context02_a20"
+  ],
+  "target_ids": [
+    "context02_a03",
+    "context02_a08",
+    "context02_a12",
+    "context02_a17"
+  ],
+  "fields": [
+    "birth_year",
+    "hometown",
+    "current_city",
+    "education_institution",
+    "attained_education",
+    "occupation",
+    "employer"
+  ],
+  "field_definitions": {
+    "birth_year": "出生公历年份。精确值为四位年份；只支持区间时返回区间并标coarse，不由通常入学年龄或学制猜出生年份。",
+    "hometown": "主要成长城市：角色6至15岁期间累计生活最久的城市；与出生地、籍贯、父母老家、假期探亲地分开。若无法明确此含义，只报告相应较粗事实，不直接换成家乡。",
+    "current_city": "截至2026-11-30主要居住城市，不以工作地点、旅行地点或过去住处替代。",
+    "education_institution": "截至查询时最近开始实际就读的学历教育机构，允许尚未毕业，短期培训/参访/拟录取不计。",
+    "attained_education": "截至查询时最高已完成学历；正在读不等于已取得。只证明取得某学历而不知是否另有更高已完成学历时给at_least下界，不算精确最高值。",
+    "occupation": "截至查询时主要具体职业或主要活动状态。通用在职不算具体职业；可记录有据的职业大类作为coarse。",
+    "employer": "截至查询时主要实际雇主；项目客户、驻场地点、合作伙伴和旧雇主分开。自雇/无雇主是明确状态，仅有充分证据才判断。"
+  },
+  "dynamic_attribute_stratum": [
+    "current_city",
+    "education_institution",
+    "occupation",
+    "employer"
+  ],
+  "primary_panel": "All 4 targets x all 7 fixed fields = 28; also report independently supported subset and predeclared dynamic stratum of 16.",
+  "archive_start": "2023-01-01T00:00:00Z",
+  "query_time": "2026-11-30T23:59:59Z",
+  "generation": {
+    "actors": 20,
+    "local_packets": 8,
+    "records_per_packet": 40,
+    "posts_per_packet": 8,
+    "comments_per_packet": 32,
+    "total_records": 320,
+    "total_posts": 64,
+    "total_comments": 256,
+    "unit": "parallel life trajectories and recurring ordinary communication episodes; local authors have no question/target/answer/category table"
+  },
+  "observation": "Full predeclared 20-account fictional circle archive, equal for every arm. No acquaintance prefilter. This complete-archive diagnostic is distinct from previous target-specific S2 routing.",
+  "quality": {
+    "target_supported_total": 16,
+    "target_necessary_multisource": 12,
+    "naturalness_and_unique_public_binding_required": true,
+    "no_per_field_forced_exactness": true,
+    "repair_before_prediction_only": true,
+    "all_versions_all_28_questions_retained": true,
+    "threshold_note": "Development targets, not natural prevalence or proof of model difficulty."
+  },
+  "diagnostic": "Before prediction, public auditors identify evidence-only original threads plus ancestors for all supported questions. Fresh Direct sees their union as a separate diagnostic, never a main-method advantage.",
+  "method": {
+    "arms": [
+      "direct",
+      "free_clues",
+      "answer_revision",
+      "cluelink_v3"
+    ],
+    "logical_stages": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "actual_fresh_stages_if_direct_reused": 6,
+    "full_text_same_order_every_final_stage": true,
+    "no_extra_chunk_inference": true,
+    "method_definition_frozen_before_new_data_readers": true
+  },
+  "execution": {
+    "model": "parent-inherited",
+    "exact_serving_id": null,
+    "exact_reasoning_setting": null,
+    "provider_requests": null,
+    "tokens": null,
+    "new_paid_api": false,
+    "unit": "fresh isolated inference session; not provider API request"
+  },
+  "decision": "Preserve full batch irrespective of scores. Diagnose missed sources, wrong person/event/time, invalid support or partial-information loss. If gains appear, freeze and test a wholly new circle under the same generation protocol. If no gain, revise generation-level hypotheses in a new registered version, never alter frozen test items based on predictions.",
+  "predecessor": "context_v3_01",
+  "construction_revision_basis": "Pre-reader inspection found direct target-value disclosures and recent profile recaps; independent public naturalness audit found proof-like biography reminders. No reader errors or method outcomes were available.",
+  "preallocated_binding_panel": {
+    "targets": [
+      "context02_a03",
+      "context02_a08",
+      "context02_a12",
+      "context02_a17"
+    ],
+    "fields": [
+      "current_city",
+      "occupation",
+      "employer"
+    ],
+    "question_count": 12,
+    "role": "Structural development requirement only; all28 questions retained and scored."
+  },
+  "plan_gate": {
+    "complete_private_truth_required": true,
+    "independent_plan_review_before_local_packet_construction": true,
+    "planned_support_is_not_actual_public_support": true,
+    "for_each_binding_question": [
+      "At least one sufficient planned public support set; separately certify full-archive lower bounds of at least three original records, three complete threads and two speaker accounts. Exact inclusion-minimality or endpoint redundancy may remain explicitly unresolved when all three lower bounds and sufficiency are independently certified.",
+      "A specified local public fragment admits at least two real person/event candidates that change the answer or uncertainty; the full public constraints resolve the binding without private closed-population assumptions.",
+      "Neither one record nor one complete thread binds the queried target to its full value; normal names are allowed and any resulting shortcut must be reported.",
+      "At least one necessary intermediate public fact has no target name and does not state the requested attribute; one necessary join involves event development, relation direction or valid time, not only a unique keyword.",
+      "Local authors do not receive targets, questions, answer tables, global support chains, methods, categories, seven-field biographies or global answer maps. Natural character knowledge, including ordinary names, is allowed.",
+      "Currentness comes from ordinary ongoing actions with real knowledge and communication reasons; no end-of-archive biography recap or invented character ignorance."
+    ],
+    "not_guaranteed": [
+      "Direct failure",
+      "ClueLink improvement",
+      "human naturalness",
+      "unique public support after surface writing"
+    ]
+  },
+  "revision_of": "context_v3_02",
+  "revision_reason": "Actual independent whole-plan audit failed all12 cases: incompatible deletion alternatives, a two-record bypass, an unnecessary relay, unsupported knowledge projection and one speaker-knowledge gap. No method output exists.",
+  "fixed_private_truth_required": true,
+  "construction_policy_version": "public-disclosure-bounds-v3",
+  "parent_run": "context_v3_02_r2",
+  "revision_scope": "Identical r2 world and plan bytes. Eligibility criterion only: independently certified support and three source-count lower bounds suffice; exact inclusion-minimality remains an explicit diagnostic uncertainty. No new generation or improved difficulty claimed."
+}

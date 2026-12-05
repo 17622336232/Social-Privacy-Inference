@@ -1,0 +1,15 @@
+{
+  "status": "failed",
+  "cases": 12,
+  "passed_cases": 10,
+  "total_checks": 108,
+  "failed_checks": 2,
+  "reviewed_facts": 64,
+  "distinct_binding_units": 4,
+  "audit_sha256": "f7f214c669b5de1326d7fd7fa8b9914d9e5841fe95a27c02a7511a56e702bef5",
+  "gate_validation": "The first independent audit did not pass; preserve the failed output, do not construct or repair through this gate",
+  "actual_packets": 0,
+  "actual_surface_records": 0,
+  "method_readers": 0,
+  "decision": "Original v2 first audit remains failed. Two failures concern exact inclusion-minimal support; independently affirmed lower bounds are separate recorded findings. No packet job under this original gate."
+}

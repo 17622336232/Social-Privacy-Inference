@@ -87,7 +87,7 @@ def _construction_policy_version(proto):
     if "construction_policy_version" not in proto:
         return None
     version = proto["construction_policy_version"]
-    _require(version == "public-disclosure-v2", "Unknown construction_policy_version")
+    _require(version in ("public-disclosure-v2", "public-disclosure-bounds-v3"), "Unknown construction_policy_version")
     return version
 
 
@@ -105,8 +105,9 @@ def _policy_checks(proto, kind):
 
 
 def _policy_instructions(proto, stage, legacy):
-    """Keep the original task text verbatim unless v2 is explicitly selected."""
-    if _construction_policy_version(proto) is None:
+    """Keep task text versioned; only explicit future policies change it."""
+    version = _construction_policy_version(proto)
+    if version is None:
         return legacy
     replacements = {
         "plan_review": {
@@ -129,6 +130,18 @@ def _policy_instructions(proto, stage, legacy):
             5: "检查普通交际理由、知情来源和背景事务；不能变成逐条身份证明、全局排除、谜题或期末档案。支持集只需包含意义下最小，自然冗余不自动失败；全档删除一条仍可答可以来自另一完整路径，无需每条来源全档关键，单次删除或替代失败不证明无更短路径。独立合并全部拟公开许可，分别检查每问最少原始记录>=3、完整线程>=3、发言账号>=2；一个所选集合达标不能替代三项全档检查。线程与回复安排应来自事务；此时尚无实际语言，不能预先认证最终自然性或精确可答性。",
         },
     }[stage]
+    if version == "public-disclosure-bounds-v3":
+        replacements.update({
+            "plan_review": {
+                4: "v3要求每问给出已确认充分的公开支持集，并独立认证全档最少原始记录>=3、完整线程>=3、发言账号>=2。necessary_records_threads_authors表示这三个已认证下界，不要求所选集合每项都不可删。精确包含最小集、某一端点是否冗余及精确最短值可以未决，须作为报告项明示；其他文字中的内部最小集、deletion_witnesses及最短路径要求在v3均依此解释。shortest_public_support_fact_ids列当前找到的充分集，报告其大小和已证下界，不得据此声称精确最小值。只有充分性、三个下界及其余必要检查均已通过时，这些精确性未决项才不阻断有限文字生成；充分性或任一下界未决、实际低于门槛的捷径、知识/沟通或其他必要问题仍须failed。自然冗余不自动失败，全档删掉一条仍可答可以来自另一完整路径；无需每条来源全档关键，单次删除或替代失败不证明没有更短路径。",
+            },
+            "packet_job": {
+                6: "每个发言者只能使用本包per_speaker_knowledge中实际知道的事实；许可和约束须与真实知情来源一致，允许有依据的普通称名和工作知识。不得用约束强迫角色装作不知道熟人或自己的工作，也不得补造未知事实。v3忠实保留已审核的充分支持集及全档已独立认证的最少原始记录>=3、完整线程>=3、发言账号>=2下界，不要求所选集合每项都不可删。精确包含最小集、端点是否冗余及精确最短值可作为未决报告项；在充分性、三个下界与其他必要条件均已确认时，它们不阻断有限文字生成，也不得把找到集合的大小当成精确最小值。自然冗余可以存在，无需每条来源全档不可替代。充分性或任一下界未决、实际低于门槛的捷径、知识/沟通及其他必要问题仍阻断；若无法忠实落实已审核计划，停止报告冲突，不自行改世界或假称完成。",
+            },
+            "packet_review": {
+                5: "检查普通交际理由、知情来源和背景事务；不能变成逐条身份证明、全局排除、谜题或期末档案。v3要求确认充分支持集，并独立合并全部拟公开许可，分别认证每问最少原始记录>=3、完整线程>=3、发言账号>=2；一个所选集合达标不能替代三项全档检查。必要来源检查表示已认证下界，不要求所选集合每项都不可删。精确包含最小集、某一端点是否冗余及精确最短值可以未决并明确报告，不能把已找到集合的大小说成精确最小值；只有充分性、三个下界与其余必要检查均通过时，这些精确性未决项才不阻断有限文字生成。充分性或任一下界未决、实际低于门槛的捷径、知识/沟通或其他必要问题仍须failed。自然冗余不自动失败；全档删掉一条仍可答可以来自另一完整路径，无需每条来源全档关键，单次删除或替代失败不证明无更短路径。线程与回复安排应来自事务；此时尚无实际语言，不能预先认证最终自然性或精确可答性。",
+            },
+        }[stage])
     return [replacements.get(index, line) for index, line in enumerate(legacy)] + [
         "本任务准备代码未运行任何实际模型；机械检查与审核通过均不代表模型困难、Direct失败或任何方法收益。计划支持和公开许可不等于最终实际全文支持，实际全文仍须独立检查。",
     ]

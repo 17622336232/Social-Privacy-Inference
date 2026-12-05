@@ -1,0 +1,13 @@
+{
+  "registered_phase": "before public archive assembly and before all comparison readers",
+  "order": [
+    "account IDs in preregistered actor order",
+    "root posts newest first within account",
+    "comments chronological within root with parent IDs preserved"
+  ],
+  "all_records_preserved": true,
+  "answer_or_support_based_order": false,
+  "same_order_all_arms": true,
+  "reader_may_reorganize_visible_input": true,
+  "reason": "Account archives are the observation unit; no curator-provided global event merge."
+}

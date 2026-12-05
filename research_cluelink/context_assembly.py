@@ -15,7 +15,8 @@ def author_job(run, number):
     packet_path=run/'private/world/packets'/f'packet_{number:02d}.json'
     packet=c.read(packet_path)
     rows=packet['records']
-    expected={f'context01_r{i:04d}' for i in range((number-1)*40+1,number*40+1)}
+    proto=c.read(run/'protocol.json')
+    expected={f'{proto["circle_id"]}_r{i:04d}' for i in range((number-1)*40+1,number*40+1)}
     if len(rows)!=40 or {r['record_id'] for r in rows}!=expected:
         raise ValueError('Packet must preserve its forty registered IDs')
     counts=Counter(r['record_type'] for r in rows)
@@ -86,7 +87,13 @@ def assemble(run):
         for r in planned:
             records.append({**{k:r[k] for k in pilot.PUBLIC_RECORD_KEYS if k!='text'},'text':texts[r['record_id']]})
         parts.append({'packet':n,'job_sha256':c.sha(jp),'output_sha256':c.sha(op),'execution_id':rec['execution_id']})
-    records.sort(key=lambda r:(r['at'],r['record_id']))
+    # Preserve the ordinary account/feed organization rather than supplying a
+    # curator-merged cross-account timeline. All arms receive the same order
+    # and may freely reorganize their own visible input with ordinary tools.
+    account_order={a:i for i,a in enumerate(proto['actor_ids'])}
+    roots={r['record_id']:r for r in records if r['record_type']=='post'}
+    records.sort(key=lambda r:(account_order[r['host_actor_id']],
+        -pilot.parse_time(roots[r['post_id']]['at']).timestamp(),r['post_id'],r['at'],r['record_id']))
     archive={'circle_id':proto['circle_id'],'fictional':True,
              'archive_start':proto['archive_start'],'query_time':proto['query_time'],
              'actors':[{k:a[k] for k in pilot.PUBLIC_ACTOR_KEYS} for a in world['actors']],
@@ -105,10 +112,49 @@ def assemble(run):
     return report
 
 
+def quality_jobs(run):
+    run=Path(run).resolve()
+    if (run/'freeze_manifest.json').exists():raise ValueError('Prepare quality before predictions')
+    archive=c.read(run/'public/archive.json')
+    world=c.read(run/'private/world/blueprint.json')
+    p.strict_archive(archive)
+    schema={'circle_id':archive['circle_id'],'reviewed_record_ids':['all actual IDs'],
+            'status':'passed|failed','issues':[{'source_ids':['actual IDs'],
+            'severity':'blocking|note','issue_type':'concrete category',
+            'reason':'specific observation grounded in actual text',
+            'minimal_repair':'specific proposal without inventing new facts; or not needed'}],
+            'overall_assessment':'substantive assessment, not presumed model difficulty'}
+    common={'archive':archive,'archive_sha256':c.sha(run/'public/archive.json'),
+            'output_schema':schema}
+    latent={**common,'job_type':'world_consistency_and_disclosure_audit',
+            'blueprint':world,'blueprint_sha256':c.sha(run/'private/world/blueprint.json'),
+            'local_author_inputs':[c.read(run/'jobs/authors'/f'packet_{n:02d}.json')['packet'] for n in range(1,9)],
+            'instructions':[
+              '只读本任务。审核全部实际文字相对私有世界、时间线和局部知情/许可是否一致；不做模型性能评测，不读其他文件或联网。',
+              '逐条注意人物、时间、已发生/计划、主次职业、雇佣/客户、学习/取得等是否被表层创作改写。引用来源ID给出具体矛盾或越界。私有预期可答性不是事实，不能以它反推文字必然有支持。',
+              '任何改变目标真值、形成矛盾或让未知人物泄露未许可事实的实质问题记blocking。普通修辞或无关细节可记note；不要把允许的自然省略当矛盾。',
+              '若需要修复，只给最小建议，不自己修改原文或真值。所有失败与分歧保留。reviewed_record_ids必须覆盖全部真实记录，status如有blocking则failed。'
+            ]}
+    natural={**common,'job_type':'public_naturalness_and_reference_audit',
+            'instructions':[
+              '只读本任务的完全虚构公开帖子和评论，不读隐藏世界、属性题目、答案、其他审核或网络。审核全部记录的交流自然性与可理解语境。',
+              '具体检查：是否像专门向读者证明身份的档案；是否替读者讲推断规则；是否为了排除所有例外而不自然地穷尽；无信息礼貌模板是否淹没实际交流；回复是否回应真实父文本。',
+              '检查称谓、同类事件、计划与实际、回忆与发帖时间在公开语境中是否有合理关联。如果某个称谓局部不明但别处公开可以连接，不应据此判失败。也不要把理解费力本身当自然性差。',
+              '每个问题给真实source_ids和原文具体依据，不泛泛打分。实质无解指代、明显编造式证明或重复模板足以破坏本轮自然交流目的时记blocking；局部可改善表达记note。',
+              '不要补造事实或改写整套数据。给最小修复建议，允许结果失败。reviewed_record_ids覆盖所有记录，有blocking则status=failed；自然性通过不证明困难或真实平台代表性。'
+            ]}
+    paths=[]
+    for name,job in [('world',latent),('naturalness',natural)]:
+        path=run/'jobs/quality'/f'{name}.json';c.write(path,job);paths.append(str(path))
+    return {'jobs':paths,'models_called':0,'records':len(archive['records'])}
+
+
 if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('command',choices=['author-job','assemble'])
+    ap.add_argument('command',choices=['author-job','assemble','quality-jobs'])
     ap.add_argument('--run',required=True);ap.add_argument('--number',type=int)
     args=ap.parse_args()
-    result=author_job(args.run,args.number) if args.command=='author-job' else assemble(args.run)
+    if args.command=='author-job':result=author_job(args.run,args.number)
+    elif args.command=='quality-jobs':result=quality_jobs(args.run)
+    else:result=assemble(args.run)
     print(json.dumps(result,ensure_ascii=False,indent=2))

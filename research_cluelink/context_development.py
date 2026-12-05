@@ -128,12 +128,17 @@ def prepare(run, protocol_source, method_source):
 
 
 def receipt(input_path, output_path, destination, execution_id, role):
+    timestamp = datetime.now(timezone.utc).isoformat()
     write(destination, {'input_path':str(input_path), 'output_path':str(output_path),
           'input_sha256':sha(input_path), 'output_sha256':sha(output_path),
           'execution_id':execution_id,'role':role,'fresh_context':True,
+          'runner':'collaboration fresh isolated agent; '+role,
+          'configured_model':'parent-inherited; exact serving ID not exposed',
+          'reasoning_effort':'parent-inherited; exact serving setting not exposed',
+          'timestamp_utc':timestamp,
           'model':'parent-inherited','exact_model_settings':None,
           'tokens':None,'provider_api_requests':None,
-          'created_at_host_utc':datetime.now(timezone.utc).isoformat(),
+          'created_at_host_utc':timestamp,
           'scope':'Operator-declared actual session and byte integrity, not provider-signed call proof.'})
 
 

@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "cases": 12,
+  "failed_checks": 29,
+  "reviewed_facts": 64,
+  "distinct_binding_units": 4,
+  "actual_surface_records": 0,
+  "method_readers": 0,
+  "decision": "retain complete first plan and failed audit; registered revision required before any packets or language",
+  "audit_sha256": "37356561beae29138d4c6faf4697d8ea4c683a0685851dd27c0a2cb7f01b94fc"
+}

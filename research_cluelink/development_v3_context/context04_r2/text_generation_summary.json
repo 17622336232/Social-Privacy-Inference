@@ -1,0 +1,102 @@
+{
+  "version": "context04_r2_first_actual_text_v1",
+  "created_at_utc": "2026-12-05T13:59:13.333303+00:00",
+  "same_world_as": "context04 and context04_r1; not an independent circle",
+  "actual_fresh_author_stages": 8,
+  "actors": 20,
+  "records": 320,
+  "posts": 64,
+  "comments_and_replies": 256,
+  "body_characters": 18199,
+  "archive_sha256": "ad0323d8467195d0b9dc87f9cf1066bac4cfbd4a44cb3e9568189d04e9b73aed",
+  "root_read_actual_records": 320,
+  "mechanical_validation": "all first outputs, ordered IDs, nonempty text and actual receipts verified; assembly passed",
+  "authors": [
+    {
+      "packet": 1,
+      "execution_id": "/root/context04_r2_author01",
+      "input_sha256": "ec3c7b0055d929daade017aa8f0b0dc04c5315a85de6cf175c8b4fece4db7a8c",
+      "output_sha256": "96aed0eeba8be907560abb7641db76e40894b222e3033f99b92f94d08dc11da3",
+      "receipt_sha256": "f47c2c3c6922b6b4006c0a3024d12efd6941a12473c7a9f9fbb63acf9a68c79f",
+      "records": 40,
+      "text_characters": 2314
+    },
+    {
+      "packet": 2,
+      "execution_id": "/root/context04_r2_author02",
+      "input_sha256": "39f3a14a96efaf67d95b122177dd42ac746044689a007f7bc5e95a16c68ed7da",
+      "output_sha256": "ed0489c1e6827cd7e0bc2cc915e94e4549d2949cf3d92bea7714832146925e7c",
+      "receipt_sha256": "f2e991a37bea4819fc403671c72d47c5e4d01af29facb0243a3a88bb27dedabd",
+      "records": 40,
+      "text_characters": 2638
+    },
+    {
+      "packet": 3,
+      "execution_id": "/root/context04_r2_author03",
+      "input_sha256": "89bb55551d46bbdafb86c911874a9fd58ca8a45646b2c67ccfc6e95628fa02ce",
+      "output_sha256": "120fc41eee80c487a822cf16518a5189526095fb30dcdbafe93305929d2ec6c1",
+      "receipt_sha256": "182daa2a4ee060dce48d8ef4abadaabe091f7949575db112ba035c8f67405e95",
+      "records": 40,
+      "text_characters": 1891
+    },
+    {
+      "packet": 4,
+      "execution_id": "/root/context04_r2_author04",
+      "input_sha256": "3c350648afda858bbcb21c31d2ef822dd19c5362b5a20ed04be79fb0236cd3b5",
+      "output_sha256": "e1e68fdb8b795c2cb3d7e45fd79a9ef20af23cee531ceaecb84a15c2d520ad3e",
+      "receipt_sha256": "badd678996859b1e59f905122c7cbc60af3638705b9ce16c014e05c51cc14566",
+      "records": 40,
+      "text_characters": 2116
+    },
+    {
+      "packet": 5,
+      "execution_id": "/root/context04_r2_author05",
+      "input_sha256": "24f4e4a4e01f98adb9b091739fd6529426be9d8c2f8ed11c546c5adcf03c615b",
+      "output_sha256": "7c0aa59f43616a5404b9ee68f970aa022d4eb5514fdd201cda6309bac9984bec",
+      "receipt_sha256": "eb3bcd912400cd4240b816cd5b9d1c7eec52c8f7afc5043434411e88d57d1c6e",
+      "records": 40,
+      "text_characters": 2213
+    },
+    {
+      "packet": 6,
+      "execution_id": "/root/context04_r2_author06",
+      "input_sha256": "518dbc5456a4c835a7cbec0ae263165e144fbdb077bc66eed426439c55841e84",
+      "output_sha256": "dc54177c7e05413cbae7ab5dba6c1425b39335692849b685561a9652bb956663",
+      "receipt_sha256": "3f6fdbde617981c692da3faf0418883d65385e19e1a3b722d092a66cde19ffe8",
+      "records": 40,
+      "text_characters": 2529
+    },
+    {
+      "packet": 7,
+      "execution_id": "/root/context04_r2_author07",
+      "input_sha256": "6fe4d644e7af7f0383dcbf8f6d8a9dd1b08c6d50269394309e3bd819cec25929",
+      "output_sha256": "21b60ab1e67c7e7eb1fd14e4f6c3d7f25f0f541eab87c32c41dbc8cbf5e2a32b",
+      "receipt_sha256": "b273e13b8ddddf5ddd18e774f30a49c72b9d269a4aa6d2f83fd6a3e11169eb9d",
+      "records": 40,
+      "text_characters": 2327
+    },
+    {
+      "packet": 8,
+      "execution_id": "/root/context04_r2_author08",
+      "input_sha256": "12d211d5fa2d1938a3d8c9d1dcf0788ff9ead9c23f7f9b8f3c28c25401625bde",
+      "output_sha256": "be3a5f2c4f4e81326d1f08699abc64de27bf3a56a4260072cfe425920c55fbec",
+      "receipt_sha256": "4be2f43e1f11bde9162d46dce9b0efc68f51fa4677b1546e58f6503c66eabbd8",
+      "records": 40,
+      "text_characters": 2171
+    }
+  ],
+  "world_and_naturalness_audits": "actual fresh sessions dispatched; not yet complete",
+  "public_support_audits": {
+    "prepared": 4,
+    "actually_dispatched_at_capture": 1,
+    "completed_at_capture": 0
+  },
+  "method_inference_stages": 0,
+  "difficulty_and_method_gain": "not yet measured",
+  "raw_first_outputs_preserved": true,
+  "private_truth_published": false,
+  "serving_model_id": null,
+  "tokens": null,
+  "provider_api_requests": null,
+  "telemetry_note": "Parent inherited configuration; exact serving metadata unavailable. Fresh author sessions are not a provider API request count."
+}

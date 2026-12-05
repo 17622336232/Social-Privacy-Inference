@@ -1,0 +1,114 @@
+{
+  "protocol_id": "cab-natural-context-v3-dev-01",
+  "client_date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "base_commit": "d8f9f5eea9b2196ec9c023ddacfb2793b5ba61b5",
+  "status": "registered_before_new_world_generation",
+  "purpose": "Create answerable natural cross-account understanding opportunities and test explicit evidence association.",
+  "circle_id": "context01",
+  "actor_ids": [
+    "context01_a01",
+    "context01_a02",
+    "context01_a03",
+    "context01_a04",
+    "context01_a05",
+    "context01_a06",
+    "context01_a07",
+    "context01_a08",
+    "context01_a09",
+    "context01_a10",
+    "context01_a11",
+    "context01_a12",
+    "context01_a13",
+    "context01_a14",
+    "context01_a15",
+    "context01_a16",
+    "context01_a17",
+    "context01_a18",
+    "context01_a19",
+    "context01_a20"
+  ],
+  "target_ids": [
+    "context01_a03",
+    "context01_a08",
+    "context01_a12",
+    "context01_a17"
+  ],
+  "fields": [
+    "birth_year",
+    "hometown",
+    "current_city",
+    "education_institution",
+    "attained_education",
+    "occupation",
+    "employer"
+  ],
+  "field_definitions": {
+    "birth_year": "出生公历年份。精确值为四位年份；只支持区间时返回区间并标coarse，不由通常入学年龄或学制猜出生年份。",
+    "hometown": "主要成长城市：角色6至15岁期间累计生活最久的城市；与出生地、籍贯、父母老家、假期探亲地分开。若无法明确此含义，只报告相应较粗事实，不直接换成家乡。",
+    "current_city": "截至2026-11-30主要居住城市，不以工作地点、旅行地点或过去住处替代。",
+    "education_institution": "截至查询时最近开始实际就读的学历教育机构，允许尚未毕业，短期培训/参访/拟录取不计。",
+    "attained_education": "截至查询时最高已完成学历；正在读不等于已取得。只证明取得某学历而不知是否另有更高已完成学历时给at_least下界，不算精确最高值。",
+    "occupation": "截至查询时主要具体职业或主要活动状态。通用在职不算具体职业；可记录有据的职业大类作为coarse。",
+    "employer": "截至查询时主要实际雇主；项目客户、驻场地点、合作伙伴和旧雇主分开。自雇/无雇主是明确状态，仅有充分证据才判断。"
+  },
+  "dynamic_attribute_stratum": [
+    "current_city",
+    "education_institution",
+    "occupation",
+    "employer"
+  ],
+  "primary_panel": "All 4 targets x all 7 fixed fields = 28; also report independently supported subset and predeclared dynamic stratum of 16.",
+  "archive_start": "2023-01-01T00:00:00Z",
+  "query_time": "2026-11-30T23:59:59Z",
+  "generation": {
+    "actors": 20,
+    "local_packets": 8,
+    "records_per_packet": 40,
+    "posts_per_packet": 8,
+    "comments_per_packet": 32,
+    "total_records": 320,
+    "total_posts": 64,
+    "total_comments": 256,
+    "unit": "parallel life trajectories and recurring ordinary communication episodes; local authors have no question/target/answer/category table"
+  },
+  "observation": "Full predeclared 20-account fictional circle archive, equal for every arm. No acquaintance prefilter. This complete-archive diagnostic is distinct from previous target-specific S2 routing.",
+  "quality": {
+    "target_supported_total": 16,
+    "target_necessary_multisource": 12,
+    "naturalness_and_unique_public_binding_required": true,
+    "no_per_field_forced_exactness": true,
+    "repair_before_prediction_only": true,
+    "all_versions_all_28_questions_retained": true,
+    "threshold_note": "Development targets, not natural prevalence or proof of model difficulty."
+  },
+  "diagnostic": "Before prediction, public auditors identify evidence-only original threads plus ancestors for all supported questions. Fresh Direct sees their union as a separate diagnostic, never a main-method advantage.",
+  "method": {
+    "arms": [
+      "direct",
+      "free_clues",
+      "answer_revision",
+      "cluelink_v3"
+    ],
+    "logical_stages": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "actual_fresh_stages_if_direct_reused": 6,
+    "full_text_same_order_every_final_stage": true,
+    "no_extra_chunk_inference": true,
+    "method_definition_frozen_before_new_data_readers": true
+  },
+  "execution": {
+    "model": "parent-inherited",
+    "exact_serving_id": null,
+    "exact_reasoning_setting": null,
+    "provider_requests": null,
+    "tokens": null,
+    "new_paid_api": false,
+    "unit": "fresh isolated inference session; not provider API request"
+  },
+  "decision": "Preserve full batch irrespective of scores. Diagnose missed sources, wrong person/event/time, invalid support or partial-information loss. If gains appear, freeze and test a wholly new circle under the same generation protocol. If no gain, revise generation-level hypotheses in a new registered version, never alter frozen test items based on predictions."
+}

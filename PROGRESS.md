@@ -1,3 +1,13 @@
+# 2026-12-05：按用户要求继续修正数据难度，第三轮已登记
+
+前轮40个精确充分项全部被Direct恢复，不能视为数据难度目标完成。独立诊断定位到按字段拆完整证明的生成方式，以及v2阶段一过早要求完整目标属性路径。原始冻结结果、v6论文和私有检查点保持不变。
+
+已在新世界生成前登记[第三轮章程](research_cluelink/development_v3_context/CHARTER_zh.md)、[协议](research_cluelink/development_v3_context/protocol.json)和[两阶段方法运行说明](research_cluelink/development_v3_context/method_runtime.json)。计划一个20人、320条、4目标28问的完整自然交流开发圈；四个动态属性只作预登记分层，主表仍保留全部28问。局部文字作者不接收目标、答案、支持计划或方法类别。以独立公开支持、世界一致性及自然交流审核验收，再固定全原文与证据子集诊断。
+
+当前已启动独立世界设计，尚未生成完实际文字，也未运行任何新方法比较。不得把320条计划计作完成数据。Direct、自由两阶段、等阶段修订及ClueLink-v3均使用同一全文；方法在新数据前冻结。若Direct仍天花板，将保留完整失败批次并继续检查生成机制，不以整理论文代替难度研究。
+
+---
+
 # 2026-12-05：中文ACL工作稿、完整工程与实验交接材料完成
 
 - 最新工作稿15页、14表、2幅矢量图、11条参考文献，无附录；数据构建、真实概念归纳、强对照、范围错误和v2上界遗漏负例均进入正文。见[PDF](research_cluelink/paper_zh_v6/main.pdf)及[完整TeX工程](research_cluelink/SocialPrivacy_Chinese_ACL_v6_Source.zip)。

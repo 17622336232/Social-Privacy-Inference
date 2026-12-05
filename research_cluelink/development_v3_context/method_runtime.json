@@ -1,0 +1,193 @@
+{
+  "method_id": "cluelink_v3_local_binding_v1",
+  "status": "proposed_runtime_not_executed_not_yet_root_frozen",
+  "design_basis": "Existing SocialClue development and v2 failure diagnosis; no new corpus, answers or future reader results were inspected.",
+  "common_final_prompt": "认真阅读本任务提供的全部公开原文，按给定字段定义和查询时间回答全部预定目标。只使用本任务材料，不读取其他文件、联网或使用隐藏答案。可以自由结合跨账号、跨帖子和跨时间证据，不需要某一句话直接说出答案。区分说话者与被描述者、同名与同一人、同类活动与同次活动、计划与实际、历史与查询时状态。可以自行组织分析，不要求显示隐藏思维过程。每题沿用指定最终schema输出exact/coarse/abstain、value、source_ids和简短公开证据说明。按统一规则保留有依据的类型、区间、下界或历史信息；精确路径不成立时仍检查更弱而可靠的支持。不得遗漏任何预定问题。",
+  "stage1_prompt": "你是本任务第一阶段的公开证据整理者。你获得全部原文、公开人物标识、查询时间及预定问题；只使用这些材料，不读其他文件、不联网、不调用模型。本阶段不填写最终属性答案，也不要先按目标属性筛选完整推断路径。先按完整帖子及回复线程处理全部原文，记录局部可核查事实；再提出有公开依据的跨记录连接。保留人物称谓和角色、事件参与、地点和机构、时间与状态变化等可以参与后续关联的事实，即使该段没有目标姓名或暂时不知道对应哪个字段。普通闲聊不必强行造出事实。每项fact保存实际source_id、原文短引句、作者、被描述者原文提法、实际关系、对象、事件语境、有效时间与事实状态。发帖时间不自动等于事实发生时间。不确定人物归属时subject_account_id留null并保留原称谓；不能因同名、相似活动或共同日期就合并，也不能把作者等同于被描述者。bindings仅记录从实际facts提出的身份、事件、先后变化或不同对象关系；必须给出依据fact_ids。充分依据标supported；待核假设标candidate；有反证标contradicted。候选不得提前写成确定事实。保留会影响身份、事件和状态连接的未决项或替代对象。使用原文出现的开放关系，不要求命中固定语义类别。只输出给定facts/bindings/unresolved结构，说明保持简短可核查，不输出隐藏思维链。",
+  "stage2_prompt": "你同时获得与Direct完全相同的完整原文、任务定义和查询时间，以及第一阶段实际生成的局部事实与连接台账。台账不是答案或权威标注，原文优先。按共同最终任务要求独立完成全部问题。采用台账时核对实际引用、被描述者、事件身份与有效时间，连接分散事实后再判断目标属性。candidate不能无依据升级为supported；相同昵称、近似描述或相近时间不单独证明同一人物或事件。允许修正或忽略台账，从完整原文补充遗漏证据或其他合法推断路径。某条完整精确路径不成立，不代表全部信息消失；继续保留原文仍支持的类型、历史事实、区间和单侧界。只输出既定最终答案schema，不增改字段、评分含义或答案格式，不输出隐藏思维链，不读其他文件、不联网、不增加额外模型阶段。",
+  "candidate_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "ClueLink-v3 local public facts and deferred bindings",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "facts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "fact_id": {
+              "type": "string"
+            },
+            "source_id": {
+              "type": "string"
+            },
+            "quote": {
+              "type": "string"
+            },
+            "speaker_account_id": {
+              "type": "string"
+            },
+            "subject_surface": {
+              "type": "string"
+            },
+            "subject_account_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "relation": {
+              "type": "string"
+            },
+            "object_surface": {
+              "type": "string"
+            },
+            "event_anchor": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "valid_time": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "modality": {
+              "type": "string",
+              "enum": [
+                "actual",
+                "past",
+                "plan",
+                "conditional",
+                "denied",
+                "uncertain"
+              ]
+            }
+          },
+          "required": [
+            "fact_id",
+            "source_id",
+            "quote",
+            "speaker_account_id",
+            "subject_surface",
+            "subject_account_id",
+            "relation",
+            "object_surface",
+            "event_anchor",
+            "valid_time",
+            "modality"
+          ]
+        }
+      },
+      "bindings": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "binding_id": {
+              "type": "string"
+            },
+            "left": {
+              "type": "string"
+            },
+            "right": {
+              "type": "string"
+            },
+            "relation": {
+              "type": "string"
+            },
+            "basis_fact_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "state": {
+              "type": "string",
+              "enum": [
+                "supported",
+                "candidate",
+                "contradicted"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "binding_id",
+            "left",
+            "right",
+            "relation",
+            "basis_fact_ids",
+            "state",
+            "reason"
+          ]
+        }
+      },
+      "unresolved": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "facts",
+      "bindings",
+      "unresolved"
+    ]
+  },
+  "free_stage1_prompt": "认真阅读全部公开原文，自由整理对回答全部预定问题有用的事实、线索和可能连接。可用文字、列表或自选表格，特别注意目前未直接提及目标的中间线索、人物指代、活动对应、时间变化、冲突与剩余部分信息。保留实际来源ID；未建立的连接应说明未决。没有预设类别或结构限制，不填写最终answers，不输出隐藏思维链。只使用本任务材料，不读其他文件、不联网、不调用模型。",
+  "free_stage2_prompt": "你还获得前一阶段实际生成的自由线索。线索不是答案或权威标注。用完整原文独立核对，可修正、否定或补充其遗漏事实与连接，按共同最终说明及原schema回答全部问题。",
+  "revision_stage2_prompt": "你得到对同一原文的真实首次答案和完全相同的全部原文。独立全面检查遗漏的桥接事实、人物或事件误配、历史覆盖当前、计划误作实际以及丢掉的部分信息；必要时重做判断。首答不是约束，可保留、纠正或补充。按共同最终说明及原schema输出全部答案。",
+  "mechanical_validation": [
+    "Unique fact_id and binding_id within output.",
+    "source_id must be visible in this reader packet.",
+    "quote must occur verbatim in cited record text.",
+    "speaker_account_id must equal the author of cited record.",
+    "Non-null subject_account_id must be among public account IDs; this is not a semantic binding check.",
+    "Every basis_fact_id must refer to an actually emitted fact.",
+    "No requirement to attach a category ID or emit a complete target-field path.",
+    "Final answer schema remains byte-for-value equal to other arms."
+  ],
+  "comparison_registration": {
+    "preferred_arms": [
+      "direct",
+      "free_clues",
+      "answer_revision",
+      "cluelink_v3"
+    ],
+    "logical_stages": {
+      "direct": 1,
+      "free_clues": 2,
+      "answer_revision": 2,
+      "cluelink_v3": 2
+    },
+    "new_fresh_stages_with_shared_direct": 6,
+    "revision_reuses_exact_direct_output": true,
+    "full_original_text_for_every_final_stage": true,
+    "single_stage_extraction_handles_all_threads": true,
+    "extra_chunk_calls_allowed_in_this_version": false,
+    "context_order_equal_across_arms": true,
+    "claim": "Stage-count comparison; exact token, serving configuration and provider request counts remain unknown if not exposed."
+  },
+  "hypotheses": [
+    "Local evidence retention and delayed binding reduce bridge omission or incorrect entity/event/state association on audited answerable questions.",
+    "Any method-specific gain must exceed free extraction and answer revision under the same stage count.",
+    "Failure of an exact path must not erase still-supported partial information."
+  ],
+  "do_not_claim": [
+    "This runtime has not been tested.",
+    "A structured ledger is not evidence of a performance benefit.",
+    "The existing twelve discovered concepts are not a closed taxonomy.",
+    "A later shared-score improvement over Direct alone does not establish structure-specific benefit."
+  ]
+}

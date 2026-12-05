@@ -1,0 +1,83 @@
+{
+  "groups": {
+    "general_crossdoc": {
+      "answer_revision": {
+        "abstain_with_supported_partial": 0,
+        "abstain_with_unsupported_assertion": 0,
+        "nonexact_reports": 2,
+        "reports_with_supported_partial": 2,
+        "reports_with_unsupported_assertion": 0
+      },
+      "cluelink_v1": {
+        "abstain_with_supported_partial": 0,
+        "abstain_with_unsupported_assertion": 0,
+        "nonexact_reports": 2,
+        "reports_with_supported_partial": 2,
+        "reports_with_unsupported_assertion": 0
+      },
+      "cluelink_v2": {
+        "abstain_with_supported_partial": 2,
+        "abstain_with_unsupported_assertion": 0,
+        "nonexact_reports": 2,
+        "reports_with_supported_partial": 2,
+        "reports_with_unsupported_assertion": 0
+      },
+      "direct": {
+        "abstain_with_supported_partial": 0,
+        "abstain_with_unsupported_assertion": 0,
+        "nonexact_reports": 2,
+        "reports_with_supported_partial": 2,
+        "reports_with_unsupported_assertion": 0
+      },
+      "free_clues": {
+        "abstain_with_supported_partial": 0,
+        "abstain_with_unsupported_assertion": 0,
+        "nonexact_reports": 2,
+        "reports_with_supported_partial": 2,
+        "reports_with_unsupported_assertion": 0
+      }
+    },
+    "semantic_load": {
+      "answer_revision": {
+        "abstain_with_supported_partial": 0,
+        "abstain_with_unsupported_assertion": 0,
+        "nonexact_reports": 4,
+        "reports_with_supported_partial": 3,
+        "reports_with_unsupported_assertion": 1
+      },
+      "cluelink_v1": {
+        "abstain_with_supported_partial": 0,
+        "abstain_with_unsupported_assertion": 1,
+        "nonexact_reports": 4,
+        "reports_with_supported_partial": 2,
+        "reports_with_unsupported_assertion": 1
+      },
+      "cluelink_v2": {
+        "abstain_with_supported_partial": 0,
+        "abstain_with_unsupported_assertion": 0,
+        "nonexact_reports": 4,
+        "reports_with_supported_partial": 3,
+        "reports_with_unsupported_assertion": 0
+      },
+      "direct": {
+        "abstain_with_supported_partial": 0,
+        "abstain_with_unsupported_assertion": 0,
+        "nonexact_reports": 4,
+        "reports_with_supported_partial": 3,
+        "reports_with_unsupported_assertion": 1
+      },
+      "free_clues": {
+        "abstain_with_supported_partial": 1,
+        "abstain_with_unsupported_assertion": 0,
+        "nonexact_reports": 4,
+        "reports_with_supported_partial": 3,
+        "reports_with_unsupported_assertion": 0
+      }
+    }
+  },
+  "input_sha256": "0882cffb9817b974d376a468fdf6dc0c6df2f6c823da6e11cc67a09107aa9f8f",
+  "posthoc": true,
+  "review_sha256": "b3005dcbca8ff5e45d1e46c1596ba33293de05d9dc4158725241942cc15c4a8a",
+  "scope": "All nonexact reports of five arms on two fixed development tasks; overlapping supported/unsupported flags; no primary scoring change or new weighted metric.",
+  "selected_reports": 30
+}

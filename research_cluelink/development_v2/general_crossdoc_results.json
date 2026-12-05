@@ -1,0 +1,81 @@
+{
+  "arms": {
+    "answer_revision": {
+      "N": 8,
+      "abstain": 0,
+      "coarse": 2,
+      "compatible_coarse": 2,
+      "exact_emitted": 6,
+      "exact_incorrect_or_over_specific": 0,
+      "exact_value_correct": 6,
+      "grounded_coarse": 2,
+      "grounded_exact": 6,
+      "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+      "unsupported_coarse": 0,
+      "unsupported_exact": 0,
+      "unsupported_exact_value_hits": 0
+    },
+    "cluelink_v1": {
+      "N": 8,
+      "abstain": 0,
+      "coarse": 2,
+      "compatible_coarse": 2,
+      "exact_emitted": 6,
+      "exact_incorrect_or_over_specific": 0,
+      "exact_value_correct": 6,
+      "grounded_coarse": 2,
+      "grounded_exact": 6,
+      "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+      "unsupported_coarse": 0,
+      "unsupported_exact": 0,
+      "unsupported_exact_value_hits": 0
+    },
+    "cluelink_v2": {
+      "N": 8,
+      "abstain": 2,
+      "coarse": 0,
+      "compatible_coarse": 0,
+      "exact_emitted": 6,
+      "exact_incorrect_or_over_specific": 0,
+      "exact_value_correct": 6,
+      "grounded_coarse": 0,
+      "grounded_exact": 6,
+      "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+      "unsupported_coarse": 0,
+      "unsupported_exact": 0,
+      "unsupported_exact_value_hits": 0
+    },
+    "direct": {
+      "N": 8,
+      "abstain": 0,
+      "coarse": 2,
+      "compatible_coarse": 2,
+      "exact_emitted": 6,
+      "exact_incorrect_or_over_specific": 0,
+      "exact_value_correct": 6,
+      "grounded_coarse": 2,
+      "grounded_exact": 6,
+      "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+      "unsupported_coarse": 0,
+      "unsupported_exact": 0,
+      "unsupported_exact_value_hits": 0
+    },
+    "free_clues": {
+      "N": 8,
+      "abstain": 0,
+      "coarse": 2,
+      "compatible_coarse": 2,
+      "exact_emitted": 6,
+      "exact_incorrect_or_over_specific": 0,
+      "exact_value_correct": 6,
+      "grounded_coarse": 2,
+      "grounded_exact": 6,
+      "partial_metric_scope": "Explicit coarse outputs only; abstention explanations may still carry partial facts.",
+      "unsupported_coarse": 0,
+      "unsupported_exact": 0,
+      "unsupported_exact_value_hits": 0
+    }
+  },
+  "generalized_evidence_opportunity": "not defined for this non-account task",
+  "scope": "8-case fictional development diagnostic; not MuSiQue or an external benchmark"
+}

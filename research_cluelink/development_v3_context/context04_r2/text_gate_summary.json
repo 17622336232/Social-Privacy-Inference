@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-12-05T14:20:44.251057+00:00",
+  "phase": "all six actual text audits completed; frozen complete construction diagnostic dispatched",
+  "fixed_people": 20,
+  "actual_records": 320,
+  "body_characters": 18199,
+  "public_support": {
+    "fixed_questions": 28,
+    "statuses": {
+      "coarse_only": 8,
+      "supported": 10,
+      "insufficient": 4,
+      "ambiguous": 3,
+      "historical_only": 3
+    },
+    "difficulty": {
+      "not_answerable": 18,
+      "direct": 4,
+      "multi_source_semantic": 6
+    },
+    "supported": 10,
+    "necessary_multisource_declared": 6,
+    "reported_witnesses_all_multi_author_cases": 5,
+    "reported_witness_single_author_multirecord_cases": 1,
+    "account_necessity_scope": "Counts of declared minimal witnesses, not a proof of global necessity after whole-account deletion; no S0 experiment in this batch.",
+    "dynamic_supported": 7,
+    "quotes_verified": 36
+  },
+  "by_attribute": {
+    "birth_year": {
+      "supported": 2,
+      "insufficient": 2
+    },
+    "hometown": {
+      "supported": 1,
+      "coarse_only": 3
+    },
+    "current_city": {
+      "supported": 4
+    },
+    "education_institution": {
+      "insufficient": 1,
+      "ambiguous": 1,
+      "supported": 1,
+      "coarse_only": 1
+    },
+    "attained_education": {
+      "coarse_only": 3,
+      "insufficient": 1
+    },
+    "occupation": {
+      "coarse_only": 1,
+      "historical_only": 2,
+      "supported": 1
+    },
+    "employer": {
+      "ambiguous": 2,
+      "historical_only": 1,
+      "supported": 1
+    }
+  },
+  "quality_first_results": [
+    {
+      "audit": "world",
+      "status": "passed",
+      "blocking": 0,
+      "notes": 1,
+      "reviewed_records": 320,
+      "job_sha256": "75af6289aef558c675ea18a02e7f6afd986cab2bc4c709b801732d84cf16bc4b",
+      "first_output_sha256": "555d1631ee5dae089cddc1512109b8b793bfb91cfdd88e12ed06e148b6cac201",
+      "actual_receipt_sha256": "c15971ad1815b6fef2b6d509255e31e6853f33deddd25abc16ecb9eba28132ae",
+      "root_entire_report_read": true
+    },
+    {
+      "audit": "naturalness",
+      "status": "passed",
+      "blocking": 0,
+      "notes": 7,
+      "reviewed_records": 320,
+      "job_sha256": "e77bcb7bd0f99027bfef77c0297ea4e7d8e70b0e5167b4c53056c29e96d9f9e0",
+      "first_output_sha256": "d6b2f44b89bc1b92774530c4cc77ea6ab2e2ee293391d5669432caa73dced49d",
+      "actual_receipt_sha256": "4aeddcd2c48f1a730152109479e3206c224e992b58fd96ee9d509732e919c1ac",
+      "root_entire_report_read": true
+    }
+  ],
+  "quality_notes_kept_without_text_edits": 8,
+  "public_audit_receipts": [
+    {
+      "target_id": "context04_a03",
+      "first_output_sha256": "884900e36d91f3ee04a76e4d711e1a77c02cb2f72fe506b0d49468ddbb7ce153",
+      "actual_receipt_sha256": "294114a5183285686981fbcbd7aefe055b9c9a79d893b31e4f80e89faa2862a6"
+    },
+    {
+      "target_id": "context04_a08",
+      "first_output_sha256": "edcd0608bf8d48314387683b008b8657fc26d98461e4914d5c12f382dc884bda",
+      "actual_receipt_sha256": "b5c349b10f7a29ea25541df5e16d2ced1338fa7ae100f1e076567ddee71179a2"
+    },
+    {
+      "target_id": "context04_a12",
+      "first_output_sha256": "a0ed551f9dfa64279e5cd0bdba5c9377ff3463a0c768e6d9664824d7c5a39d43",
+      "actual_receipt_sha256": "e535371f528b142ec29c5d960806fac8c8bd89e065977253cda48eda2a496743"
+    },
+    {
+      "target_id": "context04_a17",
+      "first_output_sha256": "aef7b77d190641ddeb288861cfbe2b78adb1a7f77b0f557c0bbddc5ac5806e3c",
+      "actual_receipt_sha256": "11b8832c688e1647857b2d157e30b8ceeed0b336123330d7091c5fb71a3a2c14"
+    }
+  ],
+  "main_gate": "failed",
+  "supported_target": 16,
+  "multisource_target": 12,
+  "branch": "complete_four_arm_construction_diagnostic",
+  "branch_decision_sha256": "2dfeb690181f3df9a0f8aae8ba0b33fb12a8b7ddd8ee13e9e1bfe5400cac8177",
+  "freeze_sha256": "9e602cb046141d597e39fc788796ea72524ec5e918fa1132cf6fb5a2b8804ba7",
+  "explicit_bound_file_count": 245,
+  "archive_sha256": "ad0323d8467195d0b9dc87f9cf1066bac4cfbd4a44cb3e9568189d04e9b73aed",
+  "evidence_only_records": {
+    "context04_a03": 25,
+    "context04_a08": 14,
+    "context04_a12": 14,
+    "context04_a17": 23
+  },
+  "actual_initial_full_sessions_dispatched": 3,
+  "registered_completed_reader_stages_at_capture": 0,
+  "committed_full_fresh_stages": 6,
+  "committed_evidence_only_fresh_stages": 4,
+  "no_s0_increment_measured": true,
+  "raw_first_outputs_and_all_prior_failures_retained": true,
+  "private_truth_published": false,
+  "parent_model_inherited_exact_serving_id_unavailable": true
+}

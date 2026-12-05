@@ -2,7 +2,7 @@
 
 完整独立首审已实际完成：20人、64情境、320条许可全部覆盖，7包通过/1包失败，48项检查46通过/2失败。唯一阻断是背景早餐协调中活动日期、地方钟点与UTC的对应及事前阶段未明确；并未假定某个时区冲突已经成立。原始failed与原交接程序的真实拒绝均保留。见[首审摘要](research_cluelink/development_v3_context/context03/packet_gate_summary.json)。
 
-已在修订与预测之前登记[context03_r1](research_cluelink/development_v3_context/context03_r1/REVISION_zh.md)，仅确定这个背景情境的日期、地方时和四条事前安排记录，另存同一世界的修订版本并重新全量独立审核。其余人物、事实、问题、方法和原评分保持。当前代码正在实现，修订数据尚未生成；实际文字与方法读者仍为0，不能填报方法零增益或成功。
+已在修订与预测之前登记[context03_r1](research_cluelink/development_v3_context/context03_r1/REVISION_zh.md)，仅确定这个背景情境的日期、地方时和四条事前安排记录，另存同一世界的修订版本并重新全量独立审核。其余人物、事实、问题、方法和原评分保持。修订交接代码已实现并核对，见[执行补充](research_cluelink/development_v3_context/context03_r1/EXECUTION_zh.md)；修订数据尚未生成，实际文字与方法读者仍为0，不能填报方法零增益或成功。
 
 ---
 

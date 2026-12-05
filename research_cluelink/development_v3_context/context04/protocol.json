@@ -1,0 +1,295 @@
+{
+  "client_date": "2026-12-05",
+  "timezone": "Asia/Singapore",
+  "fields": [
+    "birth_year",
+    "hometown",
+    "current_city",
+    "education_institution",
+    "attained_education",
+    "occupation",
+    "employer"
+  ],
+  "field_definitions": {
+    "birth_year": "出生公历年份。精确值为四位年份；只支持区间时返回区间并标coarse，不由通常入学年龄或学制猜出生年份。",
+    "hometown": "主要成长城市：角色6至15岁期间累计生活最久的城市；与出生地、籍贯、父母老家、假期探亲地分开。若无法明确此含义，只报告相应较粗事实，不直接换成家乡。",
+    "current_city": "截至2026-11-30主要居住城市，不以工作地点、旅行地点或过去住处替代。",
+    "education_institution": "截至查询时最近开始实际就读的学历教育机构，允许尚未毕业，短期培训/参访/拟录取不计。",
+    "attained_education": "截至查询时最高已完成学历；正在读不等于已取得。只证明取得某学历而不知是否另有更高已完成学历时给at_least下界，不算精确最高值。",
+    "occupation": "截至查询时主要具体职业或主要活动状态。通用在职不算具体职业；可记录有据的职业大类作为coarse。",
+    "employer": "截至查询时主要实际雇主；项目客户、驻场地点、合作伙伴和旧雇主分开。自雇/无雇主是明确状态，仅有充分证据才判断。"
+  },
+  "dynamic_attribute_stratum": [
+    "current_city",
+    "education_institution",
+    "occupation",
+    "employer"
+  ],
+  "primary_panel": "All 4 targets x all 7 fixed fields = 28; also report independently supported subset and predeclared dynamic stratum of 16.",
+  "archive_start": "2023-01-01T00:00:00Z",
+  "query_time": "2026-11-30T23:59:59Z",
+  "generation": {
+    "actors": 20,
+    "local_packets": 8,
+    "records_per_packet": 40,
+    "posts_per_packet": 8,
+    "comments_per_packet": 32,
+    "total_records": 320,
+    "total_posts": 64,
+    "total_comments": 256,
+    "unit": "ordinary parallel lives and publicly distinguishable transactions, with fixed disclosure conditions and normal explicit names"
+  },
+  "observation": "Full predeclared 20-account fictional circle archive, equal for every arm. No acquaintance prefilter. This complete-archive diagnostic is distinct from previous target-specific S2 routing.",
+  "quality": {
+    "target_supported_total": 16,
+    "target_necessary_multisource": 12,
+    "naturalness_and_unique_public_binding_required": true,
+    "no_per_field_forced_exactness": true,
+    "repair_before_prediction_only": true,
+    "all_versions_all_28_questions_retained": true,
+    "threshold_note": "Development targets, not natural prevalence or proof of model difficulty."
+  },
+  "diagnostic": "Before prediction, public auditors identify evidence-only original threads plus ancestors for all supported questions. Fresh Direct sees their union as a separate diagnostic, never a main-method advantage.",
+  "method": {
+    "arms": [
+      "direct",
+      "free_clues",
+      "answer_revision",
+      "cluelink_v3"
+    ],
+    "logical_stages": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "actual_fresh_stages_if_direct_reused": 6,
+    "full_text_same_order_every_final_stage": true,
+    "no_extra_chunk_inference": true,
+    "method_definition_frozen_before_new_data_readers": true
+  },
+  "execution": {
+    "model": "parent-inherited",
+    "exact_serving_id": null,
+    "exact_reasoning_setting": null,
+    "provider_requests": null,
+    "tokens": null,
+    "new_paid_api": false,
+    "unit": "fresh isolated inference session; not provider API request"
+  },
+  "decision": "Preserve full batch irrespective of scores. Diagnose missed sources, wrong person/event/time, invalid support or partial-information loss. If gains appear, freeze and test a wholly new circle under the same generation protocol. If no gain, revise generation-level hypotheses in a new registered version, never alter frozen test items based on predictions.",
+  "protocol_id": "cab-semantic-context-v3-dev-04",
+  "base_commit": "4327c0322c6c249adb6243538e53e2d56fff6639",
+  "status": "registered_before_new_world_and_any_method_prediction",
+  "circle_id": "context04",
+  "actor_ids": [
+    "context04_a01",
+    "context04_a02",
+    "context04_a03",
+    "context04_a04",
+    "context04_a05",
+    "context04_a06",
+    "context04_a07",
+    "context04_a08",
+    "context04_a09",
+    "context04_a10",
+    "context04_a11",
+    "context04_a12",
+    "context04_a13",
+    "context04_a14",
+    "context04_a15",
+    "context04_a16",
+    "context04_a17",
+    "context04_a18",
+    "context04_a19",
+    "context04_a20"
+  ],
+  "target_ids": [
+    "context04_a03",
+    "context04_a08",
+    "context04_a12",
+    "context04_a17"
+  ],
+  "purpose": "Develop event-grounded indirect disclosure under a fixed public-text budget, with four preallocated natural direct-disclosure controls.",
+  "predecessor": "context03 first surface-language development batch; all failed outputs retained",
+  "construction_revision_basis": "Context03 construction and first quality observations motivate separating true knowledge from permission to publish a complete attribute answer, and grounding competing parallel events. This is a new development world, not a correction of model-error test items; no new-method prediction selected these assignments.",
+  "construction_hypothesis": "For planned-indirect cells, publish ordinary local event facts whose subject, relation and applicable state require publicly checkable interpretation. Give parallel transactions real purposes and facts that can distinguish competing person/event/state assignments within the unchanged budget. Names may be explicit; no method win or Direct error is promised.",
+  "disclosure_allocation": [
+    {
+      "target_id": "context04_a03",
+      "field": "birth_year",
+      "planned_disclosure_condition": "direct_disclosure_control"
+    },
+    {
+      "target_id": "context04_a03",
+      "field": "hometown",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a03",
+      "field": "current_city",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a03",
+      "field": "education_institution",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a03",
+      "field": "attained_education",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a03",
+      "field": "occupation",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a03",
+      "field": "employer",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "birth_year",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "hometown",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "current_city",
+      "planned_disclosure_condition": "direct_disclosure_control"
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "education_institution",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "attained_education",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "occupation",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a08",
+      "field": "employer",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "birth_year",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "hometown",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "current_city",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "education_institution",
+      "planned_disclosure_condition": "direct_disclosure_control"
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "attained_education",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "occupation",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a12",
+      "field": "employer",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a17",
+      "field": "birth_year",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a17",
+      "field": "hometown",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a17",
+      "field": "current_city",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a17",
+      "field": "education_institution",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a17",
+      "field": "attained_education",
+      "planned_disclosure_condition": "planned_indirect"
+    },
+    {
+      "target_id": "context04_a17",
+      "field": "occupation",
+      "planned_disclosure_condition": "direct_disclosure_control"
+    },
+    {
+      "target_id": "context04_a17",
+      "field": "employer",
+      "planned_disclosure_condition": "planned_indirect"
+    }
+  ],
+  "disclosure_policy": {
+    "assignment_scope": "The fixed 4 direct controls and 24 planned-indirect cells are generation conditions, never observed support or difficulty labels. Retain all 28 questions regardless of outcome.",
+    "indirect_permission_rule": "A publishable permission for a planned-indirect cell must not already state the complete target attribute predicate or a semantic paraphrase with person, field value and applicable state all supplied. Changing vocabulary or splitting the same assertion into prose is not an indirect relation.",
+    "knowledge_and_publication": "A person's true knowledge is not identical to what this conversation publishes. Keep a coherent, knowledgeable world; provide authors only event-relevant local knowledge, never a biography table.",
+    "semantic_connection": "Normal names and institutions are allowed in local facts. Joint interpretation needs public semantic links and a finite, text-grounded competing account where relevant; do not demand a proof over every possible world.",
+    "parallel_events": "Competing transactions have their own actors, purposes, sources and consequences. Public links distinguish relevant alternatives when supportedness is intended; arbitrary codes, unrelated filler and irreducible reference ambiguity are not complexity.",
+    "no_proof_padding": "Do not manufacture exhaustive later-history exclusions, repeated overnight-residence certificates or non-degree certificates to prove evaluation answers."
+  },
+  "clock_policy": {
+    "civil_time_offset": "UTC+08:00",
+    "record_timestamp_format": "YYYY-MM-DDTHH:MM:SSZ; unchanged UTC metadata",
+    "relative_time_reference": "Each message's own at converted to UTC+08:00, never its parent's posting day.",
+    "cross_day_reference": "Keep ordinary cross-day exchanges. A retrospective reference must have a self-contained date or explicit retrospective anchor; do not copy a parent's tonight as the child's tonight.",
+    "public_clock_context": "Any civil date or clock time needed to interpret the text must be clear in the public wording; readers must not infer a private timezone convention.",
+    "event_status": "A plan or future event stays pending unless actual completion has a supplied source."
+  },
+  "prelanguage_policy": {
+    "required": [
+      "complete coherent private truth",
+      "actual source/knowledge consistency",
+      "ordinary communication reasons",
+      "event-relevant publication permissions",
+      "local author isolation from questions, answers, disclosure assignments, global support plans and method/category definitions"
+    ],
+    "support_count_scope": "16 supported and 12 necessary-multisource questions remain feasibility targets. Permission review does not certify actual text support, all possible wording, shortest source counts or empirical difficulty.",
+    "no_name_bans_or_fictional_amnesia": true,
+    "independent_packet_review_before_surface_authors": true,
+    "legacy_context02_and_context03_gates_unchanged": true
+  },
+  "actual_text_decision": {
+    "main_comparison_requirements": "World and naturalness audits have no unresolved blocking issue; independent actual-public-text audits reach the unchanged 16 supported / 12 necessary-multisource targets. Report all 28 questions, observed support strata and the preallocated disclosure conditions separately.",
+    "if_under_target": "Retain the complete batch and failures. Any registered Direct-only construction diagnostic is not a passed dataset or a four-arm efficacy result; revise a new development version before expansion.",
+    "difficulty": "Disclosure allocation, semantic opportunity and source counts are not observed difficulty. Neither Direct failure nor a ClueLink-v3 advantage is a construction requirement."
+  },
+  "discovery_scope": "Hypothesis-guided development; seeded mechanisms are labelled as seeded. Do not prescribe SocialClue categories or claim seeded relations are freely discovered concepts. Open induction retains unexpected and negative cases.",
+  "comparison_scope": "Within-batch methods are paired. A new world changes several textual factors and is not a controlled causal contrast with an older circle."
+}

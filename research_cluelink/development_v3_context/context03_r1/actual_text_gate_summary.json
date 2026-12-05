@@ -1,0 +1,44 @@
+{
+  "circle_id": "context03",
+  "revision_id": "context03_r1",
+  "same_world_not_independent_circle": true,
+  "archive_sha256": "fb3bca7c78932d61587d2f9389263939f22af6e7ff9d5b11b6447af94f1bb32f",
+  "actual_records": 320,
+  "text_characters": 21792,
+  "actual_fresh_surface_authors": 8,
+  "actual_fresh_text_quality_reviewers": 2,
+  "actual_fresh_public_support_reviewers": 4,
+  "complete_question_panel": 28,
+  "status_counts": {
+    "coarse_only": 6,
+    "supported": 18,
+    "historical_only": 3,
+    "insufficient": 1
+  },
+  "difficulty_counts": {
+    "not_answerable": 10,
+    "multi_source_semantic": 9,
+    "single_source_semantic": 5,
+    "direct": 4
+  },
+  "supported_fraction": 0.6428571428571429,
+  "multi_source_semantic_fraction": 0.32142857142857145,
+  "all_reported_witnesses_require_two_speaking_accounts_count": 7,
+  "witness_count_scope": "Counts among reported sufficient witness sets; not independently certified full-archive account-level necessity. multi_source_semantic is a semantic public-audit label, not observed model difficulty.",
+  "quality": {
+    "world_status": "failed",
+    "world_blocking": 1,
+    "world_notes": 1,
+    "naturalness_status": "failed",
+    "naturalness_blocking": 2,
+    "naturalness_notes": 5,
+    "supported_threshold_met": true,
+    "multisource_threshold_met": false,
+    "main_method_comparison_authorized": false
+  },
+  "actual_method_reader_stages": 0,
+  "outcome": "Retain complete failed batch. No new difficulty, gain or zero-gain result. New generation conditions address disclosure granularity and grounded parallel events, registered before new world or predictions.",
+  "original_outputs_modified": false,
+  "recorded_at_utc": "2026-12-05T10:57:42.233126+00:00",
+  "privacy": "Aggregate actual evidence only; private worlds, raw review text and hidden answers not included."
+}

@@ -1,0 +1,15 @@
+{
+  "registration_kind": "context04_indirect_disclosure_conditions_v1",
+  "circle_id": "context04",
+  "protocol_id": "cab-semantic-context-v3-dev-04",
+  "protocol_sha256": "f5f6fc359132dcd7b539a47e8b097f96f502d9f761b0f02cb6772a6a4a6c7b9e",
+  "world_job_sha256": "c01ff53ee5ab8ae8c6ef552957ba86924330a23f3a74b7a837ca99eb9d7e213d",
+  "method_freeze_sha256": "88e8250785bb609b052956567bc36f534d925c431f2156f16c6e0e907e84992f",
+  "source_protocol_sha256": "e00b25ab3f728ea1df52af521106202d81ebf6c9cb706882c3fc6722239cd107",
+  "source_method_sha256": "53bedca947a0b204ae5ba2c1cfb573de08be5dab20e6afe525a11eae87283523",
+  "prepared_by_code_sha256": "36023d5c0759f09515d5944a9de995cbb7eabc040413813cad0b75ebe0b7604e",
+  "created_at_host_utc": "2026-12-05T11:05:29.427684+00:00",
+  "generation_started": false,
+  "models_called_by_preparation": 0,
+  "scope": "Registration only; no world, permission review, language, public support or model result is claimed."
+}

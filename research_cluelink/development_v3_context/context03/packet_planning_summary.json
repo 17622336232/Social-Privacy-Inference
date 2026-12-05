@@ -1,0 +1,17 @@
+{
+  "stage": "actual_local_permission_planning_complete_independent_review_running",
+  "circle_id": "context03",
+  "actual_fresh_world_sessions": 1,
+  "actual_fresh_planner_sessions": 4,
+  "actual_first_permission_packets": 8,
+  "permission_records": 320,
+  "thread_roots": 64,
+  "planned_comment_positions": 256,
+  "mechanical_handoff": "passed_structure_only",
+  "independent_semantic_review": "actual_fresh_session_started_no_complete_output_yet",
+  "review_job_sha256": "669f1cf5bc3a9a2e411f5f25a355bc95c237aa12ec376bdbeb058b99b57d3758",
+  "actual_public_language_records": 0,
+  "actual_public_support_audits": 0,
+  "actual_method_reader_sessions": 0,
+  "scope": "Permission records are not authored posts. Structural validity does not certify semantic consistency, support, naturalness, difficulty or method gains. All first packets and author-reported risks retained privately."
+}

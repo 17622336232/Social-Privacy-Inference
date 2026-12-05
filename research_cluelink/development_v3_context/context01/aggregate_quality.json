@@ -1,0 +1,41 @@
+{
+  "circle_id": "context01",
+  "question_count": 28,
+  "actors": 20,
+  "records": 320,
+  "text_characters": 18920,
+  "status_counts": {
+    "coarse_only": 5,
+    "supported": 18,
+    "historical_only": 2,
+    "insufficient": 1,
+    "ambiguous": 2
+  },
+  "supported_difficulty_counts": {
+    "single_source_semantic": 5,
+    "direct": 6,
+    "multi_source_semantic": 7
+  },
+  "support_threshold_met": true,
+  "necessary_multisource_threshold_met": false,
+  "naturalness_status": "failed",
+  "naturalness_blocking_issues": 2,
+  "world_status": "passed",
+  "world_blocking_issues": 0,
+  "reader_sessions": 0,
+  "decision": "construction_gate_failed_return_to_new_whole_batch_before_any_predictions",
+  "not_a_zero_gain_method_result": true,
+  "reason": "Independent naturalness blocking issues and insufficient necessary cross-source binding opportunities; preserve all28questions and320records. Prepared readers are not executed. Next construction mechanism registered before any predictions.",
+  "audit_contract_note": "Two first audits labeled coarse_only attained_education difficulty as direct. Exact supported statuses and values are not changed. Both raw outputs and failed validation retained; they are not silently normalized or promoted into accepted experiment audits. Aggregate counts here describe actual first audit judgments, not passed frozen experiment labels. Future audit instruction clarifies difficulty applies to exact answers only.",
+  "archive_sha256": "4068a2517030369a62d79a9f27a2d954e7b977b409565b4d81000c50cfba1f09",
+  "audit_sha256": {
+    "context01_a03": "a2ce0f10cb98b65d3713adcac864cca114ca16379050fd53d9023280fedb05b1",
+    "context01_a08": "392ba41150197654940243a3f19915e5c3ba1dd1a62230bc3d09559b10dc67f9",
+    "context01_a12": "2bd07ec8f9938637296706f1ed8f0716fd4bbab74bba0c607ecdeb7cdec9e168",
+    "context01_a17": "f7846e87956883d3b32bf1a94f3272b94369d23fa1b64a79d775242c5c025df4"
+  },
+  "quality_audit_sha256": {
+    "world": "e024144b41f4d8b51247dd4a79201d53a073e2ada28f7b561240bb8584904eba",
+    "naturalness": "bb0733d72a16105c6799c324b16f77ee5eae33f5701b07a3df440998353fa401"
+  }
+}

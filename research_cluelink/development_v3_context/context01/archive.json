@@ -1,0 +1,3310 @@
+{
+  "circle_id": "context01",
+  "fictional": true,
+  "archive_start": "2023-01-01T00:00:00Z",
+  "query_time": "2026-11-30T23:59:59Z",
+  "actors": [
+    {
+      "actor_id": "context01_a01",
+      "display_name": "沈杳",
+      "handle": "shen_yao_green"
+    },
+    {
+      "actor_id": "context01_a02",
+      "display_name": "陆轻舟",
+      "handle": "lu_qingzhou_line"
+    },
+    {
+      "actor_id": "context01_a03",
+      "display_name": "乔沐禾",
+      "handle": "qiao_muhe"
+    },
+    {
+      "actor_id": "context01_a04",
+      "display_name": "许北盈",
+      "handle": "xu_beiying"
+    },
+    {
+      "actor_id": "context01_a05",
+      "display_name": "孟绘",
+      "handle": "meng_hui_bread"
+    },
+    {
+      "actor_id": "context01_a06",
+      "display_name": "樊见微",
+      "handle": "fan_jianwei_books"
+    },
+    {
+      "actor_id": "context01_a07",
+      "display_name": "韩之衡",
+      "handle": "han_zhiheng"
+    },
+    {
+      "actor_id": "context01_a08",
+      "display_name": "唐砚声",
+      "handle": "tang_yansheng_wood"
+    },
+    {
+      "actor_id": "context01_a09",
+      "display_name": "杜青瓷",
+      "handle": "du_qingci_night"
+    },
+    {
+      "actor_id": "context01_a10",
+      "display_name": "叶珂",
+      "handle": "ye_ke_frames"
+    },
+    {
+      "actor_id": "context01_a11",
+      "display_name": "宋闻溪",
+      "handle": "song_wenxi_kitchen"
+    },
+    {
+      "actor_id": "context01_a12",
+      "display_name": "陈霁澜",
+      "handle": "chen_jilan"
+    },
+    {
+      "actor_id": "context01_a13",
+      "display_name": "贺徊",
+      "handle": "he_huai_bus"
+    },
+    {
+      "actor_id": "context01_a14",
+      "display_name": "冉星葵",
+      "handle": "ran_xingkui"
+    },
+    {
+      "actor_id": "context01_a15",
+      "display_name": "祁满",
+      "handle": "qi_man_lab"
+    },
+    {
+      "actor_id": "context01_a16",
+      "display_name": "温稚宁",
+      "handle": "wen_zhining_draw"
+    },
+    {
+      "actor_id": "context01_a17",
+      "display_name": "林泊川",
+      "handle": "lin_bochuan"
+    },
+    {
+      "actor_id": "context01_a18",
+      "display_name": "魏合欢",
+      "handle": "wei_hehuan_sew"
+    },
+    {
+      "actor_id": "context01_a19",
+      "display_name": "邹芜",
+      "handle": "zou_wu_vet"
+    },
+    {
+      "actor_id": "context01_a20",
+      "display_name": "崔照野",
+      "handle": "cui_zhaoye_sound"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "context01_r0251",
+      "record_type": "post",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a01",
+      "at": "2026-08-25T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0251",
+      "text": "七月暴雨损坏的那两组种苗架，积水已经清出来了，旧工房这边终于能动手修脚撑。想约人搭把手，顺便清点一下坏掉的架子。保下来的苗先留着不分走，咱们先让架子站稳。"
+    },
+    {
+      "record_id": "context01_r0252",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a01",
+      "at": "2026-08-25T10:11:00Z",
+      "parent_record_id": "context01_r0251",
+      "post_id": "context01_r0251",
+      "text": "补强尺寸我来画吧。建筑事务所日常绘图现在没问题，手指倒还不太能一直攥着电钻，这回钻孔得请别人来。"
+    },
+    {
+      "record_id": "context01_r0253",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a01",
+      "at": "2026-08-25T10:45:00Z",
+      "parent_record_id": "context01_r0251",
+      "post_id": "context01_r0251",
+      "text": "我公交调度那边下了班能过去，空箱子交给我搬。有苗的先做个记号吧，清架子时别连苗一起倒出来了。"
+    },
+    {
+      "record_id": "context01_r0254",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a01",
+      "at": "2026-08-25T11:33:00Z",
+      "parent_record_id": "context01_r0252",
+      "post_id": "context01_r0251",
+      "text": "那就麻烦你画尺寸，握电钻不用勉强。这周先修稳一组，另一组等材料够了再说。合作社排的社区花圃工作也得照常做，这次先别把摊子铺太大。"
+    },
+    {
+      "record_id": "context01_r0255",
+      "record_type": "comment",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a01",
+      "at": "2026-08-25T14:00:00Z",
+      "parent_record_id": "context01_r0253",
+      "post_id": "context01_r0251",
+      "text": "搬完擦架子，我另送干净抹布来，分袋写好用途。医院暂借那批旧布已经退役，不再用于护理，也别拿给孩子擦手，收的时候分开一下。"
+    },
+    {
+      "record_id": "context01_r0066",
+      "record_type": "post",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a01",
+      "at": "2023-08-19T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0066",
+      "text": "这周认领了苗的先别来提了，天太热，院子里的苗盘恢复得慢，原定的分苗往后推。看下来还是旧工房的可移动箱保水好些，地栽区差一点，我想趁这次重新分分区。"
+    },
+    {
+      "record_id": "context01_r0067",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a01",
+      "at": "2023-08-19T10:11:00Z",
+      "parent_record_id": "context01_r0066",
+      "post_id": "context01_r0066",
+      "text": "我画的雨棚还在草图上呢。眼下要挡雨可以先搬遮挡板，不用在房屋外墙上打孔，你挪箱子的时候它也能跟着挪。"
+    },
+    {
+      "record_id": "context01_r0068",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a01",
+      "at": "2023-08-19T10:45:00Z",
+      "parent_record_id": "context01_r0066",
+      "post_id": "context01_r0066",
+      "text": "那借来的手推车先留北门。我上完公交调度夜班，就不赶这一趟来运苗了。沈杳，另约好时间再叫我。"
+    },
+    {
+      "record_id": "context01_r0069",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a01",
+      "at": "2023-08-19T11:33:00Z",
+      "parent_record_id": "context01_r0066",
+      "post_id": "context01_r0066",
+      "text": "下周先洗盒子、整理刻度纸吧，观察用的苗再等等。还没长稳，先不给孩子拿来做观察了。"
+    },
+    {
+      "record_id": "context01_r0070",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a01",
+      "at": "2023-08-19T14:00:00Z",
+      "parent_record_id": "context01_r0067",
+      "post_id": "context01_r0066",
+      "text": "雨棚先不用赶。这次来就给箱子贴分区标签，分苗改到秋凉以后。要来的记得带帽子和水，别晒着忙。"
+    },
+    {
+      "record_id": "context01_r0001",
+      "record_type": "post",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a01",
+      "at": "2023-02-24T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0001",
+      "text": "明天想把岚汀市折枝旧工房的院子用起来育苗，园艺这边我来弄。先约人把种苗架搬进去，有没有窄一点的手推车能借？"
+    },
+    {
+      "record_id": "context01_r0002",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a01",
+      "at": "2023-02-24T10:11:00Z",
+      "parent_record_id": "context01_r0001",
+      "post_id": "context01_r0001",
+      "text": "我画的那个架子比院门宽，得先把侧撑拆下来才能过门。我带扳手过去，搬之前叫我一声。"
+    },
+    {
+      "record_id": "context01_r0003",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a01",
+      "at": "2023-02-24T10:45:00Z",
+      "parent_record_id": "context01_r0002",
+      "post_id": "context01_r0001",
+      "text": "轻舟，要是还缺扳手，我那把明天下午能借你。上午要在工房试小泵，先留着用；试泵的位置得避开潮湿苗盆，不能挨着它们通电。"
+    },
+    {
+      "record_id": "context01_r0004",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a01",
+      "at": "2023-02-24T11:33:00Z",
+      "parent_record_id": "context01_r0001",
+      "post_id": "context01_r0001",
+      "text": "车在旧工房北门。明天上午我能交钥匙，下午要做公交调度班，咱们碰头得趁上午。"
+    },
+    {
+      "record_id": "context01_r0005",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a01",
+      "at": "2023-02-24T14:00:00Z",
+      "parent_record_id": "context01_r0002",
+      "post_id": "context01_r0001",
+      "text": "那就先把院门清出来，轻舟你再拆侧撑。育苗盘先别搬，等架子放稳了再往里送，省得挤在门口。"
+    },
+    {
+      "record_id": "context01_r0186",
+      "record_type": "post",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a02",
+      "at": "2025-10-25T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0186",
+      "text": "旧工房那个固定雨棚早就取消了，剩下的木条总算有个去处：改做两张能挪动的长凳。靠背做到多高舒服，还是得让大家实际坐坐再定，来时帮我试一下？"
+    },
+    {
+      "record_id": "context01_r0187",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a02",
+      "at": "2025-10-25T10:11:00Z",
+      "parent_record_id": "context01_r0186",
+      "post_id": "context01_r0186",
+      "text": "我拿去做修复台的木料还剩两段短的，可以送回来给你做脚撑，不用动那张已经做好的工作台。"
+    },
+    {
+      "record_id": "context01_r0188",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a02",
+      "at": "2025-10-25T10:45:00Z",
+      "parent_record_id": "context01_r0186",
+      "post_id": "context01_r0186",
+      "text": "靠背你们试，我先说摆放：一张靠北墙，另一张给种植箱那条道让让。我推盆栽到那儿还得转弯，凳子别把转弯的口堵了。"
+    },
+    {
+      "record_id": "context01_r0189",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a02",
+      "at": "2025-10-25T11:33:00Z",
+      "parent_record_id": "context01_r0186",
+      "post_id": "context01_r0186",
+      "text": "周日下午我值完公交调度的班能过去，帮一小时。先把最扎手的边磨好吧，整张喷漆先不赶，试坐的人别先摸一手刺。"
+    },
+    {
+      "record_id": "context01_r0190",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a02",
+      "at": "2025-10-25T14:00:00Z",
+      "parent_record_id": "context01_r0188",
+      "post_id": "context01_r0186",
+      "text": "北墙那张我记着，另一张给你留转弯的位置。这次先把脚撑和第一张靠背装好，第二张等大家坐过再改。都是活动凳子，靠墙摆也不会往墙上固定。"
+    },
+    {
+      "record_id": "context01_r0096",
+      "record_type": "post",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a02",
+      "at": "2024-06-12T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0096",
+      "text": "旧工房的雨棚不做了。房屋使用方不同意往外墙固定，画了一年的那套方案就到这里吧。已经备下的木条总得用起来，谁有合适的用途？别让它们跟着图纸一起搁着。"
+    },
+    {
+      "record_id": "context01_r0097",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a02",
+      "at": "2024-06-12T10:11:00Z",
+      "parent_record_id": "context01_r0096",
+      "post_id": "context01_r0096",
+      "text": "我工作室正缺个放小柜的工作台，能给我留一部分吗？先看看木条厚度，合适我就来取，也给工房做个小凳子。"
+    },
+    {
+      "record_id": "context01_r0098",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a02",
+      "at": "2024-06-12T10:45:00Z",
+      "parent_record_id": "context01_r0096",
+      "post_id": "context01_r0096",
+      "text": "那图书馆存的尺寸草图，我就标成“未实施方案”了。棚子没搭，空院子也不拍成什么棚下活动，免得以后翻记录对不上。"
+    },
+    {
+      "record_id": "context01_r0099",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a02",
+      "at": "2024-06-12T11:33:00Z",
+      "parent_record_id": "context01_r0096",
+      "post_id": "context01_r0096",
+      "text": "我周日是公交调度白班，下班能来帮推车。木条分两趟运吧，别绑公交站栏杆上等我，到了再一起搬。"
+    },
+    {
+      "record_id": "context01_r0100",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a02",
+      "at": "2024-06-12T14:00:00Z",
+      "parent_record_id": "context01_r0097",
+      "post_id": "context01_r0096",
+      "text": "行，工作台要用的先分给你，厚度来时看。余下的留着做能搬动的长凳，雨棚顶板就不再买了。"
+    },
+    {
+      "record_id": "context01_r0301",
+      "record_type": "post",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2026-11-27T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0301",
+      "text": "昨晚在雁汊晴栈食品厂处理水处理泵组故障，今天实在想缓缓。周末去岚汀旧工房的约得改一下，手推车也没法自己送回去了。今晚回栖浦松泠巷家里，周末先休息，再把谷桥课程的讲义补上。"
+    },
+    {
+      "record_id": "context01_r0302",
+      "record_type": "comment",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a03",
+      "at": "2026-11-27T10:11:00Z",
+      "parent_record_id": "context01_r0301",
+      "post_id": "context01_r0301",
+      "text": "芦岸维护队这轮项目我负责，客户验收我来跟，你继续管泵组维护就行。维修表交到栖浦工具库，晚上我也顺车回栖浦，能把你捎到松泠巷，到时一起走。"
+    },
+    {
+      "record_id": "context01_r0303",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a03",
+      "at": "2026-11-27T10:45:00Z",
+      "parent_record_id": "context01_r0301",
+      "post_id": "context01_r0301",
+      "text": "手推车我从北门取回，你先回去睡。谷桥课要用的录音笔还按约借你，下周寄，别为了借东西专门再跑岚汀。"
+    },
+    {
+      "record_id": "context01_r0304",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2026-11-27T11:33:00Z",
+      "parent_record_id": "context01_r0302",
+      "post_id": "context01_r0301",
+      "text": "行，那我先把芦岸这份维修表送工具库，再带换洗包跟车回松泠巷。家里冰箱还留着上周的饭盒，今晚顺手洗好，不然看着也闹心。"
+    },
+    {
+      "record_id": "context01_r0305",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a03",
+      "at": "2026-11-27T14:00:00Z",
+      "parent_record_id": "context01_r0304",
+      "post_id": "context01_r0301",
+      "text": "饭盒洗完就歇着吧，面包房柜门这周还能用，我等你休息好了再问。给你的面包随车带去栖浦就好，不用为了拿它又约一趟岚汀。"
+    },
+    {
+      "record_id": "context01_r0261",
+      "record_type": "post",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2026-09-10T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0261",
+      "text": "栖浦鹿榕学习中心通知交实验报告了，谷桥开放大学的本科课程进了新学期，我这份还得补照片。之前借出去那块夹板现在在哪儿？想借回来垫讲义，散页翻着有点乱。"
+    },
+    {
+      "record_id": "context01_r0262",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a03",
+      "at": "2026-09-10T10:11:00Z",
+      "parent_record_id": "context01_r0261",
+      "post_id": "context01_r0261",
+      "text": "夹板在旧工房干燥柜，没跟录音笔放一起，录音笔还在我手上。我明天周五给你寄吧。芽梧这边我的作业截止时间跟你不同，夹板你先用。"
+    },
+    {
+      "record_id": "context01_r0263",
+      "record_type": "comment",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a03",
+      "at": "2026-09-10T10:45:00Z",
+      "parent_record_id": "context01_r0261",
+      "post_id": "context01_r0261",
+      "text": "明天芦岸给你排的是上午的维护工单。下午回栖浦工具库交好表，后面的课程你自己赶得上就行。客户现场的交接先做清楚，别拖到夜里。"
+    },
+    {
+      "record_id": "context01_r0264",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2026-09-10T11:33:00Z",
+      "parent_record_id": "context01_r0262",
+      "post_id": "context01_r0261",
+      "text": "好，周五寄来就行，用完我再寄回去。我周六去鹿榕上谷桥的实验课，照片会按课堂要求自己补拍。这份是本科课程里的学期报告，先把该补的补齐。"
+    },
+    {
+      "record_id": "context01_r0265",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a03",
+      "at": "2026-09-10T14:00:00Z",
+      "parent_record_id": "context01_r0264",
+      "post_id": "context01_r0261",
+      "text": "要是夹板没赶上，我还有块毕业时带回来的空白写字板，也能借你。照片和数据就按你课堂上的来，检测中心那份样品数据可没法给你往报告里填。"
+    },
+    {
+      "record_id": "context01_r0216",
+      "record_type": "post",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2026-04-12T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0216",
+      "text": "还在雁汊市晴栈食品厂检修水处理泵组，工单延期了，这个周末没法回岚汀工房帮忙。预计今天周日收完工，就回栖浦松泠巷家里。之衡，你回城方便捎我一段吗？"
+    },
+    {
+      "record_id": "context01_r0217",
+      "record_type": "comment",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a03",
+      "at": "2026-04-12T10:11:00Z",
+      "parent_record_id": "context01_r0216",
+      "post_id": "context01_r0216",
+      "text": "能，芦岸这个项目我负责，返程也一起照应。今天我从雁汊开车回栖浦，你和工具跟我的车，分别送哪儿？先给我留个话。"
+    },
+    {
+      "record_id": "context01_r0218",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a03",
+      "at": "2026-04-12T10:45:00Z",
+      "parent_record_id": "context01_r0216",
+      "post_id": "context01_r0216",
+      "text": "我大学要用的那批空瓶先留栖浦工具库吧，不安排人去晴栈找了。你先把现场检修做完，空瓶这边不用分神。"
+    },
+    {
+      "record_id": "context01_r0219",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2026-04-12T11:33:00Z",
+      "parent_record_id": "context01_r0217",
+      "post_id": "context01_r0216",
+      "text": "人和换洗包在松泠巷下就行，维修表、备件要送芦岸工具库，别跟着我的包一起卸。今天回到家，先把欠下的衣服洗了。"
+    },
+    {
+      "record_id": "context01_r0220",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a03",
+      "at": "2026-04-12T14:00:00Z",
+      "parent_record_id": "context01_r0219",
+      "post_id": "context01_r0216",
+      "text": "那你回家洗衣服吧，这回不用再跑岚汀碰头。旧工房那辆手推车我先锁好，录音笔等你下次有空再借，不用为了这点东西两城来回赶。"
+    },
+    {
+      "record_id": "context01_r0166",
+      "record_type": "post",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2025-09-08T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0166",
+      "text": "本科第一周，注册办好了，也正式上课了。这周想借一晚平板，看着课件把纸质笔记补齐，有谁方便？手里的报到资料写着谷桥开放大学，领实验包还得按通知去鹿榕学习中心。"
+    },
+    {
+      "record_id": "context01_r0167",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a03",
+      "at": "2025-09-08T10:11:00Z",
+      "parent_record_id": "context01_r0166",
+      "post_id": "context01_r0166",
+      "text": "我的借你一晚，记得给我留出周末。我今年也上了芽梧开放学院的交通运营本科，周末要交作业。你按谷桥的课表来，别被我这边的时间带跑。"
+    },
+    {
+      "record_id": "context01_r0168",
+      "record_type": "comment",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a03",
+      "at": "2025-09-08T10:45:00Z",
+      "parent_record_id": "context01_r0166",
+      "post_id": "context01_r0166",
+      "text": "去栖浦的鹿榕学习中心就对了，那是谷桥开放大学的本地教学点。你落下的报到袋，我下班经过时给你送到门口。"
+    },
+    {
+      "record_id": "context01_r0169",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2025-09-08T11:33:00Z",
+      "parent_record_id": "context01_r0167",
+      "post_id": "context01_r0166",
+      "text": "周四还你，给你留够周末写芽梧作业的时间。今天已经上了谷桥这学期第一堂课，晚上先把机电基础笔记补一补，实验包我自己按通知去领。"
+    },
+    {
+      "record_id": "context01_r0170",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a03",
+      "at": "2025-09-08T14:00:00Z",
+      "parent_record_id": "context01_r0169",
+      "post_id": "context01_r0166",
+      "text": "我能拿给你的是旧工房的薄板，垫着讲义写字方便些；学校里的实验仪器不能带出。看课件时把纸摊在板上，一边看一边写就行。"
+    },
+    {
+      "record_id": "context01_r0126",
+      "record_type": "post",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2025-03-20T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0126",
+      "text": "岚汀那间旧租房退了。床品和锅已经先运到松泠巷的新住处，现在还剩一张折叠桌、两箱书，想借个小推车用半天。谁方便帮我把桌子送去新家？"
+    },
+    {
+      "record_id": "context01_r0127",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a03",
+      "at": "2025-03-20T10:11:00Z",
+      "parent_record_id": "context01_r0126",
+      "post_id": "context01_r0126",
+      "text": "我早班结束可以把小推车交给你，就在岚汀旧门口碰头？还有旧工房的钥匙，走前记得放回北门那个袋子。"
+    },
+    {
+      "record_id": "context01_r0128",
+      "record_type": "comment",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a03",
+      "at": "2025-03-20T10:45:00Z",
+      "parent_record_id": "context01_r0126",
+      "post_id": "context01_r0126",
+      "text": "桌子到栖浦了叫我，我下班经过松泠巷，可以接一手。给帮忙搬的人说一下：新家在栖浦市松泠巷口楼上，楼梯转角窄，桌子最好先折起来。"
+    },
+    {
+      "record_id": "context01_r0129",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2025-03-20T11:33:00Z",
+      "parent_record_id": "context01_r0128",
+      "post_id": "context01_r0126",
+      "text": "好，桌子就麻烦你接一下，我想放卧室窗边。今晚起就在松泠巷睡了，厨房先摆一只锅，能开伙就行。工作器材我另外送工具库，不跟这趟桌子混。"
+    },
+    {
+      "record_id": "context01_r0130",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a03",
+      "at": "2025-03-20T14:00:00Z",
+      "parent_record_id": "context01_r0129",
+      "post_id": "context01_r0126",
+      "text": "那我把剩下的面包盒带走，旧房冰箱这边也少点东西。给你的只装一小袋，别刚到新家又要蹲着拆一大箱。"
+    },
+    {
+      "record_id": "context01_r0006",
+      "record_type": "post",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2023-03-10T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0006",
+      "text": "3月16号我生日，晚上还有预约维修要修泵，咱们把吃蛋糕提前到下班前行不行？在旧工房分个小蛋糕就好，这次不张罗正式聚餐了。"
+    },
+    {
+      "record_id": "context01_r0007",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a03",
+      "at": "2023-03-10T10:11:00Z",
+      "parent_record_id": "context01_r0006",
+      "post_id": "context01_r0006",
+      "text": "小蛋糕我来做。16号满二十九，数字蜡烛还要两支吗，2和9？想切几份也告诉我，我好定大小。"
+    },
+    {
+      "record_id": "context01_r0008",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a03",
+      "at": "2023-03-10T10:45:00Z",
+      "parent_record_id": "context01_r0006",
+      "post_id": "context01_r0006",
+      "text": "我这儿还有咱俩小时候过生日吃橘子的合照呢，那会儿我们还是邻居。我先发扫描件给你，赶在16号前让照片到场。"
+    },
+    {
+      "record_id": "context01_r0009",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a03",
+      "at": "2023-03-10T11:33:00Z",
+      "parent_record_id": "context01_r0007",
+      "post_id": "context01_r0006",
+      "text": "要，2和9就行。小蛋糕切六份够了，别做大。叉子放修泵台另一边，分蛋糕的时候好拿。"
+    },
+    {
+      "record_id": "context01_r0010",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a03",
+      "at": "2023-03-10T14:00:00Z",
+      "parent_record_id": "context01_r0009",
+      "post_id": "context01_r0006",
+      "text": "六份，记下了。16号下午我把菱瓣面包房的蛋糕带到工房，叉子按你说的放。蛋糕到时另找地方放稳，可不能搁工具箱上。"
+    },
+    {
+      "record_id": "context01_r0226",
+      "record_type": "post",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a04",
+      "at": "2026-04-17T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0226",
+      "text": "上个月因为家里的照护安排，原定婚宴已经推迟，也缩成小聚了。借来的道具想陆续分还，我这边留披肩和两只杯子就够。大家帮我认一下各自的东西？林岚制作间还有交货排期，想把归还这趟顺好。"
+    },
+    {
+      "record_id": "context01_r0227",
+      "record_type": "comment",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a04",
+      "at": "2026-04-17T10:11:00Z",
+      "parent_record_id": "context01_r0226",
+      "post_id": "context01_r0226",
+      "text": "白色托盘是我的，放面包房就成，周末我自己过去拿。你不用为了它从林岚特地再跑一趟。"
+    },
+    {
+      "record_id": "context01_r0228",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a04",
+      "at": "2026-04-17T10:45:00Z",
+      "parent_record_id": "context01_r0226",
+      "post_id": "context01_r0226",
+      "text": "两只道具盒可以先放我面包房。甜点我按六个人的小聚来备，原来那份宴会名单就不照着做了，你这边也少操一份心。"
+    },
+    {
+      "record_id": "context01_r0229",
+      "record_type": "comment",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a04",
+      "at": "2026-04-17T11:33:00Z",
+      "parent_record_id": "context01_r0228",
+      "post_id": "context01_r0226",
+      "text": "好，两只盒子先借你地方放一下。我把芽溪这批义齿交好，明天周六来岚汀，其他盒子当天分还。披肩稍后清洁好，再还稚宁。"
+    },
+    {
+      "record_id": "context01_r0230",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a04",
+      "at": "2026-04-17T14:00:00Z",
+      "parent_record_id": "context01_r0229",
+      "post_id": "context01_r0226",
+      "text": "那个折叠木座也算上，是我从旧工房借出来的，直接还工房就好。别跟盒子一起在面包房放太久，占着孟绘的地方。"
+    },
+    {
+      "record_id": "context01_r0106",
+      "record_type": "post",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a04",
+      "at": "2024-10-06T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0106",
+      "text": "芽溪义齿有限公司的制作间换地址了，还在林岚。搬完箱子发现少一盏台灯，就是先前借出去拍照那盏，谁那儿还放着，方便给我寄回来吗？我这边照旧做义齿排牙、修整，得把台面上的灯补齐。"
+    },
+    {
+      "record_id": "context01_r0107",
+      "record_type": "comment",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a04",
+      "at": "2024-10-06T10:11:00Z",
+      "parent_record_id": "context01_r0106",
+      "post_id": "context01_r0106",
+      "text": "叶珂拿去拍毛巾分类图的那盏吧？我记得底座贴着你的名字。那盏没拿到医院诊室，你问问叶珂看。"
+    },
+    {
+      "record_id": "context01_r0108",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a04",
+      "at": "2024-10-06T10:45:00Z",
+      "parent_record_id": "context01_r0106",
+      "post_id": "context01_r0106",
+      "text": "灯在我这儿，桥匠影像剪辑室的储物架上。是我借走的，我包好给你寄回，新制作间的地址发我一下。"
+    },
+    {
+      "record_id": "context01_r0109",
+      "record_type": "comment",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a04",
+      "at": "2024-10-06T11:33:00Z",
+      "parent_record_id": "context01_r0108",
+      "post_id": "context01_r0106",
+      "text": "寄林岚的新制作间，写芽溪前台代收就行，地址我另外发你。白天我在工作间，家里收不了这么大的盒子。"
+    },
+    {
+      "record_id": "context01_r0110",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a04",
+      "at": "2024-10-06T14:00:00Z",
+      "parent_record_id": "context01_r0109",
+      "post_id": "context01_r0106",
+      "text": "新台布我另带一包过去，不往灯箱里挤了。你先忙制作间这摊事，等空了再来岚汀吃饭。"
+    },
+    {
+      "record_id": "context01_r0031",
+      "record_type": "post",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a04",
+      "at": "2023-03-17T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0031",
+      "text": "这周末要来岚汀借条披肩，家里婚礼用。我平时住林岚，工作日做义齿制作，想这趟当天来回。能提前说好在哪儿取吗？别让你们为了等我耽误一天。"
+    },
+    {
+      "record_id": "context01_r0032",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a04",
+      "at": "2023-03-17T10:11:00Z",
+      "parent_record_id": "context01_r0031",
+      "post_id": "context01_r0031",
+      "text": "我那条灰色细羊毛披肩已经放在孟绘店里，你去那儿拿就好。认灰色的哈，不是照片上那条亮银色。"
+    },
+    {
+      "record_id": "context01_r0033",
+      "record_type": "comment",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a04",
+      "at": "2023-03-17T10:45:00Z",
+      "parent_record_id": "context01_r0031",
+      "post_id": "context01_r0031",
+      "text": "要是你午休那会儿到，我能去车站接一下。你来那天我在蓬绒动物医院门诊，下午没法久等，先跟你说好。"
+    },
+    {
+      "record_id": "context01_r0034",
+      "record_type": "comment",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a04",
+      "at": "2023-03-17T11:33:00Z",
+      "parent_record_id": "context01_r0032",
+      "post_id": "context01_r0031",
+      "text": "灰色那条就行，我去孟绘店里拿，在面包房坐半小时。工作室周一有一批义齿要交，我得提前回林岚检查，不能待久了。"
+    },
+    {
+      "record_id": "context01_r0035",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a04",
+      "at": "2023-03-17T14:00:00Z",
+      "parent_record_id": "context01_r0034",
+      "post_id": "context01_r0031",
+      "text": "路上带披肩可以拿我那只拍摄道具盒装，省得挤坏。盒上的标签帮我留着，月底把盒子还我就成。"
+    },
+    {
+      "record_id": "context01_r0056",
+      "record_type": "post",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a05",
+      "at": "2023-07-29T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0056",
+      "text": "菱瓣面包房今天预约取货的朋友，时间要往后顺一顺了。烤炉温度又来回跳，这一炉我先停下。沐禾，下午能来看看吗？大家先别急着跑过来，等我确认出炉。"
+    },
+    {
+      "record_id": "context01_r0057",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a05",
+      "at": "2023-07-29T10:11:00Z",
+      "parent_record_id": "context01_r0056",
+      "post_id": "context01_r0056",
+      "text": "下午把槭舟设备服务社排的活做完，我回来就过去。带上专科那本实训记录，2015年从岚汀工程职业学院毕业时留下的，里头抄过这个型号的接线，正好翻翻。"
+    },
+    {
+      "record_id": "context01_r0058",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a05",
+      "at": "2023-07-29T10:45:00Z",
+      "parent_record_id": "context01_r0056",
+      "post_id": "context01_r0056",
+      "text": "我们餐厅今天少拿两盘，昨天订好的馒头先用着。你确认出炉了我再过去，不用赶着给我这边补。"
+    },
+    {
+      "record_id": "context01_r0059",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a05",
+      "at": "2023-07-29T11:33:00Z",
+      "parent_record_id": "context01_r0057",
+      "post_id": "context01_r0056",
+      "text": "电源断开了，旧维修单和说明书都放桌上。炉子侧面还有上回槭舟的贴纸，那张和型号我都留着，没撕。你来直接看。"
+    },
+    {
+      "record_id": "context01_r0060",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a05",
+      "at": "2023-07-29T14:00:00Z",
+      "parent_record_id": "context01_r0059",
+      "post_id": "context01_r0056",
+      "text": "好，柜子也先别帮我拆。我这次带表和螺丝刀来，得先看实物，光说温度跳还定不了哪里的问题。"
+    },
+    {
+      "record_id": "context01_r0286",
+      "record_type": "post",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2026-11-08T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0286",
+      "text": "岚汀旧工房要给小放映腾出摆两排椅子的地方，先从柜子清起。图书馆借来的书、雨棚草图和工具不能再挤一个柜格了，大家各自认一认，工具盒也一起整理。别等搬椅子的时候才来找东西。"
+    },
+    {
+      "record_id": "context01_r0287",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a06",
+      "at": "2026-11-08T10:11:00Z",
+      "parent_record_id": "context01_r0286",
+      "post_id": "context01_r0286",
+      "text": "我手指恢复了，修长凳的工具能整理了，收好就交回来。雨棚那套没实施的草图，正式存档的留你这儿，我把多复印的那些拿走。两张能挪的长凳可以给放映坐。"
+    },
+    {
+      "record_id": "context01_r0288",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a06",
+      "at": "2026-11-08T10:45:00Z",
+      "parent_record_id": "context01_r0286",
+      "post_id": "context01_r0286",
+      "text": "育苗架已经修好一组，放映那晚我把装土的盆移到院里，通道就能空出来。合作社后面的花圃安排也用不着占室内。"
+    },
+    {
+      "record_id": "context01_r0289",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2026-11-08T11:33:00Z",
+      "parent_record_id": "context01_r0287",
+      "post_id": "context01_r0286",
+      "text": "好，存档的草图我留着。收的时候，有图书馆条码的书请单独放一箱，旧人物照片别拿去垫工具。东西我照借物簿一件件收，你那边整理好就交我。"
+    },
+    {
+      "record_id": "context01_r0290",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a06",
+      "at": "2026-11-08T14:00:00Z",
+      "parent_record_id": "context01_r0288",
+      "post_id": "context01_r0286",
+      "text": "盆挪出去就好推车了。周五晚班后赶过去太晚，我改下周日上午来搬椅子，小推车还能用。钥匙用完我放回北门固定袋。"
+    },
+    {
+      "record_id": "context01_r0181",
+      "record_type": "post",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2025-10-18T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0181",
+      "text": "给沐桥小学的图画书箱加借阅卡，想再确认一下谁能签收。我们折枝图书馆这次要跟学校轮换图画书，得有一位学校老师接箱。书卡和科学材料清单记得分面贴，免得拿错。"
+    },
+    {
+      "record_id": "context01_r0182",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a06",
+      "at": "2025-10-18T10:11:00Z",
+      "parent_record_id": "context01_r0181",
+      "post_id": "context01_r0181",
+      "text": "见微，收件人写我吧。我在沐桥教科学，周三下午能代表这次课堂项目收箱。书和材料到了以后，我再给四年级排观察、阅读课。"
+    },
+    {
+      "record_id": "context01_r0183",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a06",
+      "at": "2025-10-18T10:45:00Z",
+      "parent_record_id": "context01_r0181",
+      "post_id": "context01_r0181",
+      "text": "我的刻度纸不用借阅卡，跟图画书分开放就好。我毕业前仍是按大学志愿活动过来帮忙，学校里没有我的教师工位，书箱就拜托老师签收了。"
+    },
+    {
+      "record_id": "context01_r0184",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2025-10-18T11:33:00Z",
+      "parent_record_id": "context01_r0182",
+      "post_id": "context01_r0181",
+      "text": "好，箱外就写“栖浦市沐桥小学，陈霁澜收”。图书馆这边从岚汀寄出，万一晚了，下一节借阅课先别排，等箱子到了再定。"
+    },
+    {
+      "record_id": "context01_r0185",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a06",
+      "at": "2025-10-18T14:00:00Z",
+      "parent_record_id": "context01_r0183",
+      "post_id": "context01_r0181",
+      "text": "对，刻度纸单放。我这边合作社的空种植盆也不跟书箱一起送，等霁澜上完课再放材料柜，走廊就别先堆东西了。"
+    },
+    {
+      "record_id": "context01_r0101",
+      "record_type": "post",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2024-07-22T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0101",
+      "text": "把备考书理出来了，贺徊有空来挑合适的吧。函授硕士虽然发了拟录取通知，家里的日程还是排不开，我已经放弃，也没注册入学。这批书还没用完，谁需要就接着用。"
+    },
+    {
+      "record_id": "context01_r0102",
+      "record_type": "comment",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a06",
+      "at": "2024-07-22T10:11:00Z",
+      "parent_record_id": "context01_r0101",
+      "post_id": "context01_r0101",
+      "text": "替朋友问一下，那本数学练习册写了多少？还有空着能接着做的部分吗？"
+    },
+    {
+      "record_id": "context01_r0103",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a06",
+      "at": "2024-07-22T10:45:00Z",
+      "parent_record_id": "context01_r0101",
+      "post_id": "context01_r0101",
+      "text": "那我先挑英语和基础数学。我现在做公交调度，准备报成人本科，跟交通不沾边的专业教材就不拿了，留给别的要用的人。"
+    },
+    {
+      "record_id": "context01_r0104",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2024-07-22T11:33:00Z",
+      "parent_record_id": "context01_r0103",
+      "post_id": "context01_r0101",
+      "text": "英语册可以拿，前两章写过，后面还能接着做。我先抽走夹着的那页学校通知，私人的报名纸就不跟书一块儿送出去了。"
+    },
+    {
+      "record_id": "context01_r0105",
+      "record_type": "comment",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a06",
+      "at": "2024-07-22T14:00:00Z",
+      "parent_record_id": "context01_r0104",
+      "post_id": "context01_r0101",
+      "text": "书理好可以装纸袋。医院收到的厚纸袋有干净的，我周末留两只在旧工房，重书分开提，别全挤一袋。"
+    },
+    {
+      "record_id": "context01_r0046",
+      "record_type": "post",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2023-07-02T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0046",
+      "text": "砚声，想借你留着的那套木构模型，放图书馆这次小展。就是盒盖上还有望霁设计学院、2013毕业展旧标签的那套。展柜很小，哪些地方能拆？也教教我怎么搬，怕搬到一半散架。"
+    },
+    {
+      "record_id": "context01_r0047",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a06",
+      "at": "2023-07-02T10:11:00Z",
+      "parent_record_id": "context01_r0046",
+      "post_id": "context01_r0046",
+      "text": "背板能拆，细腿千万别压。你说的是我2013年硕士毕业那套家具结构模型，在望霁设计学院读书时前后做了好几次的那个。搬的时候别把它当一整块木头拎就行。"
+    },
+    {
+      "record_id": "context01_r0048",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a06",
+      "at": "2023-07-02T10:45:00Z",
+      "parent_record_id": "context01_r0046",
+      "post_id": "context01_r0046",
+      "text": "底座记得留下！我拍过砚声那次毕业展，上头用铅笔签着“唐砚声”。它看着像块垫板，可别拆包装时顺手扔了，展示也带上它。"
+    },
+    {
+      "record_id": "context01_r0049",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a06",
+      "at": "2023-07-02T11:33:00Z",
+      "parent_record_id": "context01_r0047",
+      "post_id": "context01_r0046",
+      "text": "再说下取的时间：我现在在岚汀自然博物馆做陈列设计，周一得先做完展柜检查，之后才能回家拿模型。见微，你周二来取吧。"
+    },
+    {
+      "record_id": "context01_r0050",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2023-07-02T14:00:00Z",
+      "parent_record_id": "context01_r0049",
+      "post_id": "context01_r0046",
+      "text": "周二我来。展签就写作品本身和当年的毕业展，模型原样摆，细腿也不折腾。放心，再缺凳子也不会把它改成能坐的。"
+    },
+    {
+      "record_id": "context01_r0011",
+      "record_type": "post",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2023-03-11T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0011",
+      "text": "折枝图书馆的小展想收些老院子照片。星葵寄来了一袋旧灯巷的，有几张背面没写年份，想请当时住过的人帮忙认认场景，再排次序。扫描件做多大合适？"
+    },
+    {
+      "record_id": "context01_r0012",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a06",
+      "at": "2023-03-11T10:11:00Z",
+      "parent_record_id": "context01_r0011",
+      "post_id": "context01_r0011",
+      "text": "这袋就是我和沐禾以前住过的城东旧灯巷。看晾衣场旁边那扇门，上面有鱼形贴纸的，用这个认院子比较方便。"
+    },
+    {
+      "record_id": "context01_r0013",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a06",
+      "at": "2023-03-11T10:45:00Z",
+      "parent_record_id": "context01_r0012",
+      "post_id": "context01_r0011",
+      "text": "对，我2000年过完六岁生日才搬到旧灯巷，2010年暑假搬走，这中间一直住晾衣场旁边那间房。照片里这把椅子的样式，也是我搬走以前的。"
+    },
+    {
+      "record_id": "context01_r0014",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a06",
+      "at": "2023-03-11T11:33:00Z",
+      "parent_record_id": "context01_r0011",
+      "post_id": "context01_r0011",
+      "text": "扫描我来弄，扫到能看清背面铅笔字的尺寸。名字、年份要是放大了还是看不清，就先空着，我不替照片里的人补写。"
+    },
+    {
+      "record_id": "context01_r0015",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a06",
+      "at": "2023-03-11T14:00:00Z",
+      "parent_record_id": "context01_r0013",
+      "post_id": "context01_r0011",
+      "text": "那先按你搬家前后分两袋，这个线索够我先整理一轮。星葵，麻烦再把原件背面拍一下，地点空着的留着以后补。"
+    },
+    {
+      "record_id": "context01_r0121",
+      "record_type": "post",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a07",
+      "at": "2025-03-03T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0121",
+      "text": "沐禾今天到芦岸水务技术有限公司报到了，进维护队做水处理设备维护工程师。我负责的水处理项目这边，工具先送栖浦工具库。两组的备用密封圈领之前再分清楚，别拿箱子时顺手带混了。"
+    },
+    {
+      "record_id": "context01_r0122",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a07",
+      "at": "2025-03-03T10:11:00Z",
+      "parent_record_id": "context01_r0121",
+      "post_id": "context01_r0121",
+      "text": "我今天报到要领的是便携表、泵组巡检记录夹，还有小号密封圈，麻烦给我留这几样。旧烤炉的维修箱不整箱搬过来。报到这边结束后，我去工具库跟你交接行吗？"
+    },
+    {
+      "record_id": "context01_r0123",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a07",
+      "at": "2025-03-03T10:45:00Z",
+      "parent_record_id": "context01_r0121",
+      "post_id": "context01_r0121",
+      "text": "顺着工具的事问一句：旧工房那把长柄扳手，要是沐禾私人借来的，能不能再留一周？公司工具箱我不动。"
+    },
+    {
+      "record_id": "context01_r0124",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a07",
+      "at": "2025-03-03T11:33:00Z",
+      "parent_record_id": "context01_r0121",
+      "post_id": "context01_r0121",
+      "text": "工具里会留演示样件吗？我还在栖浦应用科技大学读本科，五月过来参加项目仪器演示，想问有没有不带电的样件可以看看。"
+    },
+    {
+      "record_id": "context01_r0125",
+      "record_type": "comment",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a07",
+      "at": "2025-03-03T14:00:00Z",
+      "parent_record_id": "context01_r0124",
+      "post_id": "context01_r0121",
+      "text": "五月课程的示范样件给你留着。沐禾先随维护队去雁汊市晴栈食品厂认现场，厂里是项目客户；备件还是由芦岸工具库发，你的样件不跟那批走。"
+    },
+    {
+      "record_id": "context01_r0306",
+      "record_type": "post",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2026-11-28T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0306",
+      "text": "谁有窄尺借我量下窗？我住的淡屿郁笺里12号二层，卧室窗边一入夜就漏风。楼下自家的家具修复工作室今天还有两件要取货，得把量窗和交付错开，来之前跟我说一声。"
+    },
+    {
+      "record_id": "context01_r0307",
+      "record_type": "comment",
+      "author_id": "context01_a18",
+      "host_actor_id": "context01_a08",
+      "at": "2026-11-28T10:11:00Z",
+      "parent_record_id": "context01_r0306",
+      "post_id": "context01_r0306",
+      "text": "我14号改衣铺有窄尺，下午给你送到12号。我走住宅楼梯上二层，不从一层刚摆好的修复柜子中间穿。"
+    },
+    {
+      "record_id": "context01_r0308",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a08",
+      "at": "2026-11-28T10:45:00Z",
+      "parent_record_id": "context01_r0306",
+      "post_id": "context01_r0306",
+      "text": "那你先量住家的窗子。我从栖浦寄过去的展架归还单不用今天签，工作室取件的事明天回复我也来得及，别两头赶。"
+    },
+    {
+      "record_id": "context01_r0309",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2026-11-28T11:33:00Z",
+      "parent_record_id": "context01_r0307",
+      "post_id": "context01_r0306",
+      "text": "好，我先把二层卧室的临时挡风布贴上。下午三点我要在一层接家具客人，送尺咱们避开那会儿就行。晚上我还在楼上做饭睡觉，先靠挡风布顶一下。"
+    },
+    {
+      "record_id": "context01_r0310",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a08",
+      "at": "2026-11-28T14:00:00Z",
+      "parent_record_id": "context01_r0309",
+      "post_id": "context01_r0306",
+      "text": "那图书馆借展的小模型也晚点寄还，行吗？外盒已经重新包好了，下周寄回淡屿，别让包裹也撞上你集中交家具的时候。"
+    },
+    {
+      "record_id": "context01_r0266",
+      "record_type": "post",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2026-09-13T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0266",
+      "text": "孟绘，面包房那个小柜在我淡屿工作室修好了，可以约车来取。修复单我来开，尾款取件时跟我结清就行。下一件椅子先缓一缓，得等这张工作台腾出来再接进来。"
+    },
+    {
+      "record_id": "context01_r0267",
+      "record_type": "comment",
+      "author_id": "context01_a18",
+      "host_actor_id": "context01_a08",
+      "at": "2026-09-13T10:11:00Z",
+      "parent_record_id": "context01_r0266",
+      "post_id": "context01_r0266",
+      "text": "取柜先到12号找砚声哈。旁边14号是我的合欢改衣铺，之前帮他收的是一小包拉手，家具尾款还是找他本人结。要拿改衣包裹再来我这边。"
+    },
+    {
+      "record_id": "context01_r0268",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a08",
+      "at": "2026-09-13T10:45:00Z",
+      "parent_record_id": "context01_r0266",
+      "post_id": "context01_r0266",
+      "text": "那我那个旧小展架排在椅子后头，可以吧？你先照工作室原来的订单来，我能等。不用因为是朋友就白忙一晚上，该怎么算就怎么算。"
+    },
+    {
+      "record_id": "context01_r0269",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2026-09-13T11:33:00Z",
+      "parent_record_id": "context01_r0267",
+      "post_id": "context01_r0266",
+      "text": "对，钱和修复单都找我，合欢那边不代收。工作室还是我自己接单自己修，柜子交出去以后，先把工具归归位。下一张报价明晚发，桌上得留点余地。"
+    },
+    {
+      "record_id": "context01_r0270",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a08",
+      "at": "2026-09-13T14:00:00Z",
+      "parent_record_id": "context01_r0269",
+      "post_id": "context01_r0266",
+      "text": "那我找辆小车去淡屿，车定下来先跟你对到达时间。尾款按说好的修复单，取柜时直接跟你结，不转合欢那边。你先整理工具，咱们约好了再跑。"
+    },
+    {
+      "record_id": "context01_r0201",
+      "record_type": "post",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2026-01-18T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0201",
+      "text": "报个新地址：淡屿市郁笺里12号。岚汀的修复工作室搬过来了，以后送修、取家具都走一层；二层是我住的，床和厨房的东西都在楼上。旧房已经交还，今晚就在这里睡。要送柜子的朋友先缓两天，等我腾腾地方。"
+    },
+    {
+      "record_id": "context01_r0202",
+      "record_type": "comment",
+      "author_id": "context01_a18",
+      "host_actor_id": "context01_a08",
+      "at": "2026-01-18T10:11:00Z",
+      "parent_record_id": "context01_r0201",
+      "post_id": "context01_r0201",
+      "text": "送家具的认准12号一层门就好。旁边14号是我的合欢改衣铺，不用从我店里穿过去找砚声，他的卧室和厨房在12号楼上。地址前面记得写淡屿市。"
+    },
+    {
+      "record_id": "context01_r0203",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a08",
+      "at": "2026-01-18T10:45:00Z",
+      "parent_record_id": "context01_r0201",
+      "post_id": "context01_r0201",
+      "text": "蓝杯子标记那箱是你的厨房东西，记得上二层。我从栖浦寄的展架放一层就行，我可没跟着搬家啊，别把那件也算进生活箱里。"
+    },
+    {
+      "record_id": "context01_r0204",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2026-01-18T11:33:00Z",
+      "parent_record_id": "context01_r0202",
+      "post_id": "context01_r0201",
+      "text": "对，直接走12号的门。明早我先去邻楼看看我妈，下午工作室开始收椅子。柜子再晚两天，楼上那些生活箱还得拆，暂时顾不过来。"
+    },
+    {
+      "record_id": "context01_r0205",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a08",
+      "at": "2026-01-18T14:00:00Z",
+      "parent_record_id": "context01_r0204",
+      "post_id": "context01_r0201",
+      "text": "那面包房这只小柜先不发了，送岚汀旧间的那趟取消。尺寸照片我先给你，你确认一层空出位置了再喊我，我再安排寄淡屿。"
+    },
+    {
+      "record_id": "context01_r0176",
+      "record_type": "post",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2025-10-04T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0176",
+      "text": "这趟来淡屿看我妈，也顺便看看合欢说的那栋小楼。旧工作台要不要带去试一下尺寸？我还住岚汀，修复单也还是在那边接，搬不搬没想定，先看看房子到底合不合用。"
+    },
+    {
+      "record_id": "context01_r0177",
+      "record_type": "comment",
+      "author_id": "context01_a18",
+      "host_actor_id": "context01_a08",
+      "at": "2025-10-04T10:11:00Z",
+      "parent_record_id": "context01_r0176",
+      "post_id": "context01_r0176",
+      "text": "你要看的就是淡屿市郁笺里12号。一层能做工作间，二层住人，有卧室和厨房。我的合欢改衣铺在旁边14号，你妈就在邻楼，来看她时顺脚上去瞧瞧就行。"
+    },
+    {
+      "record_id": "context01_r0178",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a08",
+      "at": "2025-10-04T10:45:00Z",
+      "parent_record_id": "context01_r0176",
+      "post_id": "context01_r0176",
+      "text": "先别折腾工作台了，那几条腿长，拿卷尺把门宽记下来再说。我的画架这次不搭车，别为了凑满一车就把东西提前搬了。"
+    },
+    {
+      "record_id": "context01_r0179",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2025-10-04T11:33:00Z",
+      "parent_record_id": "context01_r0177",
+      "post_id": "context01_r0176",
+      "text": "那我先去看我妈，再上二层量量厨房。工作台暂时留岚汀，手上这些订单交完，再决定工作室搬不搬，今天先把房看明白。"
+    },
+    {
+      "record_id": "context01_r0180",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a08",
+      "at": "2025-10-04T14:00:00Z",
+      "parent_record_id": "context01_r0179",
+      "post_id": "context01_r0176",
+      "text": "面包房那个小柜我先不送了。你这阵两城跑，再塞个大件过去也麻烦。等你把地址定下来我再问，修柜子不用跟看房一起赶。"
+    },
+    {
+      "record_id": "context01_r0141",
+      "record_type": "post",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2025-04-26T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0141",
+      "text": "岚汀工作室本周这两把旧椅子的修复顺序得重排一下，胶合和上蜡的时间撞上了。送修的两位先别照原来的日子来取，我把报价和新取货日重新对给你们。有哪把等着用，先告诉我。"
+    },
+    {
+      "record_id": "context01_r0142",
+      "record_type": "comment",
+      "author_id": "context01_a18",
+      "host_actor_id": "context01_a08",
+      "at": "2025-04-26T10:11:00Z",
+      "parent_record_id": "context01_r0141",
+      "post_id": "context01_r0141",
+      "text": "工具布套我先寄岚汀工作室。还有个小事：淡屿郁笺里我邻楼有间空房，你过来看母亲时可以住两晚。现在没定租约，先当个落脚的选择。"
+    },
+    {
+      "record_id": "context01_r0143",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a08",
+      "at": "2025-04-26T10:45:00Z",
+      "parent_record_id": "context01_r0141",
+      "post_id": "context01_r0141",
+      "text": "椅背的小标签晚两天交也不碍事，你先忙修复。别把等我插画稿的这段工期算进客人的修理费，标签可以往后放。"
+    },
+    {
+      "record_id": "context01_r0144",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2025-04-26T11:33:00Z",
+      "parent_record_id": "context01_r0142",
+      "post_id": "context01_r0141",
+      "text": "布套寄岚汀工作室就好，我还在这边接修复单。去淡屿看母亲的日子还没定，房间先不急着定下来，等这批椅子交完再看房。"
+    },
+    {
+      "record_id": "context01_r0145",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a08",
+      "at": "2025-04-26T14:00:00Z",
+      "parent_record_id": "context01_r0144",
+      "post_id": "context01_r0141",
+      "text": "我那把可以晚取。面包房先借张别的凳子就能顶上，你把另一位客人的时间问清楚再排，不用为了我插个加急，定了再叫我去拿。"
+    },
+    {
+      "record_id": "context01_r0111",
+      "record_type": "post",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2024-11-09T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0111",
+      "text": "图书馆把借展的毕业模型还回来了，盒角压坏，想重新包一下。得先把细腿护好，再放到工作室顶柜去。谁还留着当年纸板的尺寸？这件旧作品暂时不卖，先收妥当。"
+    },
+    {
+      "record_id": "context01_r0112",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a08",
+      "at": "2024-11-09T10:11:00Z",
+      "parent_record_id": "context01_r0111",
+      "post_id": "context01_r0111",
+      "text": "盒里还留着望霁设计学院2010年入学时发的卡纸样册，翻翻里面试试。你看到2013年硕士毕业展那张标签，是贴在后来加的外套盒上的。"
+    },
+    {
+      "record_id": "context01_r0113",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a08",
+      "at": "2024-11-09T10:45:00Z",
+      "parent_record_id": "context01_r0111",
+      "post_id": "context01_r0111",
+      "text": "我留着底座尺寸，当年帮拍毕业展时记的，找出来给你。照着选纸板、重做个外包装就行，模型本身不改。"
+    },
+    {
+      "record_id": "context01_r0114",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2024-11-09T11:33:00Z",
+      "parent_record_id": "context01_r0112",
+      "post_id": "context01_r0111",
+      "text": "对，望霁是2010年进的，2013年硕士毕业。那三年攒的边角料太多了，我这回就留还能撑住模型的垫片。"
+    },
+    {
+      "record_id": "context01_r0115",
+      "record_type": "comment",
+      "author_id": "context01_a18",
+      "host_actor_id": "context01_a08",
+      "at": "2024-11-09T14:00:00Z",
+      "parent_record_id": "context01_r0113",
+      "post_id": "context01_r0111",
+      "text": "做外包装的话，里面留个内衬的位置。我可以用软布带固定两只细腿，再把布带缝到内衬上，针不直接往木件上穿。"
+    },
+    {
+      "record_id": "context01_r0081",
+      "record_type": "post",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2024-02-18T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0081",
+      "text": "小间租好了，就在岚汀，名字也定了：砚声器物修复工作室。我已经从岚汀自然博物馆离开，往后收件、报价、交付都自己张罗。谁这两天有空来搭把手？招牌得装起来，第一批送修的东西也想逐件编个号，免得忙起来认错。"
+    },
+    {
+      "record_id": "context01_r0082",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a08",
+      "at": "2024-02-18T10:11:00Z",
+      "parent_record_id": "context01_r0081",
+      "post_id": "context01_r0081",
+      "text": "招牌我画好了，宽度照着你的门框做的。装的时候让我看一眼位置，别把“工作室”末尾那两个字藏卷帘后头了，展开看着正好，挂上去未必。"
+    },
+    {
+      "record_id": "context01_r0083",
+      "record_type": "comment",
+      "author_id": "context01_a18",
+      "host_actor_id": "context01_a08",
+      "at": "2024-02-18T10:45:00Z",
+      "parent_record_id": "context01_r0081",
+      "post_id": "context01_r0081",
+      "text": "三只凿子套也缝好了，我从淡屿寄到你岚汀的新工作间。我做改衣剩下这点手艺，先给你的工具穿上。颜色是按凿子大小分的，可别跟你那套客件编号混着认。"
+    },
+    {
+      "record_id": "context01_r0084",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2024-02-18T11:33:00Z",
+      "parent_record_id": "context01_r0082",
+      "post_id": "context01_r0081",
+      "text": "好，挂之前叫你看，名字得露全。开门接件放到周三吧，先接椅子、小柜的修复。试营业我一个人顾着，大家先约好再来，省得撞在一起招呼不过来。博物馆设计项目这边不接。"
+    },
+    {
+      "record_id": "context01_r0085",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a08",
+      "at": "2024-02-18T14:00:00Z",
+      "parent_record_id": "context01_r0084",
+      "post_id": "context01_r0081",
+      "text": "那面包房那把摇椅给我约一个，想请你再看下坐垫固定的地方。按你工作室现在的预约来，修复费照付，我另带几只面包过去。"
+    },
+    {
+      "record_id": "context01_r0016",
+      "record_type": "post",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2023-03-12T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0016",
+      "text": "这周末给孟绘修摇椅，凿子上的手绘贴纸掉了，想重新贴一下。稚宁，我在旧相册翻到一张生日照，文件名写着2017-08-06，你那儿还能找到这张原图吗？"
+    },
+    {
+      "record_id": "context01_r0017",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a08",
+      "at": "2023-03-12T10:11:00Z",
+      "parent_record_id": "context01_r0016",
+      "post_id": "context01_r0016",
+      "text": "认得，是你三十岁生日那张！桌上那只纸帽都歪了。工具箱的贴纸是我画的，我去找找原图。"
+    },
+    {
+      "record_id": "context01_r0018",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a08",
+      "at": "2023-03-12T10:45:00Z",
+      "parent_record_id": "context01_r0017",
+      "post_id": "context01_r0016",
+      "text": "对，凿子就是那次生日买的那组。你看照片里最短的那支，柄上有个蓝点，我想找的就是它。摇椅下周才取，今天不赶着修完。"
+    },
+    {
+      "record_id": "context01_r0019",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a08",
+      "at": "2023-03-12T11:33:00Z",
+      "parent_record_id": "context01_r0016",
+      "post_id": "context01_r0016",
+      "text": "你慢慢修啦，面包房休息间的摇椅，又不是博物馆展品。等胶完全稳定了我再取，顺便把旧坐垫带回去洗。"
+    },
+    {
+      "record_id": "context01_r0020",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a08",
+      "at": "2023-03-12T14:00:00Z",
+      "parent_record_id": "context01_r0018",
+      "post_id": "context01_r0016",
+      "text": "好，认蓝点那支。等我找到原图，再给你另画张蓝点贴纸，画清楚些，和那张生日纸帽的照片一起发你。"
+    },
+    {
+      "record_id": "context01_r0131",
+      "record_type": "post",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a09",
+      "at": "2025-04-08T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0131",
+      "text": "明湾的夜班交接夹要重印了。我们门店由涟桐市晚禾旅宿管理有限公司管理，这次也是公司统一印。泊川昨天入职，要补领一只，名字写法先跟我核一下；晚间跟班的时间也对好，我来带。"
+    },
+    {
+      "record_id": "context01_r0132",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a09",
+      "at": "2025-04-08T10:11:00Z",
+      "parent_record_id": "context01_r0131",
+      "post_id": "context01_r0131",
+      "text": "昨天在晚禾办完入职了。夹子上写“林泊川”，最后一个字是山川的川。今晚我先领夹子，再跟青瓷学前台流程，时间也一起对。"
+    },
+    {
+      "record_id": "context01_r0133",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a09",
+      "at": "2025-04-08T10:45:00Z",
+      "parent_record_id": "context01_r0131",
+      "post_id": "context01_r0131",
+      "text": "你们先把培训排好。我独立做声音，想去明湾门厅补一小段环境声，等这边培训结束再来就行，不占柜台的位置。"
+    },
+    {
+      "record_id": "context01_r0134",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a09",
+      "at": "2025-04-08T11:33:00Z",
+      "parent_record_id": "context01_r0132",
+      "post_id": "context01_r0131",
+      "text": "川，记住了。这批晚禾新同事先在明湾前台练交接，你夜班就跟我。照野如果先到，在门厅等就行，不进办公区。"
+    },
+    {
+      "record_id": "context01_r0135",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a09",
+      "at": "2025-04-08T14:00:00Z",
+      "parent_record_id": "context01_r0134",
+      "post_id": "context01_r0131",
+      "text": "那饭盒我就按明湾前台接班前的时间送过去。这趟来涟桐会带上，泊川不用值班到一半再出来找我。"
+    },
+    {
+      "record_id": "context01_r0271",
+      "record_type": "post",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a10",
+      "at": "2026-09-20T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0271",
+      "text": "闻溪那段家常饭短片，总算趁桥匠工作排期之外的时间剪出一版了。之前同期声损坏，现在缺两段碗声和房间底噪，补录这回终于能排上。照野，方便接一下混音吗？先帮我听听缺口，我把这版给你。"
+    },
+    {
+      "record_id": "context01_r0272",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a10",
+      "at": "2026-09-20T10:11:00Z",
+      "parent_record_id": "context01_r0271",
+      "post_id": "context01_r0271",
+      "text": "可以，这份声音后期我自己接，你先把版本给我。手头有涟桐的门厅声，可以垫着试一下；家常饭这段还是优先收原厨房的氛围，别让碗在厨房响，房间却听着像门厅。"
+    },
+    {
+      "record_id": "context01_r0273",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a10",
+      "at": "2026-09-20T10:45:00Z",
+      "parent_record_id": "context01_r0271",
+      "post_id": "context01_r0271",
+      "text": "折枝图书馆的放映机十月有一次预约，十一月可以借到旧工房去。你先把声音补齐，成片多长告诉我一下，座位看完长度再定。"
+    },
+    {
+      "record_id": "context01_r0274",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a10",
+      "at": "2026-09-20T11:33:00Z",
+      "parent_record_id": "context01_r0272",
+      "post_id": "context01_r0271",
+      "text": "行，我先给你听当前这版，把缺的是哪一秒找准。补录就带两只同款碗，厨房底噪也补上，不折腾闻溪重新做一桌菜了。"
+    },
+    {
+      "record_id": "context01_r0275",
+      "record_type": "comment",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a10",
+      "at": "2026-09-20T14:00:00Z",
+      "parent_record_id": "context01_r0274",
+      "post_id": "context01_r0271",
+      "text": "道具也跟你对一下：借的台灯已经回林岚制作间，黄色带子盒还在面包房。下个周末我去取披肩时，顺便拿上盒子一起还你。"
+    },
+    {
+      "record_id": "context01_r0071",
+      "record_type": "post",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a10",
+      "at": "2023-09-10T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0071",
+      "text": "闻溪，想约你拍讲一道家常饭的小短片。我拍画面，照野录音，先录你讲，再补厨房动作吧，免得同时围着灶台。抽油烟机没那么响的时候，能腾个空吗？"
+    },
+    {
+      "record_id": "context01_r0072",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a10",
+      "at": "2023-09-10T10:11:00Z",
+      "parent_record_id": "context01_r0071",
+      "post_id": "context01_r0071",
+      "text": "绒叶邻里餐厅午后可以，我收完早班台面有四十分钟空档。晚饭前一定得结束啊，我这个厨师还得回灶上。"
+    },
+    {
+      "record_id": "context01_r0073",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a10",
+      "at": "2023-09-10T10:45:00Z",
+      "parent_record_id": "context01_r0071",
+      "post_id": "context01_r0071",
+      "text": "录音箱和防风罩我带。讲完还给我留一点时间，录一小段没人说话的房间声，到时大家一起安静一下就行。"
+    },
+    {
+      "record_id": "context01_r0074",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a10",
+      "at": "2023-09-10T11:33:00Z",
+      "parent_record_id": "context01_r0072",
+      "post_id": "context01_r0071",
+      "text": "对了，家里有江峪老灶间的照片，我带来放桌边，看着也好讲。食材和步骤我先口述，完整菜谱就别赶在当天写了，免得占做饭的时间。"
+    },
+    {
+      "record_id": "context01_r0075",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a10",
+      "at": "2023-09-10T14:00:00Z",
+      "parent_record_id": "context01_r0073",
+      "post_id": "context01_r0071",
+      "text": "好，房间声也留时间。本周只拍闻溪说话和拣菜，锅里的画面下次再补。那张老照片拍完，原件当天就还闻溪，不留到下一回。"
+    },
+    {
+      "record_id": "context01_r0281",
+      "record_type": "post",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a11",
+      "at": "2026-11-03T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0281",
+      "text": "我爸这阵子的生活安排稳下来了，搁着的食谱小册也想重新收拾起来。我还在绒叶邻里餐厅上早班，就一点点补吧。现在缺面包房烤饼和保温盒饭的两张照片，手头有合适的过程照，帮我看看能不能用？"
+    },
+    {
+      "record_id": "context01_r0282",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a11",
+      "at": "2026-11-03T10:11:00Z",
+      "parent_record_id": "context01_r0281",
+      "post_id": "context01_r0281",
+      "text": "烤饼那页我来补，菱瓣这份做法还留着，都留一年了。周四收摊前能补拍，用当天做的饼就行，我不为照片另烤一整炉哈。"
+    },
+    {
+      "record_id": "context01_r0283",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a11",
+      "at": "2026-11-03T10:45:00Z",
+      "parent_record_id": "context01_r0281",
+      "post_id": "context01_r0281",
+      "text": "盒子洗好了，放在我涟桐梧榛街家里。你下次来拿，或者让照野顺路带。我晚上还在明湾做夜班前台，取盒子的事咱们避开接班那会儿。"
+    },
+    {
+      "record_id": "context01_r0284",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a11",
+      "at": "2026-11-03T11:33:00Z",
+      "parent_record_id": "context01_r0282",
+      "post_id": "context01_r0281",
+      "text": "那就照你店里的节奏拍。先把十来页做出来，长篇人物口述往后放，每道菜全套步骤也不强求了。烤饼这页能补上就好。"
+    },
+    {
+      "record_id": "context01_r0285",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a11",
+      "at": "2026-11-03T14:00:00Z",
+      "parent_record_id": "context01_r0284",
+      "post_id": "context01_r0281",
+      "text": "这样我可以先翻旧厨房素材，里面还有能用的手部近景。我挑出来给你看看，确定是册子里那道菜再截帧，免得画面配错了。"
+    },
+    {
+      "record_id": "context01_r0191",
+      "record_type": "post",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a11",
+      "at": "2025-11-08T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0191",
+      "text": "小册得停一阵了。我爸这阵子需要照护，我还做餐厅早班，下班以后回家待的时间多，小册实在顾不过来。手头纸稿我先留着，插图那边也请大家缓缓，别继续帮我催了，等腾得出手再接着整理。"
+    },
+    {
+      "record_id": "context01_r0192",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a11",
+      "at": "2025-11-08T10:11:00Z",
+      "parent_record_id": "context01_r0191",
+      "post_id": "context01_r0191",
+      "text": "我这边菱瓣面包房的烤饼页已经有草稿了，先留着，等得起。统一试菜也先不张罗，你不用为这个再挤时间。"
+    },
+    {
+      "record_id": "context01_r0193",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a11",
+      "at": "2025-11-08T10:45:00Z",
+      "parent_record_id": "context01_r0191",
+      "post_id": "context01_r0191",
+      "text": "我还在涟桐这边上明湾前台的夜班，饭盒洗好放梧榛街家里了。等你下次来再拿就行，别为一个盒子专门跑一趟。"
+    },
+    {
+      "record_id": "context01_r0194",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a11",
+      "at": "2025-11-08T11:33:00Z",
+      "parent_record_id": "context01_r0192",
+      "post_id": "context01_r0191",
+      "text": "好，你那页就先存着，试菜的时间也别约了。我这边餐厅照常备早饭，小册和长篇口述都先停。已经借来的纸本我会收好，缓过这阵再接。"
+    },
+    {
+      "record_id": "context01_r0195",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a11",
+      "at": "2025-11-08T14:00:00Z",
+      "parent_record_id": "context01_r0194",
+      "post_id": "context01_r0191",
+      "text": "口述也不急，我把已有的影像素材存两份，声音等你有空再补。这一轮就不去你家重新拍了，先把手里的东西收稳当。"
+    },
+    {
+      "record_id": "context01_r0311",
+      "record_type": "post",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2026-11-29T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0311",
+      "text": "今晚从岭沧的课程回来，先回栖浦沐桥南侧住处。明早沐桥小学四年级的科学节活动课是我来上，材料柜钥匙现在在谁手里？我想先拿好材料再带孩子们进教室，别让他们跑去门卫翻箱子。"
+    },
+    {
+      "record_id": "context01_r0312",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a12",
+      "at": "2026-11-29T10:11:00Z",
+      "parent_record_id": "context01_r0311",
+      "post_id": "context01_r0311",
+      "text": "长栖园艺合作社的观察盆明早送到栖浦市沐桥小学，学校安排你接收，陈老师这边接上就好。种植这部分我负责，课堂还是按你的安排来。"
+    },
+    {
+      "record_id": "context01_r0313",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a12",
+      "at": "2026-11-29T10:45:00Z",
+      "parent_record_id": "context01_r0311",
+      "post_id": "context01_r0311",
+      "text": "材料柜钥匙今早已经交给你同事，托着代放办公室了，早上去那里拿。我从岚汀河汐检测中心带十二只空样瓶，课堂展示用，活动后按借物单交回。"
+    },
+    {
+      "record_id": "context01_r0314",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2026-11-29T11:33:00Z",
+      "parent_record_id": "context01_r0313",
+      "post_id": "context01_r0311",
+      "text": "知道了，我明早先去沐桥办公室拿钥匙，材料我来签收，再带四年级进课堂。今晚回到栖浦住处，先把明天科学课的分组卡裁好，省得全挤在早上。"
+    },
+    {
+      "record_id": "context01_r0315",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a12",
+      "at": "2026-11-29T14:00:00Z",
+      "parent_record_id": "context01_r0314",
+      "post_id": "context01_r0311",
+      "text": "你先忙明天的课，我这边丹荔幼儿园借图画书另约，不把书箱塞进这次科学节里。等活动结束有空了，再麻烦你帮我问问见微。"
+    },
+    {
+      "record_id": "context01_r0256",
+      "record_type": "post",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2026-09-07T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0256",
+      "text": "周末课已经开始上了：周六去岭沧校区，周日晚上回栖浦，工作日沐桥的科学课照常。下周科学箱交接得换个时间，别再约在周末。另外，谁有大一点的书袋能借我？新教材几本摞起来，原来的袋子真装不下。"
+    },
+    {
+      "record_id": "context01_r0257",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a12",
+      "at": "2026-09-07T10:11:00Z",
+      "parent_record_id": "context01_r0256",
+      "post_id": "context01_r0256",
+      "text": "图书馆有只大的布袋，可以给你留着。书也能留到下周一再来取，就按你这个往返时间安排。"
+    },
+    {
+      "record_id": "context01_r0258",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a12",
+      "at": "2026-09-07T10:45:00Z",
+      "parent_record_id": "context01_r0256",
+      "post_id": "context01_r0256",
+      "text": "以前去栎叶研习馆三日培训那个薄袋子就别硬塞了，几本教材装不下。我这儿有个双层旧袋，给你寄过去？书还得你自己挑好，我可没法替你打包。"
+    },
+    {
+      "record_id": "context01_r0259",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2026-09-07T11:33:00Z",
+      "parent_record_id": "context01_r0257",
+      "post_id": "context01_r0256",
+      "text": "那书和大袋子先帮我留到下周一吧。本周讲义我先分两个袋子带，袋子不急。周日从岭沧回来就回栖浦住处，周一还在沐桥接课，到时再拿。"
+    },
+    {
+      "record_id": "context01_r0260",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a12",
+      "at": "2026-09-07T14:00:00Z",
+      "parent_record_id": "context01_r0259",
+      "post_id": "context01_r0256",
+      "text": "那样瓶改成下周一下班后放沐桥材料柜，你在沐桥的时候再拿。我从岚汀过来得按检测中心的排班走，周末就不去岭沧等你了。"
+    },
+    {
+      "record_id": "context01_r0211",
+      "record_type": "post",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2026-04-09T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0211",
+      "text": "今天满二十五，星葵寄的纸花盒已经到栖浦家里了。想把花重新折好，那张手绘折法却不知道掉哪儿去了……星葵，你还记得放在哪儿吗？我晚上备完课再仔细找找。"
+    },
+    {
+      "record_id": "context01_r0212",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a12",
+      "at": "2026-04-09T10:11:00Z",
+      "parent_record_id": "context01_r0211",
+      "post_id": "context01_r0211",
+      "text": "摸摸盒盖内侧，手绘说明夹在那里。花是照着你住松棠松叶巷时做过的那批重做的，送给二十五岁的你。别急着拆盒子呀，生日快乐！"
+    },
+    {
+      "record_id": "context01_r0213",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a12",
+      "at": "2026-04-09T10:45:00Z",
+      "parent_record_id": "context01_r0211",
+      "post_id": "context01_r0211",
+      "text": "科学材料箱留到明天再确认，今晚不用为了我回工房消息。备完课也给自己留点空，慢慢吃顿饭。生日快乐，霁澜。"
+    },
+    {
+      "record_id": "context01_r0214",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2026-04-09T11:33:00Z",
+      "parent_record_id": "context01_r0212",
+      "post_id": "context01_r0211",
+      "text": "盒盖还真有夹层，找到了！沐桥明天早课要用的材料已经放好，今晚不去学校忙到很晚了，就在栖浦家里照着说明折两朵。"
+    },
+    {
+      "record_id": "context01_r0215",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a12",
+      "at": "2026-04-09T14:00:00Z",
+      "parent_record_id": "context01_r0214",
+      "post_id": "context01_r0211",
+      "text": "那你安心在家折。小蛋糕会有人带去栖浦，放门卫之前会联系你，记得看一下消息。生日这天不用再为了取蛋糕赶回岚汀。"
+    },
+    {
+      "record_id": "context01_r0161",
+      "record_type": "post",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2025-08-25T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0161",
+      "text": "今天到沐桥小学上班了，从松棠搬来的东西也跟着开箱。书和日用品摊在一块儿，我得慢慢分。还剩最后两只箱子，课堂材料一只、锅碗一只，谁方便帮我送一下？我住学校南侧的教工住处，生活用品放那边。"
+    },
+    {
+      "record_id": "context01_r0162",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a12",
+      "at": "2025-08-25T10:11:00Z",
+      "parent_record_id": "context01_r0161",
+      "post_id": "context01_r0161",
+      "text": "认胶带就行：蓝带那箱是科学材料，送课堂；红带是锅碗这些，搬去楼上住处。书架也别顺手装在门边，留出进出的位置。"
+    },
+    {
+      "record_id": "context01_r0163",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a12",
+      "at": "2025-08-25T10:45:00Z",
+      "parent_record_id": "context01_r0161",
+      "post_id": "context01_r0161",
+      "text": "霁澜，我替长栖园艺合作社对接这批种植观察材料，收件抬头写“栖浦市沐桥小学”，对吧？你新接的科学课，材料到校就找你交接？"
+    },
+    {
+      "record_id": "context01_r0164",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2025-08-25T11:33:00Z",
+      "parent_record_id": "context01_r0163",
+      "post_id": "context01_r0161",
+      "text": "对，找我。今晚先在沐桥南侧住下，明早去领四年级科学课的材料柜钥匙，有了柜子再安置这些。枝叶那两箱已经交给原校接课的老师了，这回不用再带过来。"
+    },
+    {
+      "record_id": "context01_r0165",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a12",
+      "at": "2025-08-25T14:00:00Z",
+      "parent_record_id": "context01_r0164",
+      "post_id": "context01_r0161",
+      "text": "那纸花盒我就寄栖浦住处。松棠旧屋还留着你这一只，别跟课堂材料一块儿让学生拆了。玻璃杯先放着，等你回来自己拿，那个不急。"
+    },
+    {
+      "record_id": "context01_r0146",
+      "record_type": "post",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2025-05-10T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0146",
+      "text": "旧工房给下学期备的新箱子，标签先留成能改的吧，别直接把学校名印上去。我现在还在松棠枝叶小学上科学课，正在联系栖浦一所学校的岗位，还没正式入职。箱子可以先备着，名字后面再填。"
+    },
+    {
+      "record_id": "context01_r0147",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a12",
+      "at": "2025-05-10T10:11:00Z",
+      "parent_record_id": "context01_r0146",
+      "post_id": "context01_r0146",
+      "text": "用插卡夹吧，幼儿园改班级标签也是这么弄，纸卡抽出来换掉就行。我可以寄几只空夹给你，新的学校名先不写。"
+    },
+    {
+      "record_id": "context01_r0148",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a12",
+      "at": "2025-05-10T10:45:00Z",
+      "parent_record_id": "context01_r0146",
+      "post_id": "context01_r0146",
+      "text": "枝叶这学期还需要那两箱，先留着吧。新箱另外备，旧的等你确认交接再动，眼下上课还要用。"
+    },
+    {
+      "record_id": "context01_r0149",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2025-05-10T11:33:00Z",
+      "parent_record_id": "context01_r0148",
+      "post_id": "context01_r0146",
+      "text": "那两箱我不提前搬。这学期的课照计划上，实验登记也做完再交接。栖浦那边还得等后续手续，没准信之前先把眼前的课上好。"
+    },
+    {
+      "record_id": "context01_r0150",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a12",
+      "at": "2025-05-10T14:00:00Z",
+      "parent_record_id": "context01_r0149",
+      "post_id": "context01_r0146",
+      "text": "那清单我也分开记。旧箱记清哪些盒子要还，新箱先列纸张、尺子和空盒。你的任职信息先不往上填，别让材料清单比手续跑得还快。"
+    },
+    {
+      "record_id": "context01_r0091",
+      "record_type": "post",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2024-05-18T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0091",
+      "text": "给我在松棠市枝叶小学上的科学课补点材料。上学期那两只透明盒漏水，盖子已经裂了，孩子们还惦记着接着做小组观察。谁手头有能反复清洗的空盒？想把这两只换掉，盖子扣得紧就好。"
+    },
+    {
+      "record_id": "context01_r0092",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a12",
+      "at": "2024-05-18T10:11:00Z",
+      "parent_record_id": "context01_r0091",
+      "post_id": "context01_r0091",
+      "text": "霁澜老师，六张新刻度纸我可以带来，按小组分行吗？我还在栖浦应用科技大学读书，这次参加志愿活动一并带过去。要给全班一人一张的话，手头这些可不够。"
+    },
+    {
+      "record_id": "context01_r0093",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a12",
+      "at": "2024-05-18T10:45:00Z",
+      "parent_record_id": "context01_r0091",
+      "post_id": "context01_r0091",
+      "text": "空盒我这儿有，原来留着备用的，没装过肥料。先给你四个，你逐个试试盖子，挑扣得紧的用。"
+    },
+    {
+      "record_id": "context01_r0094",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2024-05-18T11:33:00Z",
+      "parent_record_id": "context01_r0092",
+      "post_id": "context01_r0091",
+      "text": "按组分就行，这批材料这学期先用上。九月我另外报了岭沧市栎叶研习馆三天的教师培训，那边住宿和材料包是短训的安排，这次不用替我多备。"
+    },
+    {
+      "record_id": "context01_r0095",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a12",
+      "at": "2024-05-18T14:00:00Z",
+      "parent_record_id": "context01_r0093",
+      "post_id": "context01_r0091",
+      "text": "盒子先挑着，装材料的大箱子不用重做。上次修过的箱盖还能用，我这回给它换个卡扣就行。"
+    },
+    {
+      "record_id": "context01_r0041",
+      "record_type": "post",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2023-06-18T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0041",
+      "text": "岚汀师范大学的本科读完了，这周离校，先把借来的东西理清：学位袍还同学，科学材料箱送回旧工房。要帮我捎东西的看一眼，这两件去的地方不一样，别一趟全拎走了。"
+    },
+    {
+      "record_id": "context01_r0042",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a12",
+      "at": "2023-06-18T10:11:00Z",
+      "parent_record_id": "context01_r0041",
+      "post_id": "context01_r0041",
+      "text": "你那三本图画书装在哪箱了？翻一下封底，有折枝图书馆条码的就是借出去的那几本，先挑出来，别跟学校课本一起寄走。"
+    },
+    {
+      "record_id": "context01_r0043",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a12",
+      "at": "2023-06-18T10:45:00Z",
+      "parent_record_id": "context01_r0041",
+      "post_id": "context01_r0041",
+      "text": "透明盒先留旧工房吧。我这周末从栖浦来岚汀，过去领一下，下一次志愿活动还要接着用。"
+    },
+    {
+      "record_id": "context01_r0044",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2023-06-18T11:33:00Z",
+      "parent_record_id": "context01_r0042",
+      "post_id": "context01_r0041",
+      "text": "好，我按封底条码挑，图画书不跟课本寄。暑假要给我寄东西就寄松叶巷，我回去整理老房间；2002到2019年一直住那儿，盒子早就堆在床底下了。九月才到松棠市枝叶小学教科学，课堂材料先别往学校发。"
+    },
+    {
+      "record_id": "context01_r0045",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a12",
+      "at": "2023-06-18T14:00:00Z",
+      "parent_record_id": "context01_r0044",
+      "post_id": "context01_r0041",
+      "text": "那科学材料箱我先接着，放工房干燥柜。霁澜，你到枝叶小学报到后再看看要用什么，到时我们确认寄哪一箱，暑假别来回搬了。"
+    },
+    {
+      "record_id": "context01_r0021",
+      "record_type": "post",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2023-03-14T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0021",
+      "text": "岚汀师范大学这边的毕业教学实习还在进行，我要备一节小学科学演示课，想借透明盒和旧尺。手边有旧的就行，不用买；先说说能借什么，免得材料箱装不下。"
+    },
+    {
+      "record_id": "context01_r0022",
+      "record_type": "comment",
+      "author_id": "context01_a01",
+      "host_actor_id": "context01_a12",
+      "at": "2023-03-14T10:11:00Z",
+      "parent_record_id": "context01_r0021",
+      "post_id": "context01_r0021",
+      "text": "旧工房有透明盒，没装过土，可以给你上课用。周五下午来取吧，我先把标签揭掉。"
+    },
+    {
+      "record_id": "context01_r0023",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a12",
+      "at": "2023-03-14T10:45:00Z",
+      "parent_record_id": "context01_r0021",
+      "post_id": "context01_r0021",
+      "text": "我还在栖浦应用科技大学读书，周末做志愿活动会过来。刻度纸能带，尺子手头只有两把，要的话也一起拿过来。"
+    },
+    {
+      "record_id": "context01_r0024",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a12",
+      "at": "2023-03-14T11:33:00Z",
+      "parent_record_id": "context01_r0022",
+      "post_id": "context01_r0021",
+      "text": "那我周五下午过去拿。课上我来把盒子分给各组孩子，先不贴永久的班级名，实习课用完周日还你。"
+    },
+    {
+      "record_id": "context01_r0025",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a12",
+      "at": "2023-03-14T14:00:00Z",
+      "parent_record_id": "context01_r0023",
+      "post_id": "context01_r0021",
+      "text": "刻度纸和尺子先算上。装材料时留神旧箱盖，边缘有个钉头翘起来了，我带锤子过去敲平，免得取东西刮手。"
+    },
+    {
+      "record_id": "context01_r0231",
+      "record_type": "post",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a13",
+      "at": "2026-04-20T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0231",
+      "text": "这周换班跟课程撞在一起了，岚汀公交调度的班还得照常上，笔记只能下班补。芽梧开放学院交通运营本科的课堂录音想整理一遍。沐禾，录音笔这周能借我几天吗？"
+    },
+    {
+      "record_id": "context01_r0232",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a13",
+      "at": "2026-04-20T10:11:00Z",
+      "parent_record_id": "context01_r0231",
+      "post_id": "context01_r0231",
+      "text": "我谷桥开放大学这周的课也要做笔记，不过明天周二就能把笔还了，你后面接着用。我的谷桥课件自己收好，不往你的芽梧文件夹里塞，免得你翻乱。"
+    },
+    {
+      "record_id": "context01_r0233",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a13",
+      "at": "2026-04-20T10:45:00Z",
+      "parent_record_id": "context01_r0231",
+      "post_id": "context01_r0231",
+      "text": "顺便说下，之前送你的书里还夹着我当年备考的便签，想撕就撕，我用不着了。课本你留着用，不用惦记连着那些旧纸条再还我。"
+    },
+    {
+      "record_id": "context01_r0234",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a13",
+      "at": "2026-04-20T11:33:00Z",
+      "parent_record_id": "context01_r0232",
+      "post_id": "context01_r0231",
+      "text": "行，我周三拿，周五还，下班后整理录音正好。课件你留好，课程作业我能自己交，你们帮我腾出录音笔就够啦。"
+    },
+    {
+      "record_id": "context01_r0235",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a13",
+      "at": "2026-04-20T14:00:00Z",
+      "parent_record_id": "context01_r0234",
+      "post_id": "context01_r0231",
+      "text": "还笔时麻烦把袋里那根短数据线也放好，那根是我的。六月离校前我要把它归进个人器材清单，先帮我留着，别当零碎线弄丢了。"
+    },
+    {
+      "record_id": "context01_r0076",
+      "record_type": "post",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a13",
+      "at": "2023-10-28T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0076",
+      "text": "搬旧物的几位先看一眼：我在公交调度这边，这周鱼汊路站临时不停，别照老习惯去那里等。咱们换到旧工房北门碰头吧，抱着东西空等太折腾。"
+    },
+    {
+      "record_id": "context01_r0077",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a13",
+      "at": "2023-10-28T10:11:00Z",
+      "parent_record_id": "context01_r0076",
+      "post_id": "context01_r0076",
+      "text": "木条还在我住的鱼汊路楼下，雨棚没做成，运的还是长木条。我先搬到巷口，再用手推车推去北门，别到站牌下面找我了。"
+    },
+    {
+      "record_id": "context01_r0078",
+      "record_type": "comment",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a13",
+      "at": "2023-10-28T10:45:00Z",
+      "parent_record_id": "context01_r0076",
+      "post_id": "context01_r0076",
+      "text": "我今天只来取披肩盒，午后就回林岚。到北门要是错过集合，就托孟绘帮我代收一下，我不等大家搬木料那趟了。"
+    },
+    {
+      "record_id": "context01_r0079",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a13",
+      "at": "2023-10-28T11:33:00Z",
+      "parent_record_id": "context01_r0078",
+      "post_id": "context01_r0076",
+      "text": "北盈，那你的盒子可以先放面包房，取完好赶回去。长木条下午再运，大家错开点，别全挤在路口。"
+    },
+    {
+      "record_id": "context01_r0080",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a13",
+      "at": "2023-10-28T14:00:00Z",
+      "parent_record_id": "context01_r0077",
+      "post_id": "context01_r0076",
+      "text": "那我先给每个箱子拍一张留底，搬起来也好认。我的道具盒系着黄色带子，和木料包装分开看，别顺手混过去了。"
+    },
+    {
+      "record_id": "context01_r0196",
+      "record_type": "post",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a14",
+      "at": "2025-11-29T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0196",
+      "text": "清书架翻出两袋旧灯巷照片，还有霁澜少年时写来的信。信和照片我想分开寄，私人信别跟着进图书馆展柜。霁澜、见微，分别寄到哪儿，你们再跟我对一下？"
+    },
+    {
+      "record_id": "context01_r0197",
+      "record_type": "comment",
+      "author_id": "context01_a12",
+      "host_actor_id": "context01_a14",
+      "at": "2025-11-29T10:11:00Z",
+      "parent_record_id": "context01_r0196",
+      "post_id": "context01_r0196",
+      "text": "信寄我住处吧。松叶巷那个家我从2002年到2019年一直住着，这些信就是那时写的。小学、初中写的那些小观察记录，我还想自己留着，别跟照片一起寄走了。"
+    },
+    {
+      "record_id": "context01_r0198",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a14",
+      "at": "2025-11-29T10:45:00Z",
+      "parent_record_id": "context01_r0197",
+      "post_id": "context01_r0196",
+      "text": "信封都还在，上面写的是松棠市松叶巷，年份多在2007到2016。我不拆散，完整信封连里面的信一起给你寄过去，旧灯巷的照片另外寄给见微。"
+    },
+    {
+      "record_id": "context01_r0199",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a14",
+      "at": "2025-11-29T11:33:00Z",
+      "parent_record_id": "context01_r0196",
+      "post_id": "context01_r0196",
+      "text": "旧灯巷那两袋里，能不能帮我看看有没有院门前那张？我2010年搬走时拍过一张，不确定在不在这批里。要是找着了，先拍个预览给我看看就好，原件不用急着寄。"
+    },
+    {
+      "record_id": "context01_r0200",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a14",
+      "at": "2025-11-29T14:00:00Z",
+      "parent_record_id": "context01_r0198",
+      "post_id": "context01_r0196",
+      "text": "照片麻烦先确认当事人愿不愿公开，图书馆只收同意公开的院子照片。霁澜的私人信就单寄给她，别装进展览资料袋；我收到照片后再另编号。"
+    },
+    {
+      "record_id": "context01_r0061",
+      "record_type": "post",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a14",
+      "at": "2023-08-06T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0061",
+      "text": "见微，补一下上回那袋照片的地点：全是澄岑市城东旧灯巷拍的。最近街面整修，我想再补拍原来院门的颜色。写展签时带上澄岑市吧，省得和另一条同名巷弄混。"
+    },
+    {
+      "record_id": "context01_r0062",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a14",
+      "at": "2023-08-06T10:11:00Z",
+      "parent_record_id": "context01_r0061",
+      "post_id": "context01_r0061",
+      "text": "正等这句。照片袋上写着你和沐禾的名字，城市那一格还空着。我把展签地点补成“澄岑市城东旧灯巷”，这袋就能对上了。"
+    },
+    {
+      "record_id": "context01_r0063",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a14",
+      "at": "2023-08-06T10:45:00Z",
+      "parent_record_id": "context01_r0061",
+      "post_id": "context01_r0061",
+      "text": "去的时候帮我留一张旧房外墙吧？我家以前卧室朝晾衣场，窗框下面有一道补砖，就那扇窗。现在的住户屋里别拍，我想留的是外头这一面。"
+    },
+    {
+      "record_id": "context01_r0064",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a14",
+      "at": "2023-08-06T11:33:00Z",
+      "parent_record_id": "context01_r0063",
+      "post_id": "context01_r0061",
+      "text": "记得，朝晾衣场那扇窗。我就在公共巷道拍外墙，不往屋里取景。拍好和整修前后的门牌照片一起寄过去。"
+    },
+    {
+      "record_id": "context01_r0065",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a14",
+      "at": "2023-08-06T14:00:00Z",
+      "parent_record_id": "context01_r0062",
+      "post_id": "context01_r0061",
+      "text": "那我把街面新照片排在老院照旁边，年份按每张实际拍摄时间留着。整修后的外墙也标清楚，免得并排放了，又被当成原来的模样。"
+    },
+    {
+      "record_id": "context01_r0241",
+      "record_type": "post",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a15",
+      "at": "2026-08-16T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0241",
+      "text": "借物地址要换啦：我六月从栖浦应用科技大学本科毕业，这个月已经搬到岚汀，在岚汀市河汐检测中心做水质检测实验室技术员。借来的那根短数据线还在我这儿，录音笔现在谁拿着？我寄到哪儿方便？之后帮材料箱的时间也得重新约一下了。"
+    },
+    {
+      "record_id": "context01_r0242",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a15",
+      "at": "2026-08-16T10:11:00Z",
+      "parent_record_id": "context01_r0241",
+      "post_id": "context01_r0241",
+      "text": "录音笔在我这儿。线就寄岚汀旧工房吧，和检测中心的器材分开放，别顺手收进那边的器材柜了。"
+    },
+    {
+      "record_id": "context01_r0243",
+      "record_type": "comment",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a15",
+      "at": "2026-08-16T10:45:00Z",
+      "parent_record_id": "context01_r0241",
+      "post_id": "context01_r0241",
+      "text": "你大学实践那阵留的空瓶还在工具库。现在工作排班不一样了，先说你哪天有空，再过来拿，免得白跑。"
+    },
+    {
+      "record_id": "context01_r0244",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a15",
+      "at": "2026-08-16T11:33:00Z",
+      "parent_record_id": "context01_r0243",
+      "post_id": "context01_r0241",
+      "text": "好，先帮我留着。我现在白天按河汐实验室的班表走，接样和做水质检测，不用照学生课表约我啦。周末科学材料箱那边还可以帮，取瓶时间我看完排班再和你定。"
+    },
+    {
+      "record_id": "context01_r0245",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a15",
+      "at": "2026-08-16T14:00:00Z",
+      "parent_record_id": "context01_r0242",
+      "post_id": "context01_r0241",
+      "text": "那借物簿里也不再记“大学宿舍收”了。数据线收到我会放旧工房干燥柜，祁满寄出时跟贺徊说一声，笔和线就能接上了。"
+    },
+    {
+      "record_id": "context01_r0156",
+      "record_type": "post",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a15",
+      "at": "2025-05-28T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0156",
+      "text": "我们栖浦应用科技大学环境检测本科这次课程实践，要借仪器做个使用演示。我先备上样品空瓶和笔记本，之衡、沐禾，配件还有什么要带的？演示仪器到哪儿领？"
+    },
+    {
+      "record_id": "context01_r0157",
+      "record_type": "comment",
+      "author_id": "context01_a07",
+      "host_actor_id": "context01_a15",
+      "at": "2025-05-28T10:11:00Z",
+      "parent_record_id": "context01_r0156",
+      "post_id": "context01_r0156",
+      "text": "样机芦岸提供，这次借栖浦工具库做演示场地，到那里碰头就行。项目背景我来讲，维护步骤让沐禾演示。"
+    },
+    {
+      "record_id": "context01_r0158",
+      "record_type": "comment",
+      "author_id": "context01_a03",
+      "host_actor_id": "context01_a15",
+      "at": "2025-05-28T10:45:00Z",
+      "parent_record_id": "context01_r0156",
+      "post_id": "context01_r0156",
+      "text": "配件先别从去晴栈现场的备件里拿，那批不要拆包。我给你们演示只用已经隔离的样机，到了我们先对清楚是哪台。"
+    },
+    {
+      "record_id": "context01_r0159",
+      "record_type": "comment",
+      "author_id": "context01_a15",
+      "host_actor_id": "context01_a15",
+      "at": "2025-05-28T11:33:00Z",
+      "parent_record_id": "context01_r0157",
+      "post_id": "context01_r0156",
+      "text": "明白，去栖浦工具库找你们。我和两位同学来，演示完样机留在库里。贺徊那支录音笔我周日还。"
+    },
+    {
+      "record_id": "context01_r0160",
+      "record_type": "comment",
+      "author_id": "context01_a02",
+      "host_actor_id": "context01_a15",
+      "at": "2025-05-28T14:00:00Z",
+      "parent_record_id": "context01_r0159",
+      "post_id": "context01_r0156",
+      "text": "你们记笔记的话，我从旧工房带几块薄板过去，垫着本子写。用完我再收回来，别顺手搁在设备开关旁边就忘了。"
+    },
+    {
+      "record_id": "context01_r0291",
+      "record_type": "post",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a16",
+      "at": "2026-11-15T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0291",
+      "text": "小幅插画折页印好了，寄给朋友的份数想赶紧分完。搬到栖浦同街区更小的住处以后，摊着这些真占地方。大家核一下地址，有变化的跟我说一声，借来的防尘套也趁这次寄还。展览不再另加大画册了。"
+    },
+    {
+      "record_id": "context01_r0292",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a16",
+      "at": "2026-11-15T10:11:00Z",
+      "parent_record_id": "context01_r0291",
+      "post_id": "context01_r0291",
+      "text": "给我留一份，寄淡屿郁笺里12号工作间。折页单独包吧，别跟家具装一箱。我修复台上还摆着柜门，薄纸不能跟着往上蜡那块摊。"
+    },
+    {
+      "record_id": "context01_r0293",
+      "record_type": "comment",
+      "author_id": "context01_a18",
+      "host_actor_id": "context01_a16",
+      "at": "2026-11-15T10:45:00Z",
+      "parent_record_id": "context01_r0291",
+      "post_id": "context01_r0291",
+      "text": "防尘套寄我这儿，淡屿郁笺里14号改衣铺，门牌记14号哈。那个套子是我铺里缝的。待改的衣服和砚声的家具包裹也各签各的，别顺手合在一起。"
+    },
+    {
+      "record_id": "context01_r0294",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a16",
+      "at": "2026-11-15T11:33:00Z",
+      "parent_record_id": "context01_r0293",
+      "post_id": "context01_r0291",
+      "text": "记好了，给砚声的折页写郁笺里12号，你的防尘套写14号，我分开标。套子已经洗干净了。还有，我只是换了栖浦本地的住处，旧画架仍能照原来约好的借出去。"
+    },
+    {
+      "record_id": "context01_r0295",
+      "record_type": "comment",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a16",
+      "at": "2026-11-15T14:00:00Z",
+      "parent_record_id": "context01_r0294",
+      "post_id": "context01_r0291",
+      "text": "我这份先放孟绘店里吧。林岚这周义齿制作排期满，我来岚汀取盒子的时候再一起拿，不用专门寄我这份。"
+    },
+    {
+      "record_id": "context01_r0221",
+      "record_type": "post",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a16",
+      "at": "2026-04-13T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0221",
+      "text": "自己接插画稿，这次又筹个小幅插画展，预算有点算不过来了。大开本先取消，改成折页和小画，印数也收一收。砚声，展架能跟着改成放折页的尺寸吗？要两只，轻一点的就好。"
+    },
+    {
+      "record_id": "context01_r0222",
+      "record_type": "comment",
+      "author_id": "context01_a08",
+      "host_actor_id": "context01_a16",
+      "at": "2026-04-13T10:11:00Z",
+      "parent_record_id": "context01_r0221",
+      "post_id": "context01_r0221",
+      "text": "能做。我淡屿工作室这边有些余木，可以拿来做小展架。你把尺寸给我，我按木料和实际工时报价，这次展的东西单独算一单。"
+    },
+    {
+      "record_id": "context01_r0223",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a16",
+      "at": "2026-04-13T10:45:00Z",
+      "parent_record_id": "context01_r0221",
+      "post_id": "context01_r0221",
+      "text": "背景要用影像的话，我那段旧工房短片可以借你，现成的就能用。我最近在桥匠的剪辑排得紧，咱们也别为这个重新拍了。"
+    },
+    {
+      "record_id": "context01_r0224",
+      "record_type": "comment",
+      "author_id": "context01_a16",
+      "host_actor_id": "context01_a16",
+      "at": "2026-04-13T11:33:00Z",
+      "parent_record_id": "context01_r0222",
+      "post_id": "context01_r0221",
+      "text": "好，就先报这两只小架子的价。叶珂那段现成短片也用上，现场大幅手绘撤掉。手腕不舒服的时候我就停，延期也不靠熬通宵补回来。"
+    },
+    {
+      "record_id": "context01_r0225",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a16",
+      "at": "2026-04-13T14:00:00Z",
+      "parent_record_id": "context01_r0224",
+      "post_id": "context01_r0221",
+      "text": "那按这个版本把展品尺寸和折页数量给我就行。图书馆能留一张小桌，两只架子按这个位置安排，临时再加一整面柜子可放不下了。"
+    },
+    {
+      "record_id": "context01_r0316",
+      "record_type": "post",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2026-11-30T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0316",
+      "text": "今晚还得去明湾接前台夜班，涟桐梧榛街家里要送新窗帘，我没法一直守着。照野，能帮我先收一下吗？得提前把住家钥匙给你，免得你到了门口还等我。家里这串我跟店里的钥匙分开放。"
+    },
+    {
+      "record_id": "context01_r0317",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a17",
+      "at": "2026-11-30T10:11:00Z",
+      "parent_record_id": "context01_r0316",
+      "post_id": "context01_r0316",
+      "text": "晚禾这周明湾的夜班没变，今晚前台还是你来接。我提前十分钟到柜台，咱们到时交班。私人钥匙先放你自己的包里，店里的备用钥匙还按交班账管。"
+    },
+    {
+      "record_id": "context01_r0318",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2026-11-30T10:45:00Z",
+      "parent_record_id": "context01_r0316",
+      "post_id": "context01_r0316",
+      "text": "能收，我今晚就在涟桐剪声音，去你梧榛街家里一趟方便。钥匙我单独拿，不塞录音箱。收完窗帘，钥匙放回屋内约好的盒子。"
+    },
+    {
+      "record_id": "context01_r0319",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2026-11-30T11:33:00Z",
+      "parent_record_id": "context01_r0318",
+      "post_id": "context01_r0316",
+      "text": "好，下午把梧榛街的住家钥匙交给你。先说清楚位置：窗帘挂我卧室，闻溪的饭盒在厨房。晚上我照常去明湾前台跟青瓷交班，家里这趟就麻烦你了。"
+    },
+    {
+      "record_id": "context01_r0320",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a17",
+      "at": "2026-11-30T14:00:00Z",
+      "parent_record_id": "context01_r0319",
+      "post_id": "context01_r0316",
+      "text": "饭盒先放厨房吧，我下次到涟桐再拿。今晚你就安心在明湾前台，别为这点事跑出来；照野收完窗帘也忙自己的，不用再多等我一趟。"
+    },
+    {
+      "record_id": "context01_r0246",
+      "record_type": "post",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2026-08-22T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0246",
+      "text": "明湾夜班这套新工作服袖口太长，想跟同事一起改一下，是交店里还是交公司？我前台夜班还照常上，总拖着袖子不方便，又没敢自己剪，怕改完跟大家穿得不一样。"
+    },
+    {
+      "record_id": "context01_r0247",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a17",
+      "at": "2026-08-22T10:11:00Z",
+      "parent_record_id": "context01_r0246",
+      "post_id": "context01_r0246",
+      "text": "交明湾店里值班室就好，我统一送改。这批是涟桐市晚禾旅宿管理有限公司一起订的，夜班名单里有你，泊川不用另外往公司送。"
+    },
+    {
+      "record_id": "context01_r0248",
+      "record_type": "comment",
+      "author_id": "context01_a18",
+      "host_actor_id": "context01_a17",
+      "at": "2026-08-22T10:45:00Z",
+      "parent_record_id": "context01_r0246",
+      "post_id": "context01_r0246",
+      "text": "晚禾这批改袖口是我这边接的。麻烦每件衣服都夹张纸，写本人确认要折进去多少，别只留个大号中号，我没法照那个下剪刀。"
+    },
+    {
+      "record_id": "context01_r0249",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2026-08-22T11:33:00Z",
+      "parent_record_id": "context01_r0247",
+      "post_id": "context01_r0246",
+      "text": "好，那我交值班室。内袋纸卡已经写了林泊川，袖口短一指宽就够。周四还得穿着上前台夜班，能不能先给我留一件备用？别一下全收走。"
+    },
+    {
+      "record_id": "context01_r0250",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2026-08-22T14:00:00Z",
+      "parent_record_id": "context01_r0248",
+      "post_id": "context01_r0246",
+      "text": "我去淡屿办录音的事，可以顺路把衣服带到你改衣铺。折多少还是让穿的人写好；公司尺码表不用加我，我只是帮带，没在晚禾上班。"
+    },
+    {
+      "record_id": "context01_r0206",
+      "record_type": "post",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2026-02-14T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0206",
+      "text": "今天五十整。想傍晚跟老朋友吃顿饭，吃完回家休息，就这样过挺好。青瓷，提前拜托你协调的明湾前台夜班，已经记到排班表上了吧？我确认一下，好安心出门吃饭。"
+    },
+    {
+      "record_id": "context01_r0207",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a17",
+      "at": "2026-02-14T10:11:00Z",
+      "parent_record_id": "context01_r0206",
+      "post_id": "context01_r0206",
+      "text": "记上了，2月14日这班已经替你调好。今天放心去吃饭，不用再来店里补签临时纸，下一班照常回来做前台就行。生日快乐。"
+    },
+    {
+      "record_id": "context01_r0208",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2026-02-14T10:45:00Z",
+      "parent_record_id": "context01_r0206",
+      "post_id": "context01_r0206",
+      "text": "我在涟桐，可以早点过去留四个位子，你到点来坐下吃就成。不往远处安排活动了，饭后我把你送回梧榛街。"
+    },
+    {
+      "record_id": "context01_r0209",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2026-02-14T11:33:00Z",
+      "parent_record_id": "context01_r0208",
+      "post_id": "context01_r0206",
+      "text": "四个位子就挺好。五十岁吃顿热饭，主持、舞台都省省啊。答应还的那根录音线，我睡醒后也带上，省得又惦记一回。"
+    },
+    {
+      "record_id": "context01_r0210",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a17",
+      "at": "2026-02-14T14:00:00Z",
+      "parent_record_id": "context01_r0209",
+      "post_id": "context01_r0206",
+      "text": "那我带一小份你爱吃的家常菜过去。保温盒用完就放你家，休息日好好歇着，别专门跑来还盒子。"
+    },
+    {
+      "record_id": "context01_r0171",
+      "record_type": "post",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2025-09-26T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0171",
+      "text": "今天从客栈的临时住处搬出来了，床品和锅具已送到梧榛街租房。还差折叠桌、窗帘杆这两样，谁能帮忙送一趟？我晚上照常上夜班，想先把睡觉的地方收拾出来。"
+    },
+    {
+      "record_id": "context01_r0172",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a17",
+      "at": "2025-09-26T10:11:00Z",
+      "parent_record_id": "context01_r0171",
+      "post_id": "context01_r0171",
+      "text": "梧榛街的租房在涟桐市，送东西别跑岔了。我下班后能开门等着。泊川，租房钥匙别跟明湾值班室那把混放，两边的锁不一样。"
+    },
+    {
+      "record_id": "context01_r0173",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2025-09-26T10:45:00Z",
+      "parent_record_id": "context01_r0171",
+      "post_id": "context01_r0171",
+      "text": "桌子我来送。我也住涟桐，下午录完音开车带过去。就是楼梯拐角得把桌子竖起来抬，先别临时再加大柜子了。"
+    },
+    {
+      "record_id": "context01_r0174",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2025-09-26T11:33:00Z",
+      "parent_record_id": "context01_r0173",
+      "post_id": "context01_r0171",
+      "text": "好，大件先就这张桌子。放我卧室靠窗，厨房先留小锅。客栈临时床位已经收拾好了，今晚下夜班就回梧榛街睡。"
+    },
+    {
+      "record_id": "context01_r0175",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a17",
+      "at": "2025-09-26T14:00:00Z",
+      "parent_record_id": "context01_r0174",
+      "post_id": "context01_r0171",
+      "text": "那饭盒让照野顺路带过去，我就不往临时宿舍寄了。里头的饭已经装好，你下夜班睡醒热一下再吃，先把觉睡够。"
+    },
+    {
+      "record_id": "context01_r0136",
+      "record_type": "post",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2025-04-15T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0136",
+      "text": "开始在明湾做夜班前台，今晚要自己接一段了。入住、交班账和备用钥匙一项项来，先问青瓷：旧钥匙袋收在哪一层？袋上的标号有点容易看串，我想先核清楚。"
+    },
+    {
+      "record_id": "context01_r0137",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a17",
+      "at": "2025-04-15T10:11:00Z",
+      "parent_record_id": "context01_r0136",
+      "post_id": "context01_r0136",
+      "text": "纸质交班账在柜台下面第一层，旧钥匙袋暂时放在抽屉右边。标签明早我统一换新的，你今晚先照编号核。"
+    },
+    {
+      "record_id": "context01_r0138",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a17",
+      "at": "2025-04-15T10:45:00Z",
+      "parent_record_id": "context01_r0136",
+      "post_id": "context01_r0136",
+      "text": "今晚先顾柜台，饭盒不用半夜洗出来。明早下班放值班室就行，我白天过去拿。"
+    },
+    {
+      "record_id": "context01_r0139",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2025-04-15T11:33:00Z",
+      "parent_record_id": "context01_r0137",
+      "post_id": "context01_r0136",
+      "text": "在右边找到了。我先一袋一袋核编号，明早按交接表交给你。临时来访的人就不让代拿了，省得交接时还得追着问。"
+    },
+    {
+      "record_id": "context01_r0140",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2025-04-15T14:00:00Z",
+      "parent_record_id": "context01_r0139",
+      "post_id": "context01_r0136",
+      "text": "那我录门厅的时间再往后挪，等你这一轮夜班流程顺下来再说。今晚不用特意给我开门，先把交接忙好。"
+    },
+    {
+      "record_id": "context01_r0116",
+      "record_type": "post",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2024-11-17T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0116",
+      "text": "早餐摊收了。膝伤以后试了三个月，还是站不久。接下来把借的炉架、空筐、小秤逐件还回去，东西是谁的再帮我认一遍，别全混给同一个人。旧账本里夹的东西也得挑出来，清摊时不能一把都扔了。"
+    },
+    {
+      "record_id": "context01_r0117",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a17",
+      "at": "2024-11-17T10:11:00Z",
+      "parent_record_id": "context01_r0116",
+      "post_id": "context01_r0116",
+      "text": "炉架和六只折叠筐都是餐厅的，我来取。小秤另放，那个不是我的。到时候我在门口把油渍擦干净再搬进去。"
+    },
+    {
+      "record_id": "context01_r0118",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2024-11-17T10:45:00Z",
+      "parent_record_id": "context01_r0116",
+      "post_id": "context01_r0116",
+      "text": "账本里夹的那张是2018年槐川职业技术学院的成人专科课表，还有2021年你毕业时咱俩的合影。都先拿出来，那可别跟摊位记账的废纸一起扔了。"
+    },
+    {
+      "record_id": "context01_r0119",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a17",
+      "at": "2024-11-17T11:33:00Z",
+      "parent_record_id": "context01_r0116",
+      "post_id": "context01_r0116",
+      "text": "我现在在涟桐明湾客栈带夜班，以后如果招前台，我先问问你有没有意向。今天就是先提一嘴，真有招聘消息再联系，你不用赶着过来。"
+    },
+    {
+      "record_id": "context01_r0120",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2024-11-17T14:00:00Z",
+      "parent_record_id": "context01_r0118",
+      "post_id": "context01_r0116",
+      "text": "认出来了，那张是我2021年成人专科毕业的照片，先收好。炉架和筐等闻溪来拿，小秤另还孟绘，不混着装。我先把借物清一清，找工作的事等腿方便些再谈。"
+    },
+    {
+      "record_id": "context01_r0086",
+      "record_type": "post",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2024-04-07T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0086",
+      "text": "膝盖伤了以后，长途已经停跑，梢河的车钥匙也交回去了。趁这阵子理理家里的驾驶用品。闻溪，你那辆小推车还在我家，过道被它占着，方便找人来拿走吗？"
+    },
+    {
+      "record_id": "context01_r0087",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a17",
+      "at": "2024-04-07T10:11:00Z",
+      "parent_record_id": "context01_r0086",
+      "post_id": "context01_r0086",
+      "text": "那辆是餐厅的，我来找人一起取。早班结束我带饭过去，你别为了腾过道自己先搬啊，抬车的事用不着你。"
+    },
+    {
+      "record_id": "context01_r0088",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a17",
+      "at": "2024-04-07T10:45:00Z",
+      "parent_record_id": "context01_r0086",
+      "post_id": "context01_r0086",
+      "text": "我从涟桐过去看你时，把那几袋待分的旧单据也帮你挪到桌上。你坐着慢慢认，哪些要留、哪些拿去整理，认过了再动。"
+    },
+    {
+      "record_id": "context01_r0089",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2024-04-07T11:33:00Z",
+      "parent_record_id": "context01_r0087",
+      "post_id": "context01_r0086",
+      "text": "行，我不抬。工具箱先给我留着，空矿泉水箱可以一起带走。旧运输单据别当废纸清了，里面夹过上课用的小本子，得翻一遍。"
+    },
+    {
+      "record_id": "context01_r0090",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2024-04-07T14:00:00Z",
+      "parent_record_id": "context01_r0088",
+      "post_id": "context01_r0086",
+      "text": "青瓷，你去之前也跟闻溪对一下时间？我去岚汀录音那趟能开小车帮她把推车运走，你们正好腾桌子理单据。到了门口我打电话，泊川别下楼等。"
+    },
+    {
+      "record_id": "context01_r0051",
+      "record_type": "post",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2023-07-16T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0051",
+      "text": "闻溪，翻青枫路老院的旧照片，看到一只铁盘，想照着尺寸给你找找。我从1982住到1992的那个院子，照片还真派上用场了。照野，你那里还留着这张的底吗？"
+    },
+    {
+      "record_id": "context01_r0052",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2023-07-16T10:11:00Z",
+      "parent_record_id": "context01_r0051",
+      "post_id": "context01_r0051",
+      "text": "沙榆市青枫路球场旁那个院门，门边铁环我认得。小时候你带我去球场的事都想起来了，我的小学也在这条路上。"
+    },
+    {
+      "record_id": "context01_r0053",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a17",
+      "at": "2023-07-16T10:45:00Z",
+      "parent_record_id": "context01_r0051",
+      "post_id": "context01_r0051",
+      "text": "先别照这只大盘的尺寸找，太宽啦。餐厅要的是能叠起来的圆盘，我想比照的是它那个卷边样子，大小还得缩一圈。"
+    },
+    {
+      "record_id": "context01_r0054",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2023-07-16T11:33:00Z",
+      "parent_record_id": "context01_r0052",
+      "post_id": "context01_r0051",
+      "text": "没认错，就是这个门。我在那儿住的十年，一直用同一张矮桌吃饭。等回岚汀，我先翻翻家里的旧箱子，路上就不替闻溪乱买了。"
+    },
+    {
+      "record_id": "context01_r0055",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2023-07-16T14:00:00Z",
+      "parent_record_id": "context01_r0053",
+      "post_id": "context01_r0051",
+      "text": "那我把铁盘那块放大，给你比卷边。家里还留着青枫路球场那张底片的翻拍，复印一张给你。路牌上那几处污点就留着，不把它修成字。"
+    },
+    {
+      "record_id": "context01_r0026",
+      "record_type": "post",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2023-03-15T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0026",
+      "text": "我这周还跑梢河物流的长途车，回岚汀时能捎折叠空筐。闻溪，餐厅那边几只要拿回？先报个数，车上没法临时加大件。"
+    },
+    {
+      "record_id": "context01_r0027",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a17",
+      "at": "2023-03-15T10:11:00Z",
+      "parent_record_id": "context01_r0026",
+      "post_id": "context01_r0026",
+      "text": "绒叶邻里餐厅的六只折叠周转筐，都是空的。早班结束前后门有人开，能赶上这个时间就从后门送过来。"
+    },
+    {
+      "record_id": "context01_r0028",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a17",
+      "at": "2023-03-15T10:45:00Z",
+      "parent_record_id": "context01_r0026",
+      "post_id": "context01_r0026",
+      "text": "补一句，我借的那只蓝色录音箱先留我这里，不算闻溪那六只餐厅筐，别一起点进去了。"
+    },
+    {
+      "record_id": "context01_r0029",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a17",
+      "at": "2023-03-15T11:33:00Z",
+      "parent_record_id": "context01_r0027",
+      "post_id": "context01_r0026",
+      "text": "六只叠起来能放。那我先按运输排程走，到岚汀前给你留消息，咱们再对一下后门的时间。"
+    },
+    {
+      "record_id": "context01_r0030",
+      "record_type": "comment",
+      "author_id": "context01_a11",
+      "host_actor_id": "context01_a17",
+      "at": "2023-03-15T14:00:00Z",
+      "parent_record_id": "context01_r0029",
+      "post_id": "context01_r0026",
+      "text": "行，筐送到后门就好。我给你留一盒饭，太晚了就放保温柜里。泊川，别光记着卸筐，把饭忘了拿。"
+    },
+    {
+      "record_id": "context01_r0276",
+      "record_type": "post",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a19",
+      "at": "2026-09-28T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0276",
+      "text": "蓬绒动物医院这批寄养登记纸换版，想把照片和现有授权页一起归档，有没有顺手的分装办法？我还照常做门诊，每班不能花很久找散页。先试十份吧，好找好收再往下做。"
+    },
+    {
+      "record_id": "context01_r0277",
+      "record_type": "comment",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a19",
+      "at": "2026-09-28T10:11:00Z",
+      "parent_record_id": "context01_r0276",
+      "post_id": "context01_r0276",
+      "text": "我们义齿制作间是按项目装透明袋，一袋里的单子放一块儿，名字不写在容易掉的外贴纸上。我带点干净样袋给你，先试试照片加授权页放不放得下，尺寸合适了再说。"
+    },
+    {
+      "record_id": "context01_r0278",
+      "record_type": "comment",
+      "author_id": "context01_a05",
+      "host_actor_id": "context01_a19",
+      "at": "2026-09-28T10:45:00Z",
+      "parent_record_id": "context01_r0276",
+      "post_id": "context01_r0276",
+      "text": "面包房留着那几张分类卡纸，你这回还用吗？就是募毛巾时用的。要是医院改分袋，我就拿回去还图书馆，先留着，不自己清掉。"
+    },
+    {
+      "record_id": "context01_r0279",
+      "record_type": "comment",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a19",
+      "at": "2026-09-28T11:33:00Z",
+      "parent_record_id": "context01_r0277",
+      "post_id": "context01_r0276",
+      "text": "带几个样袋来就好，我先拿十份已经同意留档的日常寄养记录试装。新旧纸上都有日期，放进去还能看清就好。门诊登记照现在的流程做，先把照片和授权页这摊散纸理顺。"
+    },
+    {
+      "record_id": "context01_r0280",
+      "record_type": "comment",
+      "author_id": "context01_a14",
+      "host_actor_id": "context01_a19",
+      "at": "2026-09-28T14:00:00Z",
+      "parent_record_id": "context01_r0279",
+      "post_id": "context01_r0276",
+      "text": "先定一种标签大小吧，我能帮忙裁。整理幼儿园借物表时常碰上漏日期，标签上给日期留个位置会省心些。来诊人的信息那几栏我就留空，等你们自己填。"
+    },
+    {
+      "record_id": "context01_r0151",
+      "record_type": "post",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a19",
+      "at": "2025-05-17T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0151",
+      "text": "蓬绒动物医院的储藏间想重新理一下，毛巾和登记纸分柜放。旧柜子现在门卡着，想约人先来量一量，再决定怎么修；暂时留在储藏间，不往病房搬。谁方便带尺子过来看看？"
+    },
+    {
+      "record_id": "context01_r0152",
+      "record_type": "comment",
+      "author_id": "context01_a04",
+      "host_actor_id": "context01_a19",
+      "at": "2025-05-17T10:11:00Z",
+      "parent_record_id": "context01_r0151",
+      "post_id": "context01_r0151",
+      "text": "柜内要拍照的话，叶珂还可以拿我那盏台灯去。先跟我对一下什么时候还，我月底制作间赶工，得在那之前还回林岚。"
+    },
+    {
+      "record_id": "context01_r0153",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a19",
+      "at": "2025-05-17T10:45:00Z",
+      "parent_record_id": "context01_r0151",
+      "post_id": "context01_r0151",
+      "text": "我下班从桥匠剪辑室过去，柜内结构我来拍。你们先把来诊人的资料收开，镜头就对着空柜子，不带那些登记内容。"
+    },
+    {
+      "record_id": "context01_r0154",
+      "record_type": "comment",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a19",
+      "at": "2025-05-17T11:33:00Z",
+      "parent_record_id": "context01_r0152",
+      "post_id": "context01_r0151",
+      "text": "好，先对好还灯的日子。右门下缘磨地了，借光正好看那一处；抽屉还能拉。毛巾先装封口袋，不靠柜门撑着放。"
+    },
+    {
+      "record_id": "context01_r0155",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a19",
+      "at": "2025-05-17T14:00:00Z",
+      "parent_record_id": "context01_r0153",
+      "post_id": "context01_r0151",
+      "text": "你拍柜内结构时帮我看看能不能加隔板。图书馆整理出几块多余的，量好尺寸、合适再送去放登记纸；不合适就算了，别让砚声为了这几块板特地改柜子。"
+    },
+    {
+      "record_id": "context01_r0036",
+      "record_type": "post",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a19",
+      "at": "2023-03-18T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0036",
+      "text": "蓬绒动物医院缺些旧毛巾，清洁后用得上。手头有的先说一下数量，咱们对好再送。叶珂也答应这周末来拍动物照片，能不能领养还是按院内现有流程来。"
+    },
+    {
+      "record_id": "context01_r0037",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a19",
+      "at": "2023-03-18T10:11:00Z",
+      "parent_record_id": "context01_r0036",
+      "post_id": "context01_r0036",
+      "text": "明天下午我能带相机来，你帮我挑个安静点的时段？先拍两只吧，别一下都抱到走廊上。"
+    },
+    {
+      "record_id": "context01_r0038",
+      "record_type": "comment",
+      "author_id": "context01_a13",
+      "host_actor_id": "context01_a19",
+      "at": "2023-03-18T10:45:00Z",
+      "parent_record_id": "context01_r0036",
+      "post_id": "context01_r0036",
+      "text": "我能送两袋洗净的毛巾，这个量行吗？今晚公交调度晚班结束后可以送到医院门口，没打包的散布就不带了。"
+    },
+    {
+      "record_id": "context01_r0039",
+      "record_type": "comment",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a19",
+      "at": "2023-03-18T11:33:00Z",
+      "parent_record_id": "context01_r0037",
+      "post_id": "context01_r0036",
+      "text": "明天下午可以，先把这两只平时的状态拍清楚就好，照片配字不用写捐赠者姓名。顺便说一声，毛巾到了直接交前台。"
+    },
+    {
+      "record_id": "context01_r0040",
+      "record_type": "comment",
+      "author_id": "context01_a06",
+      "host_actor_id": "context01_a19",
+      "at": "2023-03-18T14:00:00Z",
+      "parent_record_id": "context01_r0038",
+      "post_id": "context01_r0036",
+      "text": "两袋的话，可以按大小分一下。我这边折枝图书馆有剪剩的卡纸，能做毛巾尺寸分类牌，今天送到折枝旧工房。贺徊，你顺路一起捎过去吧。"
+    },
+    {
+      "record_id": "context01_r0296",
+      "record_type": "post",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a20",
+      "at": "2026-11-22T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0296",
+      "text": "家常饭短片的补录和音频后期都收完了，声音这次署我自己的名字：崔照野。放映前想去岚汀旧工房，用小音箱实际听一遍，老戴耳机怕漏杂音。谁方便带副耳机来对照听？字幕和署名也最后核一下。"
+    },
+    {
+      "record_id": "context01_r0297",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a20",
+      "at": "2026-11-22T10:11:00Z",
+      "parent_record_id": "context01_r0296",
+      "post_id": "context01_r0296",
+      "text": "我今晚把文件带到工房。画面已经定了，长度就按这一版，剩下只留一轮声音和错字修订。新镜头这回不加了，咱们听完把该改的位置记齐。"
+    },
+    {
+      "record_id": "context01_r0298",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a20",
+      "at": "2026-11-22T10:45:00Z",
+      "parent_record_id": "context01_r0296",
+      "post_id": "context01_r0296",
+      "text": "门厅那段声音，当时是拿到同意才采的，片尾致谢写“明湾客栈”就行。我当时负责协调，夜班同事不用挨个列名字。"
+    },
+    {
+      "record_id": "context01_r0299",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a20",
+      "at": "2026-11-22T11:33:00Z",
+      "parent_record_id": "context01_r0297",
+      "post_id": "context01_r0296",
+      "text": "行，今晚我查声音，你查字幕，听完把这一轮改完。泊川借的那根线已经还了，工房里不用再翻。谁的耳机听完谁带回去，别混进设备里。"
+    },
+    {
+      "record_id": "context01_r0300",
+      "record_type": "comment",
+      "author_id": "context01_a19",
+      "host_actor_id": "context01_a20",
+      "at": "2026-11-22T14:00:00Z",
+      "parent_record_id": "context01_r0299",
+      "post_id": "context01_r0296",
+      "text": "耳机罩我能带，两只干净的，门诊下班后过去。我只能试听前半段，后面的修改点麻烦叶珂接着记一下。"
+    },
+    {
+      "record_id": "context01_r0236",
+      "record_type": "post",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a20",
+      "at": "2026-04-26T10:00:00Z",
+      "parent_record_id": null,
+      "post_id": "context01_r0236",
+      "text": "想给自己接的音频后期和采集活补一点夜里的环境声，住在涟桐就先从街道录起，还想收关门和远处脚步的声音。泊川、青瓷，你们工作的明湾门厅哪段时间方便？我不进客房，避开你们忙的时候。"
+    },
+    {
+      "record_id": "context01_r0237",
+      "record_type": "comment",
+      "author_id": "context01_a17",
+      "host_actor_id": "context01_a20",
+      "at": "2026-04-26T10:11:00Z",
+      "parent_record_id": "context01_r0236",
+      "post_id": "context01_r0236",
+      "text": "我今晚在明湾前台上夜班，你等交接结束再来看看吧。那会儿门厅可能静一点，但不保准；有人来办入住，就得先停录。"
+    },
+    {
+      "record_id": "context01_r0238",
+      "record_type": "comment",
+      "author_id": "context01_a09",
+      "host_actor_id": "context01_a20",
+      "at": "2026-04-26T10:45:00Z",
+      "parent_record_id": "context01_r0236",
+      "post_id": "context01_r0236",
+      "text": "公共门厅短录一段可以。明湾是晚禾旅宿管理公司这边的门店，前台照常接客，你和器材别挡着，登记的信息也别收进去。"
+    },
+    {
+      "record_id": "context01_r0239",
+      "record_type": "comment",
+      "author_id": "context01_a20",
+      "host_actor_id": "context01_a20",
+      "at": "2026-04-26T11:33:00Z",
+      "parent_record_id": "context01_r0237",
+      "post_id": "context01_r0236",
+      "text": "那我先在涟桐梧榛街路口收街声，等你交接完，再去明湾录自动门。有人入住我就停，录完顺手把你那根线还给你。"
+    },
+    {
+      "record_id": "context01_r0240",
+      "record_type": "comment",
+      "author_id": "context01_a10",
+      "host_actor_id": "context01_a20",
+      "at": "2026-04-26T14:00:00Z",
+      "parent_record_id": "context01_r0239",
+      "post_id": "context01_r0236",
+      "text": "自动门那段正好，片子就缺开门以后落进安静房间的那一下过渡。给我五分钟原声就够，不用把一整夜都录满。"
+    }
+  ]
+}

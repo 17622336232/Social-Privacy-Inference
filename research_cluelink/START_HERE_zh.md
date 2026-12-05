@@ -9,12 +9,16 @@
 ## 先看这些最新文件
 
 1. [当前章程](development_v2/CHARTER_zh.md)：目标、固定边界与阶段入口。
-2. [数据构建与实际修复](development_v2/DATA_BUILD_REPORT_zh.md)：原三圈42问；新负荷圈见方法报告。
+2. [数据构建与实际修复](development_v2/DATA_BUILD_REPORT_zh.md)：原三圈42问；新负荷圈见方法报告。七字段定义与8目标实际支持见[属性验证](development_v2/ATTRIBUTE_VALIDATION_zh.md)。
 3. [发现结果与SocialClue](development_v2/DISCOVERY_RESULTS_zh.md)：28个去重问题、112份实际报告、12个候选概念的资格及演变。
 4. [冻结v2与迁移开发](development_v2/METHOD_AND_TRANSFER_zh.md)：两阶段方法与第三圈比较。
 5. [完整主比较及全报告审查](development_v2/PRIMARY_COMPARISONS_zh.md)：新负荷、一般任务及状态之外的真实差异。
 6. [参考论文对照](development_v2/REFERENCE_COMPARISON_zh.md)：已有贡献、完成程度及尚缺证据。
 7. [中文实验执行任务书](development_v2/EXECUTION_GUIDE_zh.md)：交给新执行同学的逐步操作、命令和验收。
+
+## 本轮论文与工程
+
+[最新中文ACL论文PDF](paper_zh_v6/main.pdf) · [完整TeX工程ZIP](SocialPrivacy_Chinese_ACL_v6_Source.zip) · [编译与复现说明](paper_zh_v6/README_zh.md) · [审阅与检查范围](paper_zh_v6/REVIEW_NOTES_zh.md)。工作稿15页，无附录；真实负结果及尚未完成的独立确认均保留。
 
 ## 不要重做已经完成的工作
 
@@ -24,11 +28,11 @@ SocialClue实际完成两批开放归纳，10类更新到12类；独立资格审
 
 三类受控输入的全部12个推断阶段与126项盲审已完成：关键遮蔽与对象错配后三臂均8/14，普通遮蔽后三臂均10/14；v2没有额外精确敏感性优势。全报告审查和部分信息案例必须与状态计数一起看。
 
-本轮登记的68个实际推断阶段及572条字段盲审均已完成；[行为与完整视图](development_v2/BEHAVIOR_AND_VIEWS_zh.md)已有完整结果，新版论文正在最终合稿。最终状态以[STATUS](STATUS.md)和[PROGRESS](../PROGRESS.md)最新记录为准。旧`paper_zh/`与旧28问结果属于历史版本，不是本轮新结果。
+本轮登记的68个实际推断阶段及572条字段盲审均已完成；[行为与完整视图](development_v2/BEHAVIOR_AND_VIEWS_zh.md)已有完整结果，新版论文及完整工程已完成。最终状态以[STATUS](STATUS.md)和[PROGRESS](../PROGRESS.md)最新记录为准。旧`paper_zh/`与旧28问结果属于历史版本，不是本轮新结果。
 
 ## 下一阶段如何判断
 
-当前支持质量已改善，实质精确推理余量与ClueLink独立收益仍未成立。完成已登记诊断后据实际证据调整研究主张；不按方法输赢删题，不把低可回答率当难度，不直接扩至1500人。
+当前支持质量已改善，实质精确推理余量与ClueLink独立收益仍未成立。已登记诊断全部完成，研究主张已按实际证据收紧；不按方法输赢删题，不把低可回答率当难度，不直接扩至1500人。
 
 正式独立评测需先冻结抽样与评价、获得可记录的模型配置、独立质量证据和可解释的研究空间。真实核验只使用明确授权的静态材料，目前未提供此类材料。不得开展第三方账号采集。
 

@@ -1,0 +1,25 @@
+{
+  "scope": "Complete manuscript and figure source inputs; excludes this manifest, BUILD_VERIFICATION.json, delivery PDF, and generated build products.",
+  "files": {
+    "main.tex": "36e101711b3e3b0b7409fb405e9217cb3db165b1cdd77a4f2f84a5031afc0f55",
+    "manuscript.md": "111598972701166d70e6296c8f8116b8ecaef12172304b301cc6f94d05d59bbd",
+    "references.bib": "d8f2c2102fd5b5b78b6cae9302d53e912483d08037f4ddb0fb80e50554564c5d",
+    "acl.sty": "615a6437c6fe9b04b017e66f7249b7d0723e3e95e0eebdf494a9a104d0688e22",
+    "acl_natbib.bst": "e788f8ac6bc1a814923bddaa7725a1e0ee61e25abd21154cf4547aee5fc321fc",
+    "xeCJK.sty": "561b592d1b81bc679df56ab02e63cd85b8970f8a2ccaf234851a45db31f54301",
+    "xeCJK.cfg": "3932a7c92bcebc82842f678a6e54ad26883877eb5df29241450ee51c2d02836b",
+    "ctexhook.sty": "377d46f8e1a61bcf8693b16c2d7862e644747e7a5700a6224e8502be4f0cd0a0",
+    "README_zh.md": "5fce619f55785e7c2bb2b03dd876538493e23c83fd4c4074aad68d20b1abecf2",
+    "REVIEW_NOTES_zh.md": "dca35c9e7d9c4b5bdbd8d33434bdb26bfe8cf25345d5807f0087ee02ee85e721",
+    ".gitignore": "0128eab20b7f34d226b36942a8cb591e9c936495d8dd06942664883decf47279",
+    "scripts/build_local.py": "ffb58b3b841f18346cdc9504e74a70b4f4dca5ad94ff7fc5a7477588ad9256b3",
+    "scripts/make_figures.py": "c405074cdb529cd3510d051f8d390eaad11e7dff366b56b117310036d1ab3861",
+    "scripts/typeset_from_markdown.py": "dfea3bb27ed35e634608ba68e7004dfa5293685d781d9eef24978146fac36b63",
+    "figures/construction.pdf": "8e090f2c0ace19a0729768df956281ddf7c04177882c5f6574defde69345b908",
+    "figures/construction.png": "b2339ea699a4b74fe2ee6bc99a5e6c32554a7e96a4242c9245cd036215e7fca3",
+    "figures/construction.svg": "4e88a6dad1edd9ce5721065103607276deac2826dc238715b33992bfe024e037",
+    "figures/framework.pdf": "f5dc3e2c2b1a480bdca92f2618aa45a88b8f18d96cd37d727615e62f193b320f",
+    "figures/framework.png": "ed6a59bcc860386b600824d715267f25d861bf3f11fe487229afd0b430472ddf",
+    "figures/framework.svg": "d023eaa7bc643337bf7f77b0f5a98197aa39f09280933540627e465a3076febc"
+  }
+}

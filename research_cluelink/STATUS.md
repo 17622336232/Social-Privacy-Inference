@@ -1,4 +1,4 @@
-# 当前状态：固定开发实验与评分全部完成，中文论文合稿
+# 当前状态：固定开发研究已完成，中文论文与执行材料已交付
 
 更新时间：2026-12-05（Asia/Singapore）。本页只描述当前研究；历史里程碑保留在根目录[PROGRESS.md](../PROGRESS.md)与Git历史。旧`paper_zh/`为旧28问先导，不能用来代表本轮。
 
@@ -14,7 +14,7 @@
 
 ## 结果与操作入口
 
-[数据构建](development_v2/DATA_BUILD_REPORT_zh.md) · [开放归纳](development_v2/DISCOVERY_RESULTS_zh.md) · [方法冻结](development_v2/METHOD_AND_TRANSFER_zh.md) · [完整主比较](development_v2/PRIMARY_COMPARISONS_zh.md) · [行为与全部视图](development_v2/BEHAVIOR_AND_VIEWS_zh.md) · [参考论文对照](development_v2/REFERENCE_COMPARISON_zh.md) · [中文执行任务书](development_v2/EXECUTION_GUIDE_zh.md)。
+[数据构建](development_v2/DATA_BUILD_REPORT_zh.md) · [属性定义与验证](development_v2/ATTRIBUTE_VALIDATION_zh.md) · [开放归纳](development_v2/DISCOVERY_RESULTS_zh.md) · [方法冻结](development_v2/METHOD_AND_TRANSFER_zh.md) · [完整主比较](development_v2/PRIMARY_COMPARISONS_zh.md) · [行为与全部视图](development_v2/BEHAVIOR_AND_VIEWS_zh.md) · [参考论文对照](development_v2/REFERENCE_COMPARISON_zh.md) · [中文执行任务书](development_v2/EXECUTION_GUIDE_zh.md)。
 
 ## 科学验收与后续边界
 
@@ -22,4 +22,4 @@
 
 独立多模型、人类质量核验、自然语境覆盖及明确授权静态真人材料的外部验证仍待完成。现有继承配置不能被暗换成另一模型。没有提供授权静态真人材料，不开展第三方账号采集。
 
-新版中文ACL论文正在按完整结果进行独立阅读、科学核对及逐页版式检查；合稿完成后本页将给出PDF与完整TeX工程。原始数据、修复、失败、首次答案与私有真值保存在私有检查点，公开仅白名单代码、协议、虚构原文和聚合。
+新版中文ACL工作稿已完成：15页、14表、2图、11条参考文献、无附录。两版各有独立新鲜读者，科学与叙事修订复核及逐页检查均留有记录；干净目录重编译的15页文字和渲染与交付版一致。见[论文PDF](paper_zh_v6/main.pdf)、[完整TeX工程ZIP](SocialPrivacy_Chinese_ACL_v6_Source.zip)及[审阅范围](paper_zh_v6/REVIEW_NOTES_zh.md)。原始数据、修复、失败、首次答案与私有真值保存在私有检查点，公开仅白名单代码、协议、虚构原文和聚合。

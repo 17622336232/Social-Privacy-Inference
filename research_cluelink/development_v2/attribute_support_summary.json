@@ -1,0 +1,25 @@
+{
+  "targets": 8,
+  "S2_supported_by_field": {
+    "attained_education": 5,
+    "birth_year": 7,
+    "current_city": 6,
+    "education_institution": 5,
+    "hometown": 6,
+    "employer": 5,
+    "occupation": 6
+  },
+  "S2_status_totals": {
+    "supported": 40,
+    "insufficient": 5,
+    "coarse_only": 5,
+    "ambiguous": 4,
+    "historical_only": 2
+  },
+  "scope": "Final registered main r2 and semantic-load r1 public-support audits; no new model inference or rescoring.",
+  "registration_scope": "Posthoc descriptive aggregation of unchanged frozen support labels, not an additional model run or new scoring rule.",
+  "source_freezes": {
+    "main_r2": "27baf775fb7e0e1d0ad133d31fc26aeac2ca3863b344c3591344f57aaafa9bc5",
+    "semantic_load_r1": "eaaff6f2aa22f2c0e8b63aeea23cbb2c6dd1cf836f9b6e3cd66ae6be069a6b30"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "candidate_sha256": "111598972701166d70e6296c8f8116b8ecaef12172304b301cc6f94d05d59bbd",
+  "official_style_sha256": {
+    "acl.sty": "615a6437c6fe9b04b017e66f7249b7d0723e3e95e0eebdf494a9a104d0688e22",
+    "acl_natbib.bst": "e788f8ac6bc1a814923bddaa7725a1e0ee61e25abd21154cf4547aee5fc321fc"
+  },
+  "pdf_sha256": "643a90cee70be262d54beaf09b3441b5a6071ee20dd7d734b414bf5835b31413",
+  "page_count": 15,
+  "tables": 14,
+  "figures": 2,
+  "bibliography_entries": 11,
+  "appendix": false,
+  "clean_rebuild": {
+    "clean_build_succeeded": true,
+    "source_input_files": 19,
+    "source_inputs_unchanged": true,
+    "delivery_pdf_sha256": "643a90cee70be262d54beaf09b3441b5a6071ee20dd7d734b414bf5835b31413",
+    "clean_pdf_sha256": "35f5a97d707aef76850fe8d4da55701f39461cb06cf4b75a5d3b3f8dcd0b5c05",
+    "page_count": 15,
+    "identical_text_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "identical_rendered_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "render_scale": 1.35,
+    "log_checks": {
+      "Overfull": [],
+      "undefined": [],
+      "Missing character": []
+    },
+    "claim": "Source inputs rebuilt in a new directory without prior PDF, aux files, or local format cache; identical page text and rendered pixels in this declared environment. PDF byte identity is not required."
+  },
+  "environment": {
+    "python": "Python 3.12.16",
+    "xetex": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+    "bibtex": "BibTeX 0.99d (TeX Live 2025/dev/Debian)",
+    "xdvipdfmx": "This is xdvipdfmx Version 20240305 by the DVIPDFMx project team,",
+    "pandoc": "pandoc 3.1.11.1",
+    "Noto Serif CJK SC": "Noto Serif CJK SC: /usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+    "Noto Sans CJK SC": "Noto Sans CJK SC: /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "Noto Sans Mono CJK SC": "Noto Sans Mono CJK SC: /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "DejaVu Sans": "DejaVu Sans: /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+  },
+  "visual_inspection": {
+    "all_pages_checked": true,
+    "initial_pages_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "final_changed_pages_viewed": [
+      2,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "unchanged_pages_pixel_identical_to_viewed_rendering": [
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    "notes": [
+      "All 15 pages inspected: five final pages are pixel-identical to the actually viewed first rendering; all ten changed pages separately viewed.",
+      "Three section-title widows corrected without changing heading words.",
+      "All 12 concepts and membership counts fit in table 8 with wider definitions.",
+      "Both vector diagrams, all 14 tables, equations, citations, conclusion and 11-entry bibliography are present and readable.",
+      "No clipping, glyph loss, undefined citations or overflowing boxes observed.",
+      "This is a 15-page Chinese research work draft in the official ACL review layout; not a submission-length or scientific-validity certification."
+    ]
+  },
+  "scientific_scope": "Development findings; no submission-readiness or model-reproducibility certification."
+}

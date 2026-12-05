@@ -1,3 +1,9 @@
+## 最新接手点：context04_r1完整新审已失败
+
+先看[当前状态](STATUS.md)与[实际首审验收](development_v3_context/context04_r1/PACKET_GATE_zh.md)。新审核56通过8失败、2项独立时间阻断；原始输出及收据已封存，不能重跑覆盖。全生活史与情境时间诊断正在执行，下一版本尚未派生。本批实际文字与方法读者仍0；四臂诊断也未放行。
+
+---
+
 # Social-Privacy-Inference：接手先读这一页
 
 ## 当前科学问题

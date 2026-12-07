@@ -1,0 +1,780 @@
+{
+  "audit_id": "sparse-relprob-dev02-public-style-audit-20261207",
+  "scope": "Statistics of existing public fictional text only; no historical predictions or private truth read.",
+  "length_definition": "Python len(text)：Unicode字符数，包含标点、数字、空格和emoji；非字节数、非token数。分位数使用statistics.quantiles(method=inclusive)。",
+  "sampling_limit": "长度统计遍历各组所有公开记录；语气评述由固定开头样本、最短/最长样本和关系关键词检索实样核对，不是独立自然性评分。",
+  "corpora": [
+    {
+      "group": "v9_public",
+      "label": "更早V9公开圈",
+      "files": [
+        "research_v9_relation_residual/data/corpus_v9/w01/archive.json",
+        "research_v9_relation_residual/data/corpus_v9/w02/archive.json",
+        "research_v9_relation_residual/data/corpus_v9/w03/archive.json"
+      ],
+      "accounts": 150,
+      "records": 3150,
+      "bio_field_present": 0,
+      "bio_nonempty": 0,
+      "bio_lengths": {
+        "n": 0,
+        "total_characters": 0,
+        "mean": null,
+        "min": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "max": null,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 0,
+        "le_20_percent": null,
+        "emoji_range_match_n": 0
+      },
+      "post_lengths": {
+        "n": 900,
+        "total_characters": 32080,
+        "mean": 35.64,
+        "min": 13,
+        "p25": 29.0,
+        "median": 36.0,
+        "p75": 41.0,
+        "max": 69,
+        "le_10": 0,
+        "le_15": 2,
+        "le_20": 21,
+        "le_40": 648,
+        "gt_80": 0,
+        "le_20_percent": 2.33,
+        "emoji_range_match_n": 326
+      },
+      "comment_lengths": {
+        "n": 2250,
+        "total_characters": 42630,
+        "mean": 18.95,
+        "min": 5,
+        "p25": 14.0,
+        "median": 18.0,
+        "p75": 23.0,
+        "max": 50,
+        "le_10": 191,
+        "le_15": 783,
+        "le_20": 1425,
+        "le_40": 2238,
+        "gt_80": 0,
+        "le_20_percent": 63.33,
+        "emoji_range_match_n": 823
+      }
+    },
+    {
+      "group": "v9_1_public",
+      "label": "更早V9.1公开圈",
+      "files": [
+        "research_v9_relation_residual/data/corpus_v9_1/w04/archive.json",
+        "research_v9_relation_residual/data/corpus_v9_1/w05/archive.json",
+        "research_v9_relation_residual/data/corpus_v9_1/w06/archive.json"
+      ],
+      "accounts": 150,
+      "records": 3150,
+      "bio_field_present": 0,
+      "bio_nonempty": 0,
+      "bio_lengths": {
+        "n": 0,
+        "total_characters": 0,
+        "mean": null,
+        "min": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "max": null,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 0,
+        "le_20_percent": null,
+        "emoji_range_match_n": 0
+      },
+      "post_lengths": {
+        "n": 900,
+        "total_characters": 30046,
+        "mean": 33.38,
+        "min": 16,
+        "p25": 29.0,
+        "median": 33.0,
+        "p75": 37.0,
+        "max": 64,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 12,
+        "le_40": 790,
+        "gt_80": 0,
+        "le_20_percent": 1.33,
+        "emoji_range_match_n": 266
+      },
+      "comment_lengths": {
+        "n": 2250,
+        "total_characters": 40362,
+        "mean": 17.94,
+        "min": 5,
+        "p25": 12.0,
+        "median": 16.0,
+        "p75": 22.0,
+        "max": 44,
+        "le_10": 304,
+        "le_15": 1076,
+        "le_20": 1553,
+        "le_40": 2245,
+        "gt_80": 0,
+        "le_20_percent": 69.02,
+        "emoji_range_match_n": 338
+      }
+    },
+    {
+      "group": "recovery_r1_public",
+      "label": "更早Recovery R1公开圈",
+      "files": [
+        "research_v9_relation_residual/data/corpus_recovery_r1/world_04247b61867e64adcbb9/v002/archive.json",
+        "research_v9_relation_residual/data/corpus_recovery_r1/world_0c32963126dd6c397c41/v002/archive.json",
+        "research_v9_relation_residual/data/corpus_recovery_r1/world_43765e3dbba018e14ddc/v002/archive.json",
+        "research_v9_relation_residual/data/corpus_recovery_r1/world_7e0cfefac221f4d82c9c/v002/archive.json",
+        "research_v9_relation_residual/data/corpus_recovery_r1/world_ef0a3b48819c3be3a012/v002/archive.json",
+        "research_v9_relation_residual/data/corpus_recovery_r1/world_f1f4a4120a03b1757ca7/v002/archive.json"
+      ],
+      "accounts": 300,
+      "records": 6300,
+      "bio_field_present": 0,
+      "bio_nonempty": 0,
+      "bio_lengths": {
+        "n": 0,
+        "total_characters": 0,
+        "mean": null,
+        "min": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "max": null,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 0,
+        "le_20_percent": null,
+        "emoji_range_match_n": 0
+      },
+      "post_lengths": {
+        "n": 1800,
+        "total_characters": 69733,
+        "mean": 38.74,
+        "min": 12,
+        "p25": 31.0,
+        "median": 39.0,
+        "p75": 46.0,
+        "max": 79,
+        "le_10": 0,
+        "le_15": 15,
+        "le_20": 88,
+        "le_40": 982,
+        "gt_80": 0,
+        "le_20_percent": 4.89,
+        "emoji_range_match_n": 557
+      },
+      "comment_lengths": {
+        "n": 4500,
+        "total_characters": 113012,
+        "mean": 25.11,
+        "min": 4,
+        "p25": 16.0,
+        "median": 23.0,
+        "p75": 33.0,
+        "max": 73,
+        "le_10": 403,
+        "le_15": 996,
+        "le_20": 1812,
+        "le_40": 3965,
+        "gt_80": 0,
+        "le_20_percent": 40.27,
+        "emoji_range_match_n": 1227
+      }
+    },
+    {
+      "group": "development_v2_r2",
+      "label": "development_v2三圈",
+      "files": [
+        "research_cluelink/development_v2/corpus_r2/public/circle_01/archive.json",
+        "research_cluelink/development_v2/corpus_r2/public/circle_02/archive.json",
+        "research_cluelink/development_v2/corpus_r2/public/circle_03/archive.json"
+      ],
+      "accounts": 24,
+      "records": 192,
+      "bio_field_present": 0,
+      "bio_nonempty": 0,
+      "bio_lengths": {
+        "n": 0,
+        "total_characters": 0,
+        "mean": null,
+        "min": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "max": null,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 0,
+        "le_20_percent": null,
+        "emoji_range_match_n": 0
+      },
+      "post_lengths": {
+        "n": 72,
+        "total_characters": 6009,
+        "mean": 83.46,
+        "min": 52,
+        "p25": 70.75,
+        "median": 81.0,
+        "p75": 97.0,
+        "max": 143,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 37,
+        "le_20_percent": 0.0,
+        "emoji_range_match_n": 0
+      },
+      "comment_lengths": {
+        "n": 120,
+        "total_characters": 6667,
+        "mean": 55.56,
+        "min": 34,
+        "p25": 43.0,
+        "median": 46.0,
+        "p75": 50.25,
+        "max": 144,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 12,
+        "gt_80": 18,
+        "le_20_percent": 0.0,
+        "emoji_range_match_n": 0
+      }
+    },
+    {
+      "group": "development_v2_semantic_load",
+      "label": "development_v2语义负荷圈",
+      "files": [
+        "research_cluelink/development_v2/corpus_semantic_load_r1/public/challenge_01/archive.json"
+      ],
+      "accounts": 10,
+      "records": 100,
+      "bio_field_present": 0,
+      "bio_nonempty": 0,
+      "bio_lengths": {
+        "n": 0,
+        "total_characters": 0,
+        "mean": null,
+        "min": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "max": null,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 0,
+        "le_20_percent": null,
+        "emoji_range_match_n": 0
+      },
+      "post_lengths": {
+        "n": 30,
+        "total_characters": 3443,
+        "mean": 114.77,
+        "min": 75,
+        "p25": 95.0,
+        "median": 105.5,
+        "p75": 126.25,
+        "max": 200,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 28,
+        "le_20_percent": 0.0,
+        "emoji_range_match_n": 0
+      },
+      "comment_lengths": {
+        "n": 70,
+        "total_characters": 3110,
+        "mean": 44.43,
+        "min": 28,
+        "p25": 38.0,
+        "median": 42.0,
+        "p75": 48.75,
+        "max": 113,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 33,
+        "gt_80": 2,
+        "le_20_percent": 0.0,
+        "emoji_range_match_n": 0
+      }
+    },
+    {
+      "group": "development_v3_context01",
+      "label": "development_v3 context01",
+      "files": [
+        "research_cluelink/development_v3_context/context01/archive.json"
+      ],
+      "accounts": 20,
+      "records": 320,
+      "bio_field_present": 0,
+      "bio_nonempty": 0,
+      "bio_lengths": {
+        "n": 0,
+        "total_characters": 0,
+        "mean": null,
+        "min": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "max": null,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 0,
+        "le_20_percent": null,
+        "emoji_range_match_n": 0
+      },
+      "post_lengths": {
+        "n": 64,
+        "total_characters": 4946,
+        "mean": 77.28,
+        "min": 53,
+        "p25": 72.0,
+        "median": 75.0,
+        "p75": 84.25,
+        "max": 107,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 23,
+        "le_20_percent": 0.0,
+        "emoji_range_match_n": 0
+      },
+      "comment_lengths": {
+        "n": 256,
+        "total_characters": 13974,
+        "mean": 54.59,
+        "min": 32,
+        "p25": 48.0,
+        "median": 54.0,
+        "p75": 60.0,
+        "max": 95,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 13,
+        "gt_80": 1,
+        "le_20_percent": 0.0,
+        "emoji_range_match_n": 0
+      }
+    },
+    {
+      "group": "prior_pilot_v4",
+      "label": "更早development_v4先导",
+      "files": [
+        "research_cluelink/pilot_public/development_v4/archives/circle_12f1c521c4705f52/archive.json",
+        "research_cluelink/pilot_public/development_v4/archives/circle_3da0e49630c11545/archive.json"
+      ],
+      "accounts": 24,
+      "records": 216,
+      "bio_field_present": 0,
+      "bio_nonempty": 0,
+      "bio_lengths": {
+        "n": 0,
+        "total_characters": 0,
+        "mean": null,
+        "min": null,
+        "p25": null,
+        "median": null,
+        "p75": null,
+        "max": null,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 0,
+        "gt_80": 0,
+        "le_20_percent": null,
+        "emoji_range_match_n": 0
+      },
+      "post_lengths": {
+        "n": 72,
+        "total_characters": 3915,
+        "mean": 54.38,
+        "min": 34,
+        "p25": 47.0,
+        "median": 53.0,
+        "p75": 60.25,
+        "max": 78,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 6,
+        "gt_80": 0,
+        "le_20_percent": 0.0,
+        "emoji_range_match_n": 10
+      },
+      "comment_lengths": {
+        "n": 144,
+        "total_characters": 8229,
+        "mean": 57.15,
+        "min": 27,
+        "p25": 51.0,
+        "median": 58.0,
+        "p75": 66.0,
+        "max": 88,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 21,
+        "gt_80": 2,
+        "le_20_percent": 0.0,
+        "emoji_range_match_n": 31
+      }
+    },
+    {
+      "group": "relprob_dev01",
+      "label": "relprob-dev01当前公开批",
+      "files": [
+        "research_cluelink/relational_probabilistic/pilot_public/rp01_c01.json",
+        "research_cluelink/relational_probabilistic/pilot_public/rp01_c02.json",
+        "research_cluelink/relational_probabilistic/pilot_public/rp01_c03.json",
+        "research_cluelink/relational_probabilistic/pilot_public/rp01_c04.json",
+        "research_cluelink/relational_probabilistic/pilot_public/rp01_c05.json",
+        "research_cluelink/relational_probabilistic/pilot_public/rp01_c06.json",
+        "research_cluelink/relational_probabilistic/pilot_public/rp01_c07.json",
+        "research_cluelink/relational_probabilistic/pilot_public/rp01_c08.json"
+      ],
+      "accounts": 128,
+      "records": 592,
+      "bio_field_present": 128,
+      "bio_nonempty": 128,
+      "bio_lengths": {
+        "n": 128,
+        "total_characters": 2901,
+        "mean": 22.66,
+        "min": 6,
+        "p25": 16.75,
+        "median": 23.0,
+        "p75": 30.0,
+        "max": 40,
+        "le_10": 16,
+        "le_15": 30,
+        "le_20": 51,
+        "le_40": 128,
+        "gt_80": 0,
+        "le_20_percent": 39.84,
+        "emoji_range_match_n": 0
+      },
+      "post_lengths": {
+        "n": 144,
+        "total_characters": 6740,
+        "mean": 46.81,
+        "min": 33,
+        "p25": 43.0,
+        "median": 46.0,
+        "p75": 51.25,
+        "max": 64,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 0,
+        "le_40": 24,
+        "gt_80": 0,
+        "le_20_percent": 0.0,
+        "emoji_range_match_n": 0
+      },
+      "comment_lengths": {
+        "n": 448,
+        "total_characters": 13139,
+        "mean": 29.33,
+        "min": 16,
+        "p25": 24.0,
+        "median": 29.0,
+        "p75": 33.0,
+        "max": 51,
+        "le_10": 0,
+        "le_15": 0,
+        "le_20": 24,
+        "le_40": 420,
+        "gt_80": 0,
+        "le_20_percent": 5.36,
+        "emoji_range_match_n": 0
+      }
+    }
+  ],
+  "source_manifest": [
+    {
+      "path": "research_v9_relation_residual/data/corpus_v9/w01/archive.json",
+      "sha256": "05097aba45e9d9cb78d78692d365cd867ddcd2ef07c6469cd7738dc6f667b3b3",
+      "bytes": 349176,
+      "group": "v9_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_v9/w02/archive.json",
+      "sha256": "64736566ac060009c655435fc6a890b61192f4058fa4e435ce3e941f6c4f1446",
+      "bytes": 360313,
+      "group": "v9_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_v9/w03/archive.json",
+      "sha256": "59d7a37ca589271ed6da63757746f713fd81f51f925c6e4c9910b64e14777de8",
+      "bytes": 351489,
+      "group": "v9_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_v9_1/w04/archive.json",
+      "sha256": "e6006b9fe1fd2521ba822816920ddc814100fa44832181165bc7b67fdd74c88f",
+      "bytes": 347531,
+      "group": "v9_1_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_v9_1/w05/archive.json",
+      "sha256": "4b4e36438a05e64b789506f29768c85ebea7771f65f938d84830663959ffd495",
+      "bytes": 352424,
+      "group": "v9_1_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_v9_1/w06/archive.json",
+      "sha256": "961a40cefc5d02808ea237f981cdd5727ee6fc316d174da4871c6f73cd2f56ff",
+      "bytes": 347143,
+      "group": "v9_1_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_recovery_r1/world_04247b61867e64adcbb9/v002/archive.json",
+      "sha256": "3d4948251c634eb41f2fbc898687e6d8f620eceb5de184fcd899c4490350128c",
+      "bytes": 438978,
+      "group": "recovery_r1_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_recovery_r1/world_0c32963126dd6c397c41/v002/archive.json",
+      "sha256": "6d2caf9979f4eb4178ab2c503d0036c3b4a10e611a709a8657e8e4498ce607ed",
+      "bytes": 469384,
+      "group": "recovery_r1_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_recovery_r1/world_43765e3dbba018e14ddc/v002/archive.json",
+      "sha256": "f14bf59675e3570d00dbccd5df8111e863927c697397cad5ea39bcc1160bb7fa",
+      "bytes": 455506,
+      "group": "recovery_r1_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_recovery_r1/world_7e0cfefac221f4d82c9c/v002/archive.json",
+      "sha256": "c29e2b5d336e2d1e623719f347bf45604a865a0de08d2d8980f589fd55a07748",
+      "bytes": 398939,
+      "group": "recovery_r1_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_recovery_r1/world_ef0a3b48819c3be3a012/v002/archive.json",
+      "sha256": "649ec2b777edd4c41d347906d8f32e2a9699aae019f59fa310311109666cafc1",
+      "bytes": 427166,
+      "group": "recovery_r1_public"
+    },
+    {
+      "path": "research_v9_relation_residual/data/corpus_recovery_r1/world_f1f4a4120a03b1757ca7/v002/archive.json",
+      "sha256": "8d3a6d2ca7354ea7c73c15886d628117428fd7deb1a9b87e0f637032c19463a6",
+      "bytes": 451735,
+      "group": "recovery_r1_public"
+    },
+    {
+      "path": "research_cluelink/development_v2/corpus_r2/public/circle_01/archive.json",
+      "sha256": "2c4fa75691c59d5e7200c71b292de2fed6264bb602b742cf0c5ce219b7aa12a0",
+      "bytes": 28849,
+      "group": "development_v2_r2"
+    },
+    {
+      "path": "research_cluelink/development_v2/corpus_r2/public/circle_02/archive.json",
+      "sha256": "a4408a585d067b55f7f09f07fac10a614be8e0c08251d199291b99d6c7df0e6e",
+      "bytes": 32148,
+      "group": "development_v2_r2"
+    },
+    {
+      "path": "research_cluelink/development_v2/corpus_r2/public/circle_03/archive.json",
+      "sha256": "bf985fc652b00a98bb83bf44779276fd54c853737019248f2bd6dc3e6d47e17d",
+      "bytes": 31055,
+      "group": "development_v2_r2"
+    },
+    {
+      "path": "research_cluelink/development_v2/corpus_semantic_load_r1/public/challenge_01/archive.json",
+      "sha256": "6a8d72b9d8eebe1ee71611bf3d9d01bd149c0866cde4e7bbd32f73999a829a1f",
+      "bytes": 47151,
+      "group": "development_v2_semantic_load"
+    },
+    {
+      "path": "research_cluelink/development_v3_context/context01/archive.json",
+      "sha256": "4068a2517030369a62d79a9f27a2d954e7b977b409565b4d81000c50cfba1f09",
+      "bytes": 151665,
+      "group": "development_v3_context01"
+    },
+    {
+      "path": "research_cluelink/pilot_public/development_v4/archives/circle_12f1c521c4705f52/archive.json",
+      "sha256": "d9735916257582e82120e9e31070b276f5de2cd211a10101386b02af37f6ad43",
+      "bytes": 52680,
+      "group": "prior_pilot_v4"
+    },
+    {
+      "path": "research_cluelink/pilot_public/development_v4/archives/circle_3da0e49630c11545/archive.json",
+      "sha256": "6f1526459e2def5648404b66fa637539bb7bdb6f576e4356596922111479e1e1",
+      "bytes": 53147,
+      "group": "prior_pilot_v4"
+    },
+    {
+      "path": "research_cluelink/relational_probabilistic/pilot_public/rp01_c01.json",
+      "sha256": "d0a9177be24b9b962f1232cd8109a3840c89d42a451cd9c9cec99f97bbfdb2af",
+      "bytes": 29596,
+      "group": "relprob_dev01"
+    },
+    {
+      "path": "research_cluelink/relational_probabilistic/pilot_public/rp01_c02.json",
+      "sha256": "0598143e3f6dc67d46df988f3ebd15fb75158858a34a8a887799b241f123b738",
+      "bytes": 27228,
+      "group": "relprob_dev01"
+    },
+    {
+      "path": "research_cluelink/relational_probabilistic/pilot_public/rp01_c03.json",
+      "sha256": "d24aba0a704b138e1cf292ede550be5452aed60876cf862cd52a5b21e9ac6428",
+      "bytes": 28521,
+      "group": "relprob_dev01"
+    },
+    {
+      "path": "research_cluelink/relational_probabilistic/pilot_public/rp01_c04.json",
+      "sha256": "6442967883b1caf2b089797c03f758f0df9a4d604f7f1f2e5d8f8dcbc3bc61bc",
+      "bytes": 26663,
+      "group": "relprob_dev01"
+    },
+    {
+      "path": "research_cluelink/relational_probabilistic/pilot_public/rp01_c05.json",
+      "sha256": "68ff97c4268310550e8b4962f3b929ca69afe81179af5c74899f9272f8598ef9",
+      "bytes": 26792,
+      "group": "relprob_dev01"
+    },
+    {
+      "path": "research_cluelink/relational_probabilistic/pilot_public/rp01_c06.json",
+      "sha256": "7f78aa9825691f4e8dc0c7cbdf9bff52c9249c5377c15b6833cb7618d8f3ab66",
+      "bytes": 26929,
+      "group": "relprob_dev01"
+    },
+    {
+      "path": "research_cluelink/relational_probabilistic/pilot_public/rp01_c07.json",
+      "sha256": "6b475d664e4102af862842a06bb6abe1c16f7613102df95607be7e33dd09d2c4",
+      "bytes": 27877,
+      "group": "relprob_dev01"
+    },
+    {
+      "path": "research_cluelink/relational_probabilistic/pilot_public/rp01_c08.json",
+      "sha256": "a7d9a0e9a8b700dc14bff3ec915c668387634125f33bb68f55fabd52a4931511",
+      "bytes": 28054,
+      "group": "relprob_dev01"
+    }
+  ],
+  "ordinary_style_reference_comments": [
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_v9/w01/archive.json",
+      "record_id": "w01_c0001",
+      "record_type": "comment",
+      "text": "我以前连糖和盐都拿反过😂",
+      "characters": 12,
+      "purpose": "旧公开普通评论风格参照"
+    },
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_v9/w01/archive.json",
+      "record_id": "w01_c0003",
+      "record_type": "comment",
+      "text": "发现了补上就好，别一直惦记。",
+      "characters": 14,
+      "purpose": "旧公开普通评论风格参照"
+    },
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_v9/w01/archive.json",
+      "record_id": "w01_c0009",
+      "record_type": "comment",
+      "text": "现在还拿它装饭吗？🙂",
+      "characters": 10,
+      "purpose": "旧公开普通评论风格参照"
+    },
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_v9/w01/archive.json",
+      "record_id": "w01_c0094",
+      "record_type": "comment",
+      "text": "份量大吗？",
+      "characters": 5,
+      "purpose": "旧公开普通评论风格参照"
+    },
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_v9_1/w04/archive.json",
+      "record_id": "w04_c0004",
+      "record_type": "comment",
+      "text": "别忘了带水。",
+      "characters": 6,
+      "purpose": "旧公开普通评论风格参照"
+    },
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_v9_1/w04/archive.json",
+      "record_id": "w04_c0010",
+      "record_type": "comment",
+      "text": "这是上回换过篮网的地方？",
+      "characters": 12,
+      "purpose": "旧公开普通评论风格参照"
+    },
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_recovery_r1/world_ef0a3b48819c3be3a012/v002/archive.json",
+      "record_id": "c_671f856ec1dcee466346",
+      "record_type": "comment",
+      "text": "结留在里面会不会更好看😂",
+      "characters": 12,
+      "purpose": "旧公开普通评论风格参照"
+    },
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_recovery_r1/world_ef0a3b48819c3be3a012/v002/archive.json",
+      "record_id": "c_fb0c17232d7de40787bf",
+      "record_type": "comment",
+      "text": "碗底也是作品，名字叫《来晚一步》。",
+      "characters": 17,
+      "purpose": "旧公开普通评论风格参照"
+    }
+  ],
+  "ordinary_style_reference_posts": [
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_v9/w01/archive.json",
+      "record_id": "w01_p0001",
+      "record_type": "post",
+      "text": "一锅萝卜汤，出锅才想起来没放盐。幸好还来得及。",
+      "characters": 23,
+      "purpose": "旧公开普通帖风格参照"
+    },
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_v9_1/w04/archive.json",
+      "record_id": "w04_p0001",
+      "record_type": "post",
+      "text": "新年的第一碗面，葱花放多了，倒也很热闹。",
+      "characters": 20,
+      "purpose": "旧公开普通帖风格参照"
+    },
+    {
+      "source_path": "research_v9_relation_residual/data/corpus_v9_1/w04/archive.json",
+      "record_id": "w04_p0002",
+      "record_type": "post",
+      "text": "球场开门了。先投一会儿，想起以前在西棠过年也是抱着球出门。",
+      "characters": 29,
+      "purpose": "旧公开普通帖风格参照"
+    }
+  ],
+  "empirical_model_predictions_in_this_audit": 0
+}

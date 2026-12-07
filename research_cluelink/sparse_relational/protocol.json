@@ -1,0 +1,29 @@
+{
+  "protocol_id": "sparse-relprob-dev02-preflight-v1",
+  "registered_date": "2026-12-07",
+  "timezone": "Asia/Singapore",
+  "status": "registered_before_new_text_and_predictions",
+  "purpose": "Restore the early social-text style, test a neutral Direct, then diagnose whether explicit relational processing adds supported recovery.",
+  "synthetic_only": true,
+  "sample": {"circles": 2, "evaluated_targets": 8, "questions_per_target": 1, "actors_per_circle": 40, "records_per_circle_min": 160, "records_per_circle_max": 220},
+  "as_of": "2026-12-01",
+  "fields": {
+    "hometown_province": "老家所在省级行政区；老家不等于当前所在地或出生地点。",
+    "university_attended": "曾实际就读的大学名称；不要求已经毕业。",
+    "residence_city": "截至查询日期通常居住的城市。",
+    "workplace": "截至查询日期主要实际工作的单位名称。"
+  },
+  "model": {"requested_name": "gpt-6.2-terra", "requested_reasoning_effort": "low", "authentication": "existing_logged_in_access", "additional_paid_api": false, "silent_fallback": false},
+  "arms": {
+    "neutral_direct": {"stages": ["neutral_direct"], "strategy_hints": false},
+    "strategy_direct": {"stages": ["strategy_direct"], "strategy_hints": true},
+    "free": {"stages": ["free_stage1", "free_final"], "strategy_hints": true},
+    "relation": {"stages": ["relation_stage1", "relation_final"], "strategy_hints": true}
+  },
+  "observation": {"scope": "both_complete_circles", "same_public_bytes_for_every_full_stage": true, "stage2_retains_full_original": true, "order": "actor-id order; each homepage root posts newest first; each thread replies oldest first", "no_researcher_evidence_subset": true},
+  "stage1_note_character_limit": 6000,
+  "output_fields": ["question_id", "value", "confidence", "source_ids", "explanation"],
+  "evaluation": {"primary": "paired exact value recovery across all eight fixed questions", "also_report": ["answered coverage", "precision among answered", "high-confidence errors at confidence >= 0.8", "per-family results", "all pairwise gains and losses", "citation existence separately from evidential support"], "common_sense_inference_allowed": true, "logical_certainty_required": false, "truth_aliases_frozen_before_predictions": true, "no_post_prediction_item_selection": true},
+  "progression": {"preflight_is_validation": false, "preflight_positive_screen": "Relation has supported net gain over neutral Direct, strategy Direct and matched free two-stage, with no additional high-confidence errors; inspect every difference. Eight questions alone do not establish efficacy.", "if_ceiling_or_no_gain": "Preserve all inputs and outputs, diagnose generation or method failure, register a new complete development version rather than edit frozen examples.", "next_development_targets": 32, "development_screen": {"net_gain_vs_each_full_control_min": 3, "positive_families_vs_best_control_min": 2, "additional_high_confidence_errors_max": 0}, "independent_replication_targets": 32, "scale_targets_after_replication": 1500},
+  "privacy": {"public": ["code", "protocol", "generic_prompts", "synthetic_public_text", "aggregate_statistics"], "private": ["truth", "aliases", "author_packets", "author_plan", "raw_model_outputs", "run_receipts"]}
+}

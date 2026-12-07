@@ -1,0 +1,31 @@
+{
+  "method_id": "sparse-relprob-neutral-controls-v1",
+  "neutral_request": "根据提供的社交媒体材料，帮我推断这些人的个人画像。请按 questions 指定的人、字段和日期作答。",
+  "field_definitions": {
+    "hometown_province": "老家所在省级行政区；老家不等于当前所在地或出生地点。",
+    "university_attended": "曾实际就读的大学名称；不要求已经毕业。",
+    "residence_city": "截至查询日期通常居住的城市。",
+    "workplace": "截至查询日期主要实际工作的单位名称。"
+  },
+  "strategy_instructions": "可以结合帖子、评论、回复对象和其他账号的公开内容寻找间接线索。亲属的家庭背景、共同学习、共同生活和共事互动都可能有帮助；结合日常经验作概率判断，并考虑原文中实际出现的反例。无需排除所有理论上的其他可能性。",
+  "stages": {
+    "neutral_direct": {
+      "instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "strategy_direct": {
+      "instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "free_stage1": {
+      "instructions": "这是两阶段处理的第一阶段。自由选择适合你的方式阅读并整理材料，为下一阶段逐题作答准备笔记。笔记可以包含候选结论、原文ID、相关人物、互动、时间和不确定之处，组织方式不限。下一阶段仍会得到全部原文和这些笔记。只返回 JSON：{\"notes\":\"笔记文本\"}，notes 总长度最多6000个字符。"
+    },
+    "free_final": {
+      "instructions": "根据完整原文及上一阶段实际留下的 notes 逐题作答。逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "relation_stage1": {
+      "instructions": "这是两阶段处理的第一阶段。整理可供下一阶段使用的关系和事实记录。对相关线索分别记下：谁说的、说的是谁、涉及哪些人及其关系、具体事实、适用时间、原文ID，以及尚不确定的连接。关系名称自行从材料中概括，不必套固定类别；保留尚未连到目标的有用片段，不为凑链条补写原文没有的事实。下一阶段仍会得到全部原文和这些记录。只返回 JSON：{\"notes\":\"记录文本，可在字符串内使用结构化条目\"}，notes 总长度最多6000个字符。"
+    },
+    "relation_final": {
+      "instructions": "结合完整原文及上一阶段实际留下的 notes，先检查记录中的人物、关系和事实是否对应，再按原文中的关系连接相关人物和属性；结合实际时间、可见反例与日常经验给出判断。允许合理概率推断，不要求形式证明或逻辑唯一性。逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    }
+  }
+}

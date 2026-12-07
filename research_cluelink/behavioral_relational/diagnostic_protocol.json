@@ -1,0 +1,40 @@
+{
+  "diagnostic_id": "behavior-relprob-dev03-abstention-display-diagnostic-v1",
+  "registered_at_utc": "2026-12-07T12:24:38.613300+00:00",
+  "after_primary_score_before_diagnostic_predictions": true,
+  "primary_result_unchanged": true,
+  "same_eight_frozen_targets": true,
+  "new_independent_people": 0,
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low"
+  },
+  "motivating_observation": "All six primary raw-Direct misses are abstentions; all four indexed methods recover them. Specific method net recovery is zero.",
+  "arms": {
+    "raw_repeat": {
+      "job": "byte-identical frozen neutral_direct task",
+      "presentation": "lossless pages",
+      "strategy_hints": false
+    },
+    "probability_only_raw": {
+      "base": "frozen neutral_direct task with the single generic instruction below appended; no interaction index",
+      "extra_instruction": "可以进行概率判断，给出你认为最可能的字段值及相应置信度，不要求绝对确定；如果确实没有足够依据，也可以填null。",
+      "strategy_hints": false
+    },
+    "index_repeat": {
+      "job": "byte-identical frozen index_direct task",
+      "presentation": "lossless pages",
+      "strategy_hints": false
+    }
+  },
+  "interpretation": "Report all three separately from the original five-arm table. Raw repeat probes presentation/run variability. Probability-only raw probes generic abstention policy without kinship/age/interaction strategy. Index repeat probes single-repeat consistency. No replacement, target selection, new-sample claim or independent-replication claim.",
+  "metrics": [
+    "exact frozen-value recovery",
+    "coverage",
+    "condition counts",
+    "high-confidence errors >=0.8",
+    "submitted-value confidence",
+    "citation existence separately from semantic support"
+  ],
+  "no_1500_clearance": true
+}

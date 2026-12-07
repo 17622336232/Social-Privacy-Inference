@@ -1,3 +1,12 @@
+# 2026-12-07 behavioral continuation
+
+- Completed the 8-target implicit-behavior pilot and all preregistered same-item diagnostics with actual Terra 6.1 Low readers: 14 valid stages, 88 valid final predictions; 2 incomplete-reading attempts archived.
+- Raw Direct repeatedly recovered 2/8; behavior-guided Direct and relation two-stage initially and repeatedly recovered 8/8. Neutral indexed Direct varied from 8/8 to 2/8. No unique structured-relation gain over all strong controls is established.
+- Preregistered 32 new targets across 8 new circles before authoring (`bd613efd943ed9f0b75cab5023bedd47820d6aef`); independent authors are writing varied one/two-source cases. New 32-person inference has not started. No 1500-target expansion yet.
+- Detailed current files: `research_cluelink/behavioral_relational/` and its `dev04/` continuation. Old states below remain historical.
+
+---
+
 ## 2026-12-07 — 最新：中性Direct与短日常风格新批准备完成，指定模型阻塞
 
 按用户纠正重新构建 [sparse_relprob_dev02](research_cluelink/sparse_relational/README_zh.md)：8目标、80账号、415条文字（103帖、312评论），不含简介；评论中位16字符。两圈最终版本分别205/210条，独立风格审阅全读415条、0项必须修订。原始草稿、背景候选值不足的缺陷、预测前自然修订及全部私有作者事实保留。未用历史held-out预测开发新数据。

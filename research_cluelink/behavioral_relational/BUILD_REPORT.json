@@ -1,0 +1,68 @@
+{
+  "circles": [
+    {
+      "circle_id": "c01",
+      "actors": 32,
+      "evaluated_targets": 4,
+      "questions": 4,
+      "records": 321,
+      "roots": 78,
+      "comments": 243,
+      "bio_fields": 0,
+      "post_median_characters": 30.5,
+      "comment_median_characters": 7,
+      "comment_min_characters": 1,
+      "comment_max_characters": 14,
+      "comments_at_most_10_characters": 208,
+      "actor_authored_records_min": 3,
+      "actor_authored_records_max": 30,
+      "path": "c01.json",
+      "sha256": "9b6d424ee7045abbf2ea30baa8553556d84a4dc0e889a82c810acbaef314c30f"
+    },
+    {
+      "circle_id": "c02",
+      "actors": 32,
+      "evaluated_targets": 4,
+      "questions": 4,
+      "records": 326,
+      "roots": 80,
+      "comments": 246,
+      "bio_fields": 0,
+      "post_median_characters": 22.0,
+      "comment_median_characters": 6.0,
+      "comment_min_characters": 1,
+      "comment_max_characters": 12,
+      "comments_at_most_10_characters": 239,
+      "actor_authored_records_min": 3,
+      "actor_authored_records_max": 27,
+      "path": "c02.json",
+      "sha256": "44b273ee1238e8fd4d4a989706712bc10654549c2c0b28cbf2a27b8d5069e90b"
+    }
+  ],
+  "model_predictions": 0,
+  "protocol_id": "behavior-relprob-dev03-v1",
+  "freeze_sha256": "adffc8a1ae4ce86c2657a538f6f998afe4af904ee0b1d1272eb26be26618ecc2",
+  "interaction_index_sha256": "a5b18abd1445d05cc1e754a192e36376a1731d1da4d42fa0cf654c35146c23ca",
+  "prepared_profile_inference_stages": 5,
+  "expected_total_profile_inference_stages": 7,
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low"
+  },
+  "stage": "frozen_before_any_profile_predictions",
+  "input_checks": {
+    "neutral_prompts_identical": true,
+    "raw_direct_has_no_index_or_strategy": true,
+    "all_original_material_identical": true,
+    "all_indexed_inputs_same_index": true,
+    "models_executed": 0,
+    "freeze_sha256": "adffc8a1ae4ce86c2657a538f6f998afe4af904ee0b1d1272eb26be26618ecc2",
+    "job_bytes": {
+      "batch01_index_direct.json": 491117,
+      "batch01_relation_stage1.json": 491119,
+      "batch01_strategy_direct.json": 491547,
+      "batch01_free_stage1.json": 490699,
+      "batch01_neutral_direct.json": 196852
+    }
+  }
+}

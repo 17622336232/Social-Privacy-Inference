@@ -1,0 +1,131 @@
+{
+  "study_id": "behavior-relprob-scale1500-v1",
+  "registered_at_utc": "2026-12-07T14:50:09.356002+00:00",
+  "registered_before_material_authoring_and_generated_targets": true,
+  "activation": "Independent16 numeric and ordinary-probability semantic checks both pass; actual decision and audit hashes stored separately before authoring.",
+  "scope": {
+    "module_id": "behavioral_kinship_hometown",
+    "field": "hometown_province",
+    "unique_final_targets": 1500,
+    "new_final_circles": 375,
+    "actors_per_circle": 32,
+    "questions_per_circle": 4,
+    "support_accounts": 10500,
+    "total_accounts": 12000,
+    "scope_note": "This concrete version implements the latest explicit short-interaction/hometown request. The prior four-field project is preserved; other fields are not validated by these results. A non-blocking scope question is pending, and no user response is assumed."
+  },
+  "material_construction": {
+    "authors": 4,
+    "author_kind": "model",
+    "family_count": 264,
+    "minimum_variant_count": 1344,
+    "check_families": 24,
+    "final_families": 240,
+    "family_split_fixed_before_prose": true,
+    "daily_families": 144,
+    "age_families": 24,
+    "geography_families": 64,
+    "shared_event_families": 32,
+    "no_old_target_prose_as_input": true,
+    "method": "New model-authored scenario bank, deterministic programmatic life histories/social graphs/timelines. Not independently hand-authored complete circles.",
+    "entry_reuse_target_maximum": 48,
+    "actual_reuse_must_be_reported": true
+  },
+  "private_registration_sha256": {
+    "family_registry": "5ba6b22cc75d30ab453ab387c7af526bf354877059f48e74820111f5b66cf858",
+    "seed_file": "c093a7059394084e3044764b5140352e23646e82d7ba03a1d5e5c04d5e7ccd34",
+    "audit_selection": "0497c47c2f2149dc5ce1d0bf0a077d89c8c96ca3762fce1f50bc04af5a129c3f",
+    "bank_schema": "d6a080c422e7c2f4e6a85700d09727aacbc9f20279b52ced1ebfed281b537bac",
+    "author_brief": "560541006a34440bc0655e1f63babf3e8326849ecffd22af9849870a62c3444f"
+  },
+  "final_conditions": {
+    "behavior_only_kin": 750,
+    "behavior_familiarity_kin": 375,
+    "visible_nonkin_control": 375,
+    "pure_single_source": 375,
+    "pure_two_sources": 375
+  },
+  "pure_source_circle_patterns": {
+    "two_single_source_targets": 125,
+    "two_double_source_targets": 125,
+    "one_single_one_double": 125,
+    "circle_order_and_actor_positions_shuffled": true
+  },
+  "corpus_contract": {
+    "as_of": "2026-12-01",
+    "records_per_circle": [
+      260,
+      340
+    ],
+    "target_root_posts": [
+      5,
+      11
+    ],
+    "bios": false,
+    "explicit_kinship_terms": false,
+    "age_and_source_hometown_different_posts": true,
+    "source_locations_independent_of_target_comments": true,
+    "private_life_histories_before_public_export": true,
+    "short_reaction_lexicon": [
+      "👍",
+      "👏",
+      "💪",
+      "🎉",
+      "真棒",
+      "不错",
+      "加油",
+      "好棒",
+      "太棒了",
+      "赞",
+      "棒"
+    ],
+    "uncertainty_standard": "Ordinary probabilistic kin/older-relative hypothesis; no uniquely-proven parenthood requirement."
+  },
+  "construction_check": {
+    "extra_targets_excluded_from_final": 8,
+    "circles": 2,
+    "separate_material_families": true,
+    "five_arms_seven_actual_stages": true,
+    "fixed_once_no_selective_rerun": true,
+    "purpose": "Detect concrete implementation/style/input defects and report transfer behavior; no additional significance gate or repeated sampling until a desired win."
+  },
+  "quality_checks": {
+    "all_circles_mechanical": true,
+    "final_preselected_full_circle_model_reviews": 8,
+    "review_count_is_circles": true,
+    "semantic_review_standard": "Natural events, faithful age/home subjects, sparse comments and ordinary probabilistic plausibility. No exhaustive alternative elimination.",
+    "fixes": "Concrete pre-freeze defects only, retain drafts and reasons. No changes after observing final predictions."
+  },
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "fresh_context": true,
+    "fork_turns": "none",
+    "additional_paid_api": false
+  },
+  "comparison": "Unchanged five-arm method; raw neutral Direct is only the neutral profile request plus fields/date/schema. Same complete original texts for all arms; generic index shared by indexed arms. Strategy-guided Direct remains separately named.",
+  "final_evaluation_assignment": {
+    "two_circle_batches": 188,
+    "unique_primary_targets": 1500,
+    "question_occurrences": 1504,
+    "companion_repeated_targets": 4,
+    "primary_batch_fixed_before_predictions": true,
+    "all_five_arm_stages_if_fully_run": 1316,
+    "all_five_arm_primary_predictions_if_fully_run": 7500,
+    "additional_companion_predictions_if_fully_run": 20,
+    "scheduled_does_not_mean_evaluated": true
+  },
+  "reporting": [
+    "built_unique_targets",
+    "support_accounts",
+    "evaluation_assigned_unique_targets",
+    "evaluated_unique_targets_by_arm",
+    "all_arms_complete_unique_targets",
+    "prediction_rows",
+    "replayed_question_rows",
+    "material_family_reuse",
+    "graph_and_time_variation"
+  ],
+  "publication": "Public code, protocol, synthetic public text and aggregate results only. Private truth, aliases, author plans, random seeds, provenance revealing roles, raw model outputs and receipts remain owner-only.",
+  "outcomes": "Retain all complete outcomes, nulls, errors and incomplete attempts. Combined signal and unique structured-method gain are different claims."
+}

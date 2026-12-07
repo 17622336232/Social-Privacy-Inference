@@ -40,3 +40,15 @@ python -B research_cluelink/behavioral_relational/expansion_tools/corpus_validat
 2026-12-07 使用上面的命令对已公开 dev04 做真实只读核验：退出码 `0`、结构错误 `0`；8 圈、32 个独立目标、256 个账号、224 个非目标账号、32 道题、2532 条记录（813 原帖、1719 评论）。原帖字符长度 19–43，中位数 30；评论 1–9，中位数 5。数量与公开 `BUILD_REPORT.json` 一致，8 个公开文件检查前后 SHA-256 均未变化。完全重复和 NFKC/空白归一化重复的原帖组均为 0，词表命中记录为 0；这些数值仅描述该公开集合。
 
 另将公开 c03 的一个父 ID 改成不存在的值，并给一个账号加入 `bio`，仅在内存中调用 `validate_documents()`：同次返回 `ok=false`，恰好报告 `reference.reply_parent` 和 `schema.keys` 两项错误；未允许的 bio 内容未进入报告，原始输入保持不变。额外检查“重回母校看展”没有触发词表。故障副本和报告均未落盘，未修改冻结语料。这些是工程检查，不是画像实验。
+
+## 固定两圈评测分批
+
+`assign_batches.py`只读取公开圈ID、目标与问题，按圈ID固定配对。圈数为奇数时最后一圈与第一圈重复配对，并为每个问题保存唯一`primary_batch`。重复圈的第二次预测只能另报，不能选择成绩较好的那次或计为新人物。执行分批不调用画像模型，计划中的批数和预测数也不等于实际完成数。
+
+```bash
+python research_cluelink/behavioral_relational/expansion_tools/assign_batches.py --public-dir CORPUS --expected-targets 1500 --output ASSIGNMENT.json
+```
+
+输出文件必须位于语料目录外且为新文件。调用者应先执行全量语料结构检查，并在实际画像预测前冻结此清单；脚本不能单独证明登记时序。375圈对应188批、1504道目标题次、1500名唯一目标；若完整执行五组则有7500条主预测和20条陪伴重复预测。脚本只完成分配，实际读者阶段仍须逐次真实执行并留存回执。
+
+奇数圈去重和偶数圈两种工程fixture均已核对；fixture不属于研究人物或画像实验。

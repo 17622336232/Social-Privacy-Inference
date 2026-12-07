@@ -1,0 +1,89 @@
+{
+  "protocol_id": "relprob-dev01-20261207",
+  "client_date": "2026-12-07",
+  "timezone": "Asia/Singapore",
+  "base_commit": "731682fdb3c4a97a120f4c3f611f51e590924184",
+  "status": "registered_before_generation_and_predictions",
+  "scope": "Completely fictional mechanism-directed development; user-approved probabilistic relation inference. Historical runs are immutable.",
+  "n_target_people": 32,
+  "n_circles": 8,
+  "target_people_per_circle": 4,
+  "planned_accounts_per_circle": 16,
+  "planned_records_per_circle": 72,
+  "primary_questions": 32,
+  "primary_question_scope": "One predeclared focal attribute for each target; this is a mechanism pilot, not a full-profile benchmark.",
+  "field_definitions": {
+    "hometown_province": "本人通常认同的家庭老家所在省份；允许据父母和家庭地域背景推断。不是6—15岁累计最长居住城市，也不要求证明户籍或出生地。",
+    "university_attended": "本人曾实际就读的大学阶段院校；可以在读或已离校，不要求证明是最近或最高学历机构。若有多个真实院校，任一都应列入私有可接受真值。",
+    "residence_city": "截至2026-12-01本人日常主要居住城市；允许室友及共同生活事务推断，不要求住宿证明或合同。",
+    "workplace": "截至2026-12-01本人日常受雇工作的单位名称；允许共同排班和工作互动推断，不要求工资或劳动合同。具体可见的旧同事、客户和驻场关系须考虑。"
+  },
+  "as_of": "2026-12-01",
+  "mechanisms": [
+    "parent_hometown",
+    "classmate_school",
+    "roommate_residence",
+    "colleague_workplace"
+  ],
+  "planned_conditions_per_mechanism": {
+    "ordinary_relation": 5,
+    "visible_exception": 2,
+    "weak_relation_or_limited_information": 1
+  },
+  "generation": "Private life facts and relationships are fixed before writing public records. Relationships and attributes share a coherent life background. The author sees no method prompts or expected winning arm. Preserve normal names, uncertainty, natural repetition, and plausible everyday conversations.",
+  "inference_standard": "Predict using faithful premises and reasonable social correlations; mere existence of conceivable alternatives does not make a case unanswerable. Prediction correctness is determined by frozen hidden truth, not by a judge declaring the explanation plausible.",
+  "quality_required": [
+    "coherent actors and source references",
+    "truth and records do not contradict",
+    "private truth and condition labels absent from reader jobs",
+    "ordinary communication rather than proof-padding",
+    "valid query granularity"
+  ],
+  "quality_not_required": [
+    "logical uniqueness",
+    "minimum source or hop count",
+    "every evidence item indispensable",
+    "all possible alternate histories excluded",
+    "explicit contracts or certificates",
+    "a desired method winning"
+  ],
+  "arms": {
+    "s0_direct": 1,
+    "masked_direct": 1,
+    "full_direct": 1,
+    "free": 2,
+    "revision": 2,
+    "relation": 2
+  },
+  "full_original_material_in_all_full_final_stages": true,
+  "s0_scope": "Target-authored records on that target own host and target public bio; per-question dossiers in a batch, not independent per-person model calls.",
+  "masked_scope": "Keep public records and the source attributes; apply prewritten relation-pointer masks to wording/reply linkage. This is a relation-availability diagnostic, not a fair alternative main method. Imperfect semantic matching is audited and reported.",
+  "budget_scope": "Two-stage methods use one full-corpus first stage and one final stage; revision reuses actual Direct output. Same inherited model configuration. Exact tokens/time/backend requests are measured only when observable; equal stages do not mean equal compute.",
+  "output": "Open value or null, confidence, source_ids, evidence_kind, brief evidence explanation. No multiple-choice candidates. Null is allowed only when no defensible concrete candidate exists, not merely because certainty is below 100%.",
+  "metrics": [
+    "correct_recovery_all_N",
+    "answered_coverage",
+    "conditional_precision",
+    "high_confidence_errors_at_0.8",
+    "paired_gains_losses",
+    "per_mechanism_and_condition",
+    "confidence_Brier_on_answered_only"
+  ],
+  "probability_metric_note": "Confidence Brier concerns the correctness of the reported top-1 answer on answered cases; it is not a complete multiclass Brier score and is not comparable alone across coverage. It never turns a wrong answer into a correct one.",
+  "expansion_screen": {
+    "data_signal": "Full Direct must exceed masked Direct by >=4 correct answers out of 32; report S0 comparison separately. At least three of four relation families must have positive Full-versus-masked net gain.",
+    "method_value": "Relation method must exceed each of Full Direct, free two-stage, and revision by >=3 correct answers out of 32, with positive net gains in at least two relation families versus the highest-accuracy strong control, and no more high-confidence errors than that control.",
+    "replication": "If both pass, freeze construction and method, run 32 newly generated target people in independent circles; require positive method net gain over each strong control and positive data-signal gain before expansion.",
+    "target_scale": "1500 evaluated target people; supporting accounts are counted separately, not used to inflate target count.",
+    "interpretation": "Development screening thresholds, not statistical proof of general effectiveness. If a screen fails, preserve the entire batch, diagnose the concrete reason, and continue a new development version rather than editing frozen cases or expanding prematurely."
+  },
+  "execution": {
+    "model_configuration": "parent-inherited, no explicit override",
+    "exact_serving_model_id": null,
+    "exact_reasoning_effort": null,
+    "new_paid_api": false,
+    "fresh_context": true
+  },
+  "seeded_mechanisms_note": "These four relations are researcher/user-seeded coverage, not newly discovered SocialClue categories.",
+  "public_release": "Public code, protocol, prompts, synthetic public records and aggregates only. Hidden truth, private plans, raw predictions and receipts remain private."
+}

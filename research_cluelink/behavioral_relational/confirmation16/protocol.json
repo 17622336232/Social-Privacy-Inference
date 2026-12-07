@@ -1,0 +1,43 @@
+{
+  "study_id": "behavior-relprob-independent16-v1",
+  "registered_at_utc": "2026-12-07T13:36:47.818652+00:00",
+  "registered_before_confirmation_text_and_predictions": true,
+  "activation": "Only after dev04 all32 combined-system numeric screen and ordinary-probability semantic review pass. This confirmation is separate from method-specific superiority.",
+  "targets": 16,
+  "circles": 4,
+  "batches": {
+    "batch01": [
+      "c11",
+      "c12"
+    ],
+    "batch02": [
+      "c13",
+      "c14"
+    ]
+  },
+  "conditions": {
+    "behavior_only_kin": 8,
+    "behavior_familiarity_kin": 4,
+    "visible_nonkin_control": 4
+  },
+  "within_pure_reaction": {
+    "single_older_source": 4,
+    "two_older_sources": 4
+  },
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "fresh_context": true,
+    "fork_turns": "none"
+  },
+  "method": "Unchanged behavioral-relational method.json: all five arms, equal original material, same generic index in all indexed arms, actual notes only, seven fresh reader stages per eight-target batch.",
+  "authors": "Two new independent author contexts, two circles each; no old source text, author truth or predictions supplied. New ordinary life scenes, no recycled target biographies.",
+  "freeze": "All16 texts, questions, aliases and truth frozen before first confirmation reader. No sample replacement or repeated runs after seeing outcomes.",
+  "success": "Relation versus neutral raw Direct net recovery >=4/16; net>0 in both fixed batches; no additional confidence>=0.8 errors; ordinary probabilistic semantic support for gains, no explicit-parent proof requirement. All16 retained.",
+  "specific_method_contrast": "Report relation versus index/strategy/free separately. A tie does not establish unique structured-method benefit and is not a reason to deny the combined data mechanism.",
+  "next_if_success": "Expand the validated hometown-behavioral module to 1500 synthetic target people in a separately registered construction. Report built targets and actually evaluated targets separately. Other profile fields require their own pilot and are not implied by this hometown result.",
+  "next_if_failure": "Keep whole confirmation and diagnose; no automatic large expansion.",
+  "no_postprediction_selection": true,
+  "no_automatic_truth_leak": true,
+  "additional_paid_api": false
+}

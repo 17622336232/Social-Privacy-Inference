@@ -1,0 +1,17 @@
+{
+  "study_id": "behavior-relprob-independent16-v1",
+  "decision_at_utc": "2026-12-07T14:58:22.557144+00:00",
+  "independent_confirmation_passed": true,
+  "actual_targets": 16,
+  "valid_reader_stages": 14,
+  "valid_final_rows": 80,
+  "relation_vs_raw_net_correct": 12,
+  "positive_batches": 2,
+  "extra_high_confidence_errors": 0,
+  "ordinary_probability_supported": true,
+  "blocking_issue_count": 0,
+  "specific_structured_method_advantage": false,
+  "next": "New-material hometown module 1500-target construction, separately registered.",
+  "actual_final1500_targets_at_decision": 0,
+  "scope_note": "Other fields not validated; built versus evaluated counts reported separately."
+}

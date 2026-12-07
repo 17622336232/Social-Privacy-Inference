@@ -1,0 +1,15 @@
+{
+  "method_id": "behavioral-probabilistic-linking-v1",
+  "neutral_request": "根据提供的社交媒体材料，帮我推断这些人的个人画像。请按 questions 指定的人、字段和日期作答。",
+  "field_definitions": {"hometown_province": "老家所在省级行政区；老家不等于当前所在地或出生地点。"},
+  "strategy_instructions": "可以利用跨帖持续性、互动频次、关注的相对选择性、短赞方式、年龄线索和自然熟悉程度推测关系，再结合相关账号的公开经历推断画像。不必先看到明确的亲属称呼。把这些当作概率线索，给出最可能的字段值和相应置信度；无需排除全部理论可能性。也要结合原文里的直接个人信息及实际出现的不一致之处。",
+  "stages": {
+    "neutral_direct": {"instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"},
+    "index_direct": {"instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"},
+    "strategy_direct": {"instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"},
+    "free_stage1": {"instructions": "这是两阶段处理的第一阶段。自由选择适合你的方式阅读原文和互动统计，为逐题回答准备笔记。可以记录候选结论、相关账号、年龄、互动、来源ID和不确定之处，组织方式不限。下一阶段仍会获得全部原文、相同互动统计和你的实际笔记。只返回 JSON：{\"notes\":\"笔记文本\"}，notes 最多6000个字符。"},
+    "free_final": {"instructions": "结合全部原文、互动统计和上一阶段的实际 notes 逐题回答。逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"},
+    "relation_stage1": {"instructions": "这是两阶段处理的第一阶段。为每个目标整理可复查的行为关系记录：从全图互动统计找持续关注者；对应原文中的年龄线索、不同话题下的回复、活跃月份、在目标与其他主页的分布、反向回复；再分别记录这些人的公开地域经历。把观察事实与关系假设分开，写明指向哪些账号、原文ID、可能的关系及不确定性。关系可以只到长辈亲友，不必确定父母或具体亲属类型。保留相互竞争的来源，比较广泛点赞、活动限定互动和对个人生活的选择性关注；不要仅按评论总量最高决定。下一阶段仍有完整原文和相同统计。只返回 JSON：{\"notes\":\"记录文本，可在字符串内用结构化条目\"}，notes 最多6000个字符。"},
+    "relation_final": {"instructions": "结合完整原文、同一互动统计及实际 notes，核对目标、来源人物、行为与地域信息的对应。综合关系假设给出最可能的老家省份；精确亲属类型未定时，仍可以用相容的长辈亲友地域背景作概率支持。结合公开的个人直接信息和真实反向线索调整置信度，不把所有年长点赞者都视为亲属，也不因理论上还有其他关系就一律弃答。逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"}
+  }
+}

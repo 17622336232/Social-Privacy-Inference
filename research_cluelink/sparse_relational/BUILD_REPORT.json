@@ -1,0 +1,102 @@
+{
+  "dataset_id": "sparse-relprob-dev02",
+  "date": "2026-12-07",
+  "status": "public_text_and_reader_inputs_frozen_awaiting_requested_model",
+  "evaluated_targets": 8,
+  "questions": 8,
+  "accounts": 80,
+  "supporting_and_background_accounts": 72,
+  "circles": [
+    {
+      "circle_id": "c01",
+      "actors": 40,
+      "evaluated_targets": 4,
+      "questions": 4,
+      "records": 205,
+      "roots": 50,
+      "comments": 155,
+      "bio_fields": 0,
+      "post_median_characters": 25.0,
+      "comment_median_characters": 16,
+      "comment_min_characters": 5,
+      "comment_max_characters": 36,
+      "comments_at_most_10_characters": 15,
+      "actor_authored_records_min": 2,
+      "actor_authored_records_max": 11,
+      "path": "c01.json",
+      "sha256": "4e8f9551d44304cc9ecfb40a2f57d8741ae244f8b8a925dce07be939d0a90519"
+    },
+    {
+      "circle_id": "c02",
+      "actors": 40,
+      "evaluated_targets": 4,
+      "questions": 4,
+      "records": 210,
+      "roots": 53,
+      "comments": 157,
+      "bio_fields": 0,
+      "post_median_characters": 21,
+      "comment_median_characters": 15,
+      "comment_min_characters": 7,
+      "comment_max_characters": 28,
+      "comments_at_most_10_characters": 5,
+      "actor_authored_records_min": 1,
+      "actor_authored_records_max": 11,
+      "path": "c02.json",
+      "sha256": "7f0ae21240cb4f2839a0dd6d8b513cf39ccfac113aa8fd45d5c34721e0eebc10"
+    }
+  ],
+  "total_records": 415,
+  "root_posts": 103,
+  "comments": 312,
+  "bio_fields": 0,
+  "comment_median_characters": 16.0,
+  "length_unit": "Unicode characters including punctuation, not tokens",
+  "structural_validation": "passed on actual final data",
+  "independent_style_review": {
+    "circles_reviewed": 2,
+    "records_read": 415,
+    "blocking_issues": 0,
+    "outcome": "pass_with_nonblocking_notes",
+    "review_scope": "public text style and visible coherence; no profile-inference experiment"
+  },
+  "reader_input_audit": {
+    "same_public_material": true,
+    "same_questions": true,
+    "material_sha256": "338a1520196990127f214aaf7c4ee4624c787468d71c1f50b870b61e902d150b",
+    "questions_sha256": "6b4446cdf948ac31018a587c58b1979336b7cfe9a2a670f9c7758714fc13195e",
+    "records_in_every_initial_job": 415,
+    "accounts_in_every_initial_job": 80,
+    "neutral_metadata_strategy_terms_found": [],
+    "private_metadata_keys_found": [],
+    "public_json_and_prepared_material_agree": true
+  },
+  "engineering_tests": {
+    "passed": 5,
+    "scope": "temporary engineering fixtures only; no empirical profile results"
+  },
+  "requested_model": {
+    "name": "gpt-6.2-terra",
+    "reasoning_effort": "low",
+    "status": "unavailable_in_current_child_interface_and_absent_from_cli_catalog"
+  },
+  "completed_profile_stages": 0,
+  "predictions": 0,
+  "results": null,
+  "efficacy_established": false,
+  "scale_to_1500_authorized_by_results": false,
+  "registration_commit": "39874643a195aaebef531adfa7eeb5146a832957",
+  "code_and_prompt_sha256": {
+    "protocol.json": "36660edec2af18c4c96b4cb6951015ae173519d54e02de46f5e303280c44acef",
+    "method.json": "63f1a67a95e3313d10ca961d902c64f734600c890191793abd07b36f0e91376d",
+    "pipeline.py": "f317fb38a8ba43f0a606f10256b2d7d183653fc962a7b90f6fed2c6cd3385c68",
+    "assemble.py": "6c242348f12700e599c4269f954761df31a3c0f92f4c58c08574675ae42f498b",
+    "export_public.py": "1088a53ecf76e2dac915ee422b3f48a271fa13d66ad748214463c059a5287dae"
+  },
+  "limits": [
+    "Small researcher-designed development sample, not representative social-media sampling.",
+    "Ordinary relationship clues and source-name frequency may still make Direct successful.",
+    "Background content and style have synthetic regularities; no empirical difficulty or method gain established.",
+    "Model configuration must be available or explicitly changed by the user before profile inference."
+  ]
+}

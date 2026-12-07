@@ -1,3 +1,15 @@
+## 2026-12-07 — 关系型概率小试已实际完成，未扩量
+
+已完成relprob-dev01：32目标、128账号、592条交流；16个fresh读者阶段、12份最终批次输出、192条预测。S0 0/32，关系遮蔽24/32，Full Direct/自由笔记/首答复核/关系笔记均28/32；常规20/20与可见例外8/8在四Full下全部正确。数据筛选线通过（+4，3类正增），方法净增为0，未通过方法筛选；未做独立复制或1500目标生成。保留全部失败/弃答与首稿。遮蔽的常规20题仍全对，存在残余语义对应，不能宣称干净的关系因果消融。
+
+- 结果：`research_cluelink/relational_probabilistic/RESULTS_zh.md` 与 `RESULTS.json`
+- 数据：`research_cluelink/relational_probabilistic/pilot_public/` 与 `DATASET_MANIFEST.json`
+- 复现：`research_cluelink/relational_probabilistic/EXECUTION_GUIDE_zh.md`
+- 预测前登记 / 实现 / 数据提交：`2b721c4` / `8d25779` / `55bc10b`
+- 隐藏答案、作者计划、原始预测及真实回执单独保留。旧context04和旧论文状态不改写为新实验成绩。
+
+---
+
 # 2026-12-07：用户确认关系概率推断，登记32目标新构建
 
 用户明确要求增加父母→老家、同学→学校、室友→居住、同事→工作案例，允许合理概率推断，先小试确认有效再扩1500。已建立[新协议与任务边界](research_cluelink/relational_probabilistic/README_zh.md)，固定四类各8题、8圈32目标，计划128总账号、576文字；支持账号单计。四Full强对照保留，另加实际S0及关系遮蔽诊断；主评价按隐藏真值而非唯一性证明，置信度仅作为独立诊断。两个独立作者已实际启动前四圈；新评分管线在实现。本批实际文本及方法成绩待完成，不能把登记数量当实测。旧冻结实验不改。

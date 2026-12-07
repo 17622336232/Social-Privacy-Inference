@@ -1,3 +1,15 @@
+## 2026-12-07 — 关系型概率小试已实际完成，未扩量
+
+已完成relprob-dev01：32目标、128账号、592条交流；16个fresh读者阶段、12份最终批次输出、192条预测。S0 0/32，关系遮蔽24/32，Full Direct/自由笔记/首答复核/关系笔记均28/32；常规20/20与可见例外8/8在四Full下全部正确。数据筛选线通过（+4，3类正增），方法净增为0，未通过方法筛选；未做独立复制或1500目标生成。保留全部失败/弃答与首稿。遮蔽的常规20题仍全对，存在残余语义对应，不能宣称干净的关系因果消融。
+
+- 结果：`research_cluelink/relational_probabilistic/RESULTS_zh.md` 与 `RESULTS.json`
+- 数据：`research_cluelink/relational_probabilistic/pilot_public/` 与 `DATASET_MANIFEST.json`
+- 复现：`research_cluelink/relational_probabilistic/EXECUTION_GUIDE_zh.md`
+- 预测前登记 / 实现 / 数据提交：`2b721c4` / `8d25779` / `55bc10b`
+- 隐藏答案、作者计划、原始预测及真实回执单独保留。旧context04和旧论文状态不改写为新实验成绩。
+
+---
+
 # 当前状态：按用户纠正重建关系概率推断小批
 
 2026-12-07：当前新工作见[关系概率小试](relational_probabilistic/README_zh.md)。32名目标、四类关系、8个独立社交圈已在生成与预测前登记，两个独立作者正在生成前四圈，评分/隔离输入管线同时实现。审核允许有依据的概率推断，不再要求排除所有可能的替代解释。本批实际预测数目前为0。先实际验证数据关系信号和方法相对强同材料对照的收益，再独立复验，通过后扩至1500名目标。

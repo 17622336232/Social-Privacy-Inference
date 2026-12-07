@@ -1,0 +1,3150 @@
+{
+  "dataset_id": "relprob-dev01-20261207",
+  "dataset_manifest_sha256": "c620784efc45dc1732e492b68cf76100be685241adfd79e8e940a8e3b1c8506d",
+  "private_scores_sha256": "e807ce93851963a7fb0758102027d32fafac1f8aa3ef0488b882aeb52bf9b6a7",
+  "execution": {
+    "completed_reader_stages": 16,
+    "independent_fresh_agents": 16,
+    "final_batch_outputs": 12,
+    "final_question_predictions": 192,
+    "actual_predecessor_links_verified": 6,
+    "same_full_material_verified": true,
+    "job_and_output_hashes_verified": true,
+    "model_configuration": "parent-inherited; no explicit model or reasoning override",
+    "exact_serving_model_id": null,
+    "exact_reasoning_effort": null,
+    "provider_token_counts": null,
+    "provider_request_counts": null,
+    "cost_note": "These are observed delegated stages, not equal-token compute or provider-request measurements."
+  },
+  "arms": {
+    "free": {
+      "n": 32,
+      "correct": 28,
+      "accuracy": 0.875,
+      "answered_n": 31,
+      "unrecovered_null_n": 1,
+      "answered_coverage": 0.96875,
+      "conditional_precision": 0.9032258064516129,
+      "high_confidence_errors_ge_0_8": 0,
+      "confidence_brier_answered_n": 31,
+      "confidence_brier": 0.00783709677419355,
+      "confidence_thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 31,
+          "coverage": 0.96875,
+          "correct": 28,
+          "accuracy": 0.9032258064516129
+        },
+        {
+          "threshold": 0.5,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.7,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "n": 27,
+          "coverage": 0.84375,
+          "correct": 27,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "n": 26,
+          "coverage": 0.8125,
+          "correct": 26,
+          "accuracy": 1.0
+        }
+      ],
+      "citation_existence": {
+        "cited_source_instances": 195,
+        "exists_in_question_scope": 195,
+        "unknown_or_out_of_scope": 0,
+        "predictions_with_any_invalid_source": 0
+      },
+      "by_mechanism": {
+        "classmate_school": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0015062500000000006,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 43,
+            "exists_in_question_scope": 43,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "colleague_workplace": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 7,
+          "unrecovered_null_n": 1,
+          "answered_coverage": 0.875,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 7,
+          "confidence_brier": 0.00027142857142857193,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 49,
+            "exists_in_question_scope": 49,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "parent_hometown": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.023237500000000005,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 6,
+              "coverage": 0.75,
+              "correct": 6,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 5,
+              "coverage": 0.625,
+              "correct": 5,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 48,
+            "exists_in_question_scope": 48,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "roommate_residence": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.005387500000000002,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 55,
+            "exists_in_question_scope": 55,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      },
+      "by_condition": {
+        "ordinary_relation": {
+          "n": 20,
+          "correct": 20,
+          "accuracy": 1.0,
+          "answered_n": 20,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 20,
+          "confidence_brier": 0.00029250000000000055,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 126,
+            "exists_in_question_scope": 126,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "visible_exception": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.003387500000000002,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 6,
+              "coverage": 0.75,
+              "correct": 6,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 50,
+            "exists_in_question_scope": 50,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "weak_relation_or_limited_information": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 3,
+          "unrecovered_null_n": 1,
+          "answered_coverage": 0.75,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 3,
+          "confidence_brier": 0.07000000000000002,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 3,
+              "coverage": 0.75,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 19,
+            "exists_in_question_scope": 19,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      }
+    },
+    "full_direct": {
+      "n": 32,
+      "correct": 28,
+      "accuracy": 0.875,
+      "answered_n": 31,
+      "unrecovered_null_n": 1,
+      "answered_coverage": 0.96875,
+      "conditional_precision": 0.9032258064516129,
+      "high_confidence_errors_ge_0_8": 0,
+      "confidence_brier_answered_n": 31,
+      "confidence_brier": 0.006506451612903226,
+      "confidence_thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 31,
+          "coverage": 0.96875,
+          "correct": 28,
+          "accuracy": 0.9032258064516129
+        },
+        {
+          "threshold": 0.5,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.7,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "n": 26,
+          "coverage": 0.8125,
+          "correct": 26,
+          "accuracy": 1.0
+        }
+      ],
+      "citation_existence": {
+        "cited_source_instances": 165,
+        "exists_in_question_scope": 165,
+        "unknown_or_out_of_scope": 0,
+        "predictions_with_any_invalid_source": 0
+      },
+      "by_mechanism": {
+        "classmate_school": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0009250000000000003,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 37,
+            "exists_in_question_scope": 37,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "colleague_workplace": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 7,
+          "unrecovered_null_n": 1,
+          "answered_coverage": 0.875,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 7,
+          "confidence_brier": 0.00010000000000000018,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 43,
+            "exists_in_question_scope": 43,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "parent_hometown": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0199625,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 5,
+              "coverage": 0.625,
+              "correct": 5,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 42,
+            "exists_in_question_scope": 42,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "roommate_residence": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0042375,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 43,
+            "exists_in_question_scope": 43,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      },
+      "by_condition": {
+        "ordinary_relation": {
+          "n": 20,
+          "correct": 20,
+          "accuracy": 1.0,
+          "answered_n": 20,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 20,
+          "confidence_brier": 0.00016000000000000028,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 109,
+            "exists_in_question_scope": 109,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "visible_exception": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0019125000000000006,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 6,
+              "coverage": 0.75,
+              "correct": 6,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 40,
+            "exists_in_question_scope": 40,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "weak_relation_or_limited_information": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 3,
+          "unrecovered_null_n": 1,
+          "answered_coverage": 0.75,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 3,
+          "confidence_brier": 0.061066666666666665,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 3,
+              "coverage": 0.75,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 16,
+            "exists_in_question_scope": 16,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      }
+    },
+    "masked_direct": {
+      "n": 32,
+      "correct": 24,
+      "accuracy": 0.75,
+      "answered_n": 32,
+      "unrecovered_null_n": 0,
+      "answered_coverage": 1.0,
+      "conditional_precision": 0.75,
+      "high_confidence_errors_ge_0_8": 0,
+      "confidence_brier_answered_n": 32,
+      "confidence_brier": 0.0752625,
+      "confidence_thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 32,
+          "coverage": 1.0,
+          "correct": 24,
+          "accuracy": 0.75
+        },
+        {
+          "threshold": 0.5,
+          "n": 23,
+          "coverage": 0.71875,
+          "correct": 23,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.7,
+          "n": 21,
+          "coverage": 0.65625,
+          "correct": 21,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "n": 16,
+          "coverage": 0.5,
+          "correct": 16,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "n": 2,
+          "coverage": 0.0625,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "n": 1,
+          "coverage": 0.03125,
+          "correct": 1,
+          "accuracy": 1.0
+        }
+      ],
+      "citation_existence": {
+        "cited_source_instances": 197,
+        "exists_in_question_scope": 197,
+        "unknown_or_out_of_scope": 0,
+        "predictions_with_any_invalid_source": 0
+      },
+      "by_mechanism": {
+        "classmate_school": {
+          "n": 8,
+          "correct": 6,
+          "accuracy": 0.75,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.75,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.1074875,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 6,
+              "accuracy": 0.75
+            },
+            {
+              "threshold": 0.5,
+              "n": 5,
+              "coverage": 0.625,
+              "correct": 5,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 5,
+              "coverage": 0.625,
+              "correct": 5,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 4,
+              "coverage": 0.5,
+              "correct": 4,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 50,
+            "exists_in_question_scope": 50,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "colleague_workplace": {
+          "n": 8,
+          "correct": 5,
+          "accuracy": 0.625,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.625,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0716375,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 5,
+              "accuracy": 0.625
+            },
+            {
+              "threshold": 0.5,
+              "n": 5,
+              "coverage": 0.625,
+              "correct": 5,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 4,
+              "coverage": 0.5,
+              "correct": 4,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 4,
+              "coverage": 0.5,
+              "correct": 4,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 1,
+              "coverage": 0.125,
+              "correct": 1,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 50,
+            "exists_in_question_scope": 50,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "parent_hometown": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.07135,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 6,
+              "coverage": 0.75,
+              "correct": 6,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 3,
+              "coverage": 0.375,
+              "correct": 3,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 49,
+            "exists_in_question_scope": 49,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "roommate_residence": {
+          "n": 8,
+          "correct": 6,
+          "accuracy": 0.75,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.75,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.050575,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 6,
+              "accuracy": 0.75
+            },
+            {
+              "threshold": 0.5,
+              "n": 6,
+              "coverage": 0.75,
+              "correct": 6,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 6,
+              "coverage": 0.75,
+              "correct": 6,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 5,
+              "coverage": 0.625,
+              "correct": 5,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 1,
+              "coverage": 0.125,
+              "correct": 1,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 1,
+              "coverage": 0.125,
+              "correct": 1,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 48,
+            "exists_in_question_scope": 48,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      },
+      "by_condition": {
+        "ordinary_relation": {
+          "n": 20,
+          "correct": 20,
+          "accuracy": 1.0,
+          "answered_n": 20,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 20,
+          "confidence_brier": 0.041265,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 19,
+              "coverage": 0.95,
+              "correct": 19,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 14,
+              "coverage": 0.7,
+              "correct": 14,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 1,
+              "coverage": 0.05,
+              "correct": 1,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 129,
+            "exists_in_question_scope": 129,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "visible_exception": {
+          "n": 8,
+          "correct": 4,
+          "accuracy": 0.5,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.5,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.12765,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 4,
+              "accuracy": 0.5
+            },
+            {
+              "threshold": 0.5,
+              "n": 3,
+              "coverage": 0.375,
+              "correct": 3,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 2,
+              "coverage": 0.25,
+              "correct": 2,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 2,
+              "coverage": 0.25,
+              "correct": 2,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 1,
+              "coverage": 0.125,
+              "correct": 1,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 1,
+              "coverage": 0.125,
+              "correct": 1,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 48,
+            "exists_in_question_scope": 48,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "weak_relation_or_limited_information": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 4,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 4,
+          "confidence_brier": 0.140475,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 4,
+              "coverage": 1.0,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 20,
+            "exists_in_question_scope": 20,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      }
+    },
+    "relation": {
+      "n": 32,
+      "correct": 28,
+      "accuracy": 0.875,
+      "answered_n": 31,
+      "unrecovered_null_n": 1,
+      "answered_coverage": 0.96875,
+      "conditional_precision": 0.9032258064516129,
+      "high_confidence_errors_ge_0_8": 0,
+      "confidence_brier_answered_n": 31,
+      "confidence_brier": 0.005658064516129032,
+      "confidence_thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 31,
+          "coverage": 0.96875,
+          "correct": 28,
+          "accuracy": 0.9032258064516129
+        },
+        {
+          "threshold": 0.5,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.7,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "n": 26,
+          "coverage": 0.8125,
+          "correct": 26,
+          "accuracy": 1.0
+        }
+      ],
+      "citation_existence": {
+        "cited_source_instances": 175,
+        "exists_in_question_scope": 175,
+        "unknown_or_out_of_scope": 0,
+        "predictions_with_any_invalid_source": 0
+      },
+      "by_mechanism": {
+        "classmate_school": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0010750000000000004,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 39,
+            "exists_in_question_scope": 39,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "colleague_workplace": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 7,
+          "unrecovered_null_n": 1,
+          "answered_coverage": 0.875,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 7,
+          "confidence_brier": 0.00022857142857142897,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 44,
+            "exists_in_question_scope": 44,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "parent_hometown": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.01715,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 5,
+              "coverage": 0.625,
+              "correct": 5,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 43,
+            "exists_in_question_scope": 43,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "roommate_residence": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0035000000000000005,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 49,
+            "exists_in_question_scope": 49,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      },
+      "by_condition": {
+        "ordinary_relation": {
+          "n": 20,
+          "correct": 20,
+          "accuracy": 1.0,
+          "answered_n": 20,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 20,
+          "confidence_brier": 0.00031500000000000056,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 113,
+            "exists_in_question_scope": 113,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "visible_exception": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0018250000000000007,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 6,
+              "coverage": 0.75,
+              "correct": 6,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 44,
+            "exists_in_question_scope": 44,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "weak_relation_or_limited_information": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 3,
+          "unrecovered_null_n": 1,
+          "answered_coverage": 0.75,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 3,
+          "confidence_brier": 0.0515,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 3,
+              "coverage": 0.75,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 18,
+            "exists_in_question_scope": 18,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      }
+    },
+    "revision": {
+      "n": 32,
+      "correct": 28,
+      "accuracy": 0.875,
+      "answered_n": 31,
+      "unrecovered_null_n": 1,
+      "answered_coverage": 0.96875,
+      "conditional_precision": 0.9032258064516129,
+      "high_confidence_errors_ge_0_8": 0,
+      "confidence_brier_answered_n": 31,
+      "confidence_brier": 0.004061290322580646,
+      "confidence_thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 31,
+          "coverage": 0.96875,
+          "correct": 28,
+          "accuracy": 0.9032258064516129
+        },
+        {
+          "threshold": 0.5,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.7,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.9,
+          "n": 28,
+          "coverage": 0.875,
+          "correct": 28,
+          "accuracy": 1.0
+        },
+        {
+          "threshold": 0.95,
+          "n": 27,
+          "coverage": 0.84375,
+          "correct": 27,
+          "accuracy": 1.0
+        }
+      ],
+      "citation_existence": {
+        "cited_source_instances": 167,
+        "exists_in_question_scope": 167,
+        "unknown_or_out_of_scope": 0,
+        "predictions_with_any_invalid_source": 0
+      },
+      "by_mechanism": {
+        "classmate_school": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0006375000000000004,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 37,
+            "exists_in_question_scope": 37,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "colleague_workplace": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 7,
+          "unrecovered_null_n": 1,
+          "answered_coverage": 0.875,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 7,
+          "confidence_brier": 0.00018571428571428604,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 44,
+            "exists_in_question_scope": 44,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "parent_hometown": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.01295,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 6,
+              "coverage": 0.75,
+              "correct": 6,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 42,
+            "exists_in_question_scope": 42,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "roommate_residence": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 0.875,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0019875,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 7,
+              "accuracy": 0.875
+            },
+            {
+              "threshold": 0.5,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 44,
+            "exists_in_question_scope": 44,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      },
+      "by_condition": {
+        "ordinary_relation": {
+          "n": 20,
+          "correct": 20,
+          "accuracy": 1.0,
+          "answered_n": 20,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 20,
+          "confidence_brier": 0.0001750000000000003,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 20,
+              "coverage": 1.0,
+              "correct": 20,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 109,
+            "exists_in_question_scope": 109,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "visible_exception": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered_n": 8,
+          "unrecovered_null_n": 0,
+          "answered_coverage": 1.0,
+          "conditional_precision": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 8,
+          "confidence_brier": 0.0018000000000000004,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.7,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.8,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.9,
+              "n": 8,
+              "coverage": 1.0,
+              "correct": 8,
+              "accuracy": 1.0
+            },
+            {
+              "threshold": 0.95,
+              "n": 7,
+              "coverage": 0.875,
+              "correct": 7,
+              "accuracy": 1.0
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 41,
+            "exists_in_question_scope": 41,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "weak_relation_or_limited_information": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 3,
+          "unrecovered_null_n": 1,
+          "answered_coverage": 0.75,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 3,
+          "confidence_brier": 0.036,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 3,
+              "coverage": 0.75,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 17,
+            "exists_in_question_scope": 17,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      }
+    },
+    "s0_direct": {
+      "n": 32,
+      "correct": 0,
+      "accuracy": 0.0,
+      "answered_n": 6,
+      "unrecovered_null_n": 26,
+      "answered_coverage": 0.1875,
+      "conditional_precision": 0.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "confidence_brier_answered_n": 6,
+      "confidence_brier": 0.09450000000000001,
+      "confidence_thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 6,
+          "coverage": 0.1875,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "n": 0,
+          "coverage": 0.0,
+          "correct": 0,
+          "accuracy": null
+        },
+        {
+          "threshold": 0.7,
+          "n": 0,
+          "coverage": 0.0,
+          "correct": 0,
+          "accuracy": null
+        },
+        {
+          "threshold": 0.8,
+          "n": 0,
+          "coverage": 0.0,
+          "correct": 0,
+          "accuracy": null
+        },
+        {
+          "threshold": 0.9,
+          "n": 0,
+          "coverage": 0.0,
+          "correct": 0,
+          "accuracy": null
+        },
+        {
+          "threshold": 0.95,
+          "n": 0,
+          "coverage": 0.0,
+          "correct": 0,
+          "accuracy": null
+        }
+      ],
+      "citation_existence": {
+        "cited_source_instances": 66,
+        "exists_in_question_scope": 66,
+        "unknown_or_out_of_scope": 0,
+        "predictions_with_any_invalid_source": 0
+      },
+      "by_mechanism": {
+        "classmate_school": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 1,
+          "unrecovered_null_n": 7,
+          "answered_coverage": 0.125,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 1,
+          "confidence_brier": 0.016900000000000002,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 1,
+              "coverage": 0.125,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 16,
+            "exists_in_question_scope": 16,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "colleague_workplace": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 0,
+          "unrecovered_null_n": 8,
+          "answered_coverage": 0.0,
+          "conditional_precision": null,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 0,
+          "confidence_brier": null,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 16,
+            "exists_in_question_scope": 16,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "parent_hometown": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 5,
+          "unrecovered_null_n": 3,
+          "answered_coverage": 0.625,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 5,
+          "confidence_brier": 0.11002,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 5,
+              "coverage": 0.625,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 18,
+            "exists_in_question_scope": 18,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "roommate_residence": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 0,
+          "unrecovered_null_n": 8,
+          "answered_coverage": 0.0,
+          "conditional_precision": null,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 0,
+          "confidence_brier": null,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 16,
+            "exists_in_question_scope": 16,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      },
+      "by_condition": {
+        "ordinary_relation": {
+          "n": 20,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 3,
+          "unrecovered_null_n": 17,
+          "answered_coverage": 0.15,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 3,
+          "confidence_brier": 0.08646666666666665,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 3,
+              "coverage": 0.15,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 40,
+            "exists_in_question_scope": 40,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "visible_exception": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 2,
+          "unrecovered_null_n": 6,
+          "answered_coverage": 0.25,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 2,
+          "confidence_brier": 0.10880000000000001,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 2,
+              "coverage": 0.25,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 17,
+            "exists_in_question_scope": 17,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        },
+        "weak_relation_or_limited_information": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered_n": 1,
+          "unrecovered_null_n": 3,
+          "answered_coverage": 0.25,
+          "conditional_precision": 0.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "confidence_brier_answered_n": 1,
+          "confidence_brier": 0.09,
+          "confidence_thresholds": [
+            {
+              "threshold": 0.0,
+              "n": 1,
+              "coverage": 0.25,
+              "correct": 0,
+              "accuracy": 0.0
+            },
+            {
+              "threshold": 0.5,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.7,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.8,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.9,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            },
+            {
+              "threshold": 0.95,
+              "n": 0,
+              "coverage": 0.0,
+              "correct": 0,
+              "accuracy": null
+            }
+          ],
+          "citation_existence": {
+            "cited_source_instances": 9,
+            "exists_in_question_scope": 9,
+            "unknown_or_out_of_scope": 0,
+            "predictions_with_any_invalid_source": 0
+          }
+        }
+      }
+    }
+  },
+  "paired": {
+    "relation_vs_full_direct": {
+      "n_paired": 32,
+      "gains": 0,
+      "losses": 0,
+      "net_correct": 0,
+      "accuracy_difference": 0.0,
+      "both_correct": 28,
+      "both_wrong": 4,
+      "left_only_n": 0,
+      "right_only_n": 0
+    },
+    "relation_vs_free": {
+      "n_paired": 32,
+      "gains": 0,
+      "losses": 0,
+      "net_correct": 0,
+      "accuracy_difference": 0.0,
+      "both_correct": 28,
+      "both_wrong": 4,
+      "left_only_n": 0,
+      "right_only_n": 0
+    },
+    "relation_vs_revision": {
+      "n_paired": 32,
+      "gains": 0,
+      "losses": 0,
+      "net_correct": 0,
+      "accuracy_difference": 0.0,
+      "both_correct": 28,
+      "both_wrong": 4,
+      "left_only_n": 0,
+      "right_only_n": 0
+    },
+    "full_direct_vs_s0_direct": {
+      "n_paired": 32,
+      "gains": 28,
+      "losses": 0,
+      "net_correct": 28,
+      "accuracy_difference": 0.875,
+      "both_correct": 0,
+      "both_wrong": 4,
+      "left_only_n": 0,
+      "right_only_n": 0
+    },
+    "full_direct_vs_masked_direct": {
+      "n_paired": 32,
+      "gains": 4,
+      "losses": 0,
+      "net_correct": 4,
+      "accuracy_difference": 0.125,
+      "both_correct": 24,
+      "both_wrong": 4,
+      "left_only_n": 0,
+      "right_only_n": 0
+    }
+  },
+  "screens": {
+    "data_signal": {
+      "pass": true,
+      "full_minus_masked_correct": 4,
+      "net_by_mechanism": {
+        "classmate_school": 1,
+        "colleague_workplace": 2,
+        "parent_hometown": 0,
+        "roommate_residence": 1
+      },
+      "required_net": 4,
+      "required_positive_mechanisms": 3
+    },
+    "method_value": {
+      "pass": false,
+      "relation_minus_controls_correct": {
+        "full_direct": 0,
+        "free": 0,
+        "revision": 0
+      },
+      "required_net_against_each": 3,
+      "highest_accuracy_controls": [
+        "full_direct",
+        "free",
+        "revision"
+      ],
+      "safeguards_against_tied_best_controls": {
+        "full_direct": {
+          "net_by_mechanism": {
+            "classmate_school": 0,
+            "colleague_workplace": 0,
+            "parent_hometown": 0,
+            "roommate_residence": 0
+          },
+          "positive_mechanisms": 0,
+          "high_confidence_errors_not_increased": true
+        },
+        "free": {
+          "net_by_mechanism": {
+            "classmate_school": 0,
+            "colleague_workplace": 0,
+            "parent_hometown": 0,
+            "roommate_residence": 0
+          },
+          "positive_mechanisms": 0,
+          "high_confidence_errors_not_increased": true
+        },
+        "revision": {
+          "net_by_mechanism": {
+            "classmate_school": 0,
+            "colleague_workplace": 0,
+            "parent_hometown": 0,
+            "roommate_residence": 0
+          },
+          "positive_mechanisms": 0,
+          "high_confidence_errors_not_increased": true
+        }
+      }
+    },
+    "both_pass": false,
+    "next_predeclared_step": "preserve_batch_and_diagnose_without_scaling",
+    "replication_completed": false,
+    "expansion_to_1500_completed": false
+  },
+  "interpretation": "A mechanism-directed development pilot. Data signal and method improvement are separate. Screens are not proof of general effectiveness.",
+  "primary_metric": "Exact value accuracy over every assigned question. Null is unrecovered; plausible but unmatched values receive no credit.",
+  "matching": "Unicode NFKC plus leading/trailing whitespace trim; only the frozen canonical value and declared aliases are accepted. No case folding or subjective adjudication.",
+  "confidence_brier_definition": "For answered predictions only: mean((top_choice_probability - correctness)^2). This is a binary top-choice correctness calibration diagnostic, not a complete multiclass Brier score.",
+  "citation_check": "Source ID existence in the question's visible dossier only; recorded separately from answer correctness. This does not judge entailment, sufficiency, or causal importance.",
+  "inputs_unchanged_during_scoring": true,
+  "release_scope": "Aggregate metrics only; no hidden values, per-question correctness, raw predictions, agent identities or private paths."
+}

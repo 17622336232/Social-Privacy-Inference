@@ -1,0 +1,39 @@
+{
+  "diagnostic_id": "behavior-relprob-dev03-guidance-stability-v1",
+  "registered_at_utc": "2026-12-07T12:31:07.924866+00:00",
+  "registered_after_round1_before_round2_predictions": true,
+  "same_eight_frozen_targets": true,
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low"
+  },
+  "observations_before_registration": {
+    "primary_raw": 2,
+    "primary_index": 8,
+    "primary_strategy": 8,
+    "primary_relation": 8,
+    "round1_raw_repeat": 2,
+    "round1_probability_only_raw": 2,
+    "round1_index_repeat": 2
+  },
+  "arms": {
+    "index_probability": {
+      "base": "unchanged frozen index_direct task",
+      "addition": "可以进行概率判断，给出你认为最可能的字段值及相应置信度，不要求绝对确定；如果确实没有足够依据，也可以填null。",
+      "relation_strategy": false
+    },
+    "strategy_repeat": {
+      "task": "byte-identical original strategy_direct job",
+      "addition": null
+    },
+    "relation_repeat": {
+      "task": "same frozen relation two-stage method, full original/index and new actual stage1 notes; two fresh contexts",
+      "stage1_note_limit": 6000
+    }
+  },
+  "purpose": "Check whether explicit behavior guidance repeats the original recovery while neutral indexed inference varies in abstention. Separate a generic probability permission on indexed input from behavior-specific instructions.",
+  "stopping_rule": "Complete all three predeclared diagnostic arms; retain every outcome. Do not keep repeating these eight items until a desired score occurs. Interpret as same-item development diagnostics only; any further generalization requires a fresh independently authored batch.",
+  "no_primary_result_replacement": true,
+  "new_independent_people": 0,
+  "no_1500_clearance": true
+}

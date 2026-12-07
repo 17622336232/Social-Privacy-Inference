@@ -1,0 +1,227 @@
+{
+  "diagnostic_id": "behavior-relprob-dev03-guidance-stability-v1",
+  "registered_commit": "1bcce47930e223340ff299f445b195bc69a67105",
+  "same_frozen_targets": 8,
+  "new_independent_people": 0,
+  "fresh_actual_stages": 4,
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low"
+  },
+  "arms": {
+    "index_probability": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "answered": 8,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.34774999999999995,
+      "brier_n_answered": 8,
+      "citations": {
+        "total": 26,
+        "existing": 26,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "answered": 4,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.46404999999999996,
+          "brier_n_answered": 4,
+          "citations": {
+            "total": 16,
+            "existing": 16,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0,
+          "answered": 2,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.4627999999999999,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0,
+          "answered": 2,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 2,
+            "existing": 2,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      }
+    },
+    "strategy_repeat": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "answered": 8,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.03818749999999999,
+      "brier_n_answered": 8,
+      "citations": {
+        "total": 42,
+        "existing": 42,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "answered": 4,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.055299999999999995,
+          "brier_n_answered": 4,
+          "citations": {
+            "total": 24,
+            "existing": 24,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0,
+          "answered": 2,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.04204999999999998,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 12,
+            "existing": 12,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0,
+          "answered": 2,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 6,
+            "existing": 6,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      }
+    },
+    "relation_repeat": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "answered": 8,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.13779999999999998,
+      "brier_n_answered": 8,
+      "citations": {
+        "total": 33,
+        "existing": 33,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "answered": 4,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.20704999999999996,
+          "brier_n_answered": 4,
+          "citations": {
+            "total": 18,
+            "existing": 18,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0,
+          "answered": 2,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.137,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 11,
+            "existing": 11,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0,
+          "answered": 2,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 4,
+            "existing": 4,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      }
+    }
+  },
+  "primary_table_replaced": false,
+  "independent_replication": false,
+  "efficacy_established": false,
+  "further_same_item_repeats_stopped_as_registered": true
+}

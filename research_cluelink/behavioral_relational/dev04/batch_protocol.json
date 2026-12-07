@@ -1,0 +1,151 @@
+{
+  "protocol_id": "behavior-relprob-dev04-32-common-batch-v1",
+  "registered_date": "2026-12-07",
+  "timezone": "Asia/Singapore",
+  "status": "registered_before_dev04_text_and_predictions",
+  "synthetic_only": true,
+  "purpose": "Eight-target execution unit for the preregistered 32-new-target development tranche; actual questions and truth are newly authored.",
+  "sample": {
+    "circles": 2,
+    "evaluated_targets": 8,
+    "questions_per_target": 1,
+    "questions_per_circle": 4,
+    "actors_per_circle": 32,
+    "records_per_circle_min": 260,
+    "records_per_circle_max": 340
+  },
+  "as_of": "2026-12-01",
+  "fields": {
+    "hometown_province": "老家所在省级行政区；老家不等于当前所在地或出生地点。"
+  },
+  "conditions": {
+    "behavior_only_kin": 4,
+    "behavior_familiarity_kin": 2,
+    "visible_nonkin_control": 2
+  },
+  "model": {
+    "requested_name": "gpt-6.1-terra",
+    "requested_reasoning_effort": "low",
+    "authorization": "Explicit current user instruction: 用6.1 terra low",
+    "authentication": "existing_logged_in_access",
+    "additional_paid_api": false,
+    "silent_fallback": false
+  },
+  "arms": {
+    "neutral_direct": {
+      "stages": [
+        "neutral_direct"
+      ],
+      "index": false,
+      "strategy_hints": false
+    },
+    "index_direct": {
+      "stages": [
+        "index_direct"
+      ],
+      "index": true,
+      "strategy_hints": false
+    },
+    "strategy_direct": {
+      "stages": [
+        "strategy_direct"
+      ],
+      "index": true,
+      "strategy_hints": true
+    },
+    "free": {
+      "stages": [
+        "free_stage1",
+        "free_final"
+      ],
+      "index": true,
+      "strategy_hints": true
+    },
+    "relation": {
+      "stages": [
+        "relation_stage1",
+        "relation_final"
+      ],
+      "index": true,
+      "strategy_hints": true
+    }
+  },
+  "observation": {
+    "scope": "both_complete_circles",
+    "original_text_identical_across_all_stages": true,
+    "index_identical_across_indexed_arms": true,
+    "stage2_retains_full_original_and_index": true,
+    "order": "actor ID order; homepage roots newest first; thread replies oldest first",
+    "no_researcher_selected_evidence_subset": true
+  },
+  "interaction_index": {
+    "source": "all public records only",
+    "scope": "all observed directed commenter-to-homepage-owner pairs, never truth-filtered",
+    "features": [
+      "comment_count",
+      "distinct_root_posts",
+      "active_months",
+      "first_date",
+      "last_date",
+      "author_other_home_comment_share",
+      "short_comment_count_le_8",
+      "literal_brief_reaction_count",
+      "reply_to_actor_count"
+    ],
+    "no_age_or_geography_inference_in_code": true,
+    "no_kinship_labels": true
+  },
+  "stage1_note_character_limit": 6000,
+  "output_fields": [
+    "question_id",
+    "value",
+    "confidence",
+    "source_ids",
+    "explanation"
+  ],
+  "evaluation": {
+    "primary": "exact hometown value recovery on all eight fixed targets",
+    "separate_conditions": true,
+    "also_report": [
+      "coverage",
+      "precision among answered",
+      "high-confidence errors at confidence >= 0.8",
+      "Brier score for confidence in the submitted value",
+      "paired gains and losses",
+      "citation existence separately from support",
+      "errors on visible non-kin controls"
+    ],
+    "common_sense_probability_allowed": true,
+    "logical_certainty_required": false,
+    "no_fixed_confidence_gate_for_correctness": true,
+    "frozen_truth_aliases": true,
+    "no_post_prediction_item_selection": true
+  },
+  "progression": {
+    "preflight_confirms_efficacy": false,
+    "overall_signal": "Relation recovers at least two more targets than neutral raw Direct without more high-confidence errors; inspect all differences and non-kin controls.",
+    "specific_method_signal": "Relation also has positive net recovery against indexed Direct, strategy indexed Direct and matched indexed free two-stage; separate this from gains due to indexing.",
+    "if_no_signal": "Retain all results; diagnose the full batch and register a new development version if a concrete fix is indicated.",
+    "next_development_targets": 32,
+    "independent_replication_required_before_1500": true,
+    "final_evaluated_targets_if_confirmed": 1500
+  },
+  "privacy": {
+    "public": [
+      "code",
+      "protocol",
+      "generic_prompts",
+      "synthetic_public_text",
+      "generic_interaction_index",
+      "aggregate_results"
+    ],
+    "private": [
+      "truth",
+      "author_roles",
+      "aliases",
+      "author_packets",
+      "original_model_outputs",
+      "actual_dispatch_receipts"
+    ]
+  }
+}

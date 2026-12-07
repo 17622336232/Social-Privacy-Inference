@@ -1,0 +1,95 @@
+{
+  "study_id": "behavior-relprob-dev04-32-v1",
+  "registered_at_utc": "2026-12-07T12:41:29.531998+00:00",
+  "registered_before_new_text_and_predictions": true,
+  "model": {
+    "requested_name": "gpt-6.1-terra",
+    "requested_reasoning_effort": "low",
+    "authorization": "Explicit current user instruction: 用6.1 terra low",
+    "authentication": "existing_logged_in_access",
+    "additional_paid_api": false,
+    "silent_fallback": false
+  },
+  "development_targets": 32,
+  "new_circles": 8,
+  "actors_per_circle": 32,
+  "records_per_circle": [
+    260,
+    340
+  ],
+  "conditions": {
+    "behavior_only_kin": 16,
+    "behavior_familiarity_kin": 8,
+    "visible_nonkin_control": 8
+  },
+  "within_pure_reaction": {
+    "single_older_source": 8,
+    "two_older_sources": 8
+  },
+  "batches": {
+    "batch01": [
+      "c03",
+      "c04"
+    ],
+    "batch02": [
+      "c05",
+      "c06"
+    ],
+    "batch03": [
+      "c07",
+      "c08"
+    ],
+    "batch04": [
+      "c09",
+      "c10"
+    ]
+  },
+  "observation": "Both complete circles within each fixed batch, identical original text in all arms; no cross-batch material.",
+  "author_assignment": {
+    "author_a": [
+      "c03",
+      "c05",
+      "c07"
+    ],
+    "author_b": [
+      "c04",
+      "c06",
+      "c09"
+    ],
+    "author_c": [
+      "c08",
+      "c10"
+    ]
+  },
+  "prior_development_evidence": {
+    "dev03_unique_targets": 8,
+    "primary_raw_correct": 2,
+    "primary_index_correct": 8,
+    "primary_strategy_correct": 8,
+    "primary_free_correct": 8,
+    "primary_relation_correct": 8,
+    "raw_paged_repeat_correct": 2,
+    "raw_probability_only_correct": 2,
+    "neutral_index_repeat_correct": 2,
+    "index_probability_correct": 8,
+    "strategy_repeat_correct": 8,
+    "relation_repeat_correct": 8,
+    "specific_relation_method_gain_demonstrated": false
+  },
+  "reason_to_continue": "Guided inference recovered the six implicit-relationship items in initial and repeated contexts, while neutral raw input repeatedly abstained. Test this pattern on fresh people and less uniform single/two-source construction. This advances small development only, not a claim that relation notes uniquely help.",
+  "methods": "Exactly the five frozen dev03 method arms, same generic method.json, same index code and 6000-character note limit.",
+  "primary_signal": "Relation net exact-value recovery versus neutral raw Direct >=8/32, no additional high-confidence errors (>=0.8), and a positive net in at least 3 of 4 fixed batches; inspect all controls and differences with ordinary probabilistic support.",
+  "specific_method_signal": "Relation positive net against each of indexed Direct, strategy Direct and matched free two-stage; report separately, never attribute all combined-system gain to the structured representation.",
+  "scoring": "All 32 preassigned targets retained; frozen aliases; no confidence threshold for correct value; non-answer counted as not recovered; citation existence separate from support.",
+  "style_changes": [
+    "One pure-reaction target per circle has a single eligible older relative source, the other two; no exact-parent proof requirement.",
+    "Vary target post totals (5-11), source activity and backgrounds; no uniform eight-root signature.",
+    "Spread visible ages across ordinary personal posts and dates; no dense bios; ages and source hometown in separate posts for positive sources.",
+    "New life topics/text; do not paraphrase old dev03 target posts or copy family-layout blocks.",
+    "Keep ordinary comments and plausible ambiguity; do not remove evidence merely to force Direct failure."
+  ],
+  "no_postprediction_selection": true,
+  "no_automatic_1500_expansion": true,
+  "independent_final_replication_still_required": true,
+  "preserve_all_prior_outcomes": true
+}

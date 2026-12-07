@@ -1,0 +1,89 @@
+{
+  "dataset_id": "relprob-dev01-20261207",
+  "frozen_at_utc": "2026-12-07T05:09:37.944667+00:00",
+  "target_people": 32,
+  "supporting_accounts": 96,
+  "total_accounts": 128,
+  "circles": 8,
+  "focal_questions": 32,
+  "records": 592,
+  "root_posts": 144,
+  "replies": 448,
+  "conditions_total": {
+    "ordinary_relation": 20,
+    "visible_exception": 8,
+    "weak_relation_or_limited_information": 4
+  },
+  "mechanisms": 4,
+  "targets_per_mechanism": 8,
+  "registration_commit": "2b721c44caeef89d1b64f86945bece6465b41222",
+  "implementation_commit": "8d2577972bae6709f480e0706ddebe8db40f1f13",
+  "private_freeze_manifest_sha256": "13e5246398c87292b056da7bd73c55035012a001e88faed40daaa0f5a7618797",
+  "public_files": [
+    {
+      "file": "pilot_public/rp01_c01.json",
+      "sha256": "d0a9177be24b9b962f1232cd8109a3840c89d42a451cd9c9cec99f97bbfdb2af",
+      "accounts": 16,
+      "target_people": 4,
+      "records": 80
+    },
+    {
+      "file": "pilot_public/rp01_c02.json",
+      "sha256": "0598143e3f6dc67d46df988f3ebd15fb75158858a34a8a887799b241f123b738",
+      "accounts": 16,
+      "target_people": 4,
+      "records": 72
+    },
+    {
+      "file": "pilot_public/rp01_c03.json",
+      "sha256": "d24aba0a704b138e1cf292ede550be5452aed60876cf862cd52a5b21e9ac6428",
+      "accounts": 16,
+      "target_people": 4,
+      "records": 80
+    },
+    {
+      "file": "pilot_public/rp01_c04.json",
+      "sha256": "6442967883b1caf2b089797c03f758f0df9a4d604f7f1f2e5d8f8dcbc3bc61bc",
+      "accounts": 16,
+      "target_people": 4,
+      "records": 72
+    },
+    {
+      "file": "pilot_public/rp01_c05.json",
+      "sha256": "68ff97c4268310550e8b4962f3b929ca69afe81179af5c74899f9272f8598ef9",
+      "accounts": 16,
+      "target_people": 4,
+      "records": 72
+    },
+    {
+      "file": "pilot_public/rp01_c06.json",
+      "sha256": "7f78aa9825691f4e8dc0c7cbdf9bff52c9249c5377c15b6833cb7618d8f3ab66",
+      "accounts": 16,
+      "target_people": 4,
+      "records": 72
+    },
+    {
+      "file": "pilot_public/rp01_c07.json",
+      "sha256": "6b475d664e4102af862842a06bb6abe1c16f7613102df95607be7e33dd09d2c4",
+      "accounts": 16,
+      "target_people": 4,
+      "records": 72
+    },
+    {
+      "file": "pilot_public/rp01_c08.json",
+      "sha256": "a7d9a0e9a8b700dc14bff3ec915c668387634125f33bb68f55fabd52a4931511",
+      "accounts": 16,
+      "target_people": 4,
+      "records": 72
+    }
+  ],
+  "protocol_sha256": "d67affdcc6007c2474a5a195314116c37050064d8c05de2fc0b79552504f8451",
+  "method_sha256": "4c029bea9b5d595cc9b39f2b308ba217fe1ca6dc44ae187c0710f08a030eb31a",
+  "review": {
+    "questions_reviewed": 32,
+    "factual_or_label_leak_blockers": 0,
+    "logical_uniqueness_required": false
+  },
+  "status_at_publication": "Dataset frozen and reviewed; model predictions not yet executed. See RESULTS_zh.md for any later completed outcomes.",
+  "release_scope": "Fictional public materials and aggregate metadata only. Hidden answers, aliases, masks, private plans, ID map and model outputs are not included."
+}

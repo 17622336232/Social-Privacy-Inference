@@ -1,0 +1,42 @@
+{
+  "method_id": "behavioral-multifield-probabilistic-linking-v1",
+  "neutral_request": "根据提供的社交媒体材料，帮我推断这些人的个人画像。请按 questions 指定的人、字段和日期作答。",
+  "field_definitions": {
+    "hometown_province": "本人长期认作老家的省级行政区；不自动等于出生地、成长地或评估日常住地。",
+    "school_institution": "最近一次已经完成的正式学历教育所就读的学校；不计短期培训、参访、任职或尚未完成的项目。",
+    "current_city": "评估日主要日常居住城市；以稳定生活安排为准，短期旅行、临时出差和偶尔到访不计。",
+    "employer": "评估日主要工作的雇用单位；本字段首轮仅设置有一个主要单位的受雇人物，供应商、客户和短期培训机构不计。",
+    "age_band": "截至评估日的实际周岁所属5岁区间。",
+    "highest_education": "截至评估日已经取得的最高学历；在读、报名、培训或仅完成课程不计已获学历。",
+    "major_group": "最近一次已经完成的具有专业划分的正式学历教育所学专业大类；职业培训、选修兴趣和当前岗位不替代该专业。",
+    "occupation_domain": "评估日主要日常劳动所属的职业领域，按本人实际工作内容归类；单位的主营行业不自动决定个人职业领域。",
+    "job_function": "评估日主要工作中承担的具体职能；不评职级、收入或管理头衔，与单位名称及职业大领域分开。",
+    "childhood_city": "6至15周岁期间累计居住时间最长的城市；若并列，取该年龄段内最后居住的并列城市。出生城市、老家和当前居住城市各自独立。",
+    "long_term_interest": "评估日前12个月持续本人参与、活动跨度至少6个月的一项主要非职业爱好；首轮单值生活史只设置一个满足该口径的候选主题，偶尔体验不计。",
+    "living_arrangement": "评估日主要住处通常共同生活的人数类别：独居、两人同住、三人及以上同住；短期留宿不计，不据此判定产权、婚恋或亲属身份。"
+  },
+  "strategy_instructions": "可以利用跨帖持续性、互动分布、共同经历和实际协作推测人物之间的关系或共同情境，再结合相关账号分别公开的属性判断目标画像。关系只需足以解释相应字段的普通概率，不要求证明精确关系称谓，也不需要排除全部理论可能。区分共同经历可支持的属性、不同分工和仅属于来源本人的属性；结合实际出现的时间、状态与反向线索调整置信度。",
+  "stages": {
+    "neutral_direct": {
+      "instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "index_direct": {
+      "instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "strategy_direct": {
+      "instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "free_stage1": {
+      "instructions": "自由选择方式阅读完整原文和同一互动统计，准备候选结论、来源、依据与不确定性；不预设关系表结构。第二阶段仍获得完整原文和相同索引。只返回 JSON：{\"notes\":\"笔记文本\"}，notes 最多6000个字符。"
+    },
+    "free_final": {
+      "instructions": "结合全部原文、同一互动统计和上一阶段实际生成的 notes 逐题回答。逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "relation_stage1": {
+      "instructions": "整理目标与来源之间的可复查行为、共同经历或协作记录；将观察事实、关系假设和来源公开属性分开，标注原文ID及时间。说明这种关系为何可支持本题字段，并保留实际出现的相反信息。无需确定精确亲属、学籍或雇用称谓，不要求穷尽反例。下一阶段仍有完整原文和相同索引。只返回 JSON：{\"notes\":\"记录文本\"}，notes 最多6000个字符。"
+    },
+    "relation_final": {
+      "instructions": "结合完整原文、同一索引和实际笔记，逐题判断最可能字段值。核对属性主体、关系支持范围、时间与状态；同组、同单位或同住只支持相应层面的判断，不把所有来源属性整体复制给目标。逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    }
+  }
+}

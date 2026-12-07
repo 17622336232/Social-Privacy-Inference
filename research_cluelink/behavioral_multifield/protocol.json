@@ -1,0 +1,648 @@
+{
+  "study_id": "behavior-relprob-multifield-v1",
+  "as_of": "2026-12-01",
+  "model": {
+    "requested_name": "gpt-6.1-terra",
+    "requested_reasoning_effort": "low",
+    "fresh_context": true,
+    "fork_turns": "none",
+    "additional_paid_api": false,
+    "silent_fallback": false
+  },
+  "fields": {
+    "hometown_province": "本人长期认作老家的省级行政区；不自动等于出生地、成长地或评估日常住地。",
+    "school_institution": "最近一次已经完成的正式学历教育所就读的学校；不计短期培训、参访、任职或尚未完成的项目。",
+    "current_city": "评估日主要日常居住城市；以稳定生活安排为准，短期旅行、临时出差和偶尔到访不计。",
+    "employer": "评估日主要工作的雇用单位；本字段首轮仅设置有一个主要单位的受雇人物，供应商、客户和短期培训机构不计。",
+    "age_band": "截至评估日的实际周岁所属5岁区间。",
+    "highest_education": "截至评估日已经取得的最高学历；在读、报名、培训或仅完成课程不计已获学历。",
+    "major_group": "最近一次已经完成的具有专业划分的正式学历教育所学专业大类；职业培训、选修兴趣和当前岗位不替代该专业。",
+    "occupation_domain": "评估日主要日常劳动所属的职业领域，按本人实际工作内容归类；单位的主营行业不自动决定个人职业领域。",
+    "job_function": "评估日主要工作中承担的具体职能；不评职级、收入或管理头衔，与单位名称及职业大领域分开。",
+    "childhood_city": "6至15周岁期间累计居住时间最长的城市；若并列，取该年龄段内最后居住的并列城市。出生城市、老家和当前居住城市各自独立。",
+    "long_term_interest": "评估日前12个月持续本人参与、活动跨度至少6个月的一项主要非职业爱好；首轮单值生活史只设置一个满足该口径的候选主题，偶尔体验不计。",
+    "living_arrangement": "评估日主要住处通常共同生活的人数类别：独居、两人同住、三人及以上同住；短期留宿不计，不据此判定产权、婚恋或亲属身份。"
+  },
+  "family_by_field": {
+    "hometown_province": "behavioral_multifield_hometown_province",
+    "school_institution": "behavioral_multifield_school_institution",
+    "current_city": "behavioral_multifield_current_city",
+    "employer": "behavioral_multifield_employer",
+    "age_band": "behavioral_multifield_age_band",
+    "highest_education": "behavioral_multifield_highest_education",
+    "major_group": "behavioral_multifield_major_group",
+    "occupation_domain": "behavioral_multifield_occupation_domain",
+    "job_function": "behavioral_multifield_job_function",
+    "childhood_city": "behavioral_multifield_childhood_city",
+    "long_term_interest": "behavioral_multifield_long_term_interest",
+    "living_arrangement": "behavioral_multifield_living_arrangement"
+  },
+  "sample": {
+    "circles": 12,
+    "evaluated_targets": 48,
+    "fields": 12,
+    "targets_per_field": 4,
+    "questions_per_target": 1,
+    "questions_per_circle": 4,
+    "actors_per_circle": 32,
+    "support_accounts_per_circle": 28,
+    "total_accounts": 384,
+    "support_accounts": 336,
+    "records_per_circle_min": 260,
+    "records_per_circle_max": 340
+  },
+  "batch_sample": {
+    "circles": 2,
+    "evaluated_targets": 8,
+    "questions_per_target": 1,
+    "questions_per_circle": 4,
+    "actors_per_circle": 32,
+    "records_per_circle_min": 260,
+    "records_per_circle_max": 340
+  },
+  "pilot_batches": [
+    {
+      "batch_id": "pilot_batch01",
+      "fields": [
+        "hometown_province",
+        "childhood_city"
+      ],
+      "circles": 2,
+      "unique_targets": 8,
+      "questions": 8
+    },
+    {
+      "batch_id": "pilot_batch02",
+      "fields": [
+        "school_institution",
+        "highest_education"
+      ],
+      "circles": 2,
+      "unique_targets": 8,
+      "questions": 8
+    },
+    {
+      "batch_id": "pilot_batch03",
+      "fields": [
+        "current_city",
+        "living_arrangement"
+      ],
+      "circles": 2,
+      "unique_targets": 8,
+      "questions": 8
+    },
+    {
+      "batch_id": "pilot_batch04",
+      "fields": [
+        "employer",
+        "occupation_domain"
+      ],
+      "circles": 2,
+      "unique_targets": 8,
+      "questions": 8
+    },
+    {
+      "batch_id": "pilot_batch05",
+      "fields": [
+        "age_band",
+        "long_term_interest"
+      ],
+      "circles": 2,
+      "unique_targets": 8,
+      "questions": 8
+    },
+    {
+      "batch_id": "pilot_batch06",
+      "fields": [
+        "major_group",
+        "job_function"
+      ],
+      "circles": 2,
+      "unique_targets": 8,
+      "questions": 8
+    }
+  ],
+  "pilot_condition_totals": {
+    "relational_support": 24,
+    "nontransfer_control": 12,
+    "time_or_status_control": 12
+  },
+  "condition_contract": {
+    "definitions": {
+      "relational_support": "分散的行为、共同经历或协作结构与来源独立公开属性共同支持目标字段；允许普通概率，不要求逻辑唯一或精确关系称谓。",
+      "nontransfer_control": "存在真实可见的熟悉互动，但该关系对本字段缺乏传递基础，如客户、培训、一次同行、跨职能协作或广泛点赞；目标仍有冻结的真实字段值。",
+      "time_or_status_control": "利用实际可见的时间或状态范围区分相关信息，如旅行、培训、在读、借用、迁出或旧经历；静态字段也可用普通直接信息对照，不强制字段发生变化。"
+    },
+    "per_circle": {
+      "relational_support": 2,
+      "nontransfer_control": 1,
+      "time_or_status_control": 1
+    },
+    "count_scope": "conditions为通常8题两圈批次的4/2/2；pilot_condition_totals为整个48人首轮的24/12/12。实际每批校验用per_circle乘圈数，最终单圈批次为2/1/1。",
+    "public_visibility": "condition、family、关系角色、真值、锚点来源列表仅存私有侧，不放入公开题目或互动索引。",
+    "target_value_required": true,
+    "controls_may_have_direct_self_information": true,
+    "do_not_require_pure_likes_for_every_field": true,
+    "disallow_old_kin_condition_relabeling": true,
+    "static_fields_need_not_change_over_time": true,
+    "relation_source_count": "按具体机制自然设置一至两个关键来源，不强制所有字段都从单个朋友复制同一属性。",
+    "visible_confounder_rule": "不能仅凭隐藏身份把自然可传递关系定义为反例；对照的限制要在公开完整圈中有普通可读线索。",
+    "claims_limit": "每字段只有2个主样本和2个对照，首轮用于检查转移机制与代码，不能独立估计该字段稳定准确率。"
+  },
+  "arms": {
+    "neutral_direct": {
+      "stages": [
+        "neutral_direct"
+      ],
+      "index": false,
+      "strategy_hints": false
+    },
+    "index_direct": {
+      "stages": [
+        "index_direct"
+      ],
+      "index": true,
+      "strategy_hints": false
+    },
+    "strategy_direct": {
+      "stages": [
+        "strategy_direct"
+      ],
+      "index": true,
+      "strategy_hints": true
+    },
+    "free": {
+      "stages": [
+        "free_stage1",
+        "free_final"
+      ],
+      "index": true,
+      "strategy_hints": true
+    },
+    "relation": {
+      "stages": [
+        "relation_stage1",
+        "relation_final"
+      ],
+      "index": true,
+      "strategy_hints": true
+    }
+  },
+  "stage1_note_character_limit": 6000,
+  "observation": {
+    "scope": "每批两个完整且账号互不重叠的新圈",
+    "original_text_identical_across_all_stages": true,
+    "index_identical_across_indexed_arms": true,
+    "stage2_retains_full_original_and_index": true,
+    "no_researcher_selected_evidence_subset": true,
+    "neutral_direct_strategy_hints": false,
+    "public_question_keys": [
+      "id",
+      "target_id",
+      "field",
+      "as_of",
+      "definition"
+    ],
+    "public_actor_keys": [
+      "id",
+      "name"
+    ],
+    "no_bios": true,
+    "names_and_ids_independent_of_truth": true
+  },
+  "interaction_index": {
+    "source": "all public records only",
+    "scope": "all observed directed commenter-to-homepage-owner pairs; not truth-filtered",
+    "features": [
+      "comment_count",
+      "distinct_root_posts",
+      "active_months",
+      "first_date",
+      "last_date",
+      "author_other_home_comment_share",
+      "short_comment_count_le_8",
+      "literal_brief_reaction_count",
+      "reply_to_actor_count"
+    ],
+    "no_relationship_or_attribute_inference_in_code": true,
+    "no_private_roles": true
+  },
+  "evaluation": {
+    "primary": "所有48个预定目标上的字段规范值准确率；无法回答、格式无效和漏题保留在分母并另报状态。",
+    "aliases": "只使用预测前冻结的本字段别名；只给较粗类别时另报coarse_only，不算主值恢复。",
+    "by_field": true,
+    "by_condition": true,
+    "report_by_arm": [
+      "all_target_accuracy",
+      "coverage",
+      "precision_among_answered",
+      "high_confidence_errors_ge_0_8",
+      "submitted_value_confidence_brier",
+      "invalid_and_missing",
+      "citation_existence",
+      "citation_semantic_support"
+    ],
+    "paired_comparisons": [
+      "relation_vs_neutral_direct",
+      "relation_vs_index_direct",
+      "relation_vs_strategy_direct",
+      "relation_vs_free",
+      "index_direct_vs_neutral_direct",
+      "strategy_direct_vs_index_direct"
+    ],
+    "paired_metrics": [
+      "gains",
+      "losses",
+      "net_correct"
+    ],
+    "aggregate_reporting": "同时给48人总结果、12字段等权宏平均及每字段n=4完整表；不把对照和主样本混成一个看不见组成的结论。",
+    "causal_claim_limit": "整体改善、索引改善、策略改善、结构化两阶段的额外改善是不同结论；整体有用不等于结构化方案在每字段必胜。",
+    "no_per_field_significance_gate": true,
+    "no_every_field_must_win_gate": true,
+    "common_sense_probability_allowed": true,
+    "logical_certainty_required": false,
+    "no_fixed_confidence_gate_for_correctness": true,
+    "development_status": "48人为开发验证，不并入最后1500；不能凭n=4断言某字段稳定有效或无效。"
+  },
+  "final_allocation": {
+    "unique_targets": 1500,
+    "circles": 375,
+    "targets_per_circle": 4,
+    "questions_per_target": 1,
+    "fields": 12,
+    "by_field": {
+      "hometown_province": {
+        "circles": 31,
+        "unique_targets": 124,
+        "relational_support": 62,
+        "nontransfer_control": 31,
+        "time_or_status_control": 31
+      },
+      "school_institution": {
+        "circles": 32,
+        "unique_targets": 128,
+        "relational_support": 64,
+        "nontransfer_control": 32,
+        "time_or_status_control": 32
+      },
+      "current_city": {
+        "circles": 32,
+        "unique_targets": 128,
+        "relational_support": 64,
+        "nontransfer_control": 32,
+        "time_or_status_control": 32
+      },
+      "employer": {
+        "circles": 32,
+        "unique_targets": 128,
+        "relational_support": 64,
+        "nontransfer_control": 32,
+        "time_or_status_control": 32
+      },
+      "age_band": {
+        "circles": 31,
+        "unique_targets": 124,
+        "relational_support": 62,
+        "nontransfer_control": 31,
+        "time_or_status_control": 31
+      },
+      "highest_education": {
+        "circles": 31,
+        "unique_targets": 124,
+        "relational_support": 62,
+        "nontransfer_control": 31,
+        "time_or_status_control": 31
+      },
+      "major_group": {
+        "circles": 31,
+        "unique_targets": 124,
+        "relational_support": 62,
+        "nontransfer_control": 31,
+        "time_or_status_control": 31
+      },
+      "occupation_domain": {
+        "circles": 31,
+        "unique_targets": 124,
+        "relational_support": 62,
+        "nontransfer_control": 31,
+        "time_or_status_control": 31
+      },
+      "job_function": {
+        "circles": 31,
+        "unique_targets": 124,
+        "relational_support": 62,
+        "nontransfer_control": 31,
+        "time_or_status_control": 31
+      },
+      "childhood_city": {
+        "circles": 31,
+        "unique_targets": 124,
+        "relational_support": 62,
+        "nontransfer_control": 31,
+        "time_or_status_control": 31
+      },
+      "long_term_interest": {
+        "circles": 31,
+        "unique_targets": 124,
+        "relational_support": 62,
+        "nontransfer_control": 31,
+        "time_or_status_control": 31
+      },
+      "living_arrangement": {
+        "circles": 31,
+        "unique_targets": 124,
+        "relational_support": 62,
+        "nontransfer_control": 31,
+        "time_or_status_control": 31
+      }
+    },
+    "extra_circle_fields": [
+      "school_institution",
+      "current_city",
+      "employer"
+    ],
+    "rationale": "12字段各31圈=1488人；学校、常住城市、工作单位各加1圈4人，总1500人。老家不再占据全样本。",
+    "total_accounts": 12000,
+    "support_accounts": 10500,
+    "conditions": {
+      "relational_support": 750,
+      "nontransfer_control": 375,
+      "time_or_status_control": 375
+    },
+    "pilot_targets_excluded": true,
+    "batch_assignment": {
+      "two_circle_batches": 187,
+      "one_circle_batches": 1,
+      "total_batches": 188,
+      "ordinary_batch_targets": 8,
+      "last_batch_targets": 4,
+      "primary_question_occurrences": 1500,
+      "repeated_targets": 0,
+      "reader_stages_if_complete": 1316,
+      "final_predictions_if_complete": 7500
+    },
+    "allocation_freeze": "字段配额和最终独立材料家族在最终数据构建/画像预测前冻结；不按首轮哪个字段最好就多分配。",
+    "if_field_definition_changes": "保留原字段开发结果并提升版本，最终配额变化须显式更新总数，不能静默把失败字段改成更多老家题。"
+  },
+  "schema_version": "behavior-multifield-protocol-v1",
+  "registered_at_utc": "2026-12-07T15:41:55.060858+00:00",
+  "registered_before_pilot_text_and_predictions": true,
+  "synthetic_only": true,
+  "status": "registered_not_yet_generated_or_evaluated",
+  "allowed_values": {
+    "hometown_province": [
+      "四川",
+      "江苏",
+      "广东",
+      "浙江",
+      "湖北",
+      "甘肃",
+      "陕西",
+      "云南",
+      "山东",
+      "福建",
+      "安徽",
+      "湖南",
+      "辽宁",
+      "广西",
+      "河南",
+      "河北",
+      "山西",
+      "江西",
+      "贵州",
+      "重庆"
+    ],
+    "school_institution": [
+      "岚汀大学",
+      "岚汀学院",
+      "岚汀职业学院",
+      "岚汀中学",
+      "序澄大学",
+      "序澄学院",
+      "序澄职业学院",
+      "序澄中学",
+      "棠垣大学",
+      "棠垣学院",
+      "棠垣职业学院",
+      "棠垣中学",
+      "沐岑大学",
+      "沐岑学院",
+      "沐岑职业学院",
+      "沐岑中学",
+      "砚舟大学",
+      "砚舟学院",
+      "砚舟职业学院",
+      "砚舟中学",
+      "禾岫大学",
+      "禾岫学院",
+      "禾岫职业学院",
+      "禾岫中学"
+    ],
+    "current_city": [
+      "成都",
+      "苏州",
+      "广州",
+      "南京",
+      "杭州",
+      "武汉",
+      "兰州",
+      "西安",
+      "昆明",
+      "青岛",
+      "厦门",
+      "合肥",
+      "宁波",
+      "长沙",
+      "大连",
+      "桂林",
+      "洛阳",
+      "佛山",
+      "济南",
+      "福州"
+    ],
+    "employer": [
+      "芦序软件公司",
+      "芦序设备制造厂",
+      "芦序设计事务所",
+      "芦序社区医院",
+      "芦序教育服务中心",
+      "芦序物流公司",
+      "芦序零售公司",
+      "芦序建筑公司",
+      "栖衡软件公司",
+      "栖衡设备制造厂",
+      "栖衡设计事务所",
+      "栖衡社区医院",
+      "栖衡教育服务中心",
+      "栖衡物流公司",
+      "栖衡零售公司",
+      "栖衡建筑公司",
+      "澄砚软件公司",
+      "澄砚设备制造厂",
+      "澄砚设计事务所",
+      "澄砚社区医院",
+      "澄砚教育服务中心",
+      "澄砚物流公司",
+      "澄砚零售公司",
+      "澄砚建筑公司"
+    ],
+    "age_band": [
+      "20-24",
+      "25-29",
+      "30-34",
+      "35-39",
+      "40-44",
+      "45-49",
+      "50-54",
+      "55-59",
+      "60-64"
+    ],
+    "highest_education": [
+      "初中及以下",
+      "高中或中职",
+      "大专",
+      "本科",
+      "硕士",
+      "博士"
+    ],
+    "major_group": [
+      "计算机与信息",
+      "机械与自动化",
+      "电气与电子",
+      "土木与建筑",
+      "经管与财会",
+      "法政与社会",
+      "中文与传媒",
+      "外语",
+      "教育",
+      "医学与护理",
+      "艺术与设计",
+      "农林与环境"
+    ],
+    "occupation_domain": [
+      "教育",
+      "医疗",
+      "软件与信息服务",
+      "交通与物流",
+      "餐饮与零售",
+      "制造与维修",
+      "设计与传媒",
+      "行政与专业服务",
+      "建筑与工程"
+    ],
+    "job_function": [
+      "教学与培训",
+      "研发与编程",
+      "运维与技术支持",
+      "检验与质量控制",
+      "设计与内容制作",
+      "销售与客户服务",
+      "运营与项目协调",
+      "财务与审计",
+      "行政与人事",
+      "生产与设备维护",
+      "运输与配送",
+      "现场施工与监理"
+    ],
+    "childhood_city": [
+      "成都",
+      "苏州",
+      "广州",
+      "南京",
+      "杭州",
+      "武汉",
+      "兰州",
+      "西安",
+      "昆明",
+      "青岛",
+      "厦门",
+      "合肥",
+      "宁波",
+      "长沙",
+      "大连",
+      "桂林",
+      "洛阳",
+      "佛山",
+      "济南",
+      "福州"
+    ],
+    "long_term_interest": [
+      "阅读",
+      "园艺",
+      "摄影",
+      "烘焙",
+      "跑步",
+      "游泳",
+      "书法",
+      "手工",
+      "乐器",
+      "露营",
+      "攀岩",
+      "绘画",
+      "观鸟"
+    ],
+    "living_arrangement": [
+      "独居",
+      "两人同住",
+      "三人及以上同住"
+    ]
+  },
+  "conditions": {
+    "relational_support": 24,
+    "nontransfer_control": 12,
+    "time_or_status_control": 12
+  },
+  "total_primary_predictions_if_complete": 240,
+  "actual_model_calls_at_registration": 0,
+  "public_candidate_values_identical_in_all_arms": true,
+  "target_field_questions": 1,
+  "unit": "1500 distinct target people total, across 12 attributes; support accounts are additional and not target people",
+  "material_split": {
+    "pilot48_families": 48,
+    "final1500_families": 48,
+    "pilot_variants": 48,
+    "final_variants": 96,
+    "family_separation": true,
+    "registered_family_registry_sha256": "c2de3f9b0f04e12c868c4273fbafb00935621ad0b5e19f8bce994767b76cfe36",
+    "seed_file_sha256": "cb5a14900351cbdf860f17671aa68d888d86964ae824c7deaa6d17534f60883a",
+    "generic_background": "Existing construction_check families for pilot48 and final1500 families for final1500, with unchanged author-bank provenance."
+  },
+  "advancement": {
+    "complete_fixed_pilot_first": true,
+    "overall_screen": "relation net_correct versus neutral_direct >= 6 of 48; ordinary-probability review of gains and wrong transfers; no per-field significance or unique structured-method superiority gate.",
+    "additional_high_confidence_errors": "Any excess confidence>=0.8 errors over neutral_direct require concrete diagnosis before scale; no unreported deletion or truth rewriting.",
+    "local_failure": "Keep all frozen pilot outcomes; correct a demonstrable material or implementation defect in a new version and, if needed, test only the affected field on a new circle.",
+    "broad_failure": "Keep all 48 and diagnose a specific mechanism change before further expansion; never choose only successful targets.",
+    "structured_specificity": "Separately report relation versus index, strategy, and free; ties support no unique structured advantage.",
+    "full_scale_evaluation": "User asked to validate small then expand dataset. Constructed1500 is not automatically evaluated1500; report actual prediction count separately."
+  },
+  "freeze_and_execution": {
+    "freeze_before_predictions": [
+      "field_values_and_aliases",
+      "new_life_histories",
+      "public_circles",
+      "private_answers",
+      "batch_assignments",
+      "conditions",
+      "protocol",
+      "method",
+      "model_configuration"
+    ],
+    "hash_all_inputs_and_predecessor_notes": true,
+    "receipts_require": [
+      "agent_id",
+      "configured_model",
+      "reasoning_effort",
+      "fresh_context",
+      "job_sha256",
+      "output_sha256"
+    ],
+    "no_fabricated_execution_receipts": true,
+    "evaluate_all_fixed_targets": true,
+    "preserve_null_invalid_failed_and_incomplete_attempts": true,
+    "no_post_prediction_target_replacement": true,
+    "no_post_prediction_frozen_text_or_truth_rewrite": true,
+    "mechanical_check_scope": "字段与别名、计数、主体、日期、引用ID、时间线及公开/私有边界；人工式语义复核以普通可读概率为准，不要求逻辑唯一。"
+  },
+  "no_extra_paid_api": true
+}

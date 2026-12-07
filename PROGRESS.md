@@ -1,3 +1,11 @@
+# 2026-12-07 — 32 new behavioral targets completed
+
+Completed all28 actual Terra6.1Low stages /160 final predictions for32 new targets. RawDirect8/32, neutral index26/32, strategy/free/relation32/32. Combined gain24 in4/4 batches, no errors; unique relation gain over strategy/free remains0. All160 final predictions and440 references independently reviewed with no blocking source/subject/province issue. Preserve the fourth-batch index2/8 outcome.
+
+Independent16 confirmation was registered before new text/predictions (`ec22d11729ceaecd857f6301d03c9a2a6f7b736d`) and is now being authored in four new circles. All16 will freeze before profiling. A successful combined-signal confirmation advances the validated hometown module toward1500, without attributing strategy/index gains to a unique structured method or claiming other fields validated. Current confirmation predictions0;1500 not generated. See `research_cluelink/behavioral_relational/dev04/RESULTS_zh.md` and `confirmation16/protocol.json`.
+
+---
+
 # 2026-12-07 behavioral continuation
 
 - Completed the 8-target implicit-behavior pilot and all preregistered same-item diagnostics with actual Terra 6.1 Low readers: 14 valid stages, 88 valid final predictions; 2 incomplete-reading attempts archived.

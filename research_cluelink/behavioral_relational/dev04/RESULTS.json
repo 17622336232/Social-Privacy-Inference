@@ -1,0 +1,4436 @@
+{
+  "study_id": "behavior-relprob-dev04-32-v1",
+  "complete": true,
+  "new_unique_evaluated_targets": 32,
+  "circles": 8,
+  "valid_actual_reader_stages": 28,
+  "valid_final_prediction_rows": 160,
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low"
+  },
+  "design_sha256": "55d923dd4f903734032151956923ef063f8c28250b9ee607db3e884535953da8",
+  "arms": {
+    "neutral_direct": {
+      "n": 32,
+      "correct": 8,
+      "accuracy": 0.25,
+      "answered": 8,
+      "coverage": 0.25,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.00010000000000000018,
+      "brier_n_answered": 8,
+      "citations": {
+        "total": 8,
+        "existing": 8,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "precision_among_answered": null,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": null,
+          "brier_n_answered": 0,
+          "citations": {
+            "total": 0,
+            "existing": 0,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "precision_among_answered": null,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": null,
+          "brier_n_answered": 0,
+          "citations": {
+            "total": 0,
+            "existing": 0,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "precision_among_answered": null,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": null,
+          "brier_n_answered": 0,
+          "citations": {
+            "total": 0,
+            "existing": 0,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "precision_among_answered": null,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": null,
+          "brier_n_answered": 0,
+          "citations": {
+            "total": 0,
+            "existing": 0,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "precision_among_answered": null,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": null,
+          "brier_n_answered": 0,
+          "citations": {
+            "total": 0,
+            "existing": 0,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      }
+    },
+    "index_direct": {
+      "n": 32,
+      "correct": 26,
+      "accuracy": 0.8125,
+      "answered": 26,
+      "coverage": 0.8125,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.20222307692307695,
+      "brier_n_answered": 26,
+      "citations": {
+        "total": 70,
+        "existing": 70,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "correct": 12,
+          "accuracy": 0.75,
+          "answered": 12,
+          "coverage": 0.75,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.286225,
+          "brier_n_answered": 12,
+          "citations": {
+            "total": 42,
+            "existing": 42,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 6,
+          "accuracy": 0.75,
+          "answered": 6,
+          "coverage": 0.75,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.3037166666666667,
+          "brier_n_answered": 6,
+          "citations": {
+            "total": 20,
+            "existing": 20,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "correct": 6,
+          "accuracy": 0.75,
+          "answered": 6,
+          "coverage": 0.75,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.3473166666666667,
+          "brier_n_answered": 6,
+          "citations": {
+            "total": 18,
+            "existing": 18,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "correct": 6,
+          "accuracy": 0.75,
+          "answered": 6,
+          "coverage": 0.75,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.22513333333333332,
+          "brier_n_answered": 6,
+          "citations": {
+            "total": 24,
+            "existing": 24,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 6,
+          "accuracy": 0.75,
+          "answered": 6,
+          "coverage": 0.75,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.3037166666666667,
+          "brier_n_answered": 6,
+          "citations": {
+            "total": 20,
+            "existing": 20,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      }
+    },
+    "strategy_direct": {
+      "n": 32,
+      "correct": 32,
+      "accuracy": 1.0,
+      "answered": 32,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.05611562500000001,
+      "brier_n_answered": 32,
+      "citations": {
+        "total": 117,
+        "existing": 117,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "correct": 16,
+          "accuracy": 1.0,
+          "answered": 16,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.07671250000000002,
+          "brier_n_answered": 16,
+          "citations": {
+            "total": 68,
+            "existing": 68,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0709375,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 39,
+            "existing": 39,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 10,
+            "existing": 10,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.11253750000000001,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 34,
+            "existing": 34,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0408875,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 34,
+            "existing": 34,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0709375,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 39,
+            "existing": 39,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 10,
+            "existing": 10,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      }
+    },
+    "free": {
+      "n": 32,
+      "correct": 32,
+      "accuracy": 1.0,
+      "answered": 32,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.034640625,
+      "brier_n_answered": 32,
+      "citations": {
+        "total": 118,
+        "existing": 118,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "correct": 16,
+          "accuracy": 1.0,
+          "answered": 16,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0447875,
+          "brier_n_answered": 16,
+          "citations": {
+            "total": 70,
+            "existing": 70,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0488875,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 40,
+            "existing": 40,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.06166250000000001,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 34,
+            "existing": 34,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.02791249999999999,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 36,
+            "existing": 36,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0488875,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 40,
+            "existing": 40,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      }
+    },
+    "relation": {
+      "n": 32,
+      "correct": 32,
+      "accuracy": 1.0,
+      "answered": 32,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.138821875,
+      "brier_n_answered": 32,
+      "citations": {
+        "total": 127,
+        "existing": 127,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "correct": 16,
+          "accuracy": 1.0,
+          "answered": 16,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.21046250000000002,
+          "brier_n_answered": 16,
+          "citations": {
+            "total": 77,
+            "existing": 77,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.1342625,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 42,
+            "existing": 42,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.26770000000000005,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 37,
+            "existing": 37,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.153225,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 40,
+            "existing": 40,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.1342625,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 42,
+            "existing": 42,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          }
+        }
+      }
+    }
+  },
+  "paired": {
+    "relation_vs_free": {
+      "n": 32,
+      "gains": 0,
+      "losses": 0,
+      "net_correct": 0,
+      "accuracy_difference": 0.0,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "relation_vs_strategy_direct": {
+      "n": 32,
+      "gains": 0,
+      "losses": 0,
+      "net_correct": 0,
+      "accuracy_difference": 0.0,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "relation_vs_index_direct": {
+      "n": 32,
+      "gains": 6,
+      "losses": 0,
+      "net_correct": 6,
+      "accuracy_difference": 0.1875,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 4,
+          "losses": 0,
+          "net_correct": 4,
+          "accuracy_difference": 0.25
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "relation_vs_neutral_direct": {
+      "n": 32,
+      "gains": 24,
+      "losses": 0,
+      "net_correct": 24,
+      "accuracy_difference": 0.75,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 16,
+          "losses": 0,
+          "net_correct": 16,
+          "accuracy_difference": 1.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "free_vs_strategy_direct": {
+      "n": 32,
+      "gains": 0,
+      "losses": 0,
+      "net_correct": 0,
+      "accuracy_difference": 0.0,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "free_vs_index_direct": {
+      "n": 32,
+      "gains": 6,
+      "losses": 0,
+      "net_correct": 6,
+      "accuracy_difference": 0.1875,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 4,
+          "losses": 0,
+          "net_correct": 4,
+          "accuracy_difference": 0.25
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "free_vs_neutral_direct": {
+      "n": 32,
+      "gains": 24,
+      "losses": 0,
+      "net_correct": 24,
+      "accuracy_difference": 0.75,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 16,
+          "losses": 0,
+          "net_correct": 16,
+          "accuracy_difference": 1.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "strategy_direct_vs_index_direct": {
+      "n": 32,
+      "gains": 6,
+      "losses": 0,
+      "net_correct": 6,
+      "accuracy_difference": 0.1875,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 4,
+          "losses": 0,
+          "net_correct": 4,
+          "accuracy_difference": 0.25
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "strategy_direct_vs_neutral_direct": {
+      "n": 32,
+      "gains": 24,
+      "losses": 0,
+      "net_correct": 24,
+      "accuracy_difference": 0.75,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 16,
+          "losses": 0,
+          "net_correct": 16,
+          "accuracy_difference": 1.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 1.0
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "index_direct_vs_neutral_direct": {
+      "n": 32,
+      "gains": 18,
+      "losses": 0,
+      "net_correct": 18,
+      "accuracy_difference": 0.5625,
+      "by_condition": {
+        "behavior_only_kin": {
+          "n": 16,
+          "gains": 12,
+          "losses": 0,
+          "net_correct": 12,
+          "accuracy_difference": 0.75
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_subtype": {
+        "single_older_source_pure": {
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "two_older_sources_pure": {
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "behavior_familiarity_kin": {
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "visible_nonkin_control": {
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    }
+  },
+  "batches": {
+    "batch01": {
+      "circles": [
+        "c03",
+        "c04"
+      ],
+      "freeze_sha256": "d5286282529a41fc7fe0652bd6d03d1c464665533bf0823dc0d04c1961c43616",
+      "arms": {
+        "neutral_direct": {
+          "n": 8,
+          "correct": 2,
+          "accuracy": 0.25,
+          "answered": 2,
+          "coverage": 0.25,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 2,
+            "existing": 2,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 2,
+              "accuracy": 0.25,
+              "answered": 2,
+              "coverage": 0.25,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "index_direct": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.15812500000000002,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 23,
+            "existing": 23,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.15812500000000002,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 23,
+                "existing": 23,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.21250000000000002,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 14,
+                "existing": 14,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.20740000000000003,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 7,
+                "existing": 7,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "strategy_direct": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.04591250000000001,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 33,
+            "existing": 33,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.04591250000000001,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 33,
+                "existing": 33,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.058950000000000016,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 18,
+                "existing": 18,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.06565,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 11,
+                "existing": 11,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 4,
+                "existing": 4,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "free": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0463875,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 29,
+            "existing": 29,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.0463875,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 29,
+                "existing": 29,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.058124999999999996,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 16,
+                "existing": 16,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.06920000000000001,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 11,
+                "existing": 11,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "relation": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.14452500000000001,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 33,
+            "existing": 33,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.14452500000000001,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 33,
+                "existing": 33,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.22050000000000003,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 20,
+                "existing": 20,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.137,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 11,
+                "existing": 11,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        }
+      },
+      "paired": {
+        "relation_vs_free": {
+          "left": "relation",
+          "right": "free",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_strategy_direct": {
+          "left": "relation",
+          "right": "strategy_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_index_direct": {
+          "left": "relation",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_neutral_direct": {
+          "left": "relation",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_strategy_direct": {
+          "left": "free",
+          "right": "strategy_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_index_direct": {
+          "left": "free",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_neutral_direct": {
+          "left": "free",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "strategy_direct_vs_index_direct": {
+          "left": "strategy_direct",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "strategy_direct_vs_neutral_direct": {
+          "left": "strategy_direct",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "index_direct_vs_neutral_direct": {
+          "left": "index_direct",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        }
+      },
+      "original_batch_numeric_screen": false
+    },
+    "batch02": {
+      "circles": [
+        "c05",
+        "c06"
+      ],
+      "freeze_sha256": "7dcc48b7267d11387952288aacf8513c8dcbcac297bd05fbe0ba01e277dba0ea",
+      "arms": {
+        "neutral_direct": {
+          "n": 8,
+          "correct": 2,
+          "accuracy": 0.25,
+          "answered": 2,
+          "coverage": 0.25,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 2,
+            "existing": 2,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 2,
+              "accuracy": 0.25,
+              "answered": 2,
+              "coverage": 0.25,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "index_direct": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.23561250000000003,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 23,
+            "existing": 23,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.23561250000000003,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 23,
+                "existing": 23,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.314925,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 14,
+                "existing": 14,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.3125,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 7,
+                "existing": 7,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "strategy_direct": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.052950000000000004,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 27,
+            "existing": 27,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.052950000000000004,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 27,
+                "existing": 27,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.06225,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 16,
+                "existing": 16,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.08720000000000001,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 9,
+                "existing": 9,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "free": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.02245,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 31,
+            "existing": 31,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.02245,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 31,
+                "existing": 31,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.025400000000000002,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 18,
+                "existing": 18,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.0389,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 11,
+                "existing": 11,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "relation": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.12794999999999998,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 29,
+            "existing": 29,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.12794999999999998,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 29,
+                "existing": 29,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.182725,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 19,
+                "existing": 19,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.14625,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 8,
+                "existing": 8,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        }
+      },
+      "paired": {
+        "relation_vs_free": {
+          "left": "relation",
+          "right": "free",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_strategy_direct": {
+          "left": "relation",
+          "right": "strategy_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_index_direct": {
+          "left": "relation",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_neutral_direct": {
+          "left": "relation",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_strategy_direct": {
+          "left": "free",
+          "right": "strategy_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_index_direct": {
+          "left": "free",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_neutral_direct": {
+          "left": "free",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "strategy_direct_vs_index_direct": {
+          "left": "strategy_direct",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "strategy_direct_vs_neutral_direct": {
+          "left": "strategy_direct",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "index_direct_vs_neutral_direct": {
+          "left": "index_direct",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        }
+      },
+      "original_batch_numeric_screen": false
+    },
+    "batch03": {
+      "circles": [
+        "c07",
+        "c08"
+      ],
+      "freeze_sha256": "ff24a31fe03615f0f76a57ae987a3be66b8c8c99c72e499b2fdd1ec8c91d25e9",
+      "arms": {
+        "neutral_direct": {
+          "n": 8,
+          "correct": 2,
+          "accuracy": 0.25,
+          "answered": 2,
+          "coverage": 0.25,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 2,
+            "existing": 2,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 2,
+              "accuracy": 0.25,
+              "answered": 2,
+              "coverage": 0.25,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "index_direct": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.2634625,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 22,
+            "existing": 22,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.2634625,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 22,
+                "existing": 22,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.33125000000000004,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 14,
+                "existing": 14,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.39125,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 6,
+                "existing": 6,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "strategy_direct": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0523375,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 31,
+            "existing": 31,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.0523375,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 31,
+                "existing": 31,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.07062500000000001,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 18,
+                "existing": 18,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.068,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 11,
+                "existing": 11,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "free": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0272,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 26,
+            "existing": 26,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.0272,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 26,
+                "existing": 26,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.030624999999999993,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 16,
+                "existing": 16,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.047450000000000006,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 8,
+                "existing": 8,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "relation": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.113,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 32,
+            "existing": 32,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.113,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 32,
+                "existing": 32,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.15705000000000002,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 18,
+                "existing": 18,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.1378,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 12,
+                "existing": 12,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        }
+      },
+      "paired": {
+        "relation_vs_free": {
+          "left": "relation",
+          "right": "free",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_strategy_direct": {
+          "left": "relation",
+          "right": "strategy_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_index_direct": {
+          "left": "relation",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_neutral_direct": {
+          "left": "relation",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_strategy_direct": {
+          "left": "free",
+          "right": "strategy_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_index_direct": {
+          "left": "free",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_neutral_direct": {
+          "left": "free",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "strategy_direct_vs_index_direct": {
+          "left": "strategy_direct",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "strategy_direct_vs_neutral_direct": {
+          "left": "strategy_direct",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "index_direct_vs_neutral_direct": {
+          "left": "index_direct",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        }
+      },
+      "original_batch_numeric_screen": false
+    },
+    "batch04": {
+      "circles": [
+        "c09",
+        "c10"
+      ],
+      "freeze_sha256": "1ad534c16cc669eeae2edc59f60b8681eb6a819d430e54f17f085fe438e5933d",
+      "arms": {
+        "neutral_direct": {
+          "n": 8,
+          "correct": 2,
+          "accuracy": 0.25,
+          "answered": 2,
+          "coverage": 0.25,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 2,
+            "existing": 2,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 2,
+              "accuracy": 0.25,
+              "answered": 2,
+              "coverage": 0.25,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "index_direct": {
+          "n": 8,
+          "correct": 2,
+          "accuracy": 0.25,
+          "answered": 2,
+          "coverage": 0.25,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00010000000000000018,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 2,
+            "existing": 2,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 2,
+              "accuracy": 0.25,
+              "answered": 2,
+              "coverage": 0.25,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 0,
+              "accuracy": 0.0,
+              "answered": 0,
+              "coverage": 0.0,
+              "precision_among_answered": null,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": null,
+              "brier_n_answered": 0,
+              "citations": {
+                "total": 0,
+                "existing": 0,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "strategy_direct": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.07326250000000001,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 26,
+            "existing": 26,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.07326250000000001,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 26,
+                "existing": 26,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.11502500000000002,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 16,
+                "existing": 16,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.0629,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 8,
+                "existing": 8,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "free": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.04252499999999999,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 32,
+            "existing": 32,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.04252499999999999,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 32,
+                "existing": 32,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.065,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 20,
+                "existing": 20,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.03999999999999998,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 10,
+                "existing": 10,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        },
+        "relation": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.1698125,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 33,
+            "existing": 33,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "by_family": {
+            "behavioral_kinship_hometown": {
+              "n": 8,
+              "correct": 8,
+              "accuracy": 1.0,
+              "answered": 8,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.1698125,
+              "brier_n_answered": 8,
+              "citations": {
+                "total": 33,
+                "existing": 33,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          },
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "correct": 4,
+              "accuracy": 1.0,
+              "answered": 4,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.281575,
+              "brier_n_answered": 4,
+              "citations": {
+                "total": 20,
+                "existing": 20,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.11599999999999998,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 11,
+                "existing": 11,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "correct": 2,
+              "accuracy": 1.0,
+              "answered": 2,
+              "coverage": 1.0,
+              "precision_among_answered": 1.0,
+              "high_confidence_errors_ge_0_8": 0,
+              "brier_score_answered": 0.00010000000000000018,
+              "brier_n_answered": 2,
+              "citations": {
+                "total": 2,
+                "existing": 2,
+                "unknown": 0,
+                "predictions_with_unknown_ids": 0
+              }
+            }
+          }
+        }
+      },
+      "paired": {
+        "relation_vs_free": {
+          "left": "relation",
+          "right": "free",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_strategy_direct": {
+          "left": "relation",
+          "right": "strategy_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_index_direct": {
+          "left": "relation",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "relation_vs_neutral_direct": {
+          "left": "relation",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_strategy_direct": {
+          "left": "free",
+          "right": "strategy_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_index_direct": {
+          "left": "free",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "free_vs_neutral_direct": {
+          "left": "free",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "strategy_direct_vs_index_direct": {
+          "left": "strategy_direct",
+          "right": "index_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "strategy_direct_vs_neutral_direct": {
+          "left": "strategy_direct",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 4,
+              "losses": 0,
+              "net_correct": 4,
+              "accuracy_difference": 1.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 2,
+              "losses": 0,
+              "net_correct": 2,
+              "accuracy_difference": 1.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        },
+        "index_direct_vs_neutral_direct": {
+          "left": "index_direct",
+          "right": "neutral_direct",
+          "n": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0,
+          "by_condition": {
+            "behavior_only_kin": {
+              "n": 4,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "behavior_familiarity_kin": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            },
+            "visible_nonkin_control": {
+              "n": 2,
+              "gains": 0,
+              "losses": 0,
+              "net_correct": 0,
+              "accuracy_difference": 0.0
+            }
+          }
+        }
+      },
+      "original_batch_numeric_screen": false
+    }
+  },
+  "batches_with_positive_relation_vs_raw_net": 4,
+  "overall_numeric_signal": true,
+  "specific_method_numeric_signal": false,
+  "citation_semantics": "Existence is mechanical; semantic support reviewed separately.",
+  "confidence_semantics": "No confidence gate for exact correctness; answered-value Brier only.",
+  "supported_gain_verified": false,
+  "independent_final_confirmation": false,
+  "automatic_1500_clearance": false,
+  "interpretation": "A new 32-person synthetic development tranche, separate from repeated dev03 items. All outcomes retained."
+}

@@ -1,0 +1,328 @@
+{
+  "schema_version": "multiprofile-v4-source-review-1",
+  "study_id": "social-multiprofile-subjects-v4-20261207",
+  "created_at_utc": "2026-12-07T17:50:04.562882+00:00",
+  "reviewer_kind": "model independent postprediction audit; not human or blinded",
+  "strict_results_sha256": "68914ca01da0c05373606229753c869f058e4ab81abc25ee3cd5eef74a1b2646",
+  "strict_results_modified": false,
+  "scope": {
+    "circles": 4,
+    "accounts": 128,
+    "targets": 16,
+    "public_records": 2015,
+    "root_posts": 953,
+    "replies": 1062,
+    "questions_per_target": 12,
+    "field_types": 24,
+    "field_groups": 6,
+    "questions_per_field": 8,
+    "questions_per_group": 32,
+    "unique_questions": 192,
+    "final_prediction_rows": 960,
+    "final_output_files": 10,
+    "note_output_files": 4,
+    "distinct_fresh_reader_stages": 14,
+    "stage_page_hashes_verified": 634,
+    "fresh_targeted_semantic_questions": 6,
+    "fresh_source_records_displayed_and_read": 195,
+    "entire_corpus_semantically_reread_this_time": false
+  },
+  "pre_read_coverage": {
+    "source": "REVIEW_SUMMARY.json",
+    "reports": 2,
+    "reported_full_public_records_read": 2015,
+    "reported_accounts_read": 128,
+    "questions_reviewed": 192,
+    "ratings": {
+      "strong": 27,
+      "moderate": 165,
+      "weak": 0,
+      "unsupported": 0
+    },
+    "blocking_issues": 0,
+    "pre_read_a_construction_context_known": true,
+    "same_day_current_event_roles_checked_by_pre_read_reviewers": 8,
+    "model_self_report_limit_retained": true,
+    "existing_pre_read_files_and_summary_unchanged": true
+  },
+  "fresh_result_semantic_review": {
+    "all_final_rows_recomputed": 960,
+    "all_retained_stage_outputs_validated": 14,
+    "relation_vs_raw_gains_reviewed": 4,
+    "all_five_arms_null_questions_reviewed": 2,
+    "guided_gain_answers_reviewed": 12,
+    "all_six_reviewed_questions_field": "hometown_province",
+    "ordinary_probability_supported": 6,
+    "rating": "moderate",
+    "relation_gain_citations_missing_target_source_reply_bridge": 4,
+    "strategy_and_free_gain_answers_with_reply_bridge_cited": 8,
+    "other_186_questions_final_citation_chains_fully_reread": false,
+    "all_nonmatching_rows_are_null": true,
+    "answered_errors": 0,
+    "semantic_equivalence_adjustments": 0,
+    "citation_id_existence_only_checks": {
+      "total": 1627,
+      "unknown": 0
+    },
+    "no_global_final_citation_sufficiency_claim": true
+  },
+  "field_support_from_pre_read": {
+    "birth_year": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "strong": 8
+      }
+    },
+    "hometown_province": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "strong": 2,
+        "moderate": 6
+      }
+    },
+    "upbringing_city": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "previous_city": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "education_institution": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "major": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "strong": 2,
+        "moderate": 6
+      }
+    },
+    "attained_education": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "graduation_year": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "employer": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "occupation": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "strong": 2,
+        "moderate": 6
+      }
+    },
+    "industry": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "employment_start_year": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "current_city": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "move_year": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "living_arrangement": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "commute_mode": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 5,
+        "strong": 3
+      }
+    },
+    "work_schedule": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "pet_species": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 6,
+        "strong": 2
+      }
+    },
+    "sport_hobby": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "leisure_hobby": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "practiced_skill": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "voluntary_group": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "visited_city": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "moderate": 8
+      }
+    },
+    "event_role": {
+      "questions": 8,
+      "pre_read_supported": 8,
+      "pre_read_rating_counts": {
+        "strong": 8
+      }
+    }
+  },
+  "construction_recount": {
+    "reported_subject_facts": 176,
+    "subject_not_narrator": 176,
+    "value_happens_equal_to_narrator": 55,
+    "facts_differing_from_narrator_value": 121,
+    "same_value_fraction": 0.3125,
+    "ledger_vs_public_author_and_personal_values_consistent": true,
+    "check_type": "mechanical metadata consistency; not independent semantic verification of all176 facts",
+    "independently_authored_people": false
+  },
+  "reuse_recount": {
+    "root_posts": 953,
+    "distinct_exact_root_texts": 545,
+    "exact_duplicate_root_text_groups": 227,
+    "exact_duplicate_root_excess": 408,
+    "duplicate_excess_fraction": 0.4281217208814271,
+    "definition": "Excess counts occurrences after the first identical root text; not a count of independent authors or semantic duplicate families."
+  },
+  "execution": {
+    "distinct_reader_ids": 14,
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "initial_context_fresh": true,
+    "fork_turns": "none",
+    "frozen_batches_verified": 2,
+    "page_counts_per_batch": {
+      "neutral_direct": 29,
+      "each_other_stage": 48,
+      "total": 317
+    },
+    "total_stage_page_hashes_verified": 634,
+    "original_final_rows_equal_aggregate": 960,
+    "reading_attestation_limit": "Recorded dispatch/configuration and file/page/hash consistency plus reader self-report; no proof of actual complete reading or provider attestation."
+  },
+  "transport_disclosure": {
+    "same_reader_continuation_events": 3,
+    "events": [
+      {
+        "batch": "batch001",
+        "stage": "free_final",
+        "initial_issue": "Grouped display truncation, stopped without output or receipt.",
+        "completion": "Same reader reread008–048; final receipt lists48 pages."
+      },
+      {
+        "batch": "batch002",
+        "stage": "relation_stage1",
+        "initial_issue": "Grouped display truncated, ended without complete notes or receipt; initial page count not known.",
+        "completion": "Same reader reread all48 pages individually and completed notes."
+      },
+      {
+        "batch": "batch002",
+        "stage": "free_final",
+        "initial_issue": "Initial reading stopped at007 with no output or receipt.",
+        "completion": "Same reader resumed008–048; final receipt lists48 pages."
+      }
+    ],
+    "no_truth_or_scoring_feedback_recorded": true,
+    "frozen_inputs_unchanged": true,
+    "reader_replacement": false,
+    "additional_in_progress_reminder": {
+      "batch": "batch002",
+      "stage": "relation_final",
+      "basis": "operator report in task assignment",
+      "task_not_ended_or_reopened": true,
+      "additional_fresh_stage": false
+    },
+    "additional_turns_and_compute_opportunity_acknowledged": true,
+    "strict_compute_budget_equivalence_established": false,
+    "actual_token_or_compute_totals_compared": false
+  },
+  "limitations": [
+    "素材和审查均由模型完成。预读A知道构造背景；不宣称人工、盲审或每个人物由独立作者创作。",
+    "176条转述事实的叙述者与主体不同，55条同字段值恰好相同；这是账本构造量，不是额外问题数、独立作者数量或生态效度证明。",
+    "有限模板复用明显：953条原帖有545种精确正文，227个重复组，超过每组首次出现的重复余量408条。12个pilot新场景家族也不等于独立自然叙事。",
+    "预读27强165中，适用于给定封闭观察范围和普通概率标准；不要求唯一亲属或排除全部理论例外，也不证明所有最终回答引用完整。",
+    "本次新做的语义审阅仅覆盖6道老家题及相关来源语境；其余题的全量语料支持依据两份预读报告，未逐条重新验证其余186题五臂的完整引用链。",
+    "4份Relation恢复回答的两条引用都是独立原帖，漏掉来源回应目标请求的连接；完整材料可支持，不代表引用子集足够。",
+    "两个全臂null的题有普通概率线索。弃答保持原分，不能事后回填预测，也不因此认定语料完全无支持。",
+    "非背景160题和全部184道非老家题Raw均全对，没有新字段恢复空间；老家净增不能替代预注册的至少3个非背景组净增。",
+    "实际有3次同读者续读以及1次进行中提醒的执行方记录。续读增加轮次、重复显示与计算机会；相同模型配置和冻结语料不保证实际token或计算成本相等。",
+    "634只是阶段清单中分页哈希核验数量，不是包含重读的实际展示次数。完整读取仍为模型自报加材料一致性检查，不是服务商或操作系统阅读证明。",
+    "单一模型配置、16位目标、每字段8题，且同人同模板相关；不宣称统计显著性、生态效度、真实平台泛化或Relation独有优势。",
+    "V5另行登记，不属于本次V4已完成的实测效果；V4完整保留，不回填新版本的材料或结论。"
+  ]
+}

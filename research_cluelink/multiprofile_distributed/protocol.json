@@ -1,0 +1,185 @@
+{
+  "study_id": "social-multiprofile-distributed-v3-20261207",
+  "registered_at_utc": "2026-12-07T16:14:04.141313+00:00",
+  "user_date": "2026-12-07",
+  "supersedes_scope_only": "Separate development revision. All v1/v2 data and five-arm results preserved.",
+  "user_instruction": "Expand to1500 target people and substantially more profile categories, preserving the relational short-interaction idea; actual profiling gpt-6.1-terra low.",
+  "as_of": "2026-12-01",
+  "fields": {
+    "birth_year": "出生公历年份，以四位年份回答。",
+    "hometown_province": "老家所在省级行政区；老家不等于当前所在地或出生地点。",
+    "upbringing_city": "少年时期主要成长的城市；短途旅行不计。",
+    "previous_city": "在当前城市之前，最近一段持续居住生活所在的城市。",
+    "education_institution": "曾实际完成学历教育的一所高校的名称。",
+    "major": "上述学历教育阶段的主修专业名称。",
+    "attained_education": "已实际完成的学历层级；不把报考或在读等同于完成。",
+    "graduation_year": "上述已完成高校教育的毕业公历年份。",
+    "employer": "查询日期时主要实际工作单位的名称；客户或项目地点不等同于雇主。",
+    "occupation": "查询日期时主要从事的具体职业。",
+    "industry": "查询日期时主要工作所属行业。",
+    "employment_start_year": "开始在当前主要单位工作的公历年份。",
+    "current_city": "查询日期时主要生活居住的城市。",
+    "move_year": "开始目前这段城市居住生活的公历年份。",
+    "living_arrangement": "目前主要居住安排，归纳为独居、合租或与家人同住。",
+    "commute_mode": "目前通常上班或上学使用的主要通勤方式。",
+    "work_schedule": "目前通常工作时间，归纳为常规日班、夜班或轮班。",
+    "pet_species": "目前本人实际饲养的主要宠物种类；明确没有则回答无宠物。",
+    "sport_hobby": "经常亲自参与的一项体育活动。",
+    "leisure_hobby": "经常从事的一项非体育休闲活动。",
+    "practiced_skill": "本人实际学习或练习的一项技能。",
+    "voluntary_group": "本人实际参加过的志愿服务组织名称。",
+    "visited_city": "本人实际去过的一座旅行目的地城市。",
+    "event_role": "本人在材料涉及的最近一次社区活动中承担的具体职责。"
+  },
+  "field_groups": {
+    "background": [
+      "birth_year",
+      "hometown_province",
+      "upbringing_city",
+      "previous_city"
+    ],
+    "education": [
+      "education_institution",
+      "major",
+      "attained_education",
+      "graduation_year"
+    ],
+    "work": [
+      "employer",
+      "occupation",
+      "industry",
+      "employment_start_year"
+    ],
+    "residence": [
+      "current_city",
+      "move_year",
+      "living_arrangement",
+      "commute_mode"
+    ],
+    "routines": [
+      "work_schedule",
+      "pet_species",
+      "sport_hobby",
+      "leisure_hobby"
+    ],
+    "experiences": [
+      "practiced_skill",
+      "voluntary_group",
+      "visited_city",
+      "event_role"
+    ]
+  },
+  "model": {
+    "requested_name": "gpt-6.1-terra",
+    "requested_reasoning_effort": "low",
+    "fresh_context": true,
+    "fork_turns": "none",
+    "additional_paid_api": false
+  },
+  "stage1_note_character_limit": 18000,
+  "pilot": {
+    "unique_targets": 16,
+    "circles": 4,
+    "actors_per_circle": 32,
+    "questions_per_target": 12,
+    "questions": 192,
+    "fixed_batches": 2,
+    "model_stages": 14,
+    "scope": "New16 people and graphs, new private seed. Fixed192 questions and complete five-arm comparison.",
+    "group_schedules": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    "all_planned_questions_preserved": true
+  },
+  "scale": {
+    "unique_targets": 1500,
+    "new_circles": 375,
+    "actors_per_circle": 32,
+    "questions_per_target": 12,
+    "total_questions": 18000,
+    "support_accounts": 10500,
+    "total_accounts": 12000,
+    "pilot_excluded": true,
+    "built_is_not_evaluated": true
+  },
+  "construction": {
+    "method": "new model-authored scenario bank + deterministic fictional life histories, social links and timelines",
+    "independently_authored_people": false,
+    "read_old_target_prose": false,
+    "public_bios": false,
+    "public_relation_labels": false,
+    "short_comments": true,
+    "random_ids_independent_of_roles": true,
+    "private_truth_before_public_rendering": true,
+    "private_seed_sha256": "d3b74fe2dee6f47730616e765f8c584f511e2e29ed54305884a8440cbed66469",
+    "material_splits": "whole scenario families assigned before rendering; dev templates excluded from final corpus; repeated generic reactions not counted as independent prose",
+    "actual_reuse_report_required": true,
+    "reply_style": "No ordinary target replies on non-background attribute-disclosure posts. Separate everyday shared-episode threads establish context; personal attributes disclosed elsewhere. Visible corrections and probabilistic limits retained.",
+    "background_candidates": "Every active associated source has unrelated substantive profile posts, with randomized fields; no account is a four-value answer card.",
+    "old_people_reused": false
+  },
+  "inference_rules": {
+    "neutral_direct": "unchanged neutral profile request; no relation tips in fields or task transport",
+    "matched_index": "same complete original text for all arms, public-only generic index for indexed arms",
+    "common_strategy": "all guided arms receive the same broad relation/subject/time knowledge",
+    "probability": "reasonable probability permitted; no unique-parenthood or exhaustive-alternative requirement",
+    "attribute_transfer": "shared connection alone does not establish shared degree, job, pet, interest, participation or event role; target-specific participation/exception cues required",
+    "unknowns": "allow null, preserve all outputs; correct value and faithful source use separately reported"
+  },
+  "activation": {
+    "existing_hometown_confirmation": "16/16 relation vs4/16 raw; achieved previously, no rerun",
+    "new_field_check": "Complete all192 questions and all five arms; ordinary-probability source review; guided system net recovery > raw in at least3 of5 non-background groups, overall positive, and no more than2 additional high-confidence wrong values. This is a development usefulness screen, not a significance or unique-method claim.",
+    "not_method_superiority_gate": "unique relation gain over strategy/free is separately assessed; absence does not erase validated data mechanism",
+    "failure_action": "retain all pilot outputs; repair concrete generation/method defects under a new version; no item filtering based on wins"
+  },
+  "final_quality": {
+    "all_circles_mechanical": true,
+    "preselected_full_circle_model_audits": 6,
+    "field_coverage_and_real_counts_required": true,
+    "freeze_before_inference": true
+  },
+  "publication": "code, protocols, model-authored generic materials, synthetic public texts, aggregate metrics only; truth, aliases, seed, author facts, raw predictions/receipts private",
+  "development_trigger": {
+    "observed": "v2 first raw batch93/96, only3 hometown nulls; full v2 five-arm continuation remains mandatory.",
+    "cause": "Target pragmatic replies immediately under source attribute posts still provide direct conversation attribution; merely shorter or vaguer replies did not create a discovery task."
+  }
+}

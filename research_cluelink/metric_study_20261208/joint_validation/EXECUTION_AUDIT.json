@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-12-07T20:43:24.573052+00:00",
+  "kind": "programmatic_integrity_and_public_aggregate_review",
+  "private_frozen_files_verified": 16,
+  "generation_sources_verified": 3,
+  "registered_analysis_sources_verified": 7,
+  "original_dispatch_message_hashes_verified": 4,
+  "distinct_initial_reader_identities": 4,
+  "normalized_outer_message_variants": 1,
+  "prediction_vectors_validated": 48,
+  "decimal_mass_normalizations": 0,
+  "max_abs_probability_difference_from_oracle": 3.3306690738754696e-16,
+  "public_result_has_no_per_case_ids_truth_vectors_or_receipts": true,
+  "registered_files_unchanged": true,
+  "model_calls_during_this_analysis": 0,
+  "public_summary_sha256": "1caf412b8870ca082f1851eaac61bf97bfef21938c668276d6949eebc29f2416"
+}

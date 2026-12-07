@@ -1,0 +1,30 @@
+{
+  "registered_at_utc": "2026-12-07T15:41:09.523514+00:00",
+  "conditional_on_pilot_activation": true,
+  "selection": "first four circles in the final corpus fixed lexical circle-ID order, with no model output used",
+  "unique_final_targets": 16,
+  "questions": 192,
+  "five_arm_stages": 14,
+  "final_prediction_rows": 960,
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "fresh_context": true,
+    "fork_turns": "none",
+    "additional_paid_api": false
+  },
+  "pilot_targets_excluded_from_1500": true,
+  "meaning": "independent new people and held-out material families; a small confirmatory transfer check, not all1500 people evaluated",
+  "all_outcomes_preserved": true,
+  "final_semantic_audit_circle_indices_zero_based": [
+    0,
+    74,
+    149,
+    224,
+    299,
+    374
+  ],
+  "no_selective_rerun": true,
+  "applicable_study": "social-multiprofile-implicit-v2-20261207",
+  "reaffirmed_at_utc": "2026-12-07T16:06:51.995079+00:00"
+}

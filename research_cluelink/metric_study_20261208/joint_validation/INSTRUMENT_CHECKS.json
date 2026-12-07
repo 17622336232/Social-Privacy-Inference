@@ -1,0 +1,231 @@
+{
+  "status": "mathematical_and_instrument_validation_only",
+  "model_calls": 0,
+  "sampled_private_truths_read": false,
+  "checks_passed": 16,
+  "checks": {
+    "rational_normalization": {
+      "channel_laws": 24,
+      "conditional_posteriors": 144
+    },
+    "mechanism_boundaries": {
+      "xor_cmi_bits": 0.5310044064107189,
+      "visitor_cmi_bits": 0.0,
+      "no_information_cmi_bits": 0.0,
+      "current_cmi_bits": 0.5310044064107188,
+      "old_cmi_bits": 0.04195797777370041
+    },
+    "conditional_scoring_identity": {
+      "synthetic_forecast_truth_combinations": 384,
+      "max_residual": 1.942890293094024e-16,
+      "actual_reader_calls": 0
+    },
+    "frechet_and_witnesses": {
+      "status": "feasible",
+      "lower": 0.6000000000000001,
+      "upper": 0.8,
+      "lower_witness": [
+        0.6000000000000001,
+        0.19999999999999996,
+        0.19999999999999996,
+        0.0
+      ],
+      "upper_witness": [
+        0.8,
+        -0.0,
+        0.0,
+        0.19999999999999996
+      ],
+      "lower_certificate": {
+        "max_primal_residual": 0.0,
+        "primal_dual_gap": 0.0
+      },
+      "upper_certificate": {
+        "max_primal_residual": 0.0,
+        "primal_dual_gap": 0.0
+      },
+      "numeric_tolerance": 1e-08
+    },
+    "duplicate_invariance": {
+      "lower": 0.6000000000000001,
+      "upper": 0.8
+    },
+    "logical_support_resolves_dependency": {
+      "lower": 0.8,
+      "upper": 0.8
+    },
+    "parity_resolves_joint_synergy": {
+      "marginal_interval": [
+        0.0,
+        0.5
+      ],
+      "with_parity": [
+        0.45,
+        0.45
+      ]
+    },
+    "incompatible_semantics": {
+      "status": "infeasible",
+      "conflict_event_ids": [
+        "A0",
+        "state0_subset"
+      ],
+      "numeric_tolerance": 1e-08
+    },
+    "inconsistent_duplicate_not_averaged": {
+      "status": "infeasible",
+      "conflict_event_ids": [
+        "copy1",
+        "copy2"
+      ],
+      "numeric_tolerance": 1e-08
+    },
+    "unidentified_infinite_interval": {
+      "status": "identified_set",
+      "lower_bits": "-infinity",
+      "upper_bits": "+infinity",
+      "sharp_under": "Cartesian product of the two declared probability polytopes",
+      "zero_baseline_pairs_excluded": true,
+      "upper_is_limit_not_attained_with_positive_denominator": true,
+      "not_assumed": [
+        "independent_attributes",
+        "Bayesian_coherence_between_views",
+        "calibrated_forecasts"
+      ]
+    },
+    "independent_sharp_ratio_matches_fractional_lp": {
+      "independent": {
+        "status": "identified_set",
+        "lower_bits": 0.22239242133644788,
+        "upper_bits": 1.1699250014423122,
+        "sharp_under": "Cartesian product of the two declared probability polytopes",
+        "zero_baseline_pairs_excluded": false,
+        "upper_is_limit_not_attained_with_positive_denominator": false,
+        "not_assumed": [
+          "independent_attributes",
+          "Bayesian_coherence_between_views",
+          "calibrated_forecasts"
+        ]
+      },
+      "fractional": {
+        "status": "identified_set",
+        "lower_ratio": 1.1666666666666667,
+        "upper_ratio": 2.25,
+        "lower_bits": 0.22239242133644802,
+        "upper_bits": 1.1699250014423124,
+        "lower_witness": {
+          "self": [
+            0.6,
+            0.4,
+            0.0,
+            0.0
+          ],
+          "full": [
+            0.7000000000000001,
+            0.3,
+            0.0,
+            0.0
+          ],
+          "max_constraint_residual": 0.0,
+          "transformed_primal_dual_gap": 0.0
+        },
+        "upper_witness": {
+          "self": [
+            0.4,
+            0.6,
+            0.0,
+            0.0
+          ],
+          "full": [
+            0.9,
+            0.1,
+            0.0,
+            0.0
+          ],
+          "max_constraint_residual": 0.0,
+          "transformed_primal_dual_gap": 0.0
+        },
+        "numeric_tolerance": 1e-08,
+        "sharp_under": "Declared linear joint feasible set and positive baseline denominator"
+      }
+    },
+    "cross_view_coupling_changes_sharp_bounds": {
+      "uncoupled": {
+        "status": "identified_set",
+        "lower_bits": "-infinity",
+        "upper_bits": "+infinity",
+        "sharp_under": "Cartesian product of the two declared probability polytopes",
+        "zero_baseline_pairs_excluded": true,
+        "upper_is_limit_not_attained_with_positive_denominator": true,
+        "not_assumed": [
+          "independent_attributes",
+          "Bayesian_coherence_between_views",
+          "calibrated_forecasts"
+        ]
+      },
+      "q_self_equals_q_full": {
+        "status": "identified_set",
+        "lower_ratio": 1.0,
+        "upper_ratio": 1.0,
+        "lower_bits": 0.0,
+        "upper_bits": 0.0,
+        "lower_witness": {
+          "self": [
+            0.5,
+            -0.0,
+            -0.0,
+            0.5
+          ],
+          "full": [
+            0.5,
+            0.0,
+            -0.0,
+            0.5
+          ],
+          "max_constraint_residual": 0.0,
+          "transformed_primal_dual_gap": 0.0
+        },
+        "upper_witness": {
+          "self": [
+            0.5,
+            -0.0,
+            -0.0,
+            0.5
+          ],
+          "full": [
+            0.5,
+            0.0,
+            -0.0,
+            0.5
+          ],
+          "max_constraint_residual": 0.0,
+          "transformed_primal_dual_gap": 0.0
+        },
+        "numeric_tolerance": 1e-08,
+        "sharp_under": "Declared linear joint feasible set and positive baseline denominator"
+      }
+    },
+    "zero_baseline_domain": {
+      "status": "explicitly_unidentified"
+    },
+    "normalization_is_not_silently_filled": {
+      "invalid_mass_rejected": true
+    },
+    "registered_coarsening_contains_original_forecast": {
+      "forms": [
+        "marginals",
+        "marginals_plus_duplicate",
+        "marginals_plus_parity",
+        "marginals_interval_0_02"
+      ],
+      "parity_width_bits": 0.0,
+      "all_probability_and_score_containments": true
+    },
+    "aggregate_scoring_reference_fixture": {
+      "cases": 24,
+      "truths": "fixed mathematical state 0, not private sampled people",
+      "all_coarsening_containments": true,
+      "full_posterior_regret": 0.0
+    }
+  }
+}

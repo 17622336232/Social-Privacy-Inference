@@ -1,0 +1,324 @@
+{
+  "schema_version": "multiprofile-v3-source-review-1",
+  "study_id": "social-multiprofile-distributed-v3-20261207",
+  "created_at_utc": "2026-12-07T17:14:17.314523+00:00",
+  "reviewer_type": "model",
+  "public_safe": true,
+  "strict_results_sha256": "5cd0a7e8d3a729eb29e704696ba3051c77629525ed004cd5b6ae1a20e09ccb8c",
+  "strict_results_modified": false,
+  "scope": {
+    "circles": 4,
+    "accounts": 128,
+    "targets": 16,
+    "public_records": 1797,
+    "root_posts": 940,
+    "replies": 857,
+    "questions_per_target": 12,
+    "field_types": 24,
+    "field_groups": 6,
+    "questions_per_field": 8,
+    "questions_per_group": 32,
+    "unique_questions": 192,
+    "final_prediction_rows": 960,
+    "final_output_files": 10,
+    "note_output_files": 4,
+    "reader_stages": 14,
+    "stage_page_hashes_verified": 575,
+    "fresh_targeted_question_reviews": 12,
+    "fresh_source_records_semantically_read": 210,
+    "fresh_semantic_read_of_entire_corpus_claimed": false
+  },
+  "preprediction_full_text_review": {
+    "source": "REVIEW_SUMMARY.json",
+    "reports": 2,
+    "model_reviewers": true,
+    "reported_records_read": 1797,
+    "reported_accounts_read": 128,
+    "questions_reviewed": 192,
+    "reported_ordinary_probability_supported": 192,
+    "grade_counts": {
+      "强": 40,
+      "中": 128,
+      "弱": 24,
+      "无支持": 0,
+      "反驳": 0
+    },
+    "preprediction_blockers": 0,
+    "audit_grades_left_unchanged": true,
+    "timing": "Each batch review and private metadata recheck finalized before its own first reader dispatch."
+  },
+  "independent_postprediction_review": {
+    "all_final_rows_recomputed_from_original_outputs": 960,
+    "all_stage_outputs_validated": 14,
+    "all_public_records_loaded_for_reference_checks": 1797,
+    "fresh_semantic_scope": "All 4 Relation-vs-Raw gains and the sole shared answered-error question; extended to all 8 event-role questions. Full target/coworker/activity-partner context for schedule, and full target/event-partner context for the recovered event-role question.",
+    "relation_vs_raw_gains": 4,
+    "relation_vs_raw_losses": 0,
+    "gains_by_field": {
+      "hometown_province": 3,
+      "event_role": 1
+    },
+    "gain_questions_with_nonzero_ordinary_probability_support": 4,
+    "gain_questions_requiring_weak_or_qualified_interpretation": 4,
+    "all_answered_errors_reviewed": 5,
+    "distinct_answered_error_questions": 1,
+    "semantic_equivalence_credit_changes": 0,
+    "event_roles_reviewed": 8,
+    "event_roles_with_weak_or_unresolved_latest_event_binding": 7,
+    "event_roles_with_recent_target_self_report": 1,
+    "relation_event_role_answers_omitting_target_specific_task_record_from_citations": 3,
+    "index_recovered_hometown_answers_with_only_third_party_citation": 1,
+    "full_corpus_semantic_reread_not_claimed": true
+  },
+  "new_qualifications": {
+    "schedule_construct": {
+      "affected_distinct_questions": 1,
+      "affected_arms": 5,
+      "frozen_answer_discrimination": "weak; plausible competing target-specific schedule cues",
+      "target_schedule_change_established": false,
+      "semantic_equivalent_labels": false,
+      "strict_errors_retained": true,
+      "do_not_treat_as_unambiguous_model_reasoning_failure": true
+    },
+    "recovered_event_role": {
+      "target_participation_fragments_month": 5,
+      "source_explicit_role_month": 11,
+      "same_event_or_latest_target_role_established": false,
+      "strict_recovery_retained": true,
+      "probabilistic_support": "weak, not absent; target has own material-handling and team participation cues"
+    }
+  },
+  "per_field_preprediction_support": {
+    "birth_year": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "强": 8
+      }
+    },
+    "hometown_province": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 3,
+        "强": 2,
+        "弱": 3
+      }
+    },
+    "upbringing_city": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 8
+      }
+    },
+    "previous_city": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 8
+      }
+    },
+    "education_institution": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 8
+      }
+    },
+    "major": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 6,
+        "强": 2
+      }
+    },
+    "attained_education": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 8
+      }
+    },
+    "graduation_year": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 8
+      }
+    },
+    "employer": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 4,
+        "强": 4
+      }
+    },
+    "occupation": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 6,
+        "强": 2
+      }
+    },
+    "industry": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 4,
+        "强": 4
+      }
+    },
+    "employment_start_year": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 4,
+        "强": 4
+      }
+    },
+    "current_city": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 4,
+        "强": 4
+      }
+    },
+    "move_year": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "弱": 5,
+        "中": 3
+      }
+    },
+    "living_arrangement": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 8
+      }
+    },
+    "commute_mode": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "弱": 3,
+        "强": 3,
+        "中": 2
+      }
+    },
+    "work_schedule": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 7,
+        "弱": 1
+      }
+    },
+    "pet_species": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 6,
+        "强": 2
+      }
+    },
+    "sport_hobby": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 8
+      }
+    },
+    "leisure_hobby": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "弱": 6,
+        "中": 2
+      }
+    },
+    "practiced_skill": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 8
+      }
+    },
+    "voluntary_group": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 4,
+        "强": 4
+      }
+    },
+    "visited_city": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "中": 8
+      }
+    },
+    "event_role": {
+      "total": 8,
+      "prior_ordinary_probability_supported": 8,
+      "prior_grade_counts": {
+        "弱": 6,
+        "强": 1,
+        "中": 1
+      }
+    }
+  },
+  "execution": {
+    "distinct_fresh_reader_ids": 14,
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "fresh_context": true,
+    "fork_turns": "none",
+    "verified_frozen_batches": 2,
+    "page_counts": {
+      "batch001": {
+        "neutral_direct": 27,
+        "each_other_stage": 44,
+        "total": 291
+      },
+      "batch002": {
+        "neutral_direct": 26,
+        "each_other_stage": 43,
+        "total": 284
+      }
+    },
+    "all_page_hashes_verified": 575,
+    "original_final_rows_equal_aggregate": 960,
+    "proof_limit": "Recorded dispatch configuration and hashes, not provider attestation or proof of actual reading."
+  },
+  "transport_disclosure": {
+    "affected_batch": "batch001",
+    "affected_stage": "relation_stage1",
+    "initial_pages_read_reported": 7,
+    "expected_pages": 44,
+    "initial_output_written": false,
+    "same_reader_same_stage_continuation": true,
+    "final_pages_reported": 44,
+    "no_truth_or_scoring_feedback_recorded": true,
+    "initial_incomplete_reading_not_erased_by_final_receipt": true,
+    "stage_count_is_distinct_fresh_tasks_not_turn_count": true
+  },
+  "construction_and_review_limits": [
+    "所有素材为模型辅助构造，预测前和预测后审查均由模型完成；不作人工作者、人工标注或人工审核声明。",
+    "生成器先将每组字段复制给相应关联来源，再加入少量显式差异；非背景组的四个字段经常整组共享。识别对应来源后照组读值可得较高分，尚未充分覆盖同关系下各字段分别相同或不同的情形。",
+    "正文已把关系线程与字段陈述拆到不同帖子，但模板、共同课程、入职、搬家和活动安排依然重复；跨帖并不自动形成足够困难或可泛化的关系判别。",
+    "预测前审查按普通概率接受192题，其中24题为弱支持。严格命中不等于公开语义清楚或引用完整。",
+    "8道活动职责中7道在目标较早片段与来源11月活动之间缺乏可靠的最近场次桥；有同队和物资或队列线索，也不足以确认本人同一场次相同分工。",
+    "唯一共同作息错误存在目标特定交接班线索与冻结类别的竞争性解释。既有文本没有交代目标班制改变；此题标记为判别不足，不作为干净的推理能力失败案例。",
+    "Relation与Free、Strategy同分并非开发门槛失败原因；预注册没有要求独有Relation优势。失败由固定Relation对Raw仅1/5个非背景组净增决定。",
+    "单一配置、两批16人、每字段8题，且同一人物和模板内多字段相关，不支持独立样本数为192或960的统计显著性和真实平台泛化结论。",
+    "14阶段与575分页哈希只检验保存的调度及材料一致性。读者实际完整读取仍靠自报；同阶段续读不能隐瞒，也不能被称为独立重复实验。"
+  ]
+}

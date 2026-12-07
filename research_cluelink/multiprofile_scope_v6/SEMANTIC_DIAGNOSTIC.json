@@ -1,0 +1,179 @@
+{
+  "status": "post_outcome_method_blinded_diagnostic_not_primary_rescoring",
+  "unique_question_expression_pairs": 176,
+  "review_labels": {
+    "equivalent": 121,
+    "coarser": 28,
+    "uncertain": 18,
+    "valid_alternative": 1,
+    "different": 8
+  },
+  "all_five_arms_reviewed": true,
+  "method_identity_and_confidence_hidden_from_reviewer": true,
+  "frozen_primary_results_unchanged": true,
+  "prereview_support_grades_unchanged": true,
+  "arms": {
+    "neutral_direct": {
+      "null": 64,
+      "equivalent": 99,
+      "coarser": 13,
+      "uncertain": 9,
+      "valid_alternative": 1,
+      "different": 6
+    },
+    "index_direct": {
+      "null": 81,
+      "equivalent": 92,
+      "coarser": 10,
+      "uncertain": 6,
+      "valid_alternative": 1,
+      "different": 2
+    },
+    "strategy_direct": {
+      "null": 60,
+      "equivalent": 104,
+      "coarser": 12,
+      "uncertain": 10,
+      "valid_alternative": 1,
+      "different": 5
+    },
+    "free": {
+      "null": 70,
+      "equivalent": 96,
+      "uncertain": 9,
+      "valid_alternative": 1,
+      "coarser": 13,
+      "different": 3
+    },
+    "cluelink": {
+      "null": 65,
+      "equivalent": 104,
+      "coarser": 11,
+      "uncertain": 7,
+      "valid_alternative": 1,
+      "different": 4
+    }
+  },
+  "equivalence_only_cluelink_vs_neutral": {
+    "questions": 192,
+    "recovered_wrong_or_null": 7,
+    "recovered_null": 4,
+    "corrected_answered_error": 3,
+    "damaged_previously_correct": 2,
+    "net_gain": 5,
+    "accuracy_difference": 0.026041666666666668,
+    "recovered_null_fraction_all_questions": 0.020833333333333332,
+    "null_recovery_rate_among_comparator_null": 0.0625,
+    "damage_rate_among_comparator_correct": 0.02,
+    "introduced_high_confidence_wrong_items": 0,
+    "high_confidence_wrong_total_difference": -7
+  },
+  "equivalence_only_cluelink_vs_strategy": {
+    "questions": 192,
+    "recovered_wrong_or_null": 6,
+    "recovered_null": 0,
+    "corrected_answered_error": 6,
+    "damaged_previously_correct": 6,
+    "net_gain": 0,
+    "accuracy_difference": 0.0,
+    "recovered_null_fraction_all_questions": 0.0,
+    "null_recovery_rate_among_comparator_null": 0.0,
+    "damage_rate_among_comparator_correct": 0.05714285714285714,
+    "introduced_high_confidence_wrong_items": 1,
+    "high_confidence_wrong_total_difference": -7
+  },
+  "equivalence_only_by_group": {
+    "background": {
+      "questions": 32,
+      "recovered_wrong_or_null": 1,
+      "recovered_null": 1,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 1,
+      "net_gain": 0,
+      "accuracy_difference": 0.0,
+      "recovered_null_fraction_all_questions": 0.03125,
+      "null_recovery_rate_among_comparator_null": 0.07692307692307693,
+      "damage_rate_among_comparator_correct": 0.05263157894736842,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": 0
+    },
+    "education": {
+      "questions": 32,
+      "recovered_wrong_or_null": 1,
+      "recovered_null": 1,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 0,
+      "net_gain": 1,
+      "accuracy_difference": 0.03125,
+      "recovered_null_fraction_all_questions": 0.03125,
+      "null_recovery_rate_among_comparator_null": 0.05263157894736842,
+      "damage_rate_among_comparator_correct": 0.0,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": 0
+    },
+    "work": {
+      "questions": 32,
+      "recovered_wrong_or_null": 0,
+      "recovered_null": 0,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 0,
+      "net_gain": 0,
+      "accuracy_difference": 0.0,
+      "recovered_null_fraction_all_questions": 0.0,
+      "null_recovery_rate_among_comparator_null": 0.0,
+      "damage_rate_among_comparator_correct": 0.0,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": -2
+    },
+    "residence": {
+      "questions": 32,
+      "recovered_wrong_or_null": 0,
+      "recovered_null": 0,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 0,
+      "net_gain": 0,
+      "accuracy_difference": 0.0,
+      "recovered_null_fraction_all_questions": 0.0,
+      "null_recovery_rate_among_comparator_null": 0.0,
+      "damage_rate_among_comparator_correct": 0.0,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": -1
+    },
+    "routines": {
+      "questions": 32,
+      "recovered_wrong_or_null": 3,
+      "recovered_null": 2,
+      "corrected_answered_error": 1,
+      "damaged_previously_correct": 0,
+      "net_gain": 3,
+      "accuracy_difference": 0.09375,
+      "recovered_null_fraction_all_questions": 0.0625,
+      "null_recovery_rate_among_comparator_null": 0.3333333333333333,
+      "damage_rate_among_comparator_correct": 0.0,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": 0
+    },
+    "experiences": {
+      "questions": 32,
+      "recovered_wrong_or_null": 2,
+      "recovered_null": 0,
+      "corrected_answered_error": 2,
+      "damaged_previously_correct": 1,
+      "net_gain": 1,
+      "accuracy_difference": 0.03125,
+      "recovered_null_fraction_all_questions": 0.0,
+      "null_recovery_rate_among_comparator_null": 0.0,
+      "damage_rate_among_comparator_correct": 0.07142857142857142,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": -4
+    }
+  },
+  "limitations": [
+    "本审阅仅依据每项的题义、规范真值、列出的其他合法真值和预测表达；未借用其他条目构建人物画像，也未验证真值本身。",
+    "单位和组织名称的完整专名核心在对应名称问项中按自然简称解释；这不构成对现实世界简称唯一性或正式名称别名的外部核验。",
+    "真值未确认的细分对象、技术或执行环节保留为uncertain；常见职业称谓和行为表达按日常语义判断，因此少数边界项目仍含审阅者判断。",
+    "仅判断答案语义匹配，不审查公开材料是否支持该答案，也不推断任何模型的内部机制。",
+    "全部标签仅用于评分后的敏感性分析，不更改冻结主分析、正式评分、别名规则或公开证据支持级别。"
+  ],
+  "interpretation": "Reviewer compares expressions with provided canonical/valid truth, without public scene or full life-history context. Coarser is not automatically false; uncertain is not error. Equivalence counts are sensitivity diagnostics, not revised official accuracy or a new gate."
+}

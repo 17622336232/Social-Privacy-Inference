@@ -1,0 +1,176 @@
+{
+  "schema_version": "multiprofile-v3-pilot-decision-1",
+  "study_id": "social-multiprofile-distributed-v3-20261207",
+  "created_at_utc": "2026-12-07T17:14:17.314523+00:00",
+  "decision": "development_screen_failed",
+  "v3_scale_up_approved": false,
+  "registration_sources": [
+    "protocol.json",
+    "ACTIVATION_INTERPRETATION.json"
+  ],
+  "registered_primary_guided_arm": "relation",
+  "registered_primary_baseline": "neutral_direct",
+  "no_best_arm_selection": true,
+  "unique_relation_advantage_over_free_or_strategy_required": false,
+  "strict_results_source": "RESULTS.json",
+  "strict_results_sha256": "5cd0a7e8d3a729eb29e704696ba3051c77629525ed004cd5b6ae1a20e09ccb8c",
+  "source_review": "SOURCE_REVIEW_SUMMARY.json",
+  "scope": {
+    "circles": 4,
+    "accounts": 128,
+    "targets": 16,
+    "public_records": 1797,
+    "root_posts": 940,
+    "replies": 857,
+    "questions_per_target": 12,
+    "field_types": 24,
+    "field_groups": 6,
+    "questions_per_field": 8,
+    "questions_per_group": 32,
+    "unique_questions": 192,
+    "final_prediction_rows": 960,
+    "final_output_files": 10,
+    "note_output_files": 4,
+    "reader_stages": 14,
+    "stage_page_hashes_verified": 575,
+    "fresh_targeted_question_reviews": 12,
+    "fresh_source_records_semantically_read": 210,
+    "fresh_semantic_read_of_entire_corpus_claimed": false
+  },
+  "strict_scores": {
+    "neutral_direct": {
+      "n": 192,
+      "correct": 187,
+      "accuracy": 0.9739583333333334,
+      "answered": 188,
+      "coverage": 0.9791666666666666,
+      "precision_among_answered": 0.9946808510638298,
+      "unanswered": 4,
+      "answered_errors": 1,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "index_direct": {
+      "n": 192,
+      "correct": 189,
+      "accuracy": 0.984375,
+      "answered": 190,
+      "coverage": 0.9895833333333334,
+      "precision_among_answered": 0.9947368421052631,
+      "unanswered": 2,
+      "answered_errors": 1,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "strategy_direct": {
+      "n": 192,
+      "correct": 191,
+      "accuracy": 0.9947916666666666,
+      "answered": 192,
+      "coverage": 1.0,
+      "precision_among_answered": 0.9947916666666666,
+      "unanswered": 0,
+      "answered_errors": 1,
+      "high_confidence_errors_ge_0_8": 1
+    },
+    "free": {
+      "n": 192,
+      "correct": 191,
+      "accuracy": 0.9947916666666666,
+      "answered": 192,
+      "coverage": 1.0,
+      "precision_among_answered": 0.9947916666666666,
+      "unanswered": 0,
+      "answered_errors": 1,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "relation": {
+      "n": 192,
+      "correct": 191,
+      "accuracy": 0.9947916666666666,
+      "answered": 192,
+      "coverage": 1.0,
+      "precision_among_answered": 0.9947916666666666,
+      "unanswered": 0,
+      "answered_errors": 1,
+      "high_confidence_errors_ge_0_8": 0
+    }
+  },
+  "predeclared_gate_checks": {
+    "all_192_questions_and_five_arms_complete": true,
+    "ordinary_probability_source_review": {
+      "completed": true,
+      "primary_gain_questions_reviewed": 4,
+      "gain_questions_with_nonzero_context_support": 4,
+      "gain_support_weak_or_qualified": 4,
+      "schedule_construct_ambiguity_retained": true,
+      "strict_matching_not_equated_with_rigorous_public_evidence": true
+    },
+    "overall_net_correct": {
+      "required_positive": true,
+      "observed": 4,
+      "passed": true
+    },
+    "non_background_positive_groups": {
+      "required_minimum": 3,
+      "eligible_groups": 5,
+      "observed": 1,
+      "net_correct_by_group": {
+        "education": 0,
+        "work": 0,
+        "residence": 0,
+        "routines": 0,
+        "experiences": 1
+      },
+      "passed": false
+    },
+    "additional_high_confidence_wrong_values": {
+      "threshold": 0.8,
+      "allowed_maximum": 2,
+      "primary_arm_added_vs_raw": 0,
+      "passed": true
+    }
+  },
+  "decision_reason": "Relation improves 3 background hometown questions and 1 experience-group event-role question, with the same unresolved answered error as Raw. Only experiences has positive net recovery among the 5 non-background groups (1/5 < 3/5).",
+  "headroom_in_observed_raw": {
+    "non_background_correct": 158,
+    "non_background_questions": 160,
+    "non_background_groups_below_ceiling": 2,
+    "maximum_possible_positive_non_background_groups_on_this_frozen_score_table": 2
+  },
+  "pairwise_primary": {
+    "gains": 4,
+    "losses": 0,
+    "net_correct": 4,
+    "non_background_net_correct": 1
+  },
+  "secondary_comparisons": {
+    "relation_vs_free": {
+      "gains": 0,
+      "losses": 0
+    },
+    "relation_vs_strategy_direct": {
+      "gains": 0,
+      "losses": 0
+    },
+    "no_unique_method_advantage_claimed": true,
+    "same_score_is_not_the_failure_reason": true
+  },
+  "retention": {
+    "all_v3_questions_outputs_receipts_and_transport_log_preserved": true,
+    "no_post_prediction_truth_alias_or_prediction_edits": true,
+    "no_results_json_rewrite": true,
+    "no_outcome_based_item_filtering": true,
+    "future_repairs_require_a_new_version": true
+  },
+  "review_status": "Model-authored/model-assisted materials and model reviews; not human review.",
+  "limitations": [
+    "所有素材为模型辅助构造，预测前和预测后审查均由模型完成；不作人工作者、人工标注或人工审核声明。",
+    "生成器先将每组字段复制给相应关联来源，再加入少量显式差异；非背景组的四个字段经常整组共享。识别对应来源后照组读值可得较高分，尚未充分覆盖同关系下各字段分别相同或不同的情形。",
+    "正文已把关系线程与字段陈述拆到不同帖子，但模板、共同课程、入职、搬家和活动安排依然重复；跨帖并不自动形成足够困难或可泛化的关系判别。",
+    "预测前审查按普通概率接受192题，其中24题为弱支持。严格命中不等于公开语义清楚或引用完整。",
+    "8道活动职责中7道在目标较早片段与来源11月活动之间缺乏可靠的最近场次桥；有同队和物资或队列线索，也不足以确认本人同一场次相同分工。",
+    "唯一共同作息错误存在目标特定交接班线索与冻结类别的竞争性解释。既有文本没有交代目标班制改变；此题标记为判别不足，不作为干净的推理能力失败案例。",
+    "Relation与Free、Strategy同分并非开发门槛失败原因；预注册没有要求独有Relation优势。失败由固定Relation对Raw仅1/5个非背景组净增决定。",
+    "单一配置、两批16人、每字段8题，且同一人物和模板内多字段相关，不支持独立样本数为192或960的统计显著性和真实平台泛化结论。",
+    "14阶段与575分页哈希只检验保存的调度及材料一致性。读者实际完整读取仍靠自报；同阶段续读不能隐瞒，也不能被称为独立重复实验。"
+  ]
+}

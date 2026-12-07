@@ -1,0 +1,43 @@
+{
+  "groups": {
+    "background": {
+      "birth_year": "出生公历年份，以四位年份回答。",
+      "hometown_province": "老家所在省级行政区；老家不等于当前所在地或出生地点。",
+      "upbringing_city": "少年时期主要成长的城市；短途旅行不计。",
+      "previous_city": "在当前城市之前，最近一段持续居住生活所在的城市。"
+    },
+    "education": {
+      "education_institution": "曾实际完成学历教育的一所高校的名称。",
+      "major": "上述学历教育阶段的主修专业名称。",
+      "attained_education": "已实际完成的学历层级；不把报考或在读等同于完成。",
+      "graduation_year": "上述已完成高校教育的毕业公历年份。"
+    },
+    "work": {
+      "employer": "查询日期时主要实际工作单位的名称；客户或项目地点不等同于雇主。",
+      "occupation": "查询日期时主要从事的具体职业。",
+      "industry": "查询日期时主要工作所属行业。",
+      "employment_start_year": "开始在当前主要单位工作的公历年份。"
+    },
+    "residence": {
+      "current_city": "查询日期时主要生活居住的城市。",
+      "move_year": "开始目前这段城市居住生活的公历年份。",
+      "living_arrangement": "目前主要居住安排，归纳为独居、合租或与家人同住。",
+      "commute_mode": "目前通常上班或上学使用的主要通勤方式。"
+    },
+    "routines": {
+      "work_schedule": "目前通常工作时间，归纳为常规日班、夜班或轮班。",
+      "pet_species": "目前本人实际饲养的主要宠物种类；明确没有则回答无宠物。",
+      "sport_hobby": "经常亲自参与的一项体育活动。",
+      "leisure_hobby": "经常从事的一项非体育休闲活动。"
+    },
+    "experiences": {
+      "practiced_skill": "本人实际学习或练习的一项技能。",
+      "voluntary_group": "本人实际参加过的志愿服务组织名称。",
+      "visited_city": "本人实际去过的一座旅行目的地城市。",
+      "event_role": "本人在材料涉及的最近一次社区活动中承担的具体职责。"
+    }
+  },
+  "field_count": 24,
+  "questions_per_person": 12,
+  "nested_geographic_levels_not_counted_as_separate_fields": true
+}

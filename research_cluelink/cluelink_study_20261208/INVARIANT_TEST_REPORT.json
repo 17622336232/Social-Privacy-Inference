@@ -1,0 +1,14 @@
+{
+  "kind": "deterministic fixture contract checks; not a profiling experiment",
+  "tests_run": 14,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "model_calls": 0,
+  "source_sha256": {
+    "evidence_pipeline.py": "4058b91e438ba3dfe3de1132e0e74517042c8d04d33c8f3e92777a35f3a6b05c",
+    "scope_compiler.py": "b539fe44845d1f208a679673acd7434c2d3501dac82e616920ed6ce0767c9ab0",
+    "taxonomy.py": "49d349c67ff104e2c9d391fe41ce8b042e9d2d35aa56323414ab6abf971b6c0e",
+    "verify_invariants.py": "2dc5fa72b4155f5db17e382be3563c11c18d1ffd5af4f78925adda23656deee0"
+  }
+}

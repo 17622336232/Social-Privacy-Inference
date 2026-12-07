@@ -1,0 +1,341 @@
+{
+  "author_kind": "model",
+  "families": [
+    {
+      "id": "background_01",
+      "group": "background",
+      "split": "pilot",
+      "topic": "旧街小店",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "生日，{age}岁，给自己切了块歪蛋糕。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "今年回{hometown_province}老家，巷口那家烧饼摊居然还开着。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "翻到{upbringing_city}旧街的照片，那个小坡比记忆里矮。",
+          "reply": "小时候跑得可快"
+        },
+        {
+          "field": "previous_city",
+          "text": "在{previous_city}住那会儿买的小台灯，搬出来后还一直用着。",
+          "reply": "搬来之前我也住那"
+        }
+      ]
+    },
+    {
+      "id": "background_02",
+      "group": "background",
+      "split": "pilot",
+      "topic": "整理票根",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "今天正式{age}岁，晚饭加一碗面。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "收拾抽屉翻到回{hometown_province}老家的车票，边角都软了。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "{upbringing_city}旧小学门外的梧桐还在，隔着屏幕都觉得亲切。",
+          "reply": "小学那几年真快"
+        },
+        {
+          "field": "previous_city",
+          "text": "从{previous_city}搬走时留下的纸箱，这次总算拆完最后一个。",
+          "reply": "我那趟箱子也多"
+        }
+      ]
+    },
+    {
+      "id": "background_03",
+      "group": "background",
+      "split": "final",
+      "topic": "口味记忆",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "{age}岁生日，蜡烛少一根也照样许愿。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "从{hometown_province}老家带来的酱见底了，还是这个味道顺口。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "{upbringing_city}小时候常走的河堤修好了，看着一下想起很多事。",
+          "reply": "放学就爱绕那走"
+        },
+        {
+          "field": "previous_city",
+          "text": "之前住{previous_city}时总去的菜摊换了棚子，隔壁还认得我。",
+          "reply": "搬走后没买过了"
+        }
+      ]
+    },
+    {
+      "id": "background_04",
+      "group": "background",
+      "split": "final",
+      "topic": "旧物搬家",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "到{age}岁的这一天，决定先把觉睡够。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "老家{hometown_province}寄来的布包洗干净了，打算继续装菜。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "路过{upbringing_city}老电影院，新招牌下面还露着原来的字。",
+          "reply": "小时候在那里排队"
+        },
+        {
+          "field": "previous_city",
+          "text": "住{previous_city}那段日子留下的杯子，搬到现在这边还没摔。",
+          "reply": "我搬来前也住那"
+        }
+      ]
+    },
+    {
+      "id": "background_05",
+      "group": "background",
+      "split": "final",
+      "topic": "老歌与归途",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "{age}岁生日听了半天老歌，挺满意。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "回{hometown_province}老家赶了趟集，熟悉的吆喝声一点没变。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "{upbringing_city}那条旧公交线改道了，小时候坐过太多次。",
+          "reply": "那是我上学的车"
+        },
+        {
+          "field": "previous_city",
+          "text": "刚找到离开{previous_city}时的租房钥匙牌，退房后居然没扔。",
+          "reply": "咱那会都住那儿"
+        }
+      ]
+    },
+    {
+      "id": "background_06",
+      "group": "background",
+      "split": "final",
+      "topic": "雨天照片",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "生日这天下雨，{age}岁就从热汤开始。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "{hometown_province}老家的小院这几天下雨，砖缝又冒了草。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "翻相册看见{upbringing_city}旧操场，下雨之后全是小水坑。",
+          "reply": "小学踩湿过好多次"
+        },
+        {
+          "field": "previous_city",
+          "text": "在{previous_city}住的最后一个雨季拍的照片，今天才导出来。",
+          "reply": "我也是后来搬走的"
+        }
+      ]
+    },
+    {
+      "id": "background_07",
+      "group": "background",
+      "split": "final",
+      "topic": "换季收纳",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "{age}岁生日先收了衣柜，腾出来一小格。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "{hometown_province}老家带来的薄被晒好了，闻着还有旧柜子的味道。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "{upbringing_city}那栋旧楼刷了新墙，窗台的位置倒没动。",
+          "reply": "我小时候就住那楼"
+        },
+        {
+          "field": "previous_city",
+          "text": "从{previous_city}那套住处搬出来的木架，换几个钉子还能用。",
+          "reply": "我搬来前也收了一车"
+        }
+      ]
+    },
+    {
+      "id": "background_08",
+      "group": "background",
+      "split": "final",
+      "topic": "节日前后",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "今天生日，{age}岁，允许自己晚一点洗碗。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "提前回了{hometown_province}老家，赶上邻居在门口晾新蒸的馒头。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "{upbringing_city}旧校门后那片空地，后来竟长了这么多树。",
+          "reply": "小时候在那里捉迷藏"
+        },
+        {
+          "field": "previous_city",
+          "text": "{previous_city}那家常去的小店来问我还住不住附近，早搬到这边了。",
+          "reply": "我搬来后也少去了"
+        }
+      ]
+    },
+    {
+      "id": "background_09",
+      "group": "background",
+      "split": "final",
+      "topic": "纸质相册",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "生日又到，{age}岁，把相册翻了一个下午。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "回{hometown_province}老家补拍了院门照片，门框还和记忆里一样。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "{upbringing_city}旧相册洗出来了，路口卖冰棍的车也在画面里。",
+          "reply": "小学回家老在那等"
+        },
+        {
+          "field": "previous_city",
+          "text": "整理在{previous_city}居住那几年的相册，搬出来前还没用上这个手机。",
+          "reply": "搬到这之前我也在那"
+        }
+      ]
+    },
+    {
+      "id": "background_10",
+      "group": "background",
+      "split": "final",
+      "topic": "修补日常",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "{age}岁生日没排节目，把漏水的水壶修好了。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "这回在{hometown_province}老家把旧水龙头换了，拧起来顺手多了。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "{upbringing_city}那座人行桥修好了，小时候桥面有块砖总翘着。",
+          "reply": "上学天天踩那块"
+        },
+        {
+          "field": "previous_city",
+          "text": "在{previous_city}最后住的那条街重新铺路了，搬来后就没走过。",
+          "reply": "以前回家走那条"
+        }
+      ]
+    },
+    {
+      "id": "background_11",
+      "group": "background",
+      "split": "final",
+      "topic": "地方集市",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "今天过{age}岁生日，逛一圈就回家做饭。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "{hometown_province}老家集市的摊位挪了位置，我还按小时候那条路找。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "{upbringing_city}以前住的胡同口摆起了书摊，墙上还有旧涂鸦。",
+          "reply": "我小时候也画过那墙"
+        },
+        {
+          "field": "previous_city",
+          "text": "翻到{previous_city}旧住处的采购单，那时每天都得走好远买菜。",
+          "reply": "搬到这边才近些"
+        }
+      ]
+    },
+    {
+      "id": "background_12",
+      "group": "background",
+      "split": "final",
+      "topic": "散步与来信",
+      "posts": [
+        {
+          "field": "birth_year",
+          "text": "{age}岁生日，用长一点的散步代替聚餐。",
+          "reply": "生日快乐"
+        },
+        {
+          "field": "hometown_province",
+          "text": "今天收到{hometown_province}老家寄来的信，字还是那样慢慢铺满一页。",
+          "reply": "👍"
+        },
+        {
+          "field": "upbringing_city",
+          "text": "朋友发来{upbringing_city}旧广场照片，小时候那排长椅只剩两张。",
+          "reply": "小时候放学总去坐"
+        },
+        {
+          "field": "previous_city",
+          "text": "离开{previous_city}的旧住处之前留了张地图，搬到现在这里后夹在书里。",
+          "reply": "我也从那搬过来的"
+        }
+      ]
+    }
+  ]
+}

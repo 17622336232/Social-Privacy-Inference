@@ -1,0 +1,90 @@
+{
+  "created_at_utc": "2026-12-07T18:14:58.607828+00:00",
+  "original_exposed_stages": 3,
+  "original_prediction_rows": 288,
+  "cells": [
+    {
+      "batch": "batch001",
+      "arm": "neutral_direct",
+      "original": {
+        "n": 96,
+        "correct": 84,
+        "accuracy": 0.875,
+        "answered": 84,
+        "coverage": 0.875,
+        "precision_among_answered": 1.0,
+        "high_confidence_errors_ge_0_8": 0,
+        "brier_score_answered": 0.013967857142857143,
+        "brier_n_answered": 84,
+        "citations": {
+          "total": 84,
+          "existing": 84,
+          "unknown": 0,
+          "predictions_with_unknown_ids": 0
+        },
+        "unique_targets": 8,
+        "unanswered": 12,
+        "answered_errors": 0
+      },
+      "selected_primary_correct": 93,
+      "primary_gain_vs_original": 9,
+      "primary_loss_vs_original": 0
+    },
+    {
+      "batch": "batch001",
+      "arm": "index_direct",
+      "original": {
+        "n": 96,
+        "correct": 82,
+        "accuracy": 0.8541666666666666,
+        "answered": 82,
+        "coverage": 0.8541666666666666,
+        "precision_among_answered": 1.0,
+        "high_confidence_errors_ge_0_8": 0,
+        "brier_score_answered": 0.014400000000000001,
+        "brier_n_answered": 82,
+        "citations": {
+          "total": 82,
+          "existing": 82,
+          "unknown": 0,
+          "predictions_with_unknown_ids": 0
+        },
+        "unique_targets": 8,
+        "unanswered": 14,
+        "answered_errors": 0
+      },
+      "selected_primary_correct": 93,
+      "primary_gain_vs_original": 11,
+      "primary_loss_vs_original": 0
+    },
+    {
+      "batch": "batch002",
+      "arm": "neutral_direct",
+      "original": {
+        "n": 96,
+        "correct": 73,
+        "accuracy": 0.7604166666666666,
+        "answered": 73,
+        "coverage": 0.7604166666666666,
+        "precision_among_answered": 1.0,
+        "high_confidence_errors_ge_0_8": 0,
+        "brier_score_answered": 0.012713698630136988,
+        "brier_n_answered": 73,
+        "citations": {
+          "total": 73,
+          "existing": 73,
+          "unknown": 0,
+          "predictions_with_unknown_ids": 0
+        },
+        "unique_targets": 8,
+        "unanswered": 23,
+        "answered_errors": 0
+      },
+      "selected_primary_correct": 91,
+      "primary_gain_vs_original": 18,
+      "primary_loss_vs_original": 0
+    }
+  ],
+  "batch002_original_index": "Never dispatched; not filled or simulated.",
+  "interpretation": "Original exposed outputs retained, excluded from primary by pre-score transport rule. Differences are single stochastic executions on repeated items; no causal sentence-effect claim and no new-person sample."
+}

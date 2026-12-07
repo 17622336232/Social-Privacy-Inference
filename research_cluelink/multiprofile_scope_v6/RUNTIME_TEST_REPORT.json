@@ -1,0 +1,15 @@
+{
+  "kind": "fictional temporary data and receipt-shaped contract fixtures, not executed readers",
+  "tests_run": 11,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "model_calls": 0,
+  "runtime_sha256": "0e88b04e1314da52d9011f2c515a7dda11fe981f28d43b162867f0ff8f11cf7c",
+  "test_source_sha256": "9fba4e8b5ba13ed203ba5099099b9225dcd210168bdf1ac986152502944e3331",
+  "method_source_unchanged": {
+    "evidence_pipeline.py": "4058b91e438ba3dfe3de1132e0e74517042c8d04d33c8f3e92777a35f3a6b05c",
+    "scope_compiler.py": "b539fe44845d1f208a679673acd7434c2d3501dac82e616920ed6ce0767c9ab0",
+    "taxonomy.py": "49d349c67ff104e2c9d391fe41ce8b042e9d2d35aa56323414ab6abf971b6c0e"
+  }
+}

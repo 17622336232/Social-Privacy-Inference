@@ -1,0 +1,55 @@
+{
+  "review_kind": "model full-text public-support review; not human or blinded review",
+  "created_at_utc": "2026-12-07T17:18:00.690867+00:00",
+  "coverage": {
+    "circles": 4,
+    "actors": 128,
+    "targets": 16,
+    "records": 2015,
+    "questions": 192,
+    "all_public_record_text_displayed_and_read": true
+  },
+  "ratings": {
+    "strong": 27,
+    "moderate": 165,
+    "weak": 0,
+    "unsupported": 0
+  },
+  "blocking_issues": 0,
+  "public_truth_contradictions_found": 0,
+  "current_event_roles_same_day_checked": 8,
+  "standard": "Ordinary probabilistic social inference; no requirement for explicit parenthood, logical uniqueness, or exclusion of every theoretical alternative. Private subject labels are not public evidence.",
+  "timing": "Each half was fully reviewed before its corresponding batch was frozen or dispatched. The second report finalized after first-batch dispatch had begun.",
+  "audit_sha256": {
+    "pre_read_a": "cc8d14860e21814ee2641449350e8515c5c699968763c65e015ae36d770716f3",
+    "pre_read_b": "b6fabab80e8aaa694ba1cc01093d7932b78f1afc114d8019c556b88cf9b144dd"
+  },
+  "pre_generation_review": "Independent model code and material review identified and fixed single-day event timing, repair completion phrasing and a same-event direct control before corpus generation. The first generated public/truth bytes then passed both semantic audits unchanged.",
+  "metadata_wording_correction": "A misleading manually_judged key in the second model audit was renamed; original report retained; ratings, scope, evidence and corpus unchanged.",
+  "mechanical_reproduction": {
+    "public_truth_and_life_files": 12,
+    "all_byte_identical_in_fresh_process_with_different_hash_seed": true,
+    "errors": 0
+  },
+  "style": {
+    "short_comment_unicode_lengths": {
+      "min": 1,
+      "median": 2,
+      "max": 5
+    },
+    "new_model_authored_scene_families": 48,
+    "pilot_families": 12,
+    "final_families": 36,
+    "root_posts": 953,
+    "exact_duplicate_root_text_groups": 227,
+    "exact_duplicate_root_excess": 408
+  },
+  "limits": [
+    "Finite scene families and generic daily text are reused; these are not independently authored people or naturalistic platform samples.",
+    "Unnamed subjects require contextual and social probabilistic binding. This is not a claim of logical certainty.",
+    "Current-state claims assume no later update in the supplied closed observation boundary.",
+    "Target after-event actions legitimately reveal some role information and remain in every arm.",
+    "Full semantic review does not establish a method gain; all five fixed arms must still run.",
+    "Audit full-reading claims are model self-reports combined with saved text/hash scope, not human or provider attestations."
+  ]
+}

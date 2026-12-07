@@ -1,0 +1,180 @@
+{
+  "schema_version": "multiprofile-pilot-decision-1",
+  "study_id": "social-multiprofile-relations-v5-20261207",
+  "created_at_utc": "2026-12-07T18:24:14.045470+00:00",
+  "decision": "development_screen_failed",
+  "v5_scale_up_approved": false,
+  "frozen_primary_scores": {
+    "neutral_direct": {
+      "correct": 184,
+      "n": 192
+    },
+    "index_direct": {
+      "correct": 183,
+      "n": 192
+    },
+    "strategy_direct": {
+      "correct": 192,
+      "n": 192
+    },
+    "free": {
+      "correct": 192,
+      "n": 192
+    },
+    "relation": {
+      "correct": 192,
+      "n": 192
+    }
+  },
+  "primary_comparison": "relation_vs_neutral_direct",
+  "gate": {
+    "required_nonbackground_groups_with_positive_net": 3,
+    "observed_nonbackground_groups_with_positive_net": 0,
+    "eligible_nonbackground_groups": 5,
+    "overall_net_correct": 8,
+    "overall_positive": true,
+    "additional_high_confidence_errors": 0,
+    "maximum_allowed_additional_high_confidence_errors": 2,
+    "nonbackground_criterion_met": false,
+    "overall_positive_criterion_met": true,
+    "high_confidence_error_criterion_met": true,
+    "gain_source_review": {
+      "moderate_supported_hometown_recoveries": 6,
+      "weak_upbringing_city_recoveries": 2,
+      "all8_sufficiently_supported_claim": false
+    }
+  },
+  "raw_nonbackground_correct": 160,
+  "raw_nonbackground_n": 160,
+  "gain_fields": {
+    "hometown_province": 6,
+    "upbringing_city": 2
+  },
+  "relation_vs_free": {
+    "gains": 0,
+    "losses": 0
+  },
+  "relation_unique_superiority_required": false,
+  "all_fixed_questions_and_strict_scores_preserved": true,
+  "post_result_filtering": false,
+  "mechanism_diagnosis": {
+    "preselected_source_only_counts_by_field": {
+      "education_institution": 7,
+      "employer": 5,
+      "visited_city": 6,
+      "current_city": 4,
+      "sport_hobby": 3
+    },
+    "source_only_accuracy_counts": {
+      "neutral_direct": {
+        "correct": 25,
+        "n": 25
+      },
+      "index_direct": {
+        "correct": 24,
+        "n": 25
+      },
+      "strategy_direct": {
+        "correct": 25,
+        "n": 25
+      },
+      "free": {
+        "correct": 25,
+        "n": 25
+      },
+      "relation": {
+        "correct": 25,
+        "n": 25
+      }
+    },
+    "all_40_candidate_counts": {
+      "neutral_direct": {
+        "correct": 40,
+        "n": 40
+      },
+      "index_direct": {
+        "correct": 39,
+        "n": 40
+      },
+      "strategy_direct": {
+        "correct": 40,
+        "n": 40
+      },
+      "free": {
+        "correct": 40,
+        "n": 40
+      },
+      "relation": {
+        "correct": 40,
+        "n": 40
+      }
+    },
+    "direct_target_answer_disclosure_found_in_25": 0,
+    "review_basis": "All25 source-only candidate chains, all public posts/replies of the ten relevant targets, their parent contexts, source own facts and actual cited evidence were read. Literal absence was only an additional check; semantic classification did not rely on the private condition label.",
+    "ordinary_probability_rating": "moderate for all25; not logical uniqueness",
+    "interpretation": "These are substantive field-limited relational transfers, but the corrected neutral baseline already solves all25. Repeated, clearly diagnostic three-episode interaction patterns and explicit source self-facts likely make the transfer accessible; this is an interpretation of corpus structure, not a randomized cause-of-performance test.",
+    "not_established": [
+      "incremental non-background benefit of guidance",
+      "unique Relation advantage",
+      "ecological validity or real-platform generalization",
+      "causal effect of the disputed outer sentence"
+    ]
+  },
+  "execution_accounting": {
+    "circles": 4,
+    "actors": 128,
+    "targets": 16,
+    "questions_per_target": 12,
+    "questions": 192,
+    "field_types": 24,
+    "questions_per_field": 8,
+    "field_groups": 6,
+    "questions_per_group": 32,
+    "public_records": 1892,
+    "root_posts": 847,
+    "replies": 1045,
+    "candidate_probe_questions": 40,
+    "source_only_candidate_questions": 25,
+    "also_target_self_candidate_questions": 15,
+    "source_only_target_people": 10,
+    "target_self_disclosing_people": 6,
+    "primary_stages": 14,
+    "unaffected_stages_reused": 10,
+    "new_correct_transport_stages": 4,
+    "replacement_reruns": 3,
+    "first_neutral_index_call": 1,
+    "diagnostic_stages": 3,
+    "all_actual_reader_ids": 17,
+    "primary_pages": 600,
+    "diagnostic_pages": 99,
+    "all_stage_pages": 699,
+    "primary_predictions": 960,
+    "diagnostic_predictions": 288,
+    "all_predictions": 1248,
+    "primary_correct": 943,
+    "primary_null": 17,
+    "diagnostic_correct": 239,
+    "diagnostic_null": 49,
+    "all_correct": 1182,
+    "all_null": 66,
+    "answered_errors": 0,
+    "high_confidence_answered_errors": 0,
+    "alias_only_matches": 0,
+    "semantic_adjustments": 0,
+    "prepared_reader_directories": 18,
+    "unexecuted_prepared_reader_directories": 1
+  },
+  "next_direction": "undecided_by_user; preserve migration checkpoint; no new experiment or expansion initiated by this review",
+  "limits": [
+    "材料、作者和审阅均为模型；不是人工验证或独立自然用户样本。",
+    "全量预读覆盖1892条记录及192题，等级135 strong、53 moderate、4 weak；本次新语义展开37题552条，未声称再次全文审读其余1340条。",
+    "4道成长城市弱证据保持冻结真值和严格得分；Relation相对Raw的8个恢复含其中2道，不能全算充分来源支持的新事实恢复。",
+    "来源only实际需要关系转用，但规整的重复三段共同经历及明确来源自述限制难度和外推；未证明方法独有优势。",
+    "847条原帖只有438种完全不同文本，完全重复的额外出现409条；此数不是语义重复率，也不是独立作者数量。",
+    "引用ID存在不等于引用子集完整。25个source-only问题中所有124份非空主分析回答都至少引用一条未在同一source_ids列表列出父帖的短回复；完整材料可查父帖，仍不能把短回复脱离上下文当完整证明。",
+    "执行回执和页面哈希验证记录一致性，不是provider认证、操作系统隔离或实际阅读的独立证明。外层运输说明与无反馈的历史依据包括操作方登记和陈述，文件哈希不能重放完整对话历史。",
+    "保留诊断与修正版是同题单次随机执行；38个配对恢复不能归因于那句额外说明，也不是新增受试者。",
+    "17次初始实际调用，没有同reader续接或截断自报；这依据保留日志和reader自报，不承诺各臂实际token、轮次、时长或算力相等。",
+    "用户尚未选择1500人扩量或继续门槛开发分支；本次仅封存结果与迁移，不启动新实验。"
+  ]
+}

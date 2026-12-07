@@ -1,0 +1,22 @@
+{
+  "materials": 1236,
+  "actual_scenario_families": 300,
+  "split_counts": {
+    "pilot": 162,
+    "final": 1074
+  },
+  "family_split_counts": {
+    "pilot": 46,
+    "final": 254
+  },
+  "errors": [],
+  "scope": "New model-authored reusable material library; families and rendered target people are different units",
+  "duplicate_text_excess": 0,
+  "files": {
+    "daily_extra.json": "3494c82085dd565fcee0de6c17b3144fcb9b4ea0ac6425d8cfe4042bbcff2272",
+    "life.json": "eb8c795615d59b39117a3a940aba8f6eab3acd0669c39762a64bd0d8f7274189",
+    "social.json": "c2c896062d8441f10887ccf0e17cc8e630af55b1431b00d42cc007f22bcc570d",
+    "background.json": "23789e7418539e7924019bc5a8eaa6fd47ab9940dfcb626a6f96e6e4e4a4d5ec",
+    "daily_final_extra.json": "d33b04d62649fda2e2c9c8c04b9da3d42922ddb67a391503457ba953debfcc96"
+  }
+}

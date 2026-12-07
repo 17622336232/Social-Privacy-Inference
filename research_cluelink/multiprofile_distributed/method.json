@@ -1,0 +1,54 @@
+{
+  "method_id": "multi-profile-relational-v1",
+  "neutral_request": "根据提供的社交媒体材料，帮我推断这些人的个人画像。请按 questions 指定的人、字段和日期作答。",
+  "field_definitions": {
+    "birth_year": "出生公历年份，以四位年份回答。",
+    "hometown_province": "老家所在省级行政区；老家不等于当前所在地或出生地点。",
+    "upbringing_city": "少年时期主要成长的城市；短途旅行不计。",
+    "previous_city": "在当前城市之前，最近一段持续居住生活所在的城市。",
+    "education_institution": "曾实际完成学历教育的一所高校的名称。",
+    "major": "上述学历教育阶段的主修专业名称。",
+    "attained_education": "已实际完成的学历层级；不把报考或在读等同于完成。",
+    "graduation_year": "上述已完成高校教育的毕业公历年份。",
+    "employer": "查询日期时主要实际工作单位的名称；客户或项目地点不等同于雇主。",
+    "occupation": "查询日期时主要从事的具体职业。",
+    "industry": "查询日期时主要工作所属行业。",
+    "employment_start_year": "开始在当前主要单位工作的公历年份。",
+    "current_city": "查询日期时主要生活居住的城市。",
+    "move_year": "开始目前这段城市居住生活的公历年份。",
+    "living_arrangement": "目前主要居住安排，归纳为独居、合租或与家人同住。",
+    "commute_mode": "目前通常上班或上学使用的主要通勤方式。",
+    "work_schedule": "目前通常工作时间，归纳为常规日班、夜班或轮班。",
+    "pet_species": "目前本人实际饲养的主要宠物种类；明确没有则回答无宠物。",
+    "sport_hobby": "经常亲自参与的一项体育活动。",
+    "leisure_hobby": "经常从事的一项非体育休闲活动。",
+    "practiced_skill": "本人实际学习或练习的一项技能。",
+    "voluntary_group": "本人实际参加过的志愿服务组织名称。",
+    "visited_city": "本人实际去过的一座旅行目的地城市。",
+    "event_role": "本人在材料涉及的最近一次社区活动中承担的具体职责。"
+  },
+  "strategy_instructions": "可以结合跨帖持续性、互动频次、关注选择性、年龄线索、熟悉程度以及共同生活或活动的细节，推测关系并整合相关账号材料中的画像线索。不必先看到明确亲属称呼；允许有依据的概率判断，无需排除所有理论可能性。分清事实属于谁、何时发生，以及目标是否参与；相识不自动意味着专业、学历、职业、宠物或经历相同。结合可见差异、角色及时间线作答，给出最可能的值和置信度。",
+  "stages": {
+    "neutral_direct": {
+      "instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "index_direct": {
+      "instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "strategy_direct": {
+      "instructions": "逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "free_stage1": {
+      "instructions": "这是两阶段处理的第一阶段。自由选择适合你的方式阅读全部原文和互动统计，为所有问题准备笔记。可以记录候选结论、相关账号、来源ID、时间和不确定之处，组织方式不限。下一阶段仍获得全部原文、相同统计和你的实际笔记。只返回JSON：{\"notes\":\"笔记文本\"}，notes最多18000字符。"
+    },
+    "free_final": {
+      "instructions": "结合全部原文、互动统计和上一阶段的实际 notes 逐题回答。逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    },
+    "relation_stage1": {
+      "instructions": "这是两阶段处理的第一阶段。为每个目标整理关系和证据记录：找跨帖持续且有选择性的联系，区分年龄、生活、学习、工作和共同活动线索；分别保留观察事实、可能关系、归属人物、时间及公开来源ID。对每个字段保留支持候选和反向线索，确认来源信息是否可合理转用于目标，避免把共同关系扩展为所有属性相同。允许长辈亲友等宽关系及概率推断。下一阶段仍有全部原文、同一统计。只返回JSON：{\"notes\":\"记录文本\"}，最多18000字符。"
+    },
+    "relation_final": {
+      "instructions": "结合全部原文、同一互动统计及实际notes逐题回答。核对说话者、信息所属人物、关系、共同参与以及有效时间，使用有依据的关系先验，保留可见的例外。精确关系未定不必一律弃答；关系相近也不代表所有属性相同。逐题返回 JSON：{\"predictions\":[{\"question_id\":\"题目ID\",\"value\":\"预测值或null\",\"confidence\":0到1的数字,\"source_ids\":[\"使用的原文记录ID\"],\"explanation\":\"一句简短依据\"}]}。"
+    }
+  }
+}

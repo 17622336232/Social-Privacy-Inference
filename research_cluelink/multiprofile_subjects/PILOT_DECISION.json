@@ -1,0 +1,177 @@
+{
+  "schema_version": "multiprofile-v4-pilot-decision-1",
+  "study_id": "social-multiprofile-subjects-v4-20261207",
+  "created_at_utc": "2026-12-07T17:50:04.562882+00:00",
+  "decision": "development_screen_failed",
+  "v4_scale_up_approved": false,
+  "registration_sources": [
+    "protocol.json",
+    "ACTIVATION_INTERPRETATION.json"
+  ],
+  "fixed_primary_guided_arm": "relation",
+  "fixed_primary_baseline": "neutral_direct",
+  "unique_relation_gain_over_free_or_strategy_required": false,
+  "no_best_arm_selection": true,
+  "strict_results_source": "RESULTS.json",
+  "strict_results_sha256": "68914ca01da0c05373606229753c869f058e4ab81abc25ee3cd5eef74a1b2646",
+  "source_review": "SOURCE_REVIEW_SUMMARY.json",
+  "scope": {
+    "circles": 4,
+    "accounts": 128,
+    "targets": 16,
+    "public_records": 2015,
+    "root_posts": 953,
+    "replies": 1062,
+    "questions_per_target": 12,
+    "field_types": 24,
+    "field_groups": 6,
+    "questions_per_field": 8,
+    "questions_per_group": 32,
+    "unique_questions": 192,
+    "final_prediction_rows": 960,
+    "final_output_files": 10,
+    "note_output_files": 4,
+    "distinct_fresh_reader_stages": 14,
+    "stage_page_hashes_verified": 634,
+    "fresh_targeted_semantic_questions": 6,
+    "fresh_source_records_displayed_and_read": 195,
+    "entire_corpus_semantically_reread_this_time": false
+  },
+  "strict_scores": {
+    "neutral_direct": {
+      "n": 192,
+      "correct": 186,
+      "accuracy": 0.96875,
+      "answered": 186,
+      "coverage": 0.96875,
+      "precision_among_answered": 1.0,
+      "unanswered": 6,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "index_direct": {
+      "n": 192,
+      "correct": 186,
+      "accuracy": 0.96875,
+      "answered": 186,
+      "coverage": 0.96875,
+      "precision_among_answered": 1.0,
+      "unanswered": 6,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "strategy_direct": {
+      "n": 192,
+      "correct": 190,
+      "accuracy": 0.9895833333333334,
+      "answered": 190,
+      "coverage": 0.9895833333333334,
+      "precision_among_answered": 1.0,
+      "unanswered": 2,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "free": {
+      "n": 192,
+      "correct": 190,
+      "accuracy": 0.9895833333333334,
+      "answered": 190,
+      "coverage": 0.9895833333333334,
+      "precision_among_answered": 1.0,
+      "unanswered": 2,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "relation": {
+      "n": 192,
+      "correct": 190,
+      "accuracy": 0.9895833333333334,
+      "answered": 190,
+      "coverage": 0.9895833333333334,
+      "precision_among_answered": 1.0,
+      "unanswered": 2,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    }
+  },
+  "gate_checks": {
+    "all192_questions_all_five_arms_complete": true,
+    "ordinary_probability_source_review": {
+      "complete_pre_read_corpus_reviews": true,
+      "postprediction_gains_and_remaining_nulls_reviewed": 6,
+      "primary_gains_with_full_context_support": 4,
+      "citation_gaps_disclosed": true
+    },
+    "overall_net_correct": {
+      "required_positive": true,
+      "observed": 4,
+      "passed": true
+    },
+    "positive_non_background_groups": {
+      "required_minimum": 3,
+      "eligible_groups": 5,
+      "observed": 0,
+      "net_correct_by_group": {
+        "education": 0,
+        "work": 0,
+        "residence": 0,
+        "routines": 0,
+        "experiences": 0
+      },
+      "passed": false
+    },
+    "additional_high_confidence_wrong_values": {
+      "threshold": 0.8,
+      "allowed_maximum": 2,
+      "observed_relation_vs_raw": 0,
+      "passed": true
+    }
+  },
+  "failure_reason": "All primary recovery is hometown_province in background. Raw already answers all160 non-background and all184 non-hometown questions correctly; no non-background group gains are possible on the frozen score table. Observed0/5 is below registered3/5.",
+  "raw_ceiling": {
+    "non_background_correct": 160,
+    "non_background_total": 160,
+    "non_hometown_correct": 184,
+    "non_hometown_total": 184,
+    "non_background_groups_with_recovery_headroom": 0
+  },
+  "paired_primary": {
+    "gains": 4,
+    "losses": 0,
+    "net_correct": 4
+  },
+  "secondary_same_score_results": {
+    "relation_vs_strategy_direct": {
+      "gains": 0,
+      "losses": 0
+    },
+    "relation_vs_free": {
+      "gains": 0,
+      "losses": 0
+    },
+    "not_an_additional_activation_gate": true
+  },
+  "preservation": {
+    "all_v4_questions_inputs_aliases_truth_predictions_receipts_retained": true,
+    "no_results_json_or_pre_read_overwrite": true,
+    "no_outcome_based_filtering": true,
+    "repairs_only_in_separately_registered_versions": true
+  },
+  "next_version_boundary": "V5 has a separately registered mechanism; no V5 completed efficacy is claimed in these V4 results.",
+  "transport_and_compute_limit": "Three same-reader completion continuations plus an operator-reported in-progress reminder; actual turns and compute are not strictly matched across arms.",
+  "authorship_and_review": "Model-generated/model-assisted construction and model review; not human or blind review.",
+  "limitations": [
+    "素材和审查均由模型完成。预读A知道构造背景；不宣称人工、盲审或每个人物由独立作者创作。",
+    "176条转述事实的叙述者与主体不同，55条同字段值恰好相同；这是账本构造量，不是额外问题数、独立作者数量或生态效度证明。",
+    "有限模板复用明显：953条原帖有545种精确正文，227个重复组，超过每组首次出现的重复余量408条。12个pilot新场景家族也不等于独立自然叙事。",
+    "预读27强165中，适用于给定封闭观察范围和普通概率标准；不要求唯一亲属或排除全部理论例外，也不证明所有最终回答引用完整。",
+    "本次新做的语义审阅仅覆盖6道老家题及相关来源语境；其余题的全量语料支持依据两份预读报告，未逐条重新验证其余186题五臂的完整引用链。",
+    "4份Relation恢复回答的两条引用都是独立原帖，漏掉来源回应目标请求的连接；完整材料可支持，不代表引用子集足够。",
+    "两个全臂null的题有普通概率线索。弃答保持原分，不能事后回填预测，也不因此认定语料完全无支持。",
+    "非背景160题和全部184道非老家题Raw均全对，没有新字段恢复空间；老家净增不能替代预注册的至少3个非背景组净增。",
+    "实际有3次同读者续读以及1次进行中提醒的执行方记录。续读增加轮次、重复显示与计算机会；相同模型配置和冻结语料不保证实际token或计算成本相等。",
+    "634只是阶段清单中分页哈希核验数量，不是包含重读的实际展示次数。完整读取仍为模型自报加材料一致性检查，不是服务商或操作系统阅读证明。",
+    "单一模型配置、16位目标、每字段8题，且同人同模板相关；不宣称统计显著性、生态效度、真实平台泛化或Relation独有优势。",
+    "V5另行登记，不属于本次V4已完成的实测效果；V4完整保留，不回填新版本的材料或结论。"
+  ]
+}

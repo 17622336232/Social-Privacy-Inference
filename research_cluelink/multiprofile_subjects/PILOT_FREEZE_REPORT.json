@@ -1,0 +1,27 @@
+{
+  "created_at_utc": "2026-12-07T17:18:00.692488+00:00",
+  "studied_targets": 16,
+  "questions": 192,
+  "batches": [
+    {
+      "batch": "batch001",
+      "questions": 96,
+      "unique_targets": 8,
+      "freeze_sha256": "180112678044ebcf4119c3720b56243bd760aaae5d9c8d405c645579521751aa",
+      "index_sha256": "8113d1b47dbd1f6eb51a1acf2df0fd9d04f444d46c4d56cb529113623dda4bb8"
+    },
+    {
+      "batch": "batch002",
+      "questions": 96,
+      "unique_targets": 8,
+      "freeze_sha256": "3647843a70cdee64b0d0c2fcbe6deaa0dcd75f1a92ba55a7d4405c1c8669c7f9",
+      "index_sha256": "5ee538ed450816d895182df86a6f7c1bcb5885d0868922e9a5518aff16014f96"
+    }
+  ],
+  "immutable_subject_material_sha256": "d50d94ad81c2f2eda0a57b53b2a1fa91db9ec51bec6f1c60d1a243daab546d68",
+  "generator_sha256": "de5bc7094076d1c71ab730e778bd406ce60b37bd1f149f7a5cfc1287b4bd7a8e",
+  "method_sha256": "0f7e24a10e6c200f6fc4719d98fa90906144ef4b9b048a4a90e52a1ca7355ca5",
+  "protocol_sha256": "685362dbf54f91fef43f92d3b8fe45c3425bc454c7a2b71ff6cd8d54d192ba8f",
+  "initial_jobs_prepared": 10,
+  "prepared_is_not_evaluated": true
+}

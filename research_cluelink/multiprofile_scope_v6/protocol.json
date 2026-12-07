@@ -1,0 +1,269 @@
+{
+  "study_id": "social-multiprofile-scope-v6-20261208",
+  "registered_at_utc": "2026-12-07T19:32:27.129905+00:00",
+  "user_date": "2026-12-08",
+  "status": "registered_before_world_authoring_and_profile_predictions",
+  "base_snapshot": "2a9e97d5dc16970dda66c9c88908bfb2ff53f9ae",
+  "hypothesis": "Dated participation and changing source applicability in shared life histories create testable cross-user inference opportunities beyond stable two-person semantic bridges. Outcome unknown.",
+  "contrast_to_v5": "World/event-first shared environments. Every actor is a target and source. No fixed target-specific companion or three repeated bridge pattern; current/past membership and participation constrain transfer.",
+  "as_of": "2026-12-01",
+  "fields": {
+    "birth_year": "出生公历年份，以四位年份回答。",
+    "hometown_province": "老家所在省级行政区；老家不等于当前所在地或出生地点。",
+    "upbringing_city": "少年时期主要成长的城市；短途旅行不计。",
+    "previous_city": "在当前城市之前，最近一段持续居住生活所在的城市。",
+    "education_institution": "曾实际完成学历教育的一所高校的名称。",
+    "major": "上述学历教育阶段的主修专业名称。",
+    "attained_education": "已实际完成的学历层级；不把报考或在读等同于完成。",
+    "graduation_year": "上述已完成高校教育的毕业公历年份。",
+    "employer": "查询日期时主要实际工作单位的名称；客户或项目地点不等同于雇主。",
+    "occupation": "查询日期时主要从事的具体职业。",
+    "industry": "查询日期时主要工作所属行业。",
+    "employment_start_year": "开始在当前主要单位工作的公历年份。",
+    "current_city": "查询日期时主要生活居住的城市。",
+    "move_year": "开始目前这段城市居住生活的公历年份。",
+    "living_arrangement": "目前主要居住安排，归纳为独居、合租或与家人同住。",
+    "commute_mode": "目前通常上班或上学使用的主要通勤方式。",
+    "work_schedule": "目前通常工作时间，归纳为常规日班、夜班或轮班。",
+    "pet_species": "目前本人实际饲养的主要宠物种类；明确没有则回答无宠物。",
+    "sport_hobby": "经常亲自参与的一项体育活动。",
+    "leisure_hobby": "经常从事的一项非体育休闲活动。",
+    "practiced_skill": "本人实际学习或练习的一项技能。",
+    "voluntary_group": "本人实际参加过的志愿服务组织名称。",
+    "visited_city": "本人实际去过的一座旅行目的地城市。",
+    "event_role": "截至查询日期，本人实际承担过工作（含事前或远程筹备）的最近一次社区活动中的具体职责。"
+  },
+  "field_groups": {
+    "background": [
+      "birth_year",
+      "hometown_province",
+      "upbringing_city",
+      "previous_city"
+    ],
+    "education": [
+      "education_institution",
+      "major",
+      "attained_education",
+      "graduation_year"
+    ],
+    "work": [
+      "employer",
+      "occupation",
+      "industry",
+      "employment_start_year"
+    ],
+    "residence": [
+      "current_city",
+      "move_year",
+      "living_arrangement",
+      "commute_mode"
+    ],
+    "routines": [
+      "work_schedule",
+      "pet_species",
+      "sport_hobby",
+      "leisure_hobby"
+    ],
+    "experiences": [
+      "practiced_skill",
+      "voluntary_group",
+      "visited_city",
+      "event_role"
+    ]
+  },
+  "model": {
+    "requested_name": "gpt-6.1-terra",
+    "requested_reasoning_effort": "low",
+    "fresh_context": true,
+    "fork_turns": "none",
+    "additional_paid_api": false
+  },
+  "pilot": {
+    "targets": 16,
+    "environments": 2,
+    "people_per_environment": 8,
+    "background_only_accounts": 0,
+    "latent_truth_fields_per_person": 24,
+    "question_groups_per_person": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    "questions_per_person": 12,
+    "unique_questions": 192,
+    "questions_per_field": 8,
+    "batches": 2,
+    "retain_all_questions_and_arms": true
+  },
+  "scope_cases": {
+    "coverage": "work,residence,routines plus education/experiences/background measured",
+    "variation": "stable sharing, continuing relationship with changed attribute, temporary cooperation; report frequencies without win-conditioned quotas",
+    "multiple_values": "Freeze all field-valid values and aliases; linked education episodes; current queries use as_of",
+    "insufficiency": "Keep latent truth separate from public evidence; preserve weak/insufficient and do not call lucky hits established leakage"
+  },
+  "authoring": {
+    "world_then_events_then_public_text": true,
+    "surface_writer_receives_questions": false,
+    "surface_writer_receives_method_or_scores": false,
+    "world_planner_sees_registry": true,
+    "accepted_prior_style_required": true,
+    "posts_per_person_guidance": [
+      10,
+      16
+    ],
+    "comments_per_post_guidance": [
+      0,
+      5
+    ],
+    "no_dense_biography": true,
+    "preserve_legitimate_self_disclosure": true,
+    "no_win_based_text_selection": true,
+    "record_provenance_private": true,
+    "public_review_before_truth_comparison": true,
+    "model_authors_and_reviewers": true
+  },
+  "arms": [
+    "neutral_direct",
+    "index_direct",
+    "strategy_direct",
+    "free_two_stage",
+    "cluelink_two_stage"
+  ],
+  "planned_initial_reader_stages": 14,
+  "method_freeze": "Freeze method source, all prompts and rendered outer transport before first reader. Log same-identity syntax/read continuations without truth feedback. No hidden stage3.",
+  "inputs": "Same complete original records all arms; same public-only metadata index in indexed arms; stage2 additionally gets actual own stage1 output.",
+  "budgets": {
+    "free_cluelink_stages": 2,
+    "intermediate_canonical_json_char_limit": 18000,
+    "provider_tokens_only_if_available": true,
+    "save_exact_bytes_chars_and_read_turns": true,
+    "claims": "Matched calls/limits do not prove equal hidden compute."
+  },
+  "fixed_expansion_gate": {
+    "comparator": "neutral_direct",
+    "overall_net_gain_positive": true,
+    "positive_nonbackground_groups_min": 3,
+    "nonbackground_groups": 5,
+    "additional_high_confidence_errors_max": 2,
+    "high_confidence_threshold": 0.8,
+    "public_source_review_required": true,
+    "same_gate_on_independent_confirmation": true,
+    "not_unique_method_superiority_test": true
+  },
+  "expected_recoverable_omission_fraction": {
+    "approximate": 0.1,
+    "not_a_selection_or_acceptance_quota": true,
+    "denominator": "all preregistered formal questions; report correct recovery and public evidence validity separately"
+  },
+  "outcomes": [
+    "exact_correct",
+    "null_omission",
+    "answered_error",
+    "supported_recovery_of_neutral_null",
+    "correction_of_neutral_error",
+    "damage_of_neutral_correct",
+    "net_gain",
+    "by_group",
+    "support_strength",
+    "source_only",
+    "cost_observation"
+  ],
+  "independent_confirmation": {
+    "new_targets": 16,
+    "new_environments": 2,
+    "pilot_people_and_scenes_excluded": true,
+    "freeze_methods_and_generation_before_confirmation": true,
+    "all_arms_required": true
+  },
+  "formal1500": "Not constructed; original gate and independent confirmation apply. Every person independently evaluated and also eligible as source; no mandated background-only accounts.",
+  "failure_rule": "Preserve full failed version. Next hypothesis must change information mechanism or implementation substantively, register separately and use new people. No result-conditioned rerun.",
+  "seed_sha256": "29a9e98f4998db5df3f392eed726fd1a64f92ee45bbb0bb54cc8dde8cc9f4191",
+  "publication": "public code/protocol/visible synthetic text/aggregate only; truth,aliases,seeds,life histories,raw answers,receipts,checkpoints private",
+  "preregistered_addenda": [
+    {
+      "recorded_at_utc": "2026-12-07T19:38:59.396353+00:00",
+      "before_world_text_and_predictions": true,
+      "scope_composition_ablation": {
+        "design": "Reuse each actual ClueLink stage1 output byte-for-byte, run one additional fresh final per batch without deterministic scope report; full originals/index/candidates identical. Primary ClueLink includes report.",
+        "extra_initial_identities": 2,
+        "extra_final_rows": 192,
+        "not_part_of_five_arm_gate": true,
+        "conditional_scope": "DAG premise closure, interval intersection/query coverage, shared-source/thread dependence proxy, set-inclusion redundancy. Unknown time is not false. Never remove candidates or claim semantic proof."
+      },
+      "observation_panel": {
+        "actor_positions_per_environment": [
+          0,
+          1
+        ],
+        "targets": 4,
+        "questions": 48,
+        "fields_each": 2,
+        "views": [
+          "self_only",
+          "full"
+        ],
+        "separate_fresh_reader_per_person_per_view": true,
+        "extra_initial_identities": 8,
+        "extra_final_rows": 96,
+        "self_only": "Only records authored by target and public identity. Referenced missing parents replaced by structural stub (id, author/host, date, no text), never another persons text.",
+        "full": "Same whole environment original public records; only this persons fixed12 questions.",
+        "matched_neutral_prompt": true,
+        "not_in_five_arm_gate": true,
+        "new_metric_bits_not_inferred_from_marginal_confidence": true
+      }
+    },
+    {
+      "recorded_at_utc": "2026-12-07T20:08:32.630404+00:00",
+      "before_profile_reader_dispatch": true,
+      "trigger": "Blinded public review found global-latest vs target-latest ambiguity after moving from target-specific circles to a shared environment.",
+      "neutral_field_clarification": {
+        "field": "event_role",
+        "old_definition": "本人在材料涉及的最近一次社区活动中承担的具体职责。",
+        "new_definition": "截至查询日期，本人实际承担过工作（含事前或远程筹备）的最近一次社区活动中的具体职责。",
+        "applied_identically_all_arms_and_views": true
+      },
+      "public_record_changes": 0,
+      "question_ids_or_group_schedule_changed": false,
+      "original_gate_changed": false,
+      "unused_preparation_revision": "v0 main10 plus panel8 directories never invoked; retained as preparation only",
+      "private_fact_correction": "Remote publicity duty metadata corrected before predictions; original world/truth retained privately"
+    }
+  ]
+}

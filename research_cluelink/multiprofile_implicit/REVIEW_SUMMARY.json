@@ -1,0 +1,51 @@
+{
+  "study_id": "social-multiprofile-implicit-v2-20261207",
+  "reviewed_at_utc": "2026-12-07T16:07:40.063435+00:00",
+  "reviewer_kind": "two model reviewers; no human annotation claim",
+  "all_public_records_read": true,
+  "records_read": 1540,
+  "unique_targets": 16,
+  "questions_reviewed": 192,
+  "audits": {
+    "A": {
+      "sha256": "47a484fda9b29efff2a17f8cf545792dac32e45b03e0702b25a927fa5b24c0b8",
+      "support": {
+        "strong": 46,
+        "moderate": 43,
+        "weak": 7,
+        "unsupported": 0,
+        "contradictory": 0,
+        "ordinary_probability_supported": 96,
+        "blocking": 0
+      }
+    },
+    "B": {
+      "sha256": "b1125feb24f56f3cb3ea0dc6716e7d8d7c423a1827baa7776d3e3b0ff9b41ede",
+      "support": {
+        "direct": 10,
+        "strong": 29,
+        "moderate": 49,
+        "weak": 8,
+        "unsupported": 0,
+        "contradicted": 0
+      }
+    }
+  },
+  "blocking_issues": [],
+  "before_first_profile_reader": true,
+  "ordinary_probabilistic_standard": true,
+  "private_city_correction": {
+    "accounts_changed": 46,
+    "public_and_canonical_unchanged": true,
+    "reproduced_by_current_generator": true
+  },
+  "alias_correction": {
+    "out_of_scope_major_alias_removed": 1,
+    "canonical_unchanged": true
+  },
+  "limitations": [
+    "Some pet, schedule, hobby and event-role fields have weak pragmatic support.",
+    "Model-authored fictional social worlds and model review, not human realism validation.",
+    "Repeated short reaction patterns and shared-attribute generation can create synthetic regularities."
+  ]
+}

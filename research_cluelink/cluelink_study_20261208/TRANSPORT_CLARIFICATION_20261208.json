@@ -1,0 +1,13 @@
+{
+  "client_date": "2026-12-08",
+  "phase": "before first V6 profile reader; root confirmed no profile reader launched",
+  "reason": "The old access-boundary sentence could be misread as excluding ordinary background knowledge. Clarify file/tool access only without introducing a strategy or restricting ordinary reasoning.",
+  "old_sentence": "只能使用本任务提供的公开材料；不访问仓库中的私有真值、其他方法输出或未提供的文件。",
+  "new_sentence": "不要打开本任务目录之外的实验数据、私有真值或其他方法输出，不进行外部检索，也不调用其他读者。",
+  "all_arms_same_change": true,
+  "prediction_results_used": false,
+  "old_evidence_pipeline_sha256": "40769343e62f9d74df964d5c7558a929c0e4a74d6e4b817c8d76efeb6bd8a85d",
+  "new_evidence_pipeline_sha256": "4058b91e438ba3dfe3de1132e0e74517042c8d04d33c8f3e92777a35f3a6b05c",
+  "unchanged": ["all job task prompts", "scope_compiler.py", "taxonomy.py", "all field definitions", "all output schemas", "original expansion gate"],
+  "execution": "This is a pre-execution template clarification, not a rerun or a model inference result. Prepared directories must use the new exact transport before dispatch."
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "Full-text model public-support review; not human or blind-to-construction review",
+  "created_at_utc": "2026-12-07T17:55:20.838972+00:00",
+  "scope": {
+    "circles": 4,
+    "targets": 16,
+    "actors": 128,
+    "records": 1892,
+    "questions": 192
+  },
+  "ratings": {
+    "strong": 135,
+    "moderate": 53,
+    "weak": 4,
+    "unsupported": 0
+  },
+  "blocking_issues": 0,
+  "all_questions_retained": true,
+  "weak_fields": {
+    "upbringing_city": 4
+  },
+  "candidate_relational_fields": {
+    "education": "education_institution",
+    "work": "employer",
+    "residence": "current_city",
+    "routines": "sport_hobby",
+    "experiences": "visited_city"
+  },
+  "candidate_question_counts": {
+    "all": 40,
+    "source_self_relational_only": 25,
+    "also_target_self": 15
+  },
+  "random_person_disclosure": {
+    "registered_probability": 0.2,
+    "realized_targets": 6,
+    "total_targets": 16,
+    "no_resampling": true
+  },
+  "audit_sha256": {
+    "a": "a45cfad12990430be63c940362204f63ba80609726004abaa96a46a10b7bd065",
+    "b": "34e09d77ea6846932ae0f36b6c143c5486525646587f4f61a32c75945db94733"
+  },
+  "timing": "Both complete audits accepted before any V5 profile reader dispatch.",
+  "calendar": "Local episodes and ordinary roots avoid actual shared trip windows; visited-city self statements follow actual return; target latest-role statements remain latest.",
+  "mechanical_reproduction": {
+    "files": 12,
+    "byte_equal_in_different_hash_seed_process": 12
+  },
+  "limits": [
+    "Four upbringing-city questions have weak old-street-memory support; values and questions retained.",
+    "Source-school/employer/city/sport/trip transfer is ordinary probabilistic inference; not logical certainty and not justified by private role labels.",
+    "Finite model-authored text families and generic reactions are reused; not independently authored people or demonstrated ecological validity.",
+    "Some immediate-help replies occur many hours after the parent, sometimes across midnight; no exact completion time inferred from these replies.",
+    "Review is model self-report plus input/hash records, not human validation or cryptographic reading attestation.",
+    "No model gain or1500-person approval follows from this source-support review."
+  ]
+}

@@ -1,0 +1,977 @@
+{
+  "author_kind": "model",
+  "families": [
+    {
+      "id": "education_01",
+      "group": "education",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "搬家翻出在{education_institution}念书时的饭卡，塑料壳里还夹着一张食堂小票。",
+          "reply": "咱们那届都是绿卡"
+        },
+        {
+          "field": "major",
+          "text": "装箱才发现，读{major}时那摞笔记一直没舍得扔，页边全是临考画的小星星。",
+          "reply": "咱俩专业课都靠它"
+        },
+        {
+          "field": "attained_education",
+          "text": "给证件重新套了防潮袋，{attained_education}毕业证也安顿好了，最高学历那张总怕压坏。",
+          "reply": "我的最高学历也一样"
+        },
+        {
+          "field": "graduation_year",
+          "text": "毕业照背面写着{graduation_year}年，搬过几次家都还在，一看又想起最后那场散伙饭。",
+          "reply": "咱俩那年一起毕业的"
+        }
+      ]
+    },
+    {
+      "id": "education_02",
+      "group": "education",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "今天回{education_institution}绕了一圈，念书时常坐的那段台阶还在，倒是树又高了一截。",
+          "reply": "咱们以前总坐那儿"
+        },
+        {
+          "field": "major",
+          "text": "旧教学楼门口贴着{major}的课程展，自己学过的课名还认得，进去看了好一会儿。",
+          "reply": "咱们专业的招牌课"
+        },
+        {
+          "field": "attained_education",
+          "text": "回校登记时学历填了{attained_education}，写完突然想起领毕业证那天，排队比拍照还久。",
+          "reply": "咱俩学历这栏一样"
+        },
+        {
+          "field": "graduation_year",
+          "text": "公告栏在征集{graduation_year}年毕业那届的故事，我算了算，离校居然已经这么久了。",
+          "reply": "同届的我也去投一篇"
+        }
+      ]
+    },
+    {
+      "id": "education_03",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "聚餐找了家像{education_institution}旧食堂的馆子，菜单一翻，当年上学常点的菜全冒出来了。",
+          "reply": "咱们上学就爱拼桌"
+        },
+        {
+          "field": "major",
+          "text": "订餐群聊着聊着又聊到{major}，学这个留下的口头禅，到现在吃饭都能随口蹦出来。",
+          "reply": "咱们专业就这毛病"
+        },
+        {
+          "field": "attained_education",
+          "text": "饭桌说起最后那段学业，我的{attained_education}毕业聚餐也是这道菜，味道居然还能记住。",
+          "reply": "我也读到这一级"
+        },
+        {
+          "field": "graduation_year",
+          "text": "店里问要不要给聚餐做块桌牌，我顺手写了{graduation_year}年毕业，几笔就把回忆拉回来了。",
+          "reply": "同届桌牌给我留个"
+        }
+      ]
+    },
+    {
+      "id": "education_04",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "把在{education_institution}读书时买的几本书挂到二手平台，扉页上的旧宿舍地址还挺亲切。",
+          "reply": "咱们旧宿舍真亲切"
+        },
+        {
+          "field": "major",
+          "text": "这几本{major}的教材准备打包转出去，学过的章节翻着都眼熟，倒舍不得那些手写批注。",
+          "reply": "咱俩这个专业真费书"
+        },
+        {
+          "field": "attained_education",
+          "text": "翻书翻到自己最后一段学业，{attained_education}读完后留下的这套旧教材，页边还能摸到写字的印子。",
+          "reply": "咱俩都读到这个阶段"
+        },
+        {
+          "field": "graduation_year",
+          "text": "书箱底压着{graduation_year}年的毕业纪念卡，原来离校时是拿它当书签的，今天才又见到。",
+          "reply": "同年毕业的我也留着"
+        }
+      ]
+    },
+    {
+      "id": "education_05",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "周末报了个进修活动，表里又填上{education_institution}，毕业以后写母校名字的机会真少。",
+          "reply": "我也填的咱们母校"
+        },
+        {
+          "field": "major",
+          "text": "活动报名要填所学专业，我写上{major}，还翻了翻以前的课程清单，挑了几节想听的课。",
+          "reply": "咱俩专业那栏一样"
+        },
+        {
+          "field": "attained_education",
+          "text": "报名材料终于理顺，学历一栏填{attained_education}，毕业证扫描件压缩了半天才传上去。",
+          "reply": "我也填这个学历"
+        },
+        {
+          "field": "graduation_year",
+          "text": "报名表要填毕业年份，我对着证书敲下{graduation_year}，提交后才发现那张证照拍得真严肃。",
+          "reply": "咱俩同年毕业嘛"
+        }
+      ]
+    },
+    {
+      "id": "education_06",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "旧电脑修好了，桌面壁纸还是在{education_institution}念书时拍的校门，开机一下回到旧时光。",
+          "reply": "咱们念书时常拍这儿"
+        },
+        {
+          "field": "major",
+          "text": "硬盘里救回一整个{major}课程文件夹，自己学过的东西堆得整整齐齐，文件名却乱得好笑。",
+          "reply": "咱俩专业作业全齐了"
+        },
+        {
+          "field": "attained_education",
+          "text": "修电脑时找回了{attained_education}毕业材料，最后一段学历的文件总算齐了，今晚准备备份。",
+          "reply": "咱俩都读到这一级"
+        },
+        {
+          "field": "graduation_year",
+          "text": "修复后的相册跳出{graduation_year}年的毕业照，原图比手机里那张清楚，脸上的汗都看得见。",
+          "reply": "咱们那年毕业真热"
+        }
+      ]
+    },
+    {
+      "id": "education_07",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "报了{education_institution}这周的校友志愿活动，读书时总走的那条路，这回要站着给人指路了。",
+          "reply": "回咱们母校搭把手"
+        },
+        {
+          "field": "major",
+          "text": "志愿摊位按所学专业分组，我拿到{major}那组的桌牌，毕业这么久，还得临时翻翻旧知识。",
+          "reply": "咱俩专业又分一组"
+        },
+        {
+          "field": "attained_education",
+          "text": "志愿登记要核对学历，我把{attained_education}毕业证拍好传过去，照片反光，重拍了好几回。",
+          "reply": "我也交这一级的"
+        },
+        {
+          "field": "graduation_year",
+          "text": "这次志愿名单里，{graduation_year}年毕业那届被排到上午，我这把旧伞正好又能派上用场。",
+          "reply": "咱们同届又轮上午"
+        }
+      ]
+    },
+    {
+      "id": "education_08",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "听讲座碰巧讲到{education_institution}的老建筑，在那里读书时天天路过，竟然一直没细看。",
+          "reply": "咱们上学时都嫌远"
+        },
+        {
+          "field": "major",
+          "text": "讲座里冒出几个{major}的基础概念，毕竟自己学过这门专业，记笔记时手又快起来了。",
+          "reply": "咱俩专业的老本行"
+        },
+        {
+          "field": "attained_education",
+          "text": "讲座报名卡居然还印学历，我的{attained_education}被挤到边角，拿到手倒想起当年的毕业册。",
+          "reply": "我这栏和你一样"
+        },
+        {
+          "field": "graduation_year",
+          "text": "散场聊起毕业的事，写下{graduation_year}年才发觉，那次离校的雨我到现在还记得。",
+          "reply": "同届那场雨忘不了"
+        }
+      ]
+    },
+    {
+      "id": "education_09",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "定制帆布袋想了半天，还是用了在{education_institution}上学时画的校门线稿，拿成品时很开心。",
+          "reply": "咱们校门还是好认"
+        },
+        {
+          "field": "major",
+          "text": "做纪念袋时翻出{major}课本里的小涂鸦，读这个专业留下的奇怪习惯，今天倒成了素材。",
+          "reply": "咱俩专业都爱画这个"
+        },
+        {
+          "field": "attained_education",
+          "text": "给毕业纪念袋选字，最后印了{attained_education}毕业，读书读到这一级，值得好好留个记号。",
+          "reply": "咱俩最高学历同款"
+        },
+        {
+          "field": "graduation_year",
+          "text": "纪念袋角落绣上{graduation_year}年毕业，针脚很小，看见那几个字就想起当年收行李的样子。",
+          "reply": "同年毕业的给我也绣"
+        }
+      ]
+    },
+    {
+      "id": "education_10",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "找了一张在{education_institution}念书时拍的晚霞，准备投给校园旧照征集，拍糊的路灯都很亲切。",
+          "reply": "咱们放学总走这条路"
+        },
+        {
+          "field": "major",
+          "text": "照片征集让写所学专业，我填了{major}，顺便给那张课堂合影补了说明，才认出后排的自己。",
+          "reply": "咱俩专业合照真齐"
+        },
+        {
+          "field": "attained_education",
+          "text": "给旧照写说明时标了{attained_education}毕业纪念，自己最后一段学业留影，总想把日期写仔细些。",
+          "reply": "我也读到这个阶段"
+        },
+        {
+          "field": "graduation_year",
+          "text": "征集页面按毕业年份收图，我点进{graduation_year}年那栏，一眼就翻到自己离校那天的操场照。",
+          "reply": "同届栏里也有我"
+        }
+      ]
+    },
+    {
+      "id": "education_11",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "周末去读书会带了在{education_institution}上学时用的笔记本，封面旧了，里面还夹着一张校园地图。",
+          "reply": "咱们上学都用这本"
+        },
+        {
+          "field": "major",
+          "text": "读书会聊的主题正好碰上{major}，自己读过的专业总有点底子，回家又把那本旧教材翻开了。",
+          "reply": "咱俩专业课派上用了"
+        },
+        {
+          "field": "attained_education",
+          "text": "读书会签到卡要写学历，我填完{attained_education}就去找座位，旧教材还能跟新书放到一起聊。",
+          "reply": "咱俩学历栏又一样"
+        },
+        {
+          "field": "graduation_year",
+          "text": "聊到毕业多久，我在签到卡背面写了{graduation_year}年毕业，写完顺手画了当年常用的小表情。",
+          "reply": "同年毕业的暗号啊"
+        }
+      ]
+    },
+    {
+      "id": "education_12",
+      "group": "education",
+      "split": "final",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "报名参加{education_institution}的校友徒步，读书时嫌校园太大，如今倒愿意一口气走上十几公里。",
+          "reply": "咱们母校这路线好"
+        },
+        {
+          "field": "major",
+          "text": "徒步报名按专业拉群，我进了{major}那一群，学过同一套课的人，聊装备也总能聊回课堂上。",
+          "reply": "咱俩专业又凑齐了"
+        },
+        {
+          "field": "attained_education",
+          "text": "徒步资料卡填完了，学历还是那张{attained_education}毕业证上的，运动经历倒是这一年添了几笔。",
+          "reply": "我也填咱们这一级"
+        },
+        {
+          "field": "graduation_year",
+          "text": "队旗准备印上{graduation_year}年毕业，我已经把旧毕业照找出来，想看看这次能凑齐多少人。",
+          "reply": "同届旗子我来举"
+        }
+      ]
+    },
+    {
+      "id": "work_01",
+      "group": "work",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "今天把{employer}发的新工牌换上了，旧的边角磨得发白，在这儿上班的日子全挂在脖子上。",
+          "reply": "咱俩旧卡都该换了"
+        },
+        {
+          "field": "occupation",
+          "text": "做{occupation}做久了，收工前总会多检查一遍手头的东西，今天又把已经装好的包打开了。",
+          "reply": "同岗的我也这习惯"
+        },
+        {
+          "field": "industry",
+          "text": "入行纪念日给自己点了块蛋糕，在{industry}这行待久了，连休息时也爱留意同行的新动静。",
+          "reply": "咱们这行闲不下来"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "翻出{employment_start_year}年进现在这家单位时的合影，第一天那件衣服居然还在衣柜里。",
+          "reply": "同批入职那张我也有"
+        }
+      ]
+    },
+    {
+      "id": "work_02",
+      "group": "work",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "雨太大，到{employer}上班先在门口抖了半天伞，前台新放的吸水垫今天可算派上用场。",
+          "reply": "我到咱们前台时更湿"
+        },
+        {
+          "field": "occupation",
+          "text": "做{occupation}最怕手头东西被雨淋，今天特地多套了一层袋子，收工一看还真是明智。",
+          "reply": "同工种的包也鼓了"
+        },
+        {
+          "field": "industry",
+          "text": "今天聊起{industry}这行遇到雨天的各种小麻烦，干了这么久，大家居然还有一堆新段子。",
+          "reply": "咱们行里的雨天日常"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "借伞时翻到旧登记册，{employment_start_year}年刚进现在这家单位那阵，我也总忘了把伞带回去。",
+          "reply": "同批进来的我也记得"
+        }
+      ]
+    },
+    {
+      "id": "work_03",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "把{employer}给我们配的储物柜清了一遍，上班带来的小东西越攒越多，总算给水杯腾了地方。",
+          "reply": "咱们柜子真能装"
+        },
+        {
+          "field": "occupation",
+          "text": "整理做{occupation}攒下的工作小物，留下最顺手的几件，别的收进盒子，明天总算不用翻半天。",
+          "reply": "同岗那几样我也留了"
+        },
+        {
+          "field": "industry",
+          "text": "清理抽屉翻出一本{industry}的旧资料，做这行时随手记的几页，今天看竟然还有用。",
+          "reply": "咱们这行真得留笔记"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "柜底找到{employment_start_year}年入职当前单位领的笔，外壳已经磨花，写字倒还挺顺。",
+          "reply": "咱俩同批领的那支"
+        }
+      ]
+    },
+    {
+      "id": "work_04",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "这两天忙着给{employer}的年末活动报节目，在这儿工作这么久，我终于答应上台露个脸。",
+          "reply": "咱们单位排练真认真"
+        },
+        {
+          "field": "occupation",
+          "text": "年末回看做{occupation}这一年的记录，忙的时候没觉得，凑到一起才发现自己处理过这么多小事。",
+          "reply": "同岗盘点看得我头大"
+        },
+        {
+          "field": "industry",
+          "text": "给年末分享找素材，翻了翻{industry}这一年的变化，干这行每天看一点，合起来还是很厚一摞。",
+          "reply": "咱们这行今年变化大"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "年末相册从{employment_start_year}年我入当前单位那张照片开始，越往后翻，越觉得这些年过得快。",
+          "reply": "咱俩同批那页别漏我"
+        }
+      ]
+    },
+    {
+      "id": "work_05",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "今天参加{employer}安排的培训，平常上班熟悉的那间屋子换了座位，竟然差点找不到位置。",
+          "reply": "咱俩还坐原来那排"
+        },
+        {
+          "field": "occupation",
+          "text": "给{occupation}岗位开的这节课挺实用，正好讲到我最近反复碰见的小问题，笔记写了两页。",
+          "reply": "同岗这课咱俩都得听"
+        },
+        {
+          "field": "industry",
+          "text": "培训里提到{industry}的一些新做法，身在这行听着格外熟悉，下课还追着讲师问了几个问题。",
+          "reply": "咱们这行都得跟着学"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "培训签到翻出入职记录，{employment_start_year}年进现在这家单位时，签字比现在端正多了。",
+          "reply": "咱俩同批签到的"
+        }
+      ]
+    },
+    {
+      "id": "work_06",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "给{employer}搬工作区打包了一下午，上班常用的小物件装了两箱，最难找的居然是胶带头。",
+          "reply": "咱们那箱我贴好标了"
+        },
+        {
+          "field": "occupation",
+          "text": "换了工作位置才发现，做{occupation}习惯的东西都得摆回顺手的地方，差一点也会多找半天。",
+          "reply": "同岗的摆法我懂"
+        },
+        {
+          "field": "industry",
+          "text": "搬东西翻到刚做{industry}这一行时留的资料，很多页都起了毛边，还是挑几本带去新地方。",
+          "reply": "咱俩入这行都爱囤"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "打包时把{employment_start_year}年进当前单位的欢迎卡单独放好，跟着我换地方，它比水杯还资深。",
+          "reply": "咱俩同批那张一样"
+        }
+      ]
+    },
+    {
+      "id": "work_07",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "到{employer}上班发现工牌绳断了，趁午休去领了一根新绳子，这回选了不容易打结的那种。",
+          "reply": "咱们发的新绳挺好用"
+        },
+        {
+          "field": "occupation",
+          "text": "补领工作用品时又填了一遍岗位，我写下{occupation}才发现，这几个字已经写得特别顺手。",
+          "reply": "咱俩填的工种一样"
+        },
+        {
+          "field": "industry",
+          "text": "换工牌顺便整理了工作包，{industry}这行的几张活动证混在一起，每张都沾着点赶场的痕迹。",
+          "reply": "咱们这行证真多"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "补工牌核对入职时间，{employment_start_year}年进入现在单位那天，我拍过一张特别拘谨的照片。",
+          "reply": "同批入职的老照片啊"
+        }
+      ]
+    },
+    {
+      "id": "work_08",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "今天在{employer}上班带了新饭盒，午休刚打开就闻到隔壁那份的香气，自己的饭突然普通起来。",
+          "reply": "咱们饭桌明天再拼"
+        },
+        {
+          "field": "occupation",
+          "text": "做{occupation}有时一忙就忘了饭点，今天特地设了提醒，响的时候手头事情刚好告一段落。",
+          "reply": "同岗的我也该设一个"
+        },
+        {
+          "field": "industry",
+          "text": "午饭聊到{industry}这行的变化，越聊越忘了吃菜，回过神来饭盒都快凉透了，明天得少聊点。",
+          "reply": "咱们行内话题聊不完"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "饭桌说起第一次来单位，{employment_start_year}年入职现在这儿时，我总记不住午饭能在哪吃。",
+          "reply": "咱俩同批一起找过"
+        }
+      ]
+    },
+    {
+      "id": "work_09",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "这回挂着{employer}的工作证去参展，平常上班见惯的标志印在大门口，竟然有点新鲜感。",
+          "reply": "咱们展位我先到了"
+        },
+        {
+          "field": "occupation",
+          "text": "会场登记要写岗位，我填了{occupation}，领完资料才发现，最想听的那场正好跟自己工作有关。",
+          "reply": "咱俩岗位都得听这场"
+        },
+        {
+          "field": "industry",
+          "text": "今天逛了{industry}的展会，自己做这行，连看不起眼的小展台都能停好久，最后拎回一大袋资料。",
+          "reply": "咱们这行今年挺热闹"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "展会老照片里有我{employment_start_year}年刚加入现在这家单位的样子，当时胸牌都戴得歪歪的。",
+          "reply": "同批新人的我也在"
+        }
+      ]
+    },
+    {
+      "id": "work_10",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "整理工作群相册，翻到刚在{employer}上班时拍的窗外风景，那棵树现在已经挡住半扇窗了。",
+          "reply": "咱们窗边那棵长真快"
+        },
+        {
+          "field": "occupation",
+          "text": "工作群翻出一个{occupation}岗位才懂的老笑话，我盯着看了半天，还是跟第一次一样笑出声。",
+          "reply": "同岗看一次笑一次"
+        },
+        {
+          "field": "industry",
+          "text": "翻群聊才发现，做{industry}这行攒的缩写已经够写一页纸，刚入行时我可是每个都要问。",
+          "reply": "咱们这行缩写太多了"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "记录里还留着{employment_start_year}年加入当前单位的欢迎消息，往上翻了好久，终于找到第一条。",
+          "reply": "咱俩同批进群那天"
+        }
+      ]
+    },
+    {
+      "id": "work_11",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "今天在{employer}的福利页面选了个杯子，上班那只旧杯终于能换下，颜色纠结得比想象中久。",
+          "reply": "咱们这回可选的挺多"
+        },
+        {
+          "field": "occupation",
+          "text": "福利登记顺手核对岗位，{occupation}那栏还得我自己确认，做了这么久，签字倒是一笔就过。",
+          "reply": "咱俩岗位栏都一样"
+        },
+        {
+          "field": "industry",
+          "text": "福利讲座提了几个{industry}里常见的工作习惯，自己天天在这行忙，听到熟悉的例子忍不住点头。",
+          "reply": "咱们这行听着太熟了"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "福利页面按入职年限分批，我是{employment_start_year}年进现在这家单位的，今天正好轮到。",
+          "reply": "同批进单位的一起选"
+        }
+      ]
+    },
+    {
+      "id": "work_12",
+      "group": "work",
+      "split": "final",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "终于把在{employer}的这轮休假排好了，上班的东西先收妥，回头给自己留张清单，省得回来乱找。",
+          "reply": "咱们排班表我看到了"
+        },
+        {
+          "field": "occupation",
+          "text": "休假前把{occupation}岗位的手头事项理清，清单写得比平时细一点，交出去之后整个人都轻松了。",
+          "reply": "同岗的我接上就行"
+        },
+        {
+          "field": "industry",
+          "text": "准备休假才发现，做{industry}这行养成的习惯真牢，装个旅行包都想顺手列张检查清单。",
+          "reply": "咱们这行都有这习惯"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "查年假又看见{employment_start_year}年进入当前单位的记录，第一年不太敢休，现在已经会安排了。",
+          "reply": "咱俩同批假期也同步"
+        }
+      ]
+    },
+    {
+      "id": "residence_01",
+      "group": "residence",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "整理旧票根才发现，在{current_city}住下来以后，周末去过的小地方已经攒满一个铁盒了。",
+          "reply": "咱俩在这儿住熟了"
+        },
+        {
+          "field": "move_year",
+          "text": "箱底那张搬家单是{move_year}年的，从那年起就在这座城生活，纸角都卷起来了还舍不得丢。",
+          "reply": "咱俩同年搬来住的"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "清理票根顺便把屋里收了一遍，{living_arrangement}的日子过久了，东西放哪儿已经有自己的规矩。",
+          "reply": "我也这样住习惯了"
+        },
+        {
+          "field": "commute_mode",
+          "text": "铁盒里还塞着一张路线草稿，每天{commute_mode}上下班走熟了，原先标的几个路口现在闭眼都记得。",
+          "reply": "我通勤也靠这个"
+        }
+      ]
+    },
+    {
+      "id": "residence_02",
+      "group": "residence",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "这几天{current_city}一直下雨，住久了已经学会门口多留块擦鞋布，今天回来果然又用上了。",
+          "reply": "咱们这儿雨真磨人"
+        },
+        {
+          "field": "move_year",
+          "text": "雨天翻相册，找到{move_year}年搬来这座城住下时的照片，那天箱子也是裹着塑料袋搬进来的。",
+          "reply": "咱俩那年一起搬来的"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "雨一连下几天，{living_arrangement}也得把晾衣和收纳重新安排一遍，终于给湿伞找了个固定角落。",
+          "reply": "我也是这样住的"
+        },
+        {
+          "field": "commute_mode",
+          "text": "今天还是照常{commute_mode}去上班，提前几分钟出门带上干袜子，回来觉得这点准备真值。",
+          "reply": "我上下班也是这路数"
+        }
+      ]
+    },
+    {
+      "id": "residence_03",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "周末在{current_city}住处附近找了家小店，买菜回来才发现袋子装得太满，准备下回少拿一点。",
+          "reply": "咱俩住这儿买菜方便"
+        },
+        {
+          "field": "move_year",
+          "text": "买菜路过当年落脚那条街，想起我是{move_year}年搬来这座城生活的，连第一家杂货店都还在。",
+          "reply": "同年迁来的那阵真忙"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "买完菜开始分装，{living_arrangement}让我慢慢摸出了自己的采购节奏，冰箱里终于不用再翻半天。",
+          "reply": "我也这么住，懂你"
+        },
+        {
+          "field": "commute_mode",
+          "text": "每天{commute_mode}上下班路上都会经过那家小店，今天收工顺手买了葱，回到住处刚好能做饭。",
+          "reply": "我通勤也用这方式"
+        }
+      ]
+    },
+    {
+      "id": "residence_04",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "在{current_city}住着，夏天总得找准晒被子的时机，今天终于赶上好天气，晚上能闻到晒透的味道。",
+          "reply": "咱们住这儿都看天晒"
+        },
+        {
+          "field": "move_year",
+          "text": "换夏被翻到{move_year}年搬来这座城那会儿买的床单，一直在这里生活，它也跟着用了好多年。",
+          "reply": "咱俩那年一块迁来"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "夏被收进袋子后屋里清爽多了，{living_arrangement}这套生活节奏已经很顺手，连换季都能排出顺序。",
+          "reply": "咱俩现在住得一样"
+        },
+        {
+          "field": "commute_mode",
+          "text": "夏天照样{commute_mode}上下班，最近把出门时间提早了一点，到地方还能从容把水杯灌满。",
+          "reply": "我通勤也这样走"
+        }
+      ]
+    },
+    {
+      "id": "residence_05",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "在{current_city}住久了，终于愿意给屋里添个像样的书架，今天装到最后一步才发现板子拿反了。",
+          "reply": "咱俩都在这儿扎根了"
+        },
+        {
+          "field": "move_year",
+          "text": "书架背后准备贴张小卡，记下{move_year}年开始在这座城生活，搬来时那几箱书终于有了固定位置。",
+          "reply": "咱俩那年都搬来的"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "新书架总算装稳了，{living_arrangement}也有自己的收纳讲究，常看的放手边，别的慢慢往上排。",
+          "reply": "我也这样住，抄作业"
+        },
+        {
+          "field": "commute_mode",
+          "text": "书架装好才想起明天还得{commute_mode}去上班，赶紧把要带的东西放到门口，早上就省得来回找。",
+          "reply": "我也一直这样通勤"
+        }
+      ]
+    },
+    {
+      "id": "residence_06",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "今天去办了{current_city}的借书证，在这儿住这么久才想起用家门口的图书馆，带回两本薄书。",
+          "reply": "咱们住这儿借书真近"
+        },
+        {
+          "field": "move_year",
+          "text": "办卡填居住时间时写了{move_year}年，那年搬到这座城定下来，转眼连常走的路都换过几次模样。",
+          "reply": "咱俩同年迁来住下的"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "借来的书在桌上排好了，{living_arrangement}的日子里总得留点读书的时间，晚上先把手机放远些。",
+          "reply": "我也这么住，爱看书"
+        },
+        {
+          "field": "commute_mode",
+          "text": "今天{commute_mode}下班顺路还了书，这个通勤办法最方便的是能把小事一起办完，回家就踏实了。",
+          "reply": "我也这么通勤还书"
+        }
+      ]
+    },
+    {
+      "id": "residence_07",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "在{current_city}住久了，终于知道水龙头的小配件该去哪买，今天拎着旧垫圈出门，一趟就找齐了。",
+          "reply": "咱们住这儿修啥都近"
+        },
+        {
+          "field": "move_year",
+          "text": "维修时翻到{move_year}年搬来这座城住下用的工具包，磨旧的螺丝刀还挺好使，几下就拧紧了。",
+          "reply": "咱俩那年一起迁来的"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "水龙头修好就开始擦地，{living_arrangement}遇到这些小状况也得有自己的办法，备用配件这回留好了。",
+          "reply": "我也这样住，记下了"
+        },
+        {
+          "field": "commute_mode",
+          "text": "修东西耽误了一会儿，今天还是{commute_mode}去上班，幸好平时把通勤时间留得宽，进门还来得及喝水。",
+          "reply": "我也靠这个上下班"
+        }
+      ]
+    },
+    {
+      "id": "residence_08",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "在{current_city}住着就惦记换季那几天，今天总算把厚衣服拿出来，出门摸到口袋里还有去年的纸巾。",
+          "reply": "咱们住这儿换季挺快"
+        },
+        {
+          "field": "move_year",
+          "text": "收衣服翻到{move_year}年搬来这座城生活时买的衣架，那会儿行李不多，现在一柜子都快挂满了。",
+          "reply": "同年搬来住的我也是"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "衣柜重新排好了，{living_arrangement}也得按自己的节奏整理，常穿的挪到外侧，明早就少费点劲。",
+          "reply": "我也这么住，怕乱"
+        },
+        {
+          "field": "commute_mode",
+          "text": "换季后还是每天{commute_mode}上下班，出门前多看一眼天气，把随身那件外套塞进包就安心了。",
+          "reply": "我也一直这方式通勤"
+        }
+      ]
+    },
+    {
+      "id": "residence_09",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "住在{current_city}又多了个晚饭去处，附近夜市新开了一排小摊，今天转了一圈，还是买了老口味。",
+          "reply": "咱们这儿住着真有口福"
+        },
+        {
+          "field": "move_year",
+          "text": "夜市入口还留着老牌子，{move_year}年搬来这座城住下后第一次来就是从这儿进的，今天又走了一遍。",
+          "reply": "同年迁来时咱俩常逛"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "夜市打包回来先把桌面收好，{living_arrangement}的晚饭也得认真安排，热汤一摆好，屋里就有了香气。",
+          "reply": "我也这样住，也爱吃"
+        },
+        {
+          "field": "commute_mode",
+          "text": "每天{commute_mode}上下班已经很顺了，今天收工顺路去夜市转转，拿着热乎的袋子慢慢往住处走。",
+          "reply": "我也这样上下班"
+        }
+      ]
+    },
+    {
+      "id": "residence_10",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "在{current_city}住着养了第一盆薄荷，搬到窗边后总算长出新叶，今天路过花店又差点多买一盆。",
+          "reply": "咱俩在这儿都养上了"
+        },
+        {
+          "field": "move_year",
+          "text": "花盆底下垫的是{move_year}年搬来这座城时的旧纸板，从那年定居到现在，连这种小东西都留住了。",
+          "reply": "咱俩同年在这儿落脚"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "给薄荷浇完水才记得擦窗台，{living_arrangement}也能把日子排得很细，今天又多了一点绿色。",
+          "reply": "我也这么住，想养了"
+        },
+        {
+          "field": "commute_mode",
+          "text": "明天还要{commute_mode}去上班，今晚先把植物浇好，省得早上赶着出门又端着水壶转半天。",
+          "reply": "我上下班也用这方式"
+        }
+      ]
+    },
+    {
+      "id": "residence_11",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "在{current_city}住久了才发现附近有条安静的散步路线，今晚绕完一圈，回来正好把水喝完。",
+          "reply": "咱们住这儿真能走"
+        },
+        {
+          "field": "move_year",
+          "text": "运动记录翻到{move_year}年搬来这座城住下那几天，步数全靠找生活用品撑起来，如今倒会专门走走。",
+          "reply": "咱俩同年搬来都跑断腿"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "散步回来把鞋摆好，{living_arrangement}这些年慢慢养成了自己的作息，到了这个点就知道该放松了。",
+          "reply": "咱俩都这样住惯了"
+        },
+        {
+          "field": "commute_mode",
+          "text": "每天{commute_mode}上下班已经成了固定安排，今天下班又多绕了一小圈，回到住处刚好想吃晚饭。",
+          "reply": "我也照这样通勤"
+        }
+      ]
+    },
+    {
+      "id": "residence_12",
+      "group": "residence",
+      "split": "final",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "翻今年的生活账本，在{current_city}住着的日常开销原来都藏在小票里，最常光顾的还是楼下那几家。",
+          "reply": "咱俩住这儿都绕那几家"
+        },
+        {
+          "field": "move_year",
+          "text": "账本第一页记着{move_year}年搬来这座城生活的花费，第一笔是添生活用品，往后一翻就是好多年。",
+          "reply": "咱俩同年迁来都记过"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "整理完账本，{living_arrangement}的花销已经有了自己的规律，明年想留一小笔专门买喜欢的日常用品。",
+          "reply": "我也这样住，得记账"
+        },
+        {
+          "field": "commute_mode",
+          "text": "账本里把通勤单独列了一项，平常都是{commute_mode}上下班，记完才发现这一年的路已经走得这么熟。",
+          "reply": "我也是这方式上下班"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "analysis_kind": "Archived-artifact audit, zero new model inference",
+  "versions": {
+    "V1": {
+      "free": {
+        "initial_identities": 4,
+        "job_file_characters": 1716841,
+        "job_file_utf8_bytes": 1824303,
+        "output_file_characters": 51340,
+        "saved_lossless_pages": 152,
+        "saved_lossless_page_characters": 713241,
+        "first_stage_note_characters": 7374
+      },
+      "index_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 855035,
+        "job_file_utf8_bytes": 905824,
+        "output_file_characters": 42434,
+        "saved_lossless_pages": 76,
+        "saved_lossless_page_characters": 352733,
+        "first_stage_note_characters": 0
+      },
+      "neutral_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 397562,
+        "job_file_utf8_bytes": 447107,
+        "output_file_characters": 42073,
+        "saved_lossless_pages": 42,
+        "saved_lossless_page_characters": 195620,
+        "first_stage_note_characters": 0
+      },
+      "relation": {
+        "initial_identities": 4,
+        "job_file_characters": 1721070,
+        "job_file_utf8_bytes": 1831986,
+        "output_file_characters": 55172,
+        "saved_lossless_pages": 152,
+        "saved_lossless_page_characters": 717470,
+        "first_stage_note_characters": 11269
+      },
+      "strategy_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 855407,
+        "job_file_utf8_bytes": 906888,
+        "output_file_characters": 43205,
+        "saved_lossless_pages": 76,
+        "saved_lossless_page_characters": 353105,
+        "first_stage_note_characters": 0
+      }
+    },
+    "V2": {
+      "free": {
+        "initial_identities": 4,
+        "job_file_characters": 1861282,
+        "job_file_utf8_bytes": 1995656,
+        "output_file_characters": 56616,
+        "saved_lossless_pages": 160,
+        "saved_lossless_page_characters": 784198,
+        "first_stage_note_characters": 12280
+      },
+      "index_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 924799,
+        "job_file_utf8_bytes": 986129,
+        "output_file_characters": 42504,
+        "saved_lossless_pages": 80,
+        "saved_lossless_page_characters": 385755,
+        "first_stage_note_characters": 0
+      },
+      "neutral_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 455188,
+        "job_file_utf8_bytes": 515274,
+        "output_file_characters": 42817,
+        "saved_lossless_pages": 46,
+        "saved_lossless_page_characters": 223078,
+        "first_stage_note_characters": 0
+      },
+      "relation": {
+        "initial_identities": 4,
+        "job_file_characters": 1861663,
+        "job_file_utf8_bytes": 1995367,
+        "output_file_characters": 56718,
+        "saved_lossless_pages": 160,
+        "saved_lossless_page_characters": 784579,
+        "first_stage_note_characters": 12341
+      },
+      "strategy_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 925171,
+        "job_file_utf8_bytes": 987193,
+        "output_file_characters": 43861,
+        "saved_lossless_pages": 80,
+        "saved_lossless_page_characters": 386127,
+        "first_stage_note_characters": 0
+      }
+    },
+    "V3": {
+      "free": {
+        "initial_identities": 4,
+        "job_file_characters": 1978394,
+        "job_file_utf8_bytes": 2139196,
+        "output_file_characters": 58740,
+        "saved_lossless_pages": 174,
+        "saved_lossless_page_characters": 841326,
+        "first_stage_note_characters": 12403
+      },
+      "index_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 983293,
+        "job_file_utf8_bytes": 1058966,
+        "output_file_characters": 47035,
+        "saved_lossless_pages": 87,
+        "saved_lossless_page_characters": 414257,
+        "first_stage_note_characters": 0
+      },
+      "neutral_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 523125,
+        "job_file_utf8_bytes": 597554,
+        "output_file_characters": 46190,
+        "saved_lossless_pages": 53,
+        "saved_lossless_page_characters": 255403,
+        "first_stage_note_characters": 0
+      },
+      "relation": {
+        "initial_identities": 4,
+        "job_file_characters": 1979618,
+        "job_file_utf8_bytes": 2142262,
+        "output_file_characters": 67075,
+        "saved_lossless_pages": 174,
+        "saved_lossless_page_characters": 842550,
+        "first_stage_note_characters": 13309
+      },
+      "strategy_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 983665,
+        "job_file_utf8_bytes": 1060030,
+        "output_file_characters": 53167,
+        "saved_lossless_pages": 87,
+        "saved_lossless_page_characters": 414629,
+        "first_stage_note_characters": 0
+      }
+    },
+    "V4": {
+      "free": {
+        "initial_identities": 4,
+        "job_file_characters": 2257213,
+        "job_file_utf8_bytes": 2424113,
+        "output_file_characters": 50946,
+        "saved_lossless_pages": 192,
+        "saved_lossless_page_characters": 950615,
+        "first_stage_note_characters": 7400
+      },
+      "index_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 1125207,
+        "job_file_utf8_bytes": 1205035,
+        "output_file_characters": 40366,
+        "saved_lossless_pages": 96,
+        "saved_lossless_page_characters": 471406,
+        "first_stage_note_characters": 0
+      },
+      "neutral_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 579773,
+        "job_file_utf8_bytes": 658357,
+        "output_file_characters": 38173,
+        "saved_lossless_pages": 58,
+        "saved_lossless_page_characters": 281725,
+        "first_stage_note_characters": 0
+      },
+      "relation": {
+        "initial_identities": 4,
+        "job_file_characters": 2262800,
+        "job_file_utf8_bytes": 2433150,
+        "output_file_characters": 56749,
+        "saved_lossless_pages": 192,
+        "saved_lossless_page_characters": 956202,
+        "first_stage_note_characters": 12662
+      },
+      "strategy_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 1125579,
+        "job_file_utf8_bytes": 1206099,
+        "output_file_characters": 46995,
+        "saved_lossless_pages": 96,
+        "saved_lossless_page_characters": 471778,
+        "first_stage_note_characters": 0
+      }
+    },
+    "V5": {
+      "free": {
+        "initial_identities": 4,
+        "job_file_characters": 2129033,
+        "job_file_utf8_bytes": 2280915,
+        "output_file_characters": 47387,
+        "saved_lossless_pages": 182,
+        "saved_lossless_page_characters": 900769,
+        "first_stage_note_characters": 7929
+      },
+      "index_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 1060854,
+        "job_file_utf8_bytes": 1133128,
+        "output_file_characters": 38238,
+        "saved_lossless_pages": 91,
+        "saved_lossless_page_characters": 446220,
+        "first_stage_note_characters": 0
+      },
+      "neutral_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 546602,
+        "job_file_utf8_bytes": 617632,
+        "output_file_characters": 38988,
+        "saved_lossless_pages": 54,
+        "saved_lossless_page_characters": 265516,
+        "first_stage_note_characters": 0
+      },
+      "relation": {
+        "initial_identities": 4,
+        "job_file_characters": 2132492,
+        "job_file_utf8_bytes": 2287076,
+        "output_file_characters": 50469,
+        "saved_lossless_pages": 182,
+        "saved_lossless_page_characters": 904228,
+        "first_stage_note_characters": 11070
+      },
+      "strategy_direct": {
+        "initial_identities": 2,
+        "job_file_characters": 1061226,
+        "job_file_utf8_bytes": 1134192,
+        "output_file_characters": 39661,
+        "saved_lossless_pages": 91,
+        "saved_lossless_page_characters": 446592,
+        "first_stage_note_characters": 0
+      }
+    }
+  },
+  "initial_primary_reader_identities": 70,
+  "exact_outer_envelope_files": 0,
+  "provider_usage_files": 0,
+  "all_saved_hash_checks_pass": true,
+  "all_input_equivalence_checks_pass": true,
+  "recorded_transport_event_count": 8,
+  "limits": [
+    "Artifact sizes are not token counts or actual complete context sizes.",
+    "A saved page is counted once; rereads and follow-up turns are not fully measurable here.",
+    "Stage IDs do not give exact low-level model-call counts or compute.",
+    "Full outer prompts were not serialized in these dispatch JSON files; historical conversations and correction records provide partial evidence only.",
+    "Reader receipts are self-reports plus file consistency, not provider cryptographic attestations."
+  ]
+}

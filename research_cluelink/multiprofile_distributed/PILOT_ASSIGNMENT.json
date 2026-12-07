@@ -1,0 +1,1599 @@
+{
+  "schema_version": "multiprofile-assignment-v1",
+  "selection_uses_model_outputs": false,
+  "rule": "Sort circle IDs and group consecutively; final short batch is retained without copying a companion circle.",
+  "registration_timing": "Caller must freeze before predictions; this tool does not authenticate registration timing.",
+  "built_unique_targets": 16,
+  "evaluation_assigned_unique_targets": 16,
+  "unique_questions": 192,
+  "question_occurrences": 192,
+  "replayed_question_occurrences": 0,
+  "circle_count": 4,
+  "batch_count": 2,
+  "batch_circles": 2,
+  "expected_reader_stages_if_fully_run": 14,
+  "expected_five_arm_prediction_rows_if_fully_run": 960,
+  "actual_evaluated_targets": 0,
+  "actual_reader_stages_created_by_this_tool": 0,
+  "actual_prediction_rows_created_by_this_tool": 0,
+  "primary_batch_by_question": {
+    "q_065da9574e4121": "batch001",
+    "q_1351545ae363c2": "batch001",
+    "q_21e3335abbd106": "batch001",
+    "q_21f26acdaf5899": "batch001",
+    "q_22a396749949a2": "batch001",
+    "q_29b9e358773be5": "batch001",
+    "q_3a73cb71a544da": "batch001",
+    "q_469147174105f5": "batch001",
+    "q_46ea204031c6b9": "batch001",
+    "q_4ab098810812a7": "batch001",
+    "q_4ead8ab70c1621": "batch001",
+    "q_514085f8932866": "batch001",
+    "q_55b6ecff87acd3": "batch001",
+    "q_58016bf348267b": "batch001",
+    "q_67ddd72617ddeb": "batch001",
+    "q_6bf1fff264a406": "batch001",
+    "q_6e6bffcb0ababb": "batch001",
+    "q_6f941c1c340935": "batch001",
+    "q_7ea750568cdd47": "batch001",
+    "q_83c63071dfe03e": "batch001",
+    "q_8d820543472233": "batch001",
+    "q_92aac5c2f2992a": "batch001",
+    "q_980dd012b5f30a": "batch001",
+    "q_9fc9d92ffc34c9": "batch001",
+    "q_a591e3925f4564": "batch001",
+    "q_a8ac073a5d7a0f": "batch001",
+    "q_aa54c8d80c3034": "batch001",
+    "q_b7d045905c8ac0": "batch001",
+    "q_bcd2613bb41cca": "batch001",
+    "q_c78560fd33a087": "batch001",
+    "q_c78c4b2f517133": "batch001",
+    "q_c8729ca0297cc9": "batch001",
+    "q_c91f81fd8c58e2": "batch001",
+    "q_ca377686fd2cb3": "batch001",
+    "q_cc78dd3d949e5c": "batch001",
+    "q_cf06bbefdde122": "batch001",
+    "q_cf078a1623522b": "batch001",
+    "q_d18cb3dd7b2542": "batch001",
+    "q_d624f584ff538e": "batch001",
+    "q_d8047c33d25458": "batch001",
+    "q_d9fc623f7ea733": "batch001",
+    "q_dc869d376ea556": "batch001",
+    "q_e972cefc0dfc02": "batch001",
+    "q_ec6c3564013407": "batch001",
+    "q_eecb5a7ad12367": "batch001",
+    "q_f52ae4c48fb98f": "batch001",
+    "q_f65f73fcbce434": "batch001",
+    "q_ff115076502125": "batch001",
+    "q_0c74751260c495": "batch001",
+    "q_132640391adcbd": "batch001",
+    "q_14f83098faeb20": "batch001",
+    "q_16645099487791": "batch001",
+    "q_192fbe3e882a37": "batch001",
+    "q_1cbf4850bf3c31": "batch001",
+    "q_1f69f16db92f24": "batch001",
+    "q_24d399d4ec7ae2": "batch001",
+    "q_25aa92510b6b4f": "batch001",
+    "q_28dc4cab3db11f": "batch001",
+    "q_30d997099cba1c": "batch001",
+    "q_30e7762ae628b4": "batch001",
+    "q_374aff0104feb7": "batch001",
+    "q_3edabc9471348f": "batch001",
+    "q_4642707b0d7fcb": "batch001",
+    "q_483045fc682bca": "batch001",
+    "q_4c4404364d3561": "batch001",
+    "q_52f8e2add8292b": "batch001",
+    "q_54c6e6bbf21541": "batch001",
+    "q_55f7786a515003": "batch001",
+    "q_5a7c8d93bfdc68": "batch001",
+    "q_5b9f5e7732ad60": "batch001",
+    "q_5e8efa28f2e4ea": "batch001",
+    "q_64c57cfa3eeb3c": "batch001",
+    "q_6d48e857d99f3f": "batch001",
+    "q_725ff07101a63d": "batch001",
+    "q_75224ba6082a20": "batch001",
+    "q_7532f44ac01d31": "batch001",
+    "q_7ee82728641f2e": "batch001",
+    "q_7ffadfdf210d6b": "batch001",
+    "q_87362de7a6aeb3": "batch001",
+    "q_87ef0076e2f91e": "batch001",
+    "q_8806e697d4c3ec": "batch001",
+    "q_9876d70e860410": "batch001",
+    "q_9b955424a1ac42": "batch001",
+    "q_9c5efb9aa295c7": "batch001",
+    "q_9ca5a1470c5dec": "batch001",
+    "q_a2cb4a1d98aad6": "batch001",
+    "q_a372a8743aa3f0": "batch001",
+    "q_ab5193c8561a6a": "batch001",
+    "q_b4633004f83f91": "batch001",
+    "q_bf94a39d361e72": "batch001",
+    "q_d3086ab186e1f4": "batch001",
+    "q_de107e4c9a3d58": "batch001",
+    "q_df229e6bb41a52": "batch001",
+    "q_e7a19916c22f82": "batch001",
+    "q_f363eff6155405": "batch001",
+    "q_ffd2feac38291d": "batch001",
+    "q_022bf8eb02b558": "batch002",
+    "q_0b12473d5a4660": "batch002",
+    "q_116849293d5252": "batch002",
+    "q_2496332eaece48": "batch002",
+    "q_2c2e741eee7778": "batch002",
+    "q_313ae4d90ccf65": "batch002",
+    "q_3651c1cb65b856": "batch002",
+    "q_38da9d1655ee3d": "batch002",
+    "q_3a18466bca927c": "batch002",
+    "q_3bf2829246a440": "batch002",
+    "q_3c94d5bb92d540": "batch002",
+    "q_444ee674c8c271": "batch002",
+    "q_4799c1033bc7e1": "batch002",
+    "q_496ae99f71488a": "batch002",
+    "q_5f4dbb672bf935": "batch002",
+    "q_65594b1dcd3cdc": "batch002",
+    "q_6695bb8eb28599": "batch002",
+    "q_6c43f718d5c847": "batch002",
+    "q_6cbb502b3d3dcd": "batch002",
+    "q_6d7dc42dc101d5": "batch002",
+    "q_71439d8acc8c3a": "batch002",
+    "q_72a1beb765e4a4": "batch002",
+    "q_7bb516882f6107": "batch002",
+    "q_7e797dd0c64c6c": "batch002",
+    "q_7fae74a1fb79a6": "batch002",
+    "q_876ccdbc77ae90": "batch002",
+    "q_8921f490922f56": "batch002",
+    "q_8ba5422a4da75e": "batch002",
+    "q_8d9a63f87b92ba": "batch002",
+    "q_8ea6bc0bfb494c": "batch002",
+    "q_9e4b01869241c5": "batch002",
+    "q_a615cc348b8d3e": "batch002",
+    "q_a997e9c0395296": "batch002",
+    "q_ab8302095814b8": "batch002",
+    "q_afb4f184be368c": "batch002",
+    "q_b9ee532df7d385": "batch002",
+    "q_bd9dfff03ee568": "batch002",
+    "q_bf45616fed898b": "batch002",
+    "q_c000801f0f572b": "batch002",
+    "q_c0a0d7d1333eba": "batch002",
+    "q_c5addf48923283": "batch002",
+    "q_c935b36ae8a9ef": "batch002",
+    "q_c9613816056f53": "batch002",
+    "q_e86b110b638688": "batch002",
+    "q_f423b9ba62b614": "batch002",
+    "q_f4c1b62dddc0f7": "batch002",
+    "q_fa2360e78cb19e": "batch002",
+    "q_fe187220747fe9": "batch002",
+    "q_00258af74d02a3": "batch002",
+    "q_00b843718c936b": "batch002",
+    "q_017fda6576878a": "batch002",
+    "q_0da6fc1f32a7cc": "batch002",
+    "q_0ffcc88593ee6e": "batch002",
+    "q_107463209e20d4": "batch002",
+    "q_1138057a44ae24": "batch002",
+    "q_11a8e32d643700": "batch002",
+    "q_1a3003e6adaf9e": "batch002",
+    "q_1d7f3818f2c558": "batch002",
+    "q_2083b71ba847ae": "batch002",
+    "q_2b454774d6d5b9": "batch002",
+    "q_36754954d32162": "batch002",
+    "q_37667c2153d7cb": "batch002",
+    "q_59953c40a9c74e": "batch002",
+    "q_5ad7455a08a872": "batch002",
+    "q_68192307608943": "batch002",
+    "q_6e580b62e17a53": "batch002",
+    "q_73b0861cf5ac66": "batch002",
+    "q_7d9a3520bc4a02": "batch002",
+    "q_83770af6650c86": "batch002",
+    "q_8d3056e66efb75": "batch002",
+    "q_946899218084b4": "batch002",
+    "q_9e1273cb620686": "batch002",
+    "q_9ee3696a81a48e": "batch002",
+    "q_9f239c4ed60932": "batch002",
+    "q_a9dd38b1e8268b": "batch002",
+    "q_ae20eefa2ab0c0": "batch002",
+    "q_b3103f3e9b90c2": "batch002",
+    "q_b60a09bc0d8f2d": "batch002",
+    "q_bc2d14f0478cfb": "batch002",
+    "q_bf62336aaec710": "batch002",
+    "q_bf73b2c31c1622": "batch002",
+    "q_c1af65bc946ff7": "batch002",
+    "q_c497be31126655": "batch002",
+    "q_c5672d8a5ea639": "batch002",
+    "q_cadf86d2d8acc1": "batch002",
+    "q_cfa94733291ba2": "batch002",
+    "q_d25b9f54b8c75d": "batch002",
+    "q_d3bdbac1d33e61": "batch002",
+    "q_ef6d8772368f1c": "batch002",
+    "q_efae0bc29fe83a": "batch002",
+    "q_f6d6b1d722f140": "batch002",
+    "q_f6f83f9c1779fd": "batch002",
+    "q_f921727f93a503": "batch002",
+    "q_f97e4e3f915d69": "batch002",
+    "q_fd580d6e2a05bc": "batch002",
+    "q_fd88a7637a16c2": "batch002"
+  },
+  "batches": [
+    {
+      "batch_id": "batch001",
+      "circle_count": 2,
+      "unique_targets": 8,
+      "question_count": 96,
+      "circles": [
+        {
+          "circle_id": "c_07da08a9df544a",
+          "source": "c_07da08a9df544a.json",
+          "sha256": "7a9eb063f740fdac969471e21722f2811e272dcbd3ca999f9c3454572d740677"
+        },
+        {
+          "circle_id": "c_10ed5053cdccda",
+          "source": "c_10ed5053cdccda.json",
+          "sha256": "9544b67f373818675e3d607a213f7fa656331ffb08700a883b6b52fbccf81422"
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "q_065da9574e4121",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "birth_year",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_1351545ae363c2",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "work_schedule",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_21e3335abbd106",
+          "target_id": "u_66ef51213bb233",
+          "field": "employment_start_year",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_21f26acdaf5899",
+          "target_id": "u_b3e8215395c969",
+          "field": "practiced_skill",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_22a396749949a2",
+          "target_id": "u_b3e8215395c969",
+          "field": "voluntary_group",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_29b9e358773be5",
+          "target_id": "u_b3e8215395c969",
+          "field": "visited_city",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_3a73cb71a544da",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "upbringing_city",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_469147174105f5",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "industry",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_46ea204031c6b9",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "occupation",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_4ab098810812a7",
+          "target_id": "u_66ef51213bb233",
+          "field": "living_arrangement",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_4ead8ab70c1621",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "pet_species",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_514085f8932866",
+          "target_id": "u_b3e8215395c969",
+          "field": "living_arrangement",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_55b6ecff87acd3",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "employment_start_year",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_58016bf348267b",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "sport_hobby",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_67ddd72617ddeb",
+          "target_id": "u_b3e8215395c969",
+          "field": "event_role",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_6bf1fff264a406",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "practiced_skill",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_6e6bffcb0ababb",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "leisure_hobby",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_6f941c1c340935",
+          "target_id": "u_66ef51213bb233",
+          "field": "commute_mode",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_7ea750568cdd47",
+          "target_id": "u_b3e8215395c969",
+          "field": "attained_education",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_83c63071dfe03e",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "birth_year",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_8d820543472233",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "graduation_year",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_92aac5c2f2992a",
+          "target_id": "u_66ef51213bb233",
+          "field": "pet_species",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_980dd012b5f30a",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "event_role",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_9fc9d92ffc34c9",
+          "target_id": "u_66ef51213bb233",
+          "field": "leisure_hobby",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_a591e3925f4564",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "upbringing_city",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_a8ac073a5d7a0f",
+          "target_id": "u_66ef51213bb233",
+          "field": "sport_hobby",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_aa54c8d80c3034",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "employer",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_b7d045905c8ac0",
+          "target_id": "u_b3e8215395c969",
+          "field": "education_institution",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_bcd2613bb41cca",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "hometown_province",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_c78560fd33a087",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "attained_education",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_c78c4b2f517133",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "education_institution",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_c8729ca0297cc9",
+          "target_id": "u_b3e8215395c969",
+          "field": "major",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_c91f81fd8c58e2",
+          "target_id": "u_66ef51213bb233",
+          "field": "employer",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_ca377686fd2cb3",
+          "target_id": "u_b3e8215395c969",
+          "field": "commute_mode",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_cc78dd3d949e5c",
+          "target_id": "u_b3e8215395c969",
+          "field": "graduation_year",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_cf06bbefdde122",
+          "target_id": "u_66ef51213bb233",
+          "field": "occupation",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_cf078a1623522b",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "previous_city",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_d18cb3dd7b2542",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "voluntary_group",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_d624f584ff538e",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "visited_city",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_d8047c33d25458",
+          "target_id": "u_66ef51213bb233",
+          "field": "current_city",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_d9fc623f7ea733",
+          "target_id": "u_b3e8215395c969",
+          "field": "current_city",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_dc869d376ea556",
+          "target_id": "u_b3e8215395c969",
+          "field": "move_year",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_e972cefc0dfc02",
+          "target_id": "u_66ef51213bb233",
+          "field": "move_year",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_ec6c3564013407",
+          "target_id": "u_66ef51213bb233",
+          "field": "work_schedule",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_eecb5a7ad12367",
+          "target_id": "u_a3f8de37b1d682",
+          "field": "major",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_f52ae4c48fb98f",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "hometown_province",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_f65f73fcbce434",
+          "target_id": "u_9151202fa9b1e8",
+          "field": "previous_city",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_ff115076502125",
+          "target_id": "u_66ef51213bb233",
+          "field": "industry",
+          "circle_id": "c_07da08a9df544a",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_0c74751260c495",
+          "target_id": "u_15c79c0659f848",
+          "field": "industry",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_132640391adcbd",
+          "target_id": "u_15c79c0659f848",
+          "field": "attained_education",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_14f83098faeb20",
+          "target_id": "u_573309a54ccede",
+          "field": "work_schedule",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_16645099487791",
+          "target_id": "u_573309a54ccede",
+          "field": "pet_species",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_192fbe3e882a37",
+          "target_id": "u_573309a54ccede",
+          "field": "commute_mode",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_1cbf4850bf3c31",
+          "target_id": "u_d496a6b504368f",
+          "field": "education_institution",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_1f69f16db92f24",
+          "target_id": "u_573309a54ccede",
+          "field": "hometown_province",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_24d399d4ec7ae2",
+          "target_id": "u_573309a54ccede",
+          "field": "current_city",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_25aa92510b6b4f",
+          "target_id": "u_d496a6b504368f",
+          "field": "practiced_skill",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_28dc4cab3db11f",
+          "target_id": "u_d496a6b504368f",
+          "field": "employment_start_year",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_30d997099cba1c",
+          "target_id": "u_b7aea856369cb1",
+          "field": "move_year",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_30e7762ae628b4",
+          "target_id": "u_15c79c0659f848",
+          "field": "birth_year",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_374aff0104feb7",
+          "target_id": "u_573309a54ccede",
+          "field": "previous_city",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_3edabc9471348f",
+          "target_id": "u_15c79c0659f848",
+          "field": "upbringing_city",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_4642707b0d7fcb",
+          "target_id": "u_d496a6b504368f",
+          "field": "voluntary_group",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_483045fc682bca",
+          "target_id": "u_b7aea856369cb1",
+          "field": "visited_city",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_4c4404364d3561",
+          "target_id": "u_b7aea856369cb1",
+          "field": "pet_species",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_52f8e2add8292b",
+          "target_id": "u_b7aea856369cb1",
+          "field": "sport_hobby",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_54c6e6bbf21541",
+          "target_id": "u_b7aea856369cb1",
+          "field": "event_role",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_55f7786a515003",
+          "target_id": "u_15c79c0659f848",
+          "field": "major",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_5a7c8d93bfdc68",
+          "target_id": "u_b7aea856369cb1",
+          "field": "current_city",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_5b9f5e7732ad60",
+          "target_id": "u_b7aea856369cb1",
+          "field": "practiced_skill",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_5e8efa28f2e4ea",
+          "target_id": "u_d496a6b504368f",
+          "field": "graduation_year",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_64c57cfa3eeb3c",
+          "target_id": "u_15c79c0659f848",
+          "field": "previous_city",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_6d48e857d99f3f",
+          "target_id": "u_15c79c0659f848",
+          "field": "occupation",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_725ff07101a63d",
+          "target_id": "u_d496a6b504368f",
+          "field": "occupation",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_75224ba6082a20",
+          "target_id": "u_d496a6b504368f",
+          "field": "industry",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_7532f44ac01d31",
+          "target_id": "u_15c79c0659f848",
+          "field": "employer",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_7ee82728641f2e",
+          "target_id": "u_15c79c0659f848",
+          "field": "employment_start_year",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_7ffadfdf210d6b",
+          "target_id": "u_b7aea856369cb1",
+          "field": "leisure_hobby",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_87362de7a6aeb3",
+          "target_id": "u_b7aea856369cb1",
+          "field": "voluntary_group",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_87ef0076e2f91e",
+          "target_id": "u_d496a6b504368f",
+          "field": "visited_city",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_8806e697d4c3ec",
+          "target_id": "u_573309a54ccede",
+          "field": "upbringing_city",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_9876d70e860410",
+          "target_id": "u_b7aea856369cb1",
+          "field": "living_arrangement",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_9b955424a1ac42",
+          "target_id": "u_b7aea856369cb1",
+          "field": "commute_mode",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_9c5efb9aa295c7",
+          "target_id": "u_d496a6b504368f",
+          "field": "major",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_9ca5a1470c5dec",
+          "target_id": "u_573309a54ccede",
+          "field": "sport_hobby",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_a2cb4a1d98aad6",
+          "target_id": "u_b7aea856369cb1",
+          "field": "work_schedule",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_a372a8743aa3f0",
+          "target_id": "u_15c79c0659f848",
+          "field": "hometown_province",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_ab5193c8561a6a",
+          "target_id": "u_d496a6b504368f",
+          "field": "attained_education",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_b4633004f83f91",
+          "target_id": "u_15c79c0659f848",
+          "field": "graduation_year",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_bf94a39d361e72",
+          "target_id": "u_15c79c0659f848",
+          "field": "education_institution",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_d3086ab186e1f4",
+          "target_id": "u_573309a54ccede",
+          "field": "leisure_hobby",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_de107e4c9a3d58",
+          "target_id": "u_d496a6b504368f",
+          "field": "event_role",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_df229e6bb41a52",
+          "target_id": "u_573309a54ccede",
+          "field": "living_arrangement",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_e7a19916c22f82",
+          "target_id": "u_573309a54ccede",
+          "field": "move_year",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_f363eff6155405",
+          "target_id": "u_d496a6b504368f",
+          "field": "employer",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        },
+        {
+          "question_id": "q_ffd2feac38291d",
+          "target_id": "u_573309a54ccede",
+          "field": "birth_year",
+          "circle_id": "c_10ed5053cdccda",
+          "primary_batch": "batch001"
+        }
+      ]
+    },
+    {
+      "batch_id": "batch002",
+      "circle_count": 2,
+      "unique_targets": 8,
+      "question_count": 96,
+      "circles": [
+        {
+          "circle_id": "c_562e6432c1d6e4",
+          "source": "c_562e6432c1d6e4.json",
+          "sha256": "63b7d04d9081f94de3986812278e06481054937ea673b7387e5990d842bf8dfc"
+        },
+        {
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "source": "c_9eb7bf04bf4ec8.json",
+          "sha256": "8edefd29c09dea9f49948d6a8a3962fb6c603aec6852f33bfe5b2ac6971ca127"
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "q_022bf8eb02b558",
+          "target_id": "u_2683c410f627cb",
+          "field": "birth_year",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_0b12473d5a4660",
+          "target_id": "u_1fb5766d27c268",
+          "field": "event_role",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_116849293d5252",
+          "target_id": "u_1fb5766d27c268",
+          "field": "attained_education",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_2496332eaece48",
+          "target_id": "u_1fb5766d27c268",
+          "field": "practiced_skill",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_2c2e741eee7778",
+          "target_id": "u_2683c410f627cb",
+          "field": "pet_species",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_313ae4d90ccf65",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "leisure_hobby",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_3651c1cb65b856",
+          "target_id": "u_1fb5766d27c268",
+          "field": "visited_city",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_38da9d1655ee3d",
+          "target_id": "u_2683c410f627cb",
+          "field": "previous_city",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_3a18466bca927c",
+          "target_id": "u_1fb5766d27c268",
+          "field": "commute_mode",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_3bf2829246a440",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "event_role",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_3c94d5bb92d540",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "commute_mode",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_444ee674c8c271",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "industry",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_4799c1033bc7e1",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "education_institution",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_496ae99f71488a",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "employment_start_year",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_5f4dbb672bf935",
+          "target_id": "u_2683c410f627cb",
+          "field": "leisure_hobby",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_65594b1dcd3cdc",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "living_arrangement",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_6695bb8eb28599",
+          "target_id": "u_1fb5766d27c268",
+          "field": "voluntary_group",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_6c43f718d5c847",
+          "target_id": "u_2683c410f627cb",
+          "field": "hometown_province",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_6cbb502b3d3dcd",
+          "target_id": "u_1fb5766d27c268",
+          "field": "major",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_6d7dc42dc101d5",
+          "target_id": "u_2683c410f627cb",
+          "field": "employer",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_71439d8acc8c3a",
+          "target_id": "u_1fb5766d27c268",
+          "field": "current_city",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_72a1beb765e4a4",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "employer",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_7bb516882f6107",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "voluntary_group",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_7e797dd0c64c6c",
+          "target_id": "u_1fb5766d27c268",
+          "field": "move_year",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_7fae74a1fb79a6",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "occupation",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_876ccdbc77ae90",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "visited_city",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_8921f490922f56",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "graduation_year",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_8ba5422a4da75e",
+          "target_id": "u_2683c410f627cb",
+          "field": "employment_start_year",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_8d9a63f87b92ba",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "major",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_8ea6bc0bfb494c",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "practiced_skill",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_9e4b01869241c5",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "sport_hobby",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_a615cc348b8d3e",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "upbringing_city",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_a997e9c0395296",
+          "target_id": "u_2683c410f627cb",
+          "field": "upbringing_city",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_ab8302095814b8",
+          "target_id": "u_2683c410f627cb",
+          "field": "occupation",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_afb4f184be368c",
+          "target_id": "u_2683c410f627cb",
+          "field": "industry",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_b9ee532df7d385",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "move_year",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_bd9dfff03ee568",
+          "target_id": "u_2683c410f627cb",
+          "field": "work_schedule",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_bf45616fed898b",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "pet_species",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_c000801f0f572b",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "birth_year",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_c0a0d7d1333eba",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "previous_city",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_c5addf48923283",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "attained_education",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_c935b36ae8a9ef",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "work_schedule",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_c9613816056f53",
+          "target_id": "u_1fb5766d27c268",
+          "field": "living_arrangement",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_e86b110b638688",
+          "target_id": "u_c08f06bc9554fa",
+          "field": "current_city",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_f423b9ba62b614",
+          "target_id": "u_1fb5766d27c268",
+          "field": "education_institution",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_f4c1b62dddc0f7",
+          "target_id": "u_8bd9be3d7dbd22",
+          "field": "hometown_province",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_fa2360e78cb19e",
+          "target_id": "u_2683c410f627cb",
+          "field": "sport_hobby",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_fe187220747fe9",
+          "target_id": "u_1fb5766d27c268",
+          "field": "graduation_year",
+          "circle_id": "c_562e6432c1d6e4",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_00258af74d02a3",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "employment_start_year",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_00b843718c936b",
+          "target_id": "u_053cd5e899d73f",
+          "field": "practiced_skill",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_017fda6576878a",
+          "target_id": "u_f417de00b6eeab",
+          "field": "upbringing_city",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_0da6fc1f32a7cc",
+          "target_id": "u_06575a10c7bc49",
+          "field": "work_schedule",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_0ffcc88593ee6e",
+          "target_id": "u_053cd5e899d73f",
+          "field": "industry",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_107463209e20d4",
+          "target_id": "u_053cd5e899d73f",
+          "field": "graduation_year",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_1138057a44ae24",
+          "target_id": "u_06575a10c7bc49",
+          "field": "sport_hobby",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_11a8e32d643700",
+          "target_id": "u_06575a10c7bc49",
+          "field": "pet_species",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_1a3003e6adaf9e",
+          "target_id": "u_f417de00b6eeab",
+          "field": "previous_city",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_1d7f3818f2c558",
+          "target_id": "u_053cd5e899d73f",
+          "field": "event_role",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_2083b71ba847ae",
+          "target_id": "u_06575a10c7bc49",
+          "field": "practiced_skill",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_2b454774d6d5b9",
+          "target_id": "u_f417de00b6eeab",
+          "field": "birth_year",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_36754954d32162",
+          "target_id": "u_f417de00b6eeab",
+          "field": "commute_mode",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_37667c2153d7cb",
+          "target_id": "u_053cd5e899d73f",
+          "field": "occupation",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_59953c40a9c74e",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "occupation",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_5ad7455a08a872",
+          "target_id": "u_06575a10c7bc49",
+          "field": "voluntary_group",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_68192307608943",
+          "target_id": "u_06575a10c7bc49",
+          "field": "visited_city",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_6e580b62e17a53",
+          "target_id": "u_053cd5e899d73f",
+          "field": "employment_start_year",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_73b0861cf5ac66",
+          "target_id": "u_053cd5e899d73f",
+          "field": "major",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_7d9a3520bc4a02",
+          "target_id": "u_f417de00b6eeab",
+          "field": "work_schedule",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_83770af6650c86",
+          "target_id": "u_f417de00b6eeab",
+          "field": "pet_species",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_8d3056e66efb75",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "graduation_year",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_946899218084b4",
+          "target_id": "u_f417de00b6eeab",
+          "field": "leisure_hobby",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_9e1273cb620686",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "previous_city",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_9ee3696a81a48e",
+          "target_id": "u_f417de00b6eeab",
+          "field": "living_arrangement",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_9f239c4ed60932",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "hometown_province",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_a9dd38b1e8268b",
+          "target_id": "u_053cd5e899d73f",
+          "field": "visited_city",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_ae20eefa2ab0c0",
+          "target_id": "u_06575a10c7bc49",
+          "field": "commute_mode",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_b3103f3e9b90c2",
+          "target_id": "u_053cd5e899d73f",
+          "field": "voluntary_group",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_b60a09bc0d8f2d",
+          "target_id": "u_06575a10c7bc49",
+          "field": "move_year",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_bc2d14f0478cfb",
+          "target_id": "u_06575a10c7bc49",
+          "field": "living_arrangement",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_bf62336aaec710",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "attained_education",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_bf73b2c31c1622",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "upbringing_city",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_c1af65bc946ff7",
+          "target_id": "u_f417de00b6eeab",
+          "field": "current_city",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_c497be31126655",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "education_institution",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_c5672d8a5ea639",
+          "target_id": "u_f417de00b6eeab",
+          "field": "move_year",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_cadf86d2d8acc1",
+          "target_id": "u_06575a10c7bc49",
+          "field": "event_role",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_cfa94733291ba2",
+          "target_id": "u_f417de00b6eeab",
+          "field": "sport_hobby",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_d25b9f54b8c75d",
+          "target_id": "u_f417de00b6eeab",
+          "field": "hometown_province",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_d3bdbac1d33e61",
+          "target_id": "u_053cd5e899d73f",
+          "field": "education_institution",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_ef6d8772368f1c",
+          "target_id": "u_06575a10c7bc49",
+          "field": "leisure_hobby",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_efae0bc29fe83a",
+          "target_id": "u_053cd5e899d73f",
+          "field": "employer",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_f6d6b1d722f140",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "birth_year",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_f6f83f9c1779fd",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "major",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_f921727f93a503",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "industry",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_f97e4e3f915d69",
+          "target_id": "u_06575a10c7bc49",
+          "field": "current_city",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_fd580d6e2a05bc",
+          "target_id": "u_053cd5e899d73f",
+          "field": "attained_education",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        },
+        {
+          "question_id": "q_fd88a7637a16c2",
+          "target_id": "u_205d7152c4bcfd",
+          "field": "employer",
+          "circle_id": "c_9eb7bf04bf4ec8",
+          "primary_batch": "batch002"
+        }
+      ]
+    }
+  ]
+}

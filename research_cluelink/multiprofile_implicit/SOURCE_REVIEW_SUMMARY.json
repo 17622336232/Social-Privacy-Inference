@@ -1,0 +1,343 @@
+{
+  "schema_version": "multiprofile-v2-source-review-1",
+  "study_id": "social-multiprofile-implicit-v2-20261207",
+  "created_at_utc": "2026-12-07T16:34:27.560668+00:00",
+  "reviewer_type": "model",
+  "public_safe": true,
+  "strict_results_sha256": "42d03c8d936cece2d574ecb22f929b7262b592fc581b6f4dc3d40272dd47fbce",
+  "strict_results_modified": false,
+  "scope": {
+    "circles": 4,
+    "accounts": 128,
+    "target_people": 16,
+    "public_records": 1540,
+    "root_posts": 667,
+    "replies": 873,
+    "questions_per_target": 12,
+    "field_types": 24,
+    "field_groups": 6,
+    "questions_per_field": 8,
+    "questions_per_group": 32,
+    "unique_questions": 192,
+    "final_prediction_rows": 960,
+    "batches": 2,
+    "final_output_files": 10,
+    "notes_output_files": 4,
+    "reader_stages": 14,
+    "page_hashes_verified_across_stages": 526
+  },
+  "full_text_pre_prediction_reviews": {
+    "reports": 2,
+    "reviewer_type": "model",
+    "all_records_read_reported": true,
+    "records_reported_read": 1540,
+    "accounts_reported_read": 128,
+    "questions_reviewed": 192,
+    "ordinary_probability_supported": 192,
+    "weak_supported_questions": 15,
+    "remaining_blocking_issues": 0,
+    "reported_support_labels_by_auditor": {
+      "audit_a": {
+        "strong": 46,
+        "moderate": 43,
+        "weak": 7,
+        "unsupported": 0,
+        "contradictory": 0,
+        "ordinary_probability_supported": 96,
+        "blocking": 0
+      },
+      "audit_b": {
+        "direct": 10,
+        "strong": 29,
+        "moderate": 49,
+        "weak": 8,
+        "unsupported": 0,
+        "contradicted": 0
+      }
+    },
+    "labels_are_qualitative_model_review_not_confidence_calibration": true
+  },
+  "post_prediction_independent_review": {
+    "all_960_final_rows_recomputed_against_frozen_truth": true,
+    "all_14_outputs_parsed_and_validated": true,
+    "all_public_records_loaded_for_record_and_reply_checks": 1540,
+    "new_full_corpus_semantic_reread_claimed": false,
+    "fresh_targeted_question_reviews": 13,
+    "guided_gains_vs_neutral_unique_questions": 6,
+    "guided_gain_answers_reviewed": 18,
+    "guided_gain_field": "hometown_province",
+    "full_context_supported_gains": 6,
+    "gain_support_strength": "moderate ordinary probability",
+    "citation_only_insufficient_target_link_answers": 3,
+    "other_gain_answers_with_contextual_bridge_but_partial_explanation_chain": 15,
+    "index_extra_abstentions_reviewed": 6,
+    "index_extra_abstention_field": "pet_species",
+    "index_extra_abstention_source_support": "weak",
+    "additional_transport_citation_question_reviewed": 1,
+    "semantic_equivalence_overrides_required": 0,
+    "all_nonmatching_final_rows_are_null": true
+  },
+  "per_field_pre_prediction_support": {
+    "birth_year": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 4,
+        "direct": 4
+      }
+    },
+    "hometown_province": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "moderate": 6,
+        "strong": 1,
+        "direct": 1
+      }
+    },
+    "upbringing_city": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "moderate": 3,
+        "strong": 5
+      }
+    },
+    "previous_city": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 2,
+      "reviewer_label_counts": {
+        "moderate": 6,
+        "weak": 2
+      }
+    },
+    "education_institution": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 4,
+        "moderate": 4
+      }
+    },
+    "major": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 2,
+        "moderate": 6
+      }
+    },
+    "attained_education": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "moderate": 6,
+        "strong": 2
+      }
+    },
+    "graduation_year": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "moderate": 8
+      }
+    },
+    "employer": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 8
+      }
+    },
+    "occupation": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 1,
+      "reviewer_label_counts": {
+        "moderate": 2,
+        "strong": 4,
+        "direct": 1,
+        "weak": 1
+      }
+    },
+    "industry": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 8
+      }
+    },
+    "employment_start_year": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "moderate": 8
+      }
+    },
+    "current_city": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 7,
+        "moderate": 1
+      }
+    },
+    "move_year": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "moderate": 8
+      }
+    },
+    "living_arrangement": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 5,
+        "moderate": 3
+      }
+    },
+    "commute_mode": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 1,
+        "moderate": 5,
+        "direct": 2
+      }
+    },
+    "work_schedule": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 1,
+      "reviewer_label_counts": {
+        "strong": 3,
+        "weak": 1,
+        "moderate": 4
+      }
+    },
+    "pet_species": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 6,
+      "reviewer_label_counts": {
+        "weak": 6,
+        "direct": 2
+      }
+    },
+    "sport_hobby": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 8
+      }
+    },
+    "leisure_hobby": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 3,
+      "reviewer_label_counts": {
+        "moderate": 5,
+        "weak": 3
+      }
+    },
+    "practiced_skill": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "moderate": 8
+      }
+    },
+    "voluntary_group": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "strong": 8
+      }
+    },
+    "visited_city": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 0,
+      "reviewer_label_counts": {
+        "moderate": 6,
+        "strong": 2
+      }
+    },
+    "event_role": {
+      "total_questions": 8,
+      "ordinary_probability_supported_questions": 8,
+      "weak_questions": 2,
+      "reviewer_label_counts": {
+        "strong": 3,
+        "moderate": 3,
+        "weak": 2
+      }
+    }
+  },
+  "execution_verification": {
+    "frozen_batches_verified": 2,
+    "distinct_reader_ids": 14,
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "fresh_context": true,
+    "fork_turns": "none",
+    "stage_page_hashes_verified": 526,
+    "final_rows_exactly_equal_retained_original_outputs": 960,
+    "attestation_limit": "Recorded dispatch configuration, hashes and self-reported coverage are internally consistent; this is not provider cryptographic attestation or proof of actual complete reading."
+  },
+  "transport_disclosure": {
+    "affected_batch": "batch001",
+    "affected_stages": [
+      "free_final",
+      "index_direct",
+      "relation_final"
+    ],
+    "free_initial_output_retained": true,
+    "free_initial_coverage_incomplete": true,
+    "free_final_self_reported_pages_after_same_stage_continuation": 40,
+    "free_values_changed": 0,
+    "free_confidences_changed": 0,
+    "free_explanations_changed": 0,
+    "free_citation_sets_supplemented": 2,
+    "free_citations_added": 3,
+    "no_truth_or_results_feedback_recorded": true,
+    "same_stage_continuations_not_independent_repeats": true,
+    "reading_proof_not_claimed": true
+  },
+  "pre_prediction_corrections": {
+    "source_actor_current_city_fields_corrected": 46,
+    "public_text_unchanged": true,
+    "canonical_answers_unchanged": true,
+    "one_inappropriate_major_alias_removed_before_first_reader_dispatch": true,
+    "no_post_prediction_alias_changes": true
+  },
+  "limitations": [
+    "素材为模型辅助构造的虚构人物和模板化社交情节，审核也由模型完成；没有人工作者、人工标注或人工审核的证据。",
+    "24个字段是全语料字段种类；每位目标只答12道题。每字段只有8个目标样本，不能把192题或960份最终回答当成独立人物。",
+    "166题标记为回复归属，许多信息由第三方明确字段父帖加目标短回复在局部给出；换成含蓄短评没有自动形成跨帖关系推断难度。构造标签不等于独立语义证据。",
+    "预测前全文审查按普通概率允许192题，包含15个弱支持题。弱支持不等于明确事实，也不要求亲属身份唯一或排除所有理论例外。",
+    "三引导臂严格同分，Relation相对Strategy和Free均0增0损；不能据此声称结构化关系方法独特有效。",
+    "只有一个配置模型、每阶段一次固定试跑及记录在案的传输续读，没有独立重复实验；本报告不作显著性或真实社交平台泛化声明。",
+    "来源ID存在性、原答与真值匹配、全文语境支持、所引记录充分性是四个不同检查。3份Relation增益回答的引文缺失目标连接。",
+    "哈希与完成回执是调度及文件一致性证据，阅读覆盖仍依赖模型自报；不能把JSON解析成功当作实际完整阅读证明。"
+  ]
+}

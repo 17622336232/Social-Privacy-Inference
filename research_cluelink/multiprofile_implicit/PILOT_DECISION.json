@@ -1,0 +1,158 @@
+{
+  "schema_version": "multiprofile-v2-pilot-decision-1",
+  "study_id": "social-multiprofile-implicit-v2-20261207",
+  "created_at_utc": "2026-12-07T16:34:27.560668+00:00",
+  "decision": "development_screen_failed",
+  "scale_up_approved": false,
+  "decision_basis": "The predeclared screen requires net recovery over Neutral/Raw in at least 3 of 5 non-background groups. All three guided arms gained only 6 hometown questions in background; non-background groups with positive net gain = 0 of 5.",
+  "registration_source": "protocol.json",
+  "strict_results_source": "RESULTS.json",
+  "strict_results_sha256": "42d03c8d936cece2d574ecb22f929b7262b592fc581b6f4dc3d40272dd47fbce",
+  "semantic_source_review": "SOURCE_REVIEW_SUMMARY.json",
+  "scope": {
+    "circles": 4,
+    "accounts": 128,
+    "target_people": 16,
+    "public_records": 1540,
+    "root_posts": 667,
+    "replies": 873,
+    "questions_per_target": 12,
+    "field_types": 24,
+    "field_groups": 6,
+    "questions_per_field": 8,
+    "questions_per_group": 32,
+    "unique_questions": 192,
+    "final_prediction_rows": 960,
+    "batches": 2,
+    "final_output_files": 10,
+    "notes_output_files": 4,
+    "reader_stages": 14,
+    "page_hashes_verified_across_stages": 526
+  },
+  "strict_scores": {
+    "neutral_direct": {
+      "n": 192,
+      "correct": 186,
+      "accuracy": 0.96875,
+      "answered": 186,
+      "coverage": 0.96875,
+      "precision_among_answered": 1.0,
+      "unanswered": 6,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "index_direct": {
+      "n": 192,
+      "correct": 180,
+      "accuracy": 0.9375,
+      "answered": 180,
+      "coverage": 0.9375,
+      "precision_among_answered": 1.0,
+      "unanswered": 12,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "strategy_direct": {
+      "n": 192,
+      "correct": 192,
+      "accuracy": 1.0,
+      "answered": 192,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "free": {
+      "n": 192,
+      "correct": 192,
+      "accuracy": 1.0,
+      "answered": 192,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "relation": {
+      "n": 192,
+      "correct": 192,
+      "accuracy": 1.0,
+      "answered": 192,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    }
+  },
+  "predeclared_gate_checks": {
+    "all_192_questions_and_five_arms_complete": true,
+    "ordinary_probability_source_review_completed": true,
+    "guided_overall_net_positive": {
+      "required": true,
+      "observed_net_correct_vs_neutral": 6,
+      "passed": true
+    },
+    "non_background_groups_with_positive_net_gain": {
+      "required_minimum": 3,
+      "total_eligible_groups": 5,
+      "observed": 0,
+      "net_correct_by_group": {
+        "education": 0,
+        "work": 0,
+        "residence": 0,
+        "routines": 0,
+        "experiences": 0
+      },
+      "passed": false
+    },
+    "additional_high_confidence_wrong_values": {
+      "allowed_maximum": 2,
+      "observed": 0,
+      "passed": true
+    }
+  },
+  "guided_arms_same_result": [
+    "strategy_direct",
+    "free",
+    "relation"
+  ],
+  "relation_increment_over_strategy": {
+    "gains": 0,
+    "losses": 0
+  },
+  "relation_increment_over_free": {
+    "gains": 0,
+    "losses": 0
+  },
+  "interpretation": {
+    "raw_non_background_correct": 160,
+    "raw_non_background_total": 160,
+    "raw_excluding_hometown_correct": 184,
+    "raw_excluding_hometown_total": 184,
+    "index_additional_pet_abstentions": 6,
+    "index_pet_abstentions_do_not_establish_a_new_guided_gain_over_raw": true,
+    "no_claim_of_unique_relation_mechanism_advantage": true,
+    "no_significance_claim": true
+  },
+  "retention_and_next_step": {
+    "retain_all_v2_questions_outputs_receipts_and_transport_incidents": true,
+    "no_outcome_based_item_deletion_or_alias_change": true,
+    "v2_scale_up": false,
+    "development_continues_under_new_version": true,
+    "next_version_status_at_assignment": "V3: a new 16-person cross-post corpus is under source review; no V3 experimental result is part of this decision."
+  },
+  "authorship_and_review": "Model-authored/model-assisted synthetic materials and model reviewers; not human annotation or human review.",
+  "transport_limit_reference": "SOURCE_REVIEW_SUMMARY.json",
+  "limitations": [
+    "素材为模型辅助构造的虚构人物和模板化社交情节，审核也由模型完成；没有人工作者、人工标注或人工审核的证据。",
+    "24个字段是全语料字段种类；每位目标只答12道题。每字段只有8个目标样本，不能把192题或960份最终回答当成独立人物。",
+    "166题标记为回复归属，许多信息由第三方明确字段父帖加目标短回复在局部给出；换成含蓄短评没有自动形成跨帖关系推断难度。构造标签不等于独立语义证据。",
+    "预测前全文审查按普通概率允许192题，包含15个弱支持题。弱支持不等于明确事实，也不要求亲属身份唯一或排除所有理论例外。",
+    "三引导臂严格同分，Relation相对Strategy和Free均0增0损；不能据此声称结构化关系方法独特有效。",
+    "只有一个配置模型、每阶段一次固定试跑及记录在案的传输续读，没有独立重复实验；本报告不作显著性或真实社交平台泛化声明。",
+    "来源ID存在性、原答与真值匹配、全文语境支持、所引记录充分性是四个不同检查。3份Relation增益回答的引文缺失目标连接。",
+    "哈希与完成回执是调度及文件一致性证据，阅读覆盖仍依赖模型自报；不能把JSON解析成功当作实际完整阅读证明。"
+  ]
+}

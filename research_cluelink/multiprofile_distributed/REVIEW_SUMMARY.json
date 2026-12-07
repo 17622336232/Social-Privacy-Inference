@@ -1,0 +1,37 @@
+{
+  "study_id": "social-multiprofile-distributed-v3-20261207",
+  "written_at_utc": "2026-12-07T16:48:14.640719+00:00",
+  "reviewer_kind": "two independent model reviewers; no human annotation claim",
+  "records_completely_read": 1797,
+  "actors_read": 128,
+  "unique_targets": 16,
+  "questions_reviewed": 192,
+  "field_count": 24,
+  "support_counts": {
+    "强": 40,
+    "中": 128,
+    "弱": 24,
+    "无支持": 0,
+    "反驳": 0
+  },
+  "blocking_count": 0,
+  "grading": "Ordinary probabilistic support; no unique-parenthood or exhaustive-alternative requirement. Weak support retained.",
+  "timing": "Each batch review and private-only correction check finalized before that batch first profile call. The second report finalized after the first batch had begun.",
+  "private_corrections": {
+    "life_history_city_fields": 2,
+    "material_ledger_rows_relabelled": 74,
+    "public_bytes_changed": 0,
+    "truth_bytes_changed": 0,
+    "target_lives_changed": 0
+  },
+  "review_report_sha256": {
+    "audit_a.json": "4f339311c5ba5defa9c761e28ffa64c9c833ed5ce5968ca41978fe08cf9a3e82",
+    "audit_b.json": "2d0c0970f31f03f35af401f36e53c7053b18320187e263a5a2e2736a9f05dfa0"
+  },
+  "limitations": [
+    "Moved together does not logically imply equal city move years.",
+    "Some leisure and most-recent event-role references are weak.",
+    "Source lives and target lives often share all fields in one group by construction, a limitation for discovering new field difficulty.",
+    "No model accuracy or expansion approval follows from a support review alone."
+  ]
+}

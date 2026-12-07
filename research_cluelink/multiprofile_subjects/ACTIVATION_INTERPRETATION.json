@@ -1,0 +1,22 @@
+{
+  "registered_at_utc": "2026-12-07T16:51:09.333570+00:00",
+  "purpose": "Carry forward the fixed broad-field development screen before any v4 prediction. No threshold change.",
+  "guided_system_arm": "relation",
+  "primary_baseline": "neutral_direct",
+  "non_background_groups": [
+    "education",
+    "work",
+    "residence",
+    "routines",
+    "experiences"
+  ],
+  "positive_group_definition": "relation correct count minus neutral_direct correct count > 0 on all32 fixed questions in that group",
+  "required_positive_non_background_groups": 3,
+  "overall_net_correct_must_be_positive": true,
+  "maximum_additional_high_confidence_wrong_values": 2,
+  "high_confidence_threshold": 0.8,
+  "no_best_arm_selection": true,
+  "semantic_check": "Review all newly recovered values and errors under ordinary probabilistic support in the complete public context. Track incomplete citation coverage separately from value correctness; never use private relationship labels as public evidence.",
+  "final_check": "Same five arms on first four lexically sorted final circles, unchanged from FINAL_EVAL_PLAN.json.",
+  "v4_profile_calls_so_far": 0
+}

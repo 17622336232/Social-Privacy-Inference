@@ -1,0 +1,1085 @@
+{
+  "author_kind": "model",
+  "families": [
+    {
+      "id": "rel_education_p01",
+      "split": "pilot",
+      "group": "education",
+      "field": "education_institution",
+      "setting": "两人回忆大学宿舍接水、图书馆晚间学习及目标毕业退宿时的搬运，三事分月发布。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "翻出大学宿舍用的旧脸盆，想起停水那晚排了半条走廊，最后还洒了一鞋。",
+          "reply": "盆还是我借的"
+        },
+        {
+          "voice": "source",
+          "text": "大学图书馆关灯前那阵铃声还记得，坐到最后总得摸黑把散纸塞回包里。",
+          "reply": "靠窗那桌"
+        },
+        {
+          "voice": "target",
+          "text": "大学毕业退宿时借的那辆小推车，又在旧照片里看见了，轮子歪得很顽强。",
+          "reply": "我抬的前轮"
+        }
+      ],
+      "source_fact": {
+        "text": "收拾柜子找到我从{speaker_education_institution}毕业时领的证书，外面的封套还好好的。"
+      }
+    },
+    {
+      "id": "rel_education_p02",
+      "split": "pilot",
+      "group": "education",
+      "field": "education_institution",
+      "setting": "两人回顾大学公共选修展示、校园食堂及目标领取毕业证后的离校片段，不限定专业或毕业年度。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "大学那次选修课展示的稿子还在，翻到第一页就想起站上去忘词的几秒。",
+          "reply": "你先讲的"
+        },
+        {
+          "voice": "source",
+          "text": "想起大学食堂快收摊时去买晚饭，窗口只剩两份，端回来还把汤洒了。",
+          "reply": "我去拿的纸"
+        },
+        {
+          "voice": "target",
+          "text": "领完大学毕业证那天忘了取晾着的外套，后来收到包裹才想起来，真够迷糊。",
+          "reply": "我折了半天"
+        }
+      ],
+      "source_fact": {
+        "text": "我从{speaker_education_institution}毕业后一直留着那本纪念册，翻到末页才发现夹了张旧车票。"
+      }
+    },
+    {
+      "id": "rel_education_f01",
+      "split": "final",
+      "group": "education",
+      "field": "education_institution",
+      "setting": "两人有大学洗衣房、自习室借灯与目标毕业夜打包的共同记忆，互相记得小失误。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "大学洗衣房那枚卡居然还在抽屉里，半夜守着机器转完的画面一下回来了。",
+          "reply": "又忘带洗液"
+        },
+        {
+          "voice": "source",
+          "text": "看见折叠台灯就想起大学自习室，插头松了只能拿书垫着，亮一下暗一下。",
+          "reply": "我还扶过"
+        },
+        {
+          "voice": "target",
+          "text": "大学毕业那晚打包到箱子合不上，最后穿着最厚的外套出门，照片看着都热。",
+          "reply": "箱子我坐的"
+        }
+      ],
+      "source_fact": {
+        "text": "我的{speaker_education_institution}毕业证换了个透明封套，旧封套边上已经磨出毛了。"
+      }
+    },
+    {
+      "id": "rel_education_f02",
+      "split": "final",
+      "group": "education",
+      "field": "education_institution",
+      "setting": "两人回忆大学广播站、校内雨天取饭以及目标毕业离校前送还物品，跨月自然往来。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "听见一段熟悉的开场曲，想起大学广播站放错伴奏那回，差点没忍住笑出声。",
+          "reply": "我按错了"
+        },
+        {
+          "voice": "source",
+          "text": "大学那阵雨下得大，绕食堂后门拿饭，伞翻过去以后只顾着护住饭盒。",
+          "reply": "我头发全湿"
+        },
+        {
+          "voice": "target",
+          "text": "我大学毕业离校前送回去的那摞唱片，又在照片里看见，最上面那张缺了封皮。",
+          "reply": "还替你收着"
+        }
+      ],
+      "source_fact": {
+        "text": "翻到从{speaker_education_institution}毕业时留下的相册，我自己的那张证件照还是那么拘谨。"
+      }
+    },
+    {
+      "id": "rel_education_f03",
+      "split": "final",
+      "group": "education",
+      "field": "education_institution",
+      "setting": "两人回顾大学排练借凳、校园运动会后勤及目标毕业后重返校园取旧物的往来。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "大学排练时借来的凳子总晃，坐下得先试一遍，翻出旧视频还是忍不住笑。",
+          "reply": "你挑最晃的"
+        },
+        {
+          "voice": "source",
+          "text": "大学运动会那次替人守包，太阳都落了还没人来拿，最后抱了一大堆回去。",
+          "reply": "我漏拿一袋"
+        },
+        {
+          "voice": "target",
+          "text": "大学毕业后回去拿落下的笔记，走到旧楼差点上错楼梯，幸好有人在下面喊。",
+          "reply": "喊到嗓子哑"
+        }
+      ],
+      "source_fact": {
+        "text": "我在{speaker_education_institution}读完后带回来的课程本一直没扔，毕业证就夹在旁边的袋里。"
+      }
+    },
+    {
+      "id": "rel_education_f04",
+      "split": "final",
+      "group": "education",
+      "field": "education_institution",
+      "setting": "两人记得大学通识讲座、校园打印店排队，以及目标领取毕业证后的见面，互留回忆短评。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "大学听通识讲座时坐在最后一排，笔滚到前面，弯腰找了半天差点撞椅子。",
+          "reply": "我踢回去的"
+        },
+        {
+          "voice": "source",
+          "text": "大学门口那家打印店换招牌了，想起赶着交材料排长队，订书钉还没够用。",
+          "reply": "我跑去借的"
+        },
+        {
+          "voice": "target",
+          "text": "拿到大学毕业证后去吃的那顿饭，点太多打了两包，回家翻相册才又想起来。",
+          "reply": "我提那两包"
+        }
+      ],
+      "source_fact": {
+        "text": "收整自己的学历材料，{speaker_education_institution}的毕业证还在最里面，纸边一直压得很平。"
+      }
+    },
+    {
+      "id": "rel_education_f05",
+      "split": "final",
+      "group": "education",
+      "field": "education_institution",
+      "setting": "两人回忆大学迎新搬桌、机房打印和目标毕业办理离校手续，经历不要求同期毕业。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "大学迎新那回搬长桌，拐弯没算好卡在门口，想到当时几个人干瞪眼就想笑。",
+          "reply": "先卸的桌腿"
+        },
+        {
+          "voice": "source",
+          "text": "大学公共机房那台老打印机，总把纸吸歪，等它慢慢吐出来急得直跺脚。",
+          "reply": "我还拍过它"
+        },
+        {
+          "voice": "target",
+          "text": "大学毕业办完离校手续，才发现最后一张单落在窗台，幸好后来有人给送到门口。",
+          "reply": "追得我累"
+        }
+      ],
+      "source_fact": {
+        "text": "我从{speaker_education_institution}毕业带回来的文件袋又翻出来了，封口那条绳子还没断。"
+      }
+    },
+    {
+      "id": "rel_education_f06",
+      "split": "final",
+      "group": "education",
+      "field": "education_institution",
+      "setting": "两人讨论大学露天电影、校内旧书摊和目标毕业留影的共同细节，毕业完成由目标自述支持。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "大学露天电影那次坐到散场才发现鞋带踩了一晚，走起来差点把自己绊倒。",
+          "reply": "我笑了好久"
+        },
+        {
+          "voice": "source",
+          "text": "大学旧书摊摆到风大起来，最薄的几本差点飞走，收摊时才发现零钱装反了袋。",
+          "reply": "我压着那摞"
+        },
+        {
+          "voice": "target",
+          "text": "大学毕业拍照时站在台阶边，风把刘海吹得全竖起来，后来每次看都笑出声。",
+          "reply": "那张我拍的"
+        }
+      ],
+      "source_fact": {
+        "text": "从{speaker_education_institution}毕业留下的证书和照片，我分开装进了纸盒，找起来总算方便些。"
+      }
+    },
+    {
+      "id": "rel_work_p01",
+      "split": "pilot",
+      "group": "work",
+      "field": "employer",
+      "setting": "当前不同月份的月底单据衔接、单位设备互助与内部工作资料检查，角色和入职时间保持独立。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "月底要交的单据先核了一遍，剩下几张夹在办公桌边，今天走之前得再看一眼。",
+          "reply": "我接着核"
+        },
+        {
+          "voice": "source",
+          "text": "单位打印机又吃纸，折腾半天才拿出来，旁边急着用的人已经排了好几个。",
+          "reply": "我找维修去"
+        },
+        {
+          "voice": "target",
+          "text": "要用的工作资料已经放进内部目录，权限刚开好，明天忙之前再查一遍有没有漏。",
+          "reply": "我能打开"
+        }
+      ],
+      "source_fact": {
+        "text": "我现在在{speaker_employer}上班，常用的工作本快写满了，准备再买一本放桌上。"
+      }
+    },
+    {
+      "id": "rel_work_p02",
+      "split": "pilot",
+      "group": "work",
+      "field": "employer",
+      "setting": "两人分月在职工食堂、单位储物间及工作培训布置中互相帮忙，不预设相同岗位。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "午休到单位食堂才发现工牌还在桌上，端着盘子站了半天，又得回去跑一趟。",
+          "reply": "我给你拿"
+        },
+        {
+          "voice": "source",
+          "text": "单位储物间新到的纸箱挤在门边，得先挪开，里面那排柜子才能拉出来。",
+          "reply": "我来抬一边"
+        },
+        {
+          "voice": "target",
+          "text": "今天工作培训的椅子摆好了，最后一排留了过道，等人散了还得一起搬回去。",
+          "reply": "我收后面"
+        }
+      ],
+      "source_fact": {
+        "text": "在{speaker_employer}工作的日子里，包里常备的小本子最管用，零碎事情都先记上。"
+      }
+    },
+    {
+      "id": "rel_work_f01",
+      "split": "final",
+      "group": "work",
+      "field": "employer",
+      "setting": "数月内两人有单位例会记录核对、办公空间临时调整及内部领用协作，支持共同在职。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "单位例会后补了几处记录，各组那一页分开放了，等大家核完再装订到一起。",
+          "reply": "我那页看过"
+        },
+        {
+          "voice": "source",
+          "text": "办公区临时腾地方，下午要用的桌子得换个方向，走道总算不用侧着身过了。",
+          "reply": "我挪那两张"
+        },
+        {
+          "voice": "target",
+          "text": "单位这次领用的东西总算点完，少的那包记在纸上，等签完再把清单交回去。",
+          "reply": "我来补签"
+        }
+      ],
+      "source_fact": {
+        "text": "最近在{speaker_employer}上班，常把便条折进工作本，翻开一页总能掉出来几张。"
+      }
+    },
+    {
+      "id": "rel_work_f02",
+      "split": "final",
+      "group": "work",
+      "field": "employer",
+      "setting": "两人在工作内线转接、单位入口检修与工作材料归档方面持续合作，任务适配不同岗位。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "工作电话转了两回总算找到人，纸上记的事还没划完，先把容易忘的圈出来。",
+          "reply": "我接到了"
+        },
+        {
+          "voice": "source",
+          "text": "单位后门的锁修好了，带工具的人走前又试了几次，出入不用再绕正门。",
+          "reply": "我刚试过"
+        },
+        {
+          "voice": "target",
+          "text": "下班前把工作材料按月份装进柜子，留在桌面的几份还要签字，明早再交上去。",
+          "reply": "放我这边"
+        }
+      ],
+      "source_fact": {
+        "text": "我在{speaker_employer}这边上班，最近桌边添了个小盒子，终于不用到处找回形针了。"
+      }
+    },
+    {
+      "id": "rel_work_f03",
+      "split": "final",
+      "group": "work",
+      "field": "employer",
+      "setting": "双方跨月参与单位物品盘点、耗材签领以及工作证整理，不把职责或作息强制相同。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "单位盘东西盘到眼睛发花，先把自己这边的清单补齐，剩下几项还得再碰一下。",
+          "reply": "我去核那柜"
+        },
+        {
+          "voice": "source",
+          "text": "新一批办公耗材收到了，各处领完记得把签条放回盒子，空箱我先压平。",
+          "reply": "我签过了"
+        },
+        {
+          "voice": "target",
+          "text": "工作证的挂绳换了，旧夹子留下还能用，顺便把抽屉里混着的几张证件理清了。",
+          "reply": "我的在那叠"
+        }
+      ],
+      "source_fact": {
+        "text": "如今在{speaker_employer}工作，出门总要摸一下工牌有没有带，丢三落四的毛病得慢慢改。"
+      }
+    },
+    {
+      "id": "rel_work_f04",
+      "split": "final",
+      "group": "work",
+      "field": "employer",
+      "setting": "两人有多月内部文件送达、单位公告更新及会后整理等交接，来源另帖自述雇主。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "工作上要送的原件已经封好，封口前又数了一遍页码，等签收完才能松口气。",
+          "reply": "我来签收"
+        },
+        {
+          "voice": "source",
+          "text": "单位门口的公告换完了，旧纸背面还干净，裁小一点继续拿来记零碎的事。",
+          "reply": "给我留些"
+        },
+        {
+          "voice": "target",
+          "text": "工作会开完，把桌上的材料收齐才发现少了一页，椅子底下找遍了还没见着。",
+          "reply": "在我文件里"
+        }
+      ],
+      "source_fact": {
+        "text": "我目前在{speaker_employer}上班，工作包拉链修好以后，装资料总算不再往外掉了。"
+      }
+    },
+    {
+      "id": "rel_work_f05",
+      "split": "final",
+      "group": "work",
+      "field": "employer",
+      "setting": "双方在工作会场准备、内部资料传递和各自任务衔接中反复互动，不限定相同职业。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "今天单位开会要用的东西提前摆齐，水也添好了，临开场才想起还少几支笔。",
+          "reply": "我拿过去"
+        },
+        {
+          "voice": "source",
+          "text": "工作资料从头改了一遍，纸版先夹进公共柜子，要看的时候别把最外面那页弄掉。",
+          "reply": "我看完放回"
+        },
+        {
+          "voice": "target",
+          "text": "手头这部分工作终于做完，待接的几件写成便条压在本子下，省得当面又讲漏。",
+          "reply": "我接上了"
+        }
+      ],
+      "source_fact": {
+        "text": "在{speaker_employer}工作时总爱把桌面收干净再走，第二天打开本子，心里也清爽一点。"
+      }
+    },
+    {
+      "id": "rel_work_f06",
+      "split": "final",
+      "group": "work",
+      "field": "employer",
+      "setting": "两人跨月处理单位物资领取、茶水间设备和办公区域整理，形成日常工作联系。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "单位发的东西放到柜子里才发现少拿一份，登记表都快收走了，只好再跑过去。",
+          "reply": "我替你留了"
+        },
+        {
+          "voice": "source",
+          "text": "茶水间那只水壶清好了，接水时别把底下弄湿，擦桌面的布也顺手洗过了。",
+          "reply": "我换条干布"
+        },
+        {
+          "voice": "target",
+          "text": "工作区的资料先挪进柜子，检查结束再拿出来，桌边那箱还得找人帮我抬一下。",
+          "reply": "等我过去"
+        }
+      ],
+      "source_fact": {
+        "text": "我现在在{speaker_employer}工作，最近总算养成把明天要用的东西提前放进包里的习惯。"
+      }
+    },
+    {
+      "id": "rel_residence_p01",
+      "split": "pilot",
+      "group": "residence",
+      "field": "current_city",
+      "setting": "双方在普通工作周相互接买菜的袋子、帮找钥匙及代收家门附近包裹，往来分布于不同月份。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "下班买菜一不留神装了两大袋，走到楼下手指都勒红了，得先放地上歇一下。",
+          "reply": "我下去接"
+        },
+        {
+          "voice": "source",
+          "text": "早晨出门又没把钥匙装进包，回家站在门前才想起来，脑子还留在别的事上。",
+          "reply": "我给你送来"
+        },
+        {
+          "voice": "target",
+          "text": "晚上回家找了半天包裹，才发现自己看错了送达的门口，绕了一圈又回来了。",
+          "reply": "给你放门边"
+        }
+      ],
+      "source_fact": {
+        "text": "我现在住在{speaker_current_city}，下班回家喜欢绕一点路买菜，走熟了倒也不觉得远。"
+      }
+    },
+    {
+      "id": "rel_residence_p02",
+      "split": "pilot",
+      "group": "residence",
+      "field": "current_city",
+      "setting": "数月间两人相互分享家常饭、照看晾晒和借厨房调料，支持持续近距离生活但不指定住法。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "下班回家煮汤又放多了水，喝了两碗锅里还剩不少，今晚得找个大碗装起来。",
+          "reply": "我拿碗来"
+        },
+        {
+          "voice": "source",
+          "text": "早晨晒出去的被单忘了收，回来天都黑了，才想起晾绳上还挂着一大片。",
+          "reply": "替你收好了"
+        },
+        {
+          "voice": "target",
+          "text": "晚饭炒到一半才发现盐罐见底，只好关火翻柜子，里面倒是找出三包糖。",
+          "reply": "过来拿半包"
+        }
+      ],
+      "source_fact": {
+        "text": "现在在{speaker_current_city}生活，家里添了张小桌，晚上回来吃饭总算不用挪来挪去了。"
+      }
+    },
+    {
+      "id": "rel_residence_f01",
+      "split": "final",
+      "group": "residence",
+      "field": "current_city",
+      "setting": "不同月份里，两人有下班取伞、家门口换灯和递送家用地垫的短程往来。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "下班走到半路才想起伞落在门边，雨还没下大，趁这会儿赶紧回去拿。",
+          "reply": "给你挂外面"
+        },
+        {
+          "voice": "source",
+          "text": "家门口那盏灯终于换好了，站在梯子上拧了半天，下来才发现袖口全是灰。",
+          "reply": "我扶得稳吧"
+        },
+        {
+          "voice": "target",
+          "text": "家里新到的地垫摊开才知道买宽了，门边得剪掉一点，剪刀偏偏找不着了。",
+          "reply": "我送剪刀来"
+        }
+      ],
+      "source_fact": {
+        "text": "我目前住在{speaker_current_city}，平日回来总爱先开窗透透气，再慢慢收拾家里的东西。"
+      }
+    },
+    {
+      "id": "rel_residence_f02",
+      "split": "final",
+      "group": "residence",
+      "field": "current_city",
+      "setting": "两人在跨月日常中相互接蔬菜、关家中窗户和送借用充电器，保留各自居住安排。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "下班拎回来的菜有一袋放门边忘拿了，进厨房切完东西才发现少了晚饭要用的。",
+          "reply": "我替你拿上"
+        },
+        {
+          "voice": "source",
+          "text": "早上赶着出门，走远了才想起阳台窗没关，桌上刚好还摊着几张纸。",
+          "reply": "我过去关"
+        },
+        {
+          "voice": "target",
+          "text": "晚上回家手机快没电，才想起借走的充电器还没拿回来，先把亮度调到最低。",
+          "reply": "一会儿送来"
+        }
+      ],
+      "source_fact": {
+        "text": "在{speaker_current_city}住着，最喜欢晚上回家把窗帘拉开，坐在自己桌边安静吃点东西。"
+      }
+    },
+    {
+      "id": "rel_residence_f03",
+      "split": "final",
+      "group": "residence",
+      "field": "current_city",
+      "setting": "两人多月有取送家中快递、互分蒸食及下班接重物的接近生活轨迹。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "快递说送到了，回家门边找一圈却没看见，刚想再打电话，才看清写错了楼层。",
+          "reply": "在我门口"
+        },
+        {
+          "voice": "source",
+          "text": "晚上在家蒸的馒头有点多，笼屉都快摆不下，刚揭盖的时候倒是挺香。",
+          "reply": "我来拿两个"
+        },
+        {
+          "voice": "target",
+          "text": "下班顺便买米，提到楼下才觉得这袋真不轻，放在台阶上缓一缓再往上走。",
+          "reply": "我下来接"
+        }
+      ],
+      "source_fact": {
+        "text": "我如今在{speaker_current_city}住，厨房慢慢添了些顺手的东西，下班回来也愿意自己弄饭。"
+      }
+    },
+    {
+      "id": "rel_residence_f04",
+      "split": "final",
+      "group": "residence",
+      "field": "current_city",
+      "setting": "跨月出现家门外照看植物、绕行住处附近施工路和留晚饭等互助，属于日常生活而非短途借住。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "早上把家里的花盆挪到门边晒一晒，下班回来才发现有两盆还搁在外面。",
+          "reply": "我给你搬进"
+        },
+        {
+          "voice": "source",
+          "text": "住处旁边那条小路开始铺地砖，拎菜回来绕了一小段，旧鞋底也沾了不少灰。",
+          "reply": "我绕左边走"
+        },
+        {
+          "voice": "target",
+          "text": "晚上回来开冰箱才想起没买菜，饭已经煮上了，正对着那半根葱发愁。",
+          "reply": "过来盛一碗"
+        }
+      ],
+      "source_fact": {
+        "text": "现在住在{speaker_current_city}，日子过熟以后，常去买菜的摊子和回家的路都很顺手。"
+      }
+    },
+    {
+      "id": "rel_residence_f05",
+      "split": "final",
+      "group": "residence",
+      "field": "current_city",
+      "setting": "数月里相互帮忙处理家中漏水、取包裹和临时借用清洁物件，关系不指定亲属或合租。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "下班回家听见厨房滴水，弯腰看了半天才找到漏的地方，先把地上的水擦掉。",
+          "reply": "我去关阀门"
+        },
+        {
+          "voice": "source",
+          "text": "回家才发现门口留了两件包裹，其中一件拿反了，吃完饭得再走一趟送回去。",
+          "reply": "我顺路来取"
+        },
+        {
+          "voice": "target",
+          "text": "家里柜门上的旧贴纸撕了一半，留下那层胶怎么擦都黏，抹布也快折腾坏了。",
+          "reply": "我送点油来"
+        }
+      ],
+      "source_fact": {
+        "text": "我住在{speaker_current_city}，平常下班回到家就想把鞋换掉，泡杯水坐一会儿再做饭。"
+      }
+    },
+    {
+      "id": "rel_residence_f06",
+      "split": "final",
+      "group": "residence",
+      "field": "current_city",
+      "setting": "两人反复出现家庭清洗、晚饭互助和下班带水果的近距离往来，活动横跨不同月份。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "下班回来拆了家里的窗纱，水盆太小冲不开，折腾半天只洗干净最外面那块。",
+          "reply": "我拿软管来"
+        },
+        {
+          "voice": "source",
+          "text": "晚上忙完回到家才想起锅还是空的，打开柜子找了半天，面条也只剩一小把。",
+          "reply": "汤给你热着"
+        },
+        {
+          "voice": "target",
+          "text": "下班买的西瓜先放在门边，洗完手出来才发现忘记拿进屋，今晚脑子真不够用。",
+          "reply": "替你放凉处"
+        }
+      ],
+      "source_fact": {
+        "text": "我眼下在{speaker_current_city}生活，家里常用的东西一点点摆顺了，回来关上门就觉得踏实。"
+      }
+    },
+    {
+      "id": "rel_routines_p01",
+      "split": "pilot",
+      "group": "routines",
+      "field": "sport_hobby",
+      "setting": "两人跨月反复共同练习，目标叙述体力变化及拉伸，运动名称只由来源独立自述。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "每周还是得抽空动一动，这回练到后半段总算没想偷懒，回家一口气喝了两杯水。",
+          "reply": "后面稳多了"
+        },
+        {
+          "voice": "source",
+          "text": "练完坐着歇了半天，起来才发现腿有点沉，回去前还是慢慢把拉伸做完。",
+          "reply": "我还在拉伸"
+        },
+        {
+          "voice": "target",
+          "text": "这次照常出门练，起初没进入状态，后来顺了就舍不得停，回家才发现有点累。",
+          "reply": "下回别加量"
+        }
+      ],
+      "source_fact": {
+        "text": "我最近{speaker_sport_hobby}练得挺勤，每回结束都想先坐一会儿，再慢慢回家找东西吃。"
+      }
+    },
+    {
+      "id": "rel_routines_p02",
+      "split": "pilot",
+      "group": "routines",
+      "field": "sport_hobby",
+      "setting": "持续共同活动中的热身、补水和练后疲劳，三次目标或来源记录配合相互回应。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "又到了动一动的时候，今天热身做得慢，正式练起来反倒顺一些，回来肩背也没那么紧。",
+          "reply": "我热了两遍"
+        },
+        {
+          "voice": "source",
+          "text": "练到一半想喝水，才发现杯子忘在换衣服的地方，只好再折回去找了一遍。",
+          "reply": "我还帮你找"
+        },
+        {
+          "voice": "target",
+          "text": "这阵子照旧隔几天去练，今天结束时腿有点发软，坐了一会儿才慢慢走回去。",
+          "reply": "我也没缓过"
+        }
+      ],
+      "source_fact": {
+        "text": "我平常常练{speaker_sport_hobby}，空出一段时间就想去，回来吃顿热饭总觉得格外舒服。"
+      }
+    },
+    {
+      "id": "rel_routines_f01",
+      "split": "final",
+      "group": "routines",
+      "field": "sport_hobby",
+      "setting": "两人将运动作为持续生活安排，在工作后放松、控制练习节奏及补做拉伸方面互动。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "事情忙完还是去练了一会儿，开始满脑子杂事，动起来之后倒只顾着把气喘匀。",
+          "reply": "后面跟上了"
+        },
+        {
+          "voice": "source",
+          "text": "今天没急着加量，先把节奏放慢，练到最后还有点余力，感觉这样也挺舒服。",
+          "reply": "我按这个来"
+        },
+        {
+          "voice": "target",
+          "text": "照常练完才想起来拉伸不能省，已经穿好外套又脱下来，回家后腿果然轻松些。",
+          "reply": "我也补拉了"
+        }
+      ],
+      "source_fact": {
+        "text": "{speaker_sport_hobby}我一直没停，隔几天总会练一回，忙完还能动一动，心里也舒坦些。"
+      }
+    },
+    {
+      "id": "rel_routines_f02",
+      "split": "final",
+      "group": "routines",
+      "field": "sport_hobby",
+      "setting": "跨月共同运动时带错毛巾、休息补水与整理衣物的小事，双方都表达在场练习经历。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "去练之前翻包才发现毛巾没装，临时回家取了一趟，到地方先歇口气再跟上。",
+          "reply": "给你留时间"
+        },
+        {
+          "voice": "source",
+          "text": "练到中途坐下喝水，聊着聊着休息太久，再站起来居然有点不想继续了。",
+          "reply": "还得我拉你"
+        },
+        {
+          "voice": "target",
+          "text": "今天又练得挺尽兴，收衣服时才发现袜子拿反，找了一圈，最后躲在包底。",
+          "reply": "我还帮你找"
+        }
+      ],
+      "source_fact": {
+        "text": "这阵子我常练{speaker_sport_hobby}，运动包一直放在门边，出发前再检查一遍有没有少东西。"
+      }
+    },
+    {
+      "id": "rel_routines_f03",
+      "split": "final",
+      "group": "routines",
+      "field": "sport_hobby",
+      "setting": "目标和来源持续共同训练，通过体能分配、补水和归途反应呈现多次参与，兼容六种运动。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "隔了几天又去练，前面兴奋过头用了太多力，后面只好放慢，得学着留点余地。",
+          "reply": "后面我也慢"
+        },
+        {
+          "voice": "source",
+          "text": "今天练到口渴才想起带的水不够，歇着的时候补了一杯，继续动起来才舒服些。",
+          "reply": "我的还有点"
+        },
+        {
+          "voice": "target",
+          "text": "最近还是照常去练，今天结束得从容些，回家路上居然还有精神绕去买晚饭。",
+          "reply": "下回也这样"
+        }
+      ],
+      "source_fact": {
+        "text": "我平常喜欢{speaker_sport_hobby}，每周都会抽时间练，结束后慢慢走一段，刚好把气缓过来。"
+      }
+    },
+    {
+      "id": "rel_routines_f04",
+      "split": "final",
+      "group": "routines",
+      "field": "sport_hobby",
+      "setting": "两人在数月间反复约练并注意热身、恢复和收尾，目标有直接身体活动记录。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "这回去练先把关节活动开，起初还有点僵，动过一阵子才渐渐顺起来。",
+          "reply": "我也热开了"
+        },
+        {
+          "voice": "source",
+          "text": "练完手边那杯水都喝光了，站着聊了会儿才回去，外套搭在胳膊上差点忘拿。",
+          "reply": "我差点拿走"
+        },
+        {
+          "voice": "target",
+          "text": "又照常出门动了一回，收尾时没舍得拖太久，留点力气回家洗衣服，明早还能精神点。",
+          "reply": "下回继续"
+        }
+      ],
+      "source_fact": {
+        "text": "我给{speaker_sport_hobby}留着规律的练习时间，哪怕忙一点，也尽量去动一动，回来再慢慢收拾。"
+      }
+    },
+    {
+      "id": "rel_routines_f05",
+      "split": "final",
+      "group": "routines",
+      "field": "sport_hobby",
+      "setting": "共同运动持续数月，目标练习后总结强度与体能，来源互动包括同场休息及下次约练。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "这阵子练得比较稳，今天没盯着时长，身体动开就慢慢加一点，结束时还不算太累。",
+          "reply": "比前回轻松"
+        },
+        {
+          "voice": "source",
+          "text": "出门练之前还犯懒，到了地方动一动又不想停，最后还是坐下来歇会儿才收东西。",
+          "reply": "我也歇一下"
+        },
+        {
+          "voice": "target",
+          "text": "平常那点练习一直没断，今天结束后背着包站了一会儿，等呼吸顺了再往回走。",
+          "reply": "等我一道"
+        }
+      ],
+      "source_fact": {
+        "text": "只要时间排得开，我就会去练{speaker_sport_hobby}，最近一直保持着，包里的备用衣服也换得勤。"
+      }
+    },
+    {
+      "id": "rel_routines_f06",
+      "split": "final",
+      "group": "routines",
+      "field": "sport_hobby",
+      "setting": "两人持续参与同一运动，三次分月互动涉及放慢热身、提前准备和练后休息，不泄露运动器材。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "今天又去练了，开头没着急，慢慢找到状态后越动越顺，回家觉得这一趟没白跑。",
+          "reply": "下次也慢点"
+        },
+        {
+          "voice": "source",
+          "text": "练之前把要用的东西理了一遍，总算没少带，结束以后反而花半天找自己的外套。",
+          "reply": "我拿错了"
+        },
+        {
+          "voice": "target",
+          "text": "照旧练完回来，坐下才觉出腿酸，先喝点水缓一缓，衣服晚些再洗也来得及。",
+          "reply": "我也坐会儿"
+        }
+      ],
+      "source_fact": {
+        "text": "我这段时间隔几天就练一次{speaker_sport_hobby}，回来洗好衣服收进包，下一回出门也省事。"
+      }
+    },
+    {
+      "id": "rel_experiences_p01",
+      "split": "pilot",
+      "group": "experiences",
+      "field": "visited_city",
+      "setting": "旅行前分配行李用品，途中车厢里互相照应，返程后核对住宿费用；来源随后独立回忆目的地。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "明天出发，几天要穿的衣服收好了，箱子还是有点重，充电的东西最后再塞。",
+          "reply": "充电器我带"
+        },
+        {
+          "voice": "source",
+          "text": "坐在车上才发现靠窗一直晒，拉上帘子又有点闷，水快喝完了还没到下一站。",
+          "reply": "换我这边"
+        },
+        {
+          "voice": "target",
+          "text": "回来把这趟住宿的费用对完，零碎几笔也补进去了，收好箱子才觉得旅行结束了。",
+          "reply": "那笔收到了"
+        }
+      ],
+      "source_fact": {
+        "text": "我去{speaker_visited_city}旅行时拍的照片终于理顺了，挑出几张存好，其他的也先不删。"
+      }
+    },
+    {
+      "id": "rel_experiences_p02",
+      "split": "pilot",
+      "group": "experiences",
+      "field": "visited_city",
+      "setting": "目标出发前准备衣物，途中共同赶车取早餐，归来后交换缺失照片，持续支持共同出行。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "出发前把衣服重新叠了一遍，薄外套放在最上面，明早拿起包就能走。",
+          "reply": "我来敲门"
+        },
+        {
+          "voice": "source",
+          "text": "出门赶车还惦记买早饭，拿了两份才发现手不够，票又塞在最难翻的夹层里。",
+          "reply": "票我拿着"
+        },
+        {
+          "voice": "target",
+          "text": "这趟回来整理照片才发现少存了一段，行李都收好了，倒又惦记起路上的小事。",
+          "reply": "那段我发你"
+        }
+      ],
+      "source_fact": {
+        "text": "去{speaker_visited_city}玩的那趟，我带回的小票还在包里，翻到几张就想起当时走过的路。"
+      }
+    },
+    {
+      "id": "rel_experiences_f01",
+      "split": "final",
+      "group": "experiences",
+      "field": "visited_city",
+      "setting": "旅行前整理票与行李，途中两人遇雨共用伞及拿包，返程发现物品混放，三个时间段对应同次出行。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "明天出去走几天，车票和要带的东西都核过了，背包上面的口袋终于没塞满。",
+          "reply": "伞放我包里"
+        },
+        {
+          "voice": "source",
+          "text": "走着走着下起雨，边上又没地方躲，包抱在胸前，袖子还是湿了一大片。",
+          "reply": "伞往我这偏"
+        },
+        {
+          "voice": "target",
+          "text": "回家收拾旅行的包才发现小袋子少了一个，里面没贵重东西，就是翻遍也没找到。",
+          "reply": "在我包侧面"
+        }
+      ],
+      "source_fact": {
+        "text": "我在{speaker_visited_city}玩的时候走了不少路，回来看照片，最喜欢的还是随手拍下的几张。"
+      }
+    },
+    {
+      "id": "rel_experiences_f02",
+      "split": "final",
+      "group": "experiences",
+      "field": "visited_city",
+      "setting": "出发前分配驾驶所需杂物，途中休息时互相接手，归来核对花费，体现同车旅行。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "明天开车出去几天，后备箱腾好了，路上要喝的水另装一袋，拿起来方便。",
+          "reply": "我带充电线"
+        },
+        {
+          "voice": "source",
+          "text": "路上停下来歇了一会儿，喝点水活动肩膀，后座的包倒了，得先重新摆好再走。",
+          "reply": "后面我来开"
+        },
+        {
+          "voice": "target",
+          "text": "回家把这趟加油和停车的小票理了理，合在一起算清楚，车里的零食袋也收掉了。",
+          "reply": "我转过去了"
+        }
+      ],
+      "source_fact": {
+        "text": "去{speaker_visited_city}那次旅行留下的照片，我挑了几张洗出来，放在桌边看着还挺开心。"
+      }
+    },
+    {
+      "id": "rel_experiences_f03",
+      "split": "final",
+      "group": "experiences",
+      "field": "visited_city",
+      "setting": "旅行前打包轻便行李，途中共同辨认路线和搭车，归来归还代放的物件，形成共同参与证据。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "明天出门想少带点东西，衣服卷好了塞进背包，洗漱袋再薄一点就能合上。",
+          "reply": "药膏放我这"
+        },
+        {
+          "voice": "source",
+          "text": "在陌生街口看了半天方向，差点坐反一辆车，幸好绕回来时车还没开走。",
+          "reply": "我喊住的"
+        },
+        {
+          "voice": "target",
+          "text": "旅行回来把借放的东西各自理了一遍，袋子里还多出一把梳子，得找机会送回去。",
+          "reply": "那把是我的"
+        }
+      ],
+      "source_fact": {
+        "text": "我去过{speaker_visited_city}旅行，回来还留着路上拿的小地图，摊开又能想起拐错的几个弯。"
+      }
+    },
+    {
+      "id": "rel_experiences_f04",
+      "split": "final",
+      "group": "experiences",
+      "field": "visited_city",
+      "setting": "出发前确认住处与行李，旅行中共同安顿房间和买饭，回来分摊费用，不写固定日期依赖。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "明天出去住几晚，订房的消息存好了，外套和洗漱袋也收齐，就差把窗户关好。",
+          "reply": "地址我存了"
+        },
+        {
+          "voice": "source",
+          "text": "走了一阵才找到住的地方，放下包就想去买饭，房门刚关又发现卡没拿。",
+          "reply": "我给你开"
+        },
+        {
+          "voice": "target",
+          "text": "回家后把这趟吃饭的小账对了一遍，有一笔多记了，改好再把零头补过去。",
+          "reply": "不用找零了"
+        }
+      ],
+      "source_fact": {
+        "text": "在{speaker_visited_city}旅行那几天，我拍了不少吃饭走路的小片段，回来慢慢整理也挺有意思。"
+      }
+    },
+    {
+      "id": "rel_experiences_f05",
+      "split": "final",
+      "group": "experiences",
+      "field": "visited_city",
+      "setting": "目标准备出行背包，途中共同找落脚处买点心，返程后整理分装物品，来源独立回忆目的地。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "出发前终于把背包拉上了，路上用的纸巾放外袋，明天赶车不用再到处翻。",
+          "reply": "早点来叫我"
+        },
+        {
+          "voice": "source",
+          "text": "在外面走累了找个地方坐，买来的点心还没拆开，手里那杯水又差点碰倒。",
+          "reply": "袋子我拿着"
+        },
+        {
+          "voice": "target",
+          "text": "这趟回来把带的点心分好，多出来的那包先留着，行李箱擦干净就能收上去了。",
+          "reply": "我晚点来拿"
+        }
+      ],
+      "source_fact": {
+        "text": "我去{speaker_visited_city}游玩带回来的小册子还留着，翻开看一眼，就想起那几天到处走的日子。"
+      }
+    },
+    {
+      "id": "rel_experiences_f06",
+      "split": "final",
+      "group": "experiences",
+      "field": "visited_city",
+      "setting": "旅行前分配摄影用品，途中轮流背包并共同走动，返程交换照片；地点由来源稍后自述。",
+      "episodes": [
+        {
+          "voice": "target",
+          "text": "明天出门的衣服收好，相机卡也清空了，怕路上乱塞东西，留了半个包的空位。",
+          "reply": "备用电我带"
+        },
+        {
+          "voice": "source",
+          "text": "一路走着拍着，背包越背越觉得沉，坐下来歇一会儿，肩膀终于能松口气。",
+          "reply": "后面我来背"
+        },
+        {
+          "voice": "target",
+          "text": "旅行回来的照片已经分好两份，挑糊片挑得眼花，最想留的那几张倒都清楚。",
+          "reply": "侧脸那张呢"
+        }
+      ],
+      "source_fact": {
+        "text": "我去{speaker_visited_city}旅行拍的照片还在慢慢挑，有些构图歪了，留着看也能想起路上的心情。"
+      }
+    }
+  ]
+}

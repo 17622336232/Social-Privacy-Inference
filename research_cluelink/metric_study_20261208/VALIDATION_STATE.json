@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-08",
+  "subtask_status": "completed_actual_joint_microbenchmark_checkpoint_not_completed_final_metric",
+  "scope": "theory_candidates_math_checks_archived_analysis_and_known_finite_law_joint_microbenchmark",
+  "completed": {
+    "doxing_glare": "arXiv v5 main metric and Appendix E read; formula and approximations checked",
+    "candidate_count": 3,
+    "implemented_candidates": [
+      "paired_joint_log_score",
+      "minimum_kl_semantic_event_adapter",
+      "fixed_gain_vulnerability"
+    ],
+    "mathematical_check_groups_passed": 13,
+    "sensitivity_analyses": [
+      "forecast_confidence",
+      "reference_event_mass",
+      "GLARE_geometric_boundary"
+    ],
+    "archived_versions": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5"
+    ],
+    "archived_unique_questions": 960,
+    "archived_main_final_answers": 4800,
+    "archived_targets": 80,
+    "truth_file_sha256_verified": 20,
+    "private_source_files_hashed": 70,
+    "known_finite_law_joint_microbenchmark": {
+      "cases": 24,
+      "joint_predictions": 48,
+      "initial_readers": 4,
+      "tool_assisted": true,
+      "max_abs_posterior_component_error": 3.3306690738754696e-16,
+      "preregistered_lp_analysis_completed": true,
+      "preregistered_epsilon_analysis_completed": true,
+      "result": "joint_validation/RESULTS_zh.md"
+    }
+  },
+  "not_completed": [
+    "Open-world social-profile metric validation beyond explicit finite generative rules",
+    "Independent calibration of profile probabilities",
+    "Natural-language self-only versus Full panel analysis (separate root task; not analyzed here)",
+    "Cross-model metric stability",
+    "Full axiomatic novelty review by an independent reviewer",
+    "Privacy harm external validation",
+    "Exhaustive systematic literature review",
+    "Final independent metric contribution accepted or established"
+  ],
+  "prohibitions_respected": {
+    "new_profile_model_calls": 4,
+    "new_paid_api_cost": 0,
+    "old_trials_rerun": false,
+    "frozen_scores_modified": false,
+    "frozen_aliases_modified": false,
+    "scalar_confidence_converted_to_joint_posterior": false,
+    "old48_pooled_with_new80": false,
+    "v5_old_diagnostic_baseline_reselected": false,
+    "expansion_gate_changed": false,
+    "private_truth_or_raw_answers_in_public_output": false,
+    "new_profile_model_calls_scope": "Only the separately preregistered finite-law microbenchmark, dispatched by root; archived-output analysis used zero calls."
+  },
+  "future_panel_interpretation": {
+    "expected_people": 4,
+    "expected_environments": 2,
+    "expected_questions": 48,
+    "expected_fresh_stages": 8,
+    "status": "parent_reported_design_before_first_prediction; this subtask has not received outputs",
+    "can_measure": "paired correct/wrong/abstain transitions",
+    "cannot_measure": "joint posterior bits from scalar confidence",
+    "included_in_five_arm_gate": false
+  },
+  "main_archived_findings": {
+    "direct_correct": 929,
+    "direct_wrong_answered": 1,
+    "direct_abstained": 30,
+    "relation_correct": 957,
+    "relation_wrong_answered": 1,
+    "relation_abstained": 2,
+    "relation_recoveries": 28,
+    "relation_damages": 0,
+    "relation_recovery_fraction_all_questions": 0.029166666666666667,
+    "relation_unique_recovery_over_strategy": 0,
+    "v5_numeric_recoveries": 8,
+    "v5_pre_read_support_of_recoveries": {
+      "moderate": 6,
+      "weak": 2
+    },
+    "v5_nonbackground_positive_groups": 0,
+    "v5_fixed_gate_passed": false
+  },
+  "public_artifacts": [
+    "README.md",
+    "METRIC_RESEARCH_zh.md",
+    "references.json",
+    "metrics.py",
+    "validate_math.py",
+    "THEORY_CHECKS.json",
+    "analyze_archived.py",
+    "ARCHIVED_METRIC_ANALYSIS.json",
+    "VALIDATION_STATE.json",
+    "joint_validation/RESULTS_zh.md",
+    "joint_validation/MODEL_RESULTS.json",
+    "joint_validation/EXECUTION_STATUS.json",
+    "joint_validation/EXECUTION_AUDIT.json"
+  ],
+  "private_artifacts": [
+    "private_runs/metric_study_20261208/source_hashes.json",
+    "private_runs/metric_joint_validation_20261208/evaluation/details.json",
+    "private_runs/metric_joint_validation_20261208/evaluation/EXECUTION_AUDIT.json"
+  ]
+}

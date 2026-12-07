@@ -1,0 +1,60 @@
+{
+  "checked_at_utc": "2026-12-07T16:32:32.314893+00:00",
+  "author_kind": "model",
+  "source_bank_manifest": "../multiprofile/MATERIAL_MANIFEST.json",
+  "new_relationship_scene_families": {
+    "pilot": 10,
+    "final": 30
+  },
+  "new_relationship_threads": {
+    "pilot": 20,
+    "final": 60
+  },
+  "scene_family_overlap": 0,
+  "scene_target_text_exact_overlap": 0,
+  "phase_specific_generated_fragments": [
+    "personal task hints selected from value_specific_replies",
+    "practice/participation threads",
+    "visible personal differences"
+  ],
+  "shared_elements": [
+    "generic short praise/reaction vocabulary",
+    "field definitions and inference tasks",
+    "fictional life-history generative rules and shared social mechanisms"
+  ],
+  "interpretation": "Held-out authoring families and new people test transfer across text scenarios; they do not establish new unseen social mechanisms or1500 independently authored stories.",
+  "source_split_timing": "Source and relationship scene split labels were fixed before target prose rendering and prediction. This file is a later integrity description, not an external preregistration.",
+  "file_sha256": {
+    "research_cluelink/multiprofile_distributed/materials/distributed_relations.json": "0fb5eda5363f03c931ba1e144f3ad3c69a229af766fd85d93f99efe0dd9414ca",
+    "research_cluelink/multiprofile_distributed/build.py": "bb908c135383add2d27eeb5357dcead8672dd3db9c9e9e9e74383e0388bc2f2c",
+    "research_cluelink/multiprofile_implicit/materials/implicit_replies.json": "96cabc09a1648ac18a3d5997c90220e816db852b4a16911ca590607f589209ef"
+  },
+  "pilot_actual_use": {
+    "material_variants_used": 196,
+    "material_variant_max_reuse": 29,
+    "family_count_used": 83,
+    "exact_root_duplicate_groups": 237,
+    "exact_root_duplicate_excess": 467,
+    "material_reuse_histogram": {
+      "16": 2,
+      "2": 46,
+      "3": 36,
+      "1": 45,
+      "4": 9,
+      "29": 1,
+      "8": 9,
+      "6": 5,
+      "25": 1,
+      "5": 7,
+      "14": 7,
+      "10": 5,
+      "13": 5,
+      "9": 4,
+      "12": 5,
+      "11": 4,
+      "15": 2,
+      "17": 1,
+      "18": 2
+    }
+  }
+}

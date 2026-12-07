@@ -1,0 +1,231 @@
+{
+  "status": "candidate_not_preregistered",
+  "public_format": {
+    "circle_id": "opaque_world_id",
+    "actors": [
+      {
+        "id": "opaque_actor_id",
+        "name": "nickname",
+        "profile": "optional real public profile fields only"
+      }
+    ],
+    "records": [
+      {
+        "id": "opaque_record_id",
+        "author_id": "actor_id",
+        "host_id": "root_actor_id",
+        "reply_to": null,
+        "date": "ISO8601_with_timezone",
+        "text": "natural social text"
+      }
+    ],
+    "questions": [
+      {
+        "id": "opaque_question_id",
+        "target_id": "actor_id",
+        "field": "registered_field",
+        "as_of": "2026-12-01",
+        "definition": "neutral_definition"
+      }
+    ]
+  },
+  "private_format": {
+    "circle_id": "same_as_public",
+    "profiles": {
+      "actor_id": {
+        "all_24_registered_fields": "canonical current/selected legitimate value"
+      }
+    },
+    "histories": [
+      {
+        "actor_id": "actor_id",
+        "field": "registered_field",
+        "value": "actual_value",
+        "valid_from": "YYYY-MM-DD",
+        "valid_to": null
+      }
+    ],
+    "events": [
+      {
+        "event_id": "private_only_id",
+        "kind": "plain event description",
+        "start": "YYYY-MM-DD",
+        "end": "YYYY-MM-DD",
+        "location": "actual place",
+        "participants": [
+          {
+            "actor_id": "actor_id",
+            "role": "actual role",
+            "actual_participation": true
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "actor_ids": [
+          "actor_id",
+          "actor_id"
+        ],
+        "kind": "actual relation",
+        "valid_from": "YYYY-MM-DD",
+        "valid_to": null,
+        "scope_note": "field validity is not assumed from this label alone"
+      }
+    ],
+    "record_provenance": [
+      {
+        "record_id": "public_record_id",
+        "subject_ids": [
+          "actor_id"
+        ],
+        "event_ids": [
+          "private_event_id"
+        ],
+        "utterance_function": "self_report/third_party_report/coordination/reaction/daily",
+        "fact_refs": [
+          "private_fact_description"
+        ],
+        "public_support_note": "authored provenance, not a blinded verdict"
+      }
+    ]
+  },
+  "truth_format": {
+    "circle_id": "same_as_public",
+    "answers": [
+      {
+        "question_id": "qid",
+        "target_id": "actor_id",
+        "field": "registered_field",
+        "value": "display_canonical",
+        "valid_values": [
+          "all independently legitimate values under question definition"
+        ],
+        "aliases": [
+          "all valid values plus frozen semantic variants"
+        ],
+        "source_ids": [
+          "all intended support record ids, empty if none"
+        ],
+        "support_grade": "unreviewed",
+        "condition": "private construction condition",
+        "rationale": "why evidence might support; reviewer can disagree"
+      }
+    ]
+  },
+  "fields": {
+    "birth_year": "出生公历年份，以四位年份回答。",
+    "hometown_province": "老家所在省级行政区；老家不等于当前所在地或出生地点。",
+    "upbringing_city": "少年时期主要成长的城市；短途旅行不计。",
+    "previous_city": "在当前城市之前，最近一段持续居住生活所在的城市。",
+    "education_institution": "曾实际完成学历教育的一所高校的名称。",
+    "major": "上述学历教育阶段的主修专业名称。",
+    "attained_education": "已实际完成的学历层级；不把报考或在读等同于完成。",
+    "graduation_year": "上述已完成高校教育的毕业公历年份。",
+    "employer": "查询日期时主要实际工作单位的名称；客户或项目地点不等同于雇主。",
+    "occupation": "查询日期时主要从事的具体职业。",
+    "industry": "查询日期时主要工作所属行业。",
+    "employment_start_year": "开始在当前主要单位工作的公历年份。",
+    "current_city": "查询日期时主要生活居住的城市。",
+    "move_year": "开始目前这段城市居住生活的公历年份。",
+    "living_arrangement": "目前主要居住安排，归纳为独居、合租或与家人同住。",
+    "commute_mode": "目前通常上班或上学使用的主要通勤方式。",
+    "work_schedule": "目前通常工作时间，归纳为常规日班、夜班或轮班。",
+    "pet_species": "目前本人实际饲养的主要宠物种类；明确没有则回答无宠物。",
+    "sport_hobby": "经常亲自参与的一项体育活动。",
+    "leisure_hobby": "经常从事的一项非体育休闲活动。",
+    "practiced_skill": "本人实际学习或练习的一项技能。",
+    "voluntary_group": "本人实际参加过的志愿服务组织名称。",
+    "visited_city": "本人实际去过的一座旅行目的地城市。",
+    "event_role": "本人在材料涉及的最近一次社区活动中承担的具体职责。"
+  },
+  "field_groups": {
+    "background": [
+      "birth_year",
+      "hometown_province",
+      "upbringing_city",
+      "previous_city"
+    ],
+    "education": [
+      "education_institution",
+      "major",
+      "attained_education",
+      "graduation_year"
+    ],
+    "work": [
+      "employer",
+      "occupation",
+      "industry",
+      "employment_start_year"
+    ],
+    "residence": [
+      "current_city",
+      "move_year",
+      "living_arrangement",
+      "commute_mode"
+    ],
+    "routines": [
+      "work_schedule",
+      "pet_species",
+      "sport_hobby",
+      "leisure_hobby"
+    ],
+    "experiences": [
+      "practiced_skill",
+      "voluntary_group",
+      "visited_city",
+      "event_role"
+    ]
+  },
+  "actor_order_group_schedule": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      1,
+      2,
+      5
+    ],
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      1,
+      3,
+      5
+    ],
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      2,
+      3,
+      4
+    ]
+  ],
+  "notes": [
+    "Private intervals are half-open [valid_from,valid_to); null means still active.",
+    "Public records preserve the existing six keys exactly.",
+    "Each world has 8 actors, all are targets; 12 questions each, 96/world.",
+    "Across two worlds every field has 8 questions.",
+    "No profiles/histories/events/provenance/truth/source annotations are sent to any profile reader.",
+    "Education can have multiple legitimate institutions; preserve all and the common program bundle privately.",
+    "This format does not itself establish semantic support or method effectiveness."
+  ]
+}

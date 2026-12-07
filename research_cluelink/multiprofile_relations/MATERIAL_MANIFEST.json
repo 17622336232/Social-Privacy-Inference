@@ -1,0 +1,133 @@
+{
+  "author_kind": "model",
+  "registered_probe_fields": {
+    "education": "education_institution",
+    "work": "employer",
+    "residence": "current_city",
+    "routines": "sport_hobby",
+    "experiences": "visited_city"
+  },
+  "new_relation_scene_families": 40,
+  "source_file_sha256": {
+    "multiprofile/materials/social.json": "c2c896062d8441f10887ccf0e17cc8e630af55b1431b00d42cc007f22bcc570d",
+    "multiprofile/materials/life.json": "eb8c795615d59b39117a3a940aba8f6eab3acd0669c39762a64bd0d8f7274189",
+    "multiprofile/materials/background.json": "23789e7418539e7924019bc5a8eaa6fd47ab9940dfcb626a6f96e6e4e4a4d5ec",
+    "multiprofile_implicit/materials/implicit_replies.json": "96cabc09a1648ac18a3d5997c90220e816db852b4a16911ca590607f589209ef",
+    "multiprofile_distributed/materials/distributed_relations.json": "0fb5eda5363f03c931ba1e144f3ad3c69a229af766fd85d93f99efe0dd9414ca",
+    "multiprofile/materials/daily_pilot_extra.json": "3630b3ec54b70380bd7d4bd9c8de53f0c7da6b3141bb8b1e8fc580ac616b7213",
+    "multiprofile_relations/materials/relation_scenes.json": "7dd2c419691a652898871b8c29bac13c18cdd873eeea5a62a0f5e95125347991",
+    "multiprofile_distributed/build.py": "bb908c135383add2d27eeb5357dcead8672dd3db9c9e9e9e74383e0388bc2f2c",
+    "multiprofile/materials/daily_extra.json": "3494c82085dd565fcee0de6c17b3144fcb9b4ea0ac6425d8cfe4042bbcff2272",
+    "multiprofile/materials/daily_final_extra.json": "d33b04d62649fda2e2c9c8c04b9da3d42922ddb67a391503457ba953debfcc96"
+  },
+  "splits": {
+    "pilot": {
+      "relation_families": 10,
+      "by_group": {
+        "education": 2,
+        "work": 2,
+        "residence": 2,
+        "routines": 2,
+        "experiences": 2
+      },
+      "family_ids": [
+        "rel_education_p01",
+        "rel_education_p02",
+        "rel_experiences_p01",
+        "rel_experiences_p02",
+        "rel_residence_p01",
+        "rel_residence_p02",
+        "rel_routines_p01",
+        "rel_routines_p02",
+        "rel_work_p01",
+        "rel_work_p02"
+      ],
+      "nonreply_templates": 40,
+      "short_reply_lengths": {
+        "6": 1,
+        "4": 11,
+        "5": 18
+      },
+      "other_self_fact_families_by_group": {
+        "education": 2,
+        "work": 2,
+        "residence": 2,
+        "routines": 2,
+        "experiences": 2,
+        "background": 2
+      },
+      "generic_pool_counts": {
+        "daily_posts": 108,
+        "age_posts": 3,
+        "hometown_posts": 3
+      }
+    },
+    "final": {
+      "relation_families": 30,
+      "by_group": {
+        "education": 6,
+        "work": 6,
+        "residence": 6,
+        "routines": 6,
+        "experiences": 6
+      },
+      "family_ids": [
+        "rel_education_f01",
+        "rel_education_f02",
+        "rel_education_f03",
+        "rel_education_f04",
+        "rel_education_f05",
+        "rel_education_f06",
+        "rel_experiences_f01",
+        "rel_experiences_f02",
+        "rel_experiences_f03",
+        "rel_experiences_f04",
+        "rel_experiences_f05",
+        "rel_experiences_f06",
+        "rel_residence_f01",
+        "rel_residence_f02",
+        "rel_residence_f03",
+        "rel_residence_f04",
+        "rel_residence_f05",
+        "rel_residence_f06",
+        "rel_routines_f01",
+        "rel_routines_f02",
+        "rel_routines_f03",
+        "rel_routines_f04",
+        "rel_routines_f05",
+        "rel_routines_f06",
+        "rel_work_f01",
+        "rel_work_f02",
+        "rel_work_f03",
+        "rel_work_f04",
+        "rel_work_f05",
+        "rel_work_f06"
+      ],
+      "nonreply_templates": 120,
+      "short_reply_lengths": {
+        "5": 69,
+        "4": 21
+      },
+      "other_self_fact_families_by_group": {
+        "education": 10,
+        "work": 10,
+        "residence": 10,
+        "routines": 10,
+        "experiences": 10,
+        "background": 10
+      },
+      "generic_pool_counts": {
+        "daily_posts": 816,
+        "age_posts": 9,
+        "hometown_posts": 9
+      }
+    }
+  },
+  "cross_split_new_scene_nonreply_overlap": 0,
+  "limits": [
+    "Finite model-authored scene families; target people are programmatically composed, not independent human narratives.",
+    "Held-out text families share the same underlying relational mechanisms and generic reaction rules.",
+    "Other personal facts use inherited split source-self templates; material reuse must be reported after building."
+  ],
+  "model_calls": 0
+}

@@ -1,0 +1,6512 @@
+{
+  "schema_version": "multiprofile-summary-1",
+  "study_id": "social-multiprofile-relations-v5-20261207",
+  "created_at_utc": "2026-12-07T18:14:58.444667+00:00",
+  "complete": true,
+  "evaluated_unique_targets": 16,
+  "unique_questions": 192,
+  "final_prediction_rows": 960,
+  "actual_reader_stages_verified": 14,
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low"
+  },
+  "matching": "Frozen exact values and aliases; Unicode NFKC and outer trim only.",
+  "scope": "All192 fixed questions and all5 primary arms. Pre-score transport correction: 3 exposed executions repeated,1 Index first-called neutrally,10 unaffected actual stages reused. All3 original exposed attempts retained separately.",
+  "provenance_limit": "Actual recorded dispatches and file consistency, not cryptographic provider attestation.",
+  "citation_limit": "Source-ID existence only. Source support needs separate model or human review.",
+  "batches": [
+    {
+      "batch": "batch001",
+      "questions": 96,
+      "unique_targets": 8,
+      "freeze_sha256": "81aa2f13c24ce49c6ab5748e131c582601ee80b75d47221b1e0ba173c05af03f",
+      "correct": {
+        "neutral_direct": 93,
+        "index_direct": 93,
+        "strategy_direct": 96,
+        "free": 96,
+        "relation": 96
+      }
+    },
+    {
+      "batch": "batch002",
+      "questions": 96,
+      "unique_targets": 8,
+      "freeze_sha256": "021a69803beff8a4ae5084c18dea237b6e8d9bb9ea5ece46ca3ea789e479f20f",
+      "correct": {
+        "neutral_direct": 91,
+        "index_direct": 90,
+        "strategy_direct": 96,
+        "free": 96,
+        "relation": 96
+      }
+    }
+  ],
+  "arms": {
+    "neutral_direct": {
+      "n": 192,
+      "correct": 184,
+      "accuracy": 0.9583333333333334,
+      "answered": 184,
+      "coverage": 0.9583333333333334,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.029778804347826093,
+      "brier_n_answered": 184,
+      "citations": {
+        "total": 210,
+        "existing": 210,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "unique_targets": 16,
+      "unanswered": 8,
+      "answered_errors": 0,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "birth_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "commute_mode": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "current_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.09265000000000002,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 12,
+            "existing": 12,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "education_institution": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.16557500000000003,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 16,
+            "existing": 16,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "employer": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.1005125,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 13,
+            "existing": 13,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "event_role": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "graduation_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "hometown_province": {
+          "n": 8,
+          "correct": 2,
+          "accuracy": 0.25,
+          "answered": 2,
+          "coverage": 0.25,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 2,
+            "existing": 2,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 6,
+          "answered_errors": 0
+        },
+        "industry": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "major": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.021799999999999993,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "move_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "occupation": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "pet_species": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "previous_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.06998750000000001,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 11,
+            "existing": 11,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "correct": 6,
+          "accuracy": 0.75,
+          "answered": 6,
+          "coverage": 0.75,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0987,
+          "brier_n_answered": 6,
+          "citations": {
+            "total": 6,
+            "existing": 6,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 2,
+          "answered_errors": 0
+        },
+        "visited_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.12786250000000002,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 14,
+            "existing": 14,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "work_schedule": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0020000000000000035,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "correct": 24,
+          "accuracy": 0.75,
+          "answered": 24,
+          "coverage": 0.75,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.026175000000000004,
+          "brier_n_answered": 24,
+          "citations": {
+            "total": 24,
+            "existing": 24,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 8,
+          "answered_errors": 0
+        },
+        "education": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.047843750000000004,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 40,
+            "existing": 40,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "work": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.026628125000000006,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 37,
+            "existing": 37,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "residence": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.024662500000000007,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 36,
+            "existing": 36,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "routines": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.018996875000000007,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 35,
+            "existing": 35,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "experiences": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.033465625000000006,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 38,
+            "existing": 38,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "precision_among_answered": null,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": null,
+          "brier_n_answered": 0,
+          "citations": {
+            "total": 0,
+            "existing": 0,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 6,
+          "answered_errors": 0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "correct": 25,
+          "accuracy": 1.0,
+          "answered": 25,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.17512800000000003,
+          "brier_n_answered": 25,
+          "citations": {
+            "total": 50,
+            "existing": 50,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 10,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "correct": 15,
+          "accuracy": 1.0,
+          "answered": 15,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.004966666666666669,
+          "brier_n_answered": 15,
+          "citations": {
+            "total": 16,
+            "existing": 16,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "target_self": {
+          "n": 146,
+          "correct": 144,
+          "accuracy": 0.9863013698630136,
+          "answered": 144,
+          "coverage": 0.9863013698630136,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.007129166666666669,
+          "brier_n_answered": 144,
+          "citations": {
+            "total": 144,
+            "existing": 144,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 16,
+          "unanswered": 2,
+          "answered_errors": 0
+        }
+      },
+      "targets_all_questions_correct": 10
+    },
+    "index_direct": {
+      "n": 192,
+      "correct": 183,
+      "accuracy": 0.953125,
+      "answered": 183,
+      "coverage": 0.953125,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.03262404371584699,
+      "brier_n_answered": 183,
+      "citations": {
+        "total": 209,
+        "existing": 209,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "unique_targets": 16,
+      "unanswered": 9,
+      "answered_errors": 0,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "birth_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "commute_mode": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "current_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.10204999999999997,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 12,
+            "existing": 12,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "education_institution": {
+          "n": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "answered": 7,
+          "coverage": 0.875,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.15678571428571425,
+          "brier_n_answered": 7,
+          "citations": {
+            "total": 14,
+            "existing": 14,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 1,
+          "answered_errors": 0
+        },
+        "employer": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.10707499999999998,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 13,
+            "existing": 13,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "event_role": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "graduation_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.03205,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "hometown_province": {
+          "n": 8,
+          "correct": 2,
+          "accuracy": 0.25,
+          "answered": 2,
+          "coverage": 0.25,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 2,
+          "citations": {
+            "total": 2,
+            "existing": 2,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 6,
+          "answered_errors": 0
+        },
+        "industry": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "major": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.03205,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "move_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "occupation": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "pet_species": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "previous_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.03205,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.07684999999999999,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 11,
+            "existing": 11,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "correct": 6,
+          "accuracy": 0.75,
+          "answered": 6,
+          "coverage": 0.75,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.1025,
+          "brier_n_answered": 6,
+          "citations": {
+            "total": 6,
+            "existing": 6,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 2,
+          "answered_errors": 0
+        },
+        "visited_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.13227499999999998,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 15,
+            "existing": 15,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "work_schedule": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0012500000000000022,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "correct": 24,
+          "accuracy": 0.75,
+          "answered": 24,
+          "coverage": 0.75,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.03682916666666667,
+          "brier_n_answered": 24,
+          "citations": {
+            "total": 24,
+            "existing": 24,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 8,
+          "answered_errors": 0
+        },
+        "education": {
+          "n": 32,
+          "correct": 31,
+          "accuracy": 0.96875,
+          "answered": 31,
+          "coverage": 0.96875,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.052267741935483863,
+          "brier_n_answered": 31,
+          "citations": {
+            "total": 38,
+            "existing": 38,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 1,
+          "answered_errors": 0
+        },
+        "work": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.027706249999999998,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 37,
+            "existing": 37,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "residence": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.026449999999999998,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 36,
+            "existing": 36,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "routines": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.020149999999999998,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 35,
+            "existing": 35,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "experiences": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.034006249999999995,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 39,
+            "existing": 39,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "correct": 0,
+          "accuracy": 0.0,
+          "answered": 0,
+          "coverage": 0.0,
+          "precision_among_answered": null,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": null,
+          "brier_n_answered": 0,
+          "citations": {
+            "total": 0,
+            "existing": 0,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 6,
+          "answered_errors": 0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "correct": 24,
+          "accuracy": 0.96,
+          "answered": 24,
+          "coverage": 0.96,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.1791666666666666,
+          "brier_n_answered": 24,
+          "citations": {
+            "total": 49,
+            "existing": 49,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 10,
+          "unanswered": 1,
+          "answered_errors": 0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "correct": 15,
+          "accuracy": 1.0,
+          "answered": 15,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.009566666666666668,
+          "brier_n_answered": 15,
+          "citations": {
+            "total": 16,
+            "existing": 16,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "target_self": {
+          "n": 146,
+          "correct": 144,
+          "accuracy": 0.9863013698630136,
+          "answered": 144,
+          "coverage": 0.9863013698630136,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.010602083333333335,
+          "brier_n_answered": 144,
+          "citations": {
+            "total": 144,
+            "existing": 144,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 16,
+          "unanswered": 2,
+          "answered_errors": 0
+        }
+      },
+      "targets_all_questions_correct": 9
+    },
+    "strategy_direct": {
+      "n": 192,
+      "correct": 192,
+      "accuracy": 1.0,
+      "answered": 192,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.019355208333333335,
+      "brier_n_answered": 192,
+      "citations": {
+        "total": 243,
+        "existing": 243,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "unique_targets": 16,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "birth_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "commute_mode": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "current_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.039650000000000005,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 15,
+            "existing": 15,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "education_institution": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0879125,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 20,
+            "existing": 20,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "employer": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.062075000000000005,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 16,
+            "existing": 16,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "event_role": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "graduation_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "hometown_province": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0781625,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 14,
+            "existing": 14,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "industry": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "major": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.026899999999999997,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "move_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "occupation": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "pet_species": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "previous_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.029900000000000006,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 14,
+            "existing": 14,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.057699999999999994,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "visited_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.071825,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 20,
+            "existing": 20,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "work_schedule": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.034290625,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 38,
+            "existing": 38,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "education": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.029028125000000002,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 44,
+            "existing": 44,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "work": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.016006250000000003,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 40,
+            "existing": 40,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "residence": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.010400000000000003,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 39,
+            "existing": 39,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "routines": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.007962500000000003,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 38,
+            "existing": 38,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "experiences": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.018443750000000002,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 44,
+            "existing": 44,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "correct": 6,
+          "accuracy": 1.0,
+          "answered": 6,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.104,
+          "brier_n_answered": 6,
+          "citations": {
+            "total": 12,
+            "existing": 12,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "correct": 25,
+          "accuracy": 1.0,
+          "answered": 25,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.092736,
+          "brier_n_answered": 25,
+          "citations": {
+            "total": 70,
+            "existing": 70,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 10,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "correct": 15,
+          "accuracy": 1.0,
+          "answered": 15,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0008333333333333348,
+          "brier_n_answered": 15,
+          "citations": {
+            "total": 15,
+            "existing": 15,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "target_self": {
+          "n": 146,
+          "correct": 146,
+          "accuracy": 1.0,
+          "answered": 146,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.005214383561643836,
+          "brier_n_answered": 146,
+          "citations": {
+            "total": 146,
+            "existing": 146,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 16,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "targets_all_questions_correct": 16
+    },
+    "free": {
+      "n": 192,
+      "correct": 192,
+      "accuracy": 1.0,
+      "answered": 192,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.02600260416666667,
+      "brier_n_answered": 192,
+      "citations": {
+        "total": 264,
+        "existing": 264,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "unique_targets": 16,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "birth_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "commute_mode": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "current_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.02071249999999999,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 16,
+            "existing": 16,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "education_institution": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.03566249999999999,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 28,
+            "existing": 28,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "employer": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0106125,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 20,
+            "existing": 20,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "event_role": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "graduation_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "hometown_province": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.23491250000000005,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 20,
+            "existing": 20,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "industry": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "major": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "move_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "occupation": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "pet_species": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "previous_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.022525,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 14,
+            "existing": 14,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.21857500000000002,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "visited_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.07001249999999999,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 22,
+            "existing": 22,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "work_schedule": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0006500000000000012,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.11369687500000002,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 44,
+            "existing": 44,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "education": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.009403125,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 52,
+            "existing": 52,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "work": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.003140625000000001,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 44,
+            "existing": 44,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "residence": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.005665624999999999,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 40,
+            "existing": 40,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "routines": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.006118750000000001,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 38,
+            "existing": 38,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "experiences": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.017990624999999996,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 46,
+            "existing": 46,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "correct": 6,
+          "accuracy": 1.0,
+          "answered": 6,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.31300000000000006,
+          "brier_n_answered": 6,
+          "citations": {
+            "total": 18,
+            "existing": 18,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "correct": 25,
+          "accuracy": 1.0,
+          "answered": 25,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.05076799999999999,
+          "brier_n_answered": 25,
+          "citations": {
+            "total": 82,
+            "existing": 82,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 10,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "correct": 15,
+          "accuracy": 1.0,
+          "answered": 15,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0004666666666666675,
+          "brier_n_answered": 15,
+          "citations": {
+            "total": 18,
+            "existing": 18,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "target_self": {
+          "n": 146,
+          "correct": 146,
+          "accuracy": 1.0,
+          "answered": 146,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.01259109589041096,
+          "brier_n_answered": 146,
+          "citations": {
+            "total": 146,
+            "existing": 146,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 16,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "targets_all_questions_correct": 16
+    },
+    "relation": {
+      "n": 192,
+      "correct": 192,
+      "accuracy": 1.0,
+      "answered": 192,
+      "coverage": 1.0,
+      "precision_among_answered": 1.0,
+      "high_confidence_errors_ge_0_8": 0,
+      "brier_score_answered": 0.025661458333333335,
+      "brier_n_answered": 192,
+      "citations": {
+        "total": 255,
+        "existing": 255,
+        "unknown": 0,
+        "predictions_with_unknown_ids": 0
+      },
+      "unique_targets": 16,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "birth_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "commute_mode": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "current_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.010750000000000003,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 16,
+            "existing": 16,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "education_institution": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.04541250000000001,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 24,
+            "existing": 24,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "employer": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.014975000000000006,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 18,
+            "existing": 18,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0004000000000000007,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "event_role": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "graduation_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0013250000000000024,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "hometown_province": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.1993125,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 18,
+            "existing": 18,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "industry": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00028750000000000054,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "major": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.05045000000000001,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "move_year": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0004000000000000007,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "occupation": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "pet_species": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "previous_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0166625,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.02365,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 14,
+            "existing": 14,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.1556625,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 9,
+            "existing": 9,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "visited_city": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0938,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 20,
+            "existing": 20,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00025000000000000044,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "work_schedule": {
+          "n": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "answered": 8,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00028750000000000054,
+          "brier_n_answered": 8,
+          "citations": {
+            "total": 8,
+            "existing": 8,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.09297187500000001,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 43,
+            "existing": 43,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "education": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.024359375000000006,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 48,
+            "existing": 48,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "work": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.003968750000000002,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 42,
+            "existing": 42,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "residence": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.002912500000000001,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 40,
+            "existing": 40,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "routines": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.00611875,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 38,
+            "existing": 38,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "experiences": {
+          "n": 32,
+          "correct": 32,
+          "accuracy": 1.0,
+          "answered": 32,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0236375,
+          "brier_n_answered": 32,
+          "citations": {
+            "total": 44,
+            "existing": 44,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 8,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "correct": 6,
+          "accuracy": 1.0,
+          "answered": 6,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.26566666666666666,
+          "brier_n_answered": 6,
+          "citations": {
+            "total": 16,
+            "existing": 16,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "correct": 25,
+          "accuracy": 1.0,
+          "answered": 25,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.059892,
+          "brier_n_answered": 25,
+          "citations": {
+            "total": 75,
+            "existing": 75,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 10,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "correct": 15,
+          "accuracy": 1.0,
+          "answered": 15,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.0007600000000000002,
+          "brier_n_answered": 15,
+          "citations": {
+            "total": 17,
+            "existing": 17,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 6,
+          "unanswered": 0,
+          "answered_errors": 0
+        },
+        "target_self": {
+          "n": 146,
+          "correct": 146,
+          "accuracy": 1.0,
+          "answered": 146,
+          "coverage": 1.0,
+          "precision_among_answered": 1.0,
+          "high_confidence_errors_ge_0_8": 0,
+          "brier_score_answered": 0.012495205479452057,
+          "brier_n_answered": 146,
+          "citations": {
+            "total": 147,
+            "existing": 147,
+            "unknown": 0,
+            "predictions_with_unknown_ids": 0
+          },
+          "unique_targets": 16,
+          "unanswered": 0,
+          "answered_errors": 0
+        }
+      },
+      "targets_all_questions_correct": 16
+    }
+  },
+  "paired": {
+    "relation_vs_free": {
+      "left": "relation",
+      "right": "free",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 0,
+      "losses": 0,
+      "net_correct": 0,
+      "accuracy_difference": 0.0,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "relation_vs_strategy_direct": {
+      "left": "relation",
+      "right": "strategy_direct",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 0,
+      "losses": 0,
+      "net_correct": 0,
+      "accuracy_difference": 0.0,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "relation_vs_index_direct": {
+      "left": "relation",
+      "right": "index_direct",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 9,
+      "losses": 0,
+      "net_correct": 9,
+      "accuracy_difference": 0.046875,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 1,
+          "losses": 0,
+          "net_correct": 1,
+          "accuracy_difference": 0.125
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 0.25
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 1,
+          "losses": 0,
+          "net_correct": 1,
+          "accuracy_difference": 0.03125
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 1.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 1,
+          "losses": 0,
+          "net_correct": 1,
+          "accuracy_difference": 0.04
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.0136986301369863
+        }
+      }
+    },
+    "relation_vs_neutral_direct": {
+      "left": "relation",
+      "right": "neutral_direct",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 8,
+      "losses": 0,
+      "net_correct": 8,
+      "accuracy_difference": 0.041666666666666664,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 0.25
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 1.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.0136986301369863
+        }
+      }
+    },
+    "free_vs_strategy_direct": {
+      "left": "free",
+      "right": "strategy_direct",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 0,
+      "losses": 0,
+      "net_correct": 0,
+      "accuracy_difference": 0.0,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    },
+    "free_vs_index_direct": {
+      "left": "free",
+      "right": "index_direct",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 9,
+      "losses": 0,
+      "net_correct": 9,
+      "accuracy_difference": 0.046875,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 1,
+          "losses": 0,
+          "net_correct": 1,
+          "accuracy_difference": 0.125
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 0.25
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 1,
+          "losses": 0,
+          "net_correct": 1,
+          "accuracy_difference": 0.03125
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 1.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 1,
+          "losses": 0,
+          "net_correct": 1,
+          "accuracy_difference": 0.04
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.0136986301369863
+        }
+      }
+    },
+    "free_vs_neutral_direct": {
+      "left": "free",
+      "right": "neutral_direct",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 8,
+      "losses": 0,
+      "net_correct": 8,
+      "accuracy_difference": 0.041666666666666664,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 0.25
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 1.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.0136986301369863
+        }
+      }
+    },
+    "strategy_direct_vs_index_direct": {
+      "left": "strategy_direct",
+      "right": "index_direct",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 9,
+      "losses": 0,
+      "net_correct": 9,
+      "accuracy_difference": 0.046875,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 1,
+          "losses": 0,
+          "net_correct": 1,
+          "accuracy_difference": 0.125
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 0.25
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 1,
+          "losses": 0,
+          "net_correct": 1,
+          "accuracy_difference": 0.03125
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 1.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 1,
+          "losses": 0,
+          "net_correct": 1,
+          "accuracy_difference": 0.04
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.0136986301369863
+        }
+      }
+    },
+    "strategy_direct_vs_neutral_direct": {
+      "left": "strategy_direct",
+      "right": "neutral_direct",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 8,
+      "losses": 0,
+      "net_correct": 8,
+      "accuracy_difference": 0.041666666666666664,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 0.75
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.25
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 8,
+          "losses": 0,
+          "net_correct": 8,
+          "accuracy_difference": 0.25
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 6,
+          "losses": 0,
+          "net_correct": 6,
+          "accuracy_difference": 1.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 2,
+          "losses": 0,
+          "net_correct": 2,
+          "accuracy_difference": 0.0136986301369863
+        }
+      }
+    },
+    "index_direct_vs_neutral_direct": {
+      "left": "index_direct",
+      "right": "neutral_direct",
+      "n": 192,
+      "unique_targets": 16,
+      "gains": 0,
+      "losses": 1,
+      "net_correct": -1,
+      "accuracy_difference": -0.005208333333333333,
+      "by_field": {
+        "attained_education": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "birth_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "commute_mode": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "current_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education_institution": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 1,
+          "net_correct": -1,
+          "accuracy_difference": -0.125
+        },
+        "employer": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "employment_start_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "event_role": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "graduation_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "hometown_province": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "industry": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "leisure_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "living_arrangement": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "major": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "move_year": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "occupation": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "pet_species": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "practiced_skill": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "previous_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "sport_hobby": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "upbringing_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "visited_city": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "voluntary_group": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "work_schedule": {
+          "n": 8,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_group": {
+        "background": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "education": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 1,
+          "net_correct": -1,
+          "accuracy_difference": -0.03125
+        },
+        "work": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "residence": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "routines": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "experiences": {
+          "n": 32,
+          "unique_targets": 8,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      },
+      "by_condition": {
+        "family_origin_probability": {
+          "n": 6,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "source_self_relational": {
+          "n": 25,
+          "unique_targets": 10,
+          "gains": 0,
+          "losses": 1,
+          "net_correct": -1,
+          "accuracy_difference": -0.04
+        },
+        "source_self_relational_and_target_self": {
+          "n": 15,
+          "unique_targets": 6,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        },
+        "target_self": {
+          "n": 146,
+          "unique_targets": 16,
+          "gains": 0,
+          "losses": 0,
+          "net_correct": 0,
+          "accuracy_difference": 0.0
+        }
+      }
+    }
+  },
+  "field_counts": {
+    "attained_education": 8,
+    "birth_year": 8,
+    "commute_mode": 8,
+    "current_city": 8,
+    "education_institution": 8,
+    "employer": 8,
+    "employment_start_year": 8,
+    "event_role": 8,
+    "graduation_year": 8,
+    "hometown_province": 8,
+    "industry": 8,
+    "leisure_hobby": 8,
+    "living_arrangement": 8,
+    "major": 8,
+    "move_year": 8,
+    "occupation": 8,
+    "pet_species": 8,
+    "practiced_skill": 8,
+    "previous_city": 8,
+    "sport_hobby": 8,
+    "upbringing_city": 8,
+    "visited_city": 8,
+    "voluntary_group": 8,
+    "work_schedule": 8
+  },
+  "semantic_support_verified": false,
+  "activation_decision_by_this_tool": false,
+  "transport_correction": {
+    "decision_registered_at_utc": "2026-12-07T18:08:03.524434+00:00",
+    "decision_sha256": "aa4c74683e95c3791219e6df2ad0b36744dc08843e1f9b551faa4ca0f03b243f",
+    "primary_selection_sha256": "20f31326a30edb3d6976144b6db2348d6b2b9ec22dc3800fe16539318dbcba67",
+    "outcome_blind_review_sha256": "8a37bb475a41c79e91e36235f04cc3224c4a938056f61b09acd00af25a717130",
+    "new_neutral_transport_stages": 4,
+    "replacement_reruns": 3,
+    "first_call_index": 1,
+    "unaffected_stages_reused": 10,
+    "primary_stages": 14,
+    "all_actual_distinct_stages": 17,
+    "primary_final_rows": 960,
+    "preserved_diagnostic_final_rows": 288,
+    "all_actual_final_rows": 1248,
+    "additional_people_from_repeats": 0,
+    "same_frozen_jobs": true,
+    "not_no_reruns": true,
+    "causal_effect_of_extra_sentence_established": false
+  }
+}

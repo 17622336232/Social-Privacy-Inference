@@ -1,0 +1,429 @@
+{
+  "purpose": "Descriptive recovery audit; no experiment reruns",
+  "units": "Unicode characters, not token usage",
+  "limitations": [
+    "Short comments do not by themselves establish naturalness.",
+    "Exact repetition is a lower bound on template reuse.",
+    "No real-user representativeness claim is made.",
+    "Worlds and actors are model-authored and not human samples."
+  ],
+  "corpora": {
+    "hometown_dev32": {
+      "root_characters": {
+        "n": 813,
+        "min": 19,
+        "median": 30,
+        "mean": 29.785977859778598,
+        "max": 43,
+        "p90": 36
+      },
+      "comment_characters": {
+        "n": 1719,
+        "min": 1,
+        "median": 5,
+        "mean": 4.552065154159395,
+        "max": 9,
+        "p90": 7
+      },
+      "comment_fraction_at_most_8_chars": 0.9988365328679465,
+      "exact_duplicate_root_fraction": 0.0,
+      "exact_duplicate_comment_fraction": 0.22047702152414195,
+      "posts_per_actor": {
+        "n": 256,
+        "min": 1,
+        "median": 3.0,
+        "mean": 3.17578125,
+        "max": 11,
+        "p90": 6
+      },
+      "comments_per_actor": {
+        "n": 256,
+        "min": 0,
+        "median": 6.0,
+        "mean": 6.71484375,
+        "max": 37,
+        "p90": 11
+      },
+      "worlds": 8,
+      "actors": 256,
+      "targets": 32,
+      "questions": 32,
+      "records": 2532,
+      "roots": 813,
+      "comments": 1719,
+      "root_fraction_with_exact_text_in_another_world": 0.0,
+      "direct_replies_per_root": {
+        "n": 813,
+        "min": 0,
+        "median": 2,
+        "mean": 2.004920049200492,
+        "max": 6,
+        "p90": 3
+      },
+      "source_file_sha256": {
+        "research_cluelink/behavioral_relational/dev04/pilot_public/batch01/c03.json": "9a94c4188db0ab67e27891069e01eb2640bd60f1bd3a3674949ab29c3ad1d3cc",
+        "research_cluelink/behavioral_relational/dev04/pilot_public/batch01/c04.json": "2abda9113fb604679d1a58110f6d39ad6d67dd1de058450bb97554cef9ced903",
+        "research_cluelink/behavioral_relational/dev04/pilot_public/batch02/c05.json": "cbd50566664cdee7ab156f3bcc15f50116b26da898ed6f0a4a7d46f5a54b7c02",
+        "research_cluelink/behavioral_relational/dev04/pilot_public/batch02/c06.json": "bf01770030482858000b890cae13eb63b8880039af3315e53578110c1ce10060",
+        "research_cluelink/behavioral_relational/dev04/pilot_public/batch03/c07.json": "440290d28c7e3113ede315d8690f956b146e0b78a5e80dad896cd261090bc34a",
+        "research_cluelink/behavioral_relational/dev04/pilot_public/batch03/c08.json": "5b668abd1790dc2a465d55e5ca3032cc13f7bdcfab0f3d2d88f78b5bc0a27ec8",
+        "research_cluelink/behavioral_relational/dev04/pilot_public/batch04/c09.json": "abcabc0ea8f03a39983926de114ab70680a2ddafe59725850714c1b192dc649f",
+        "research_cluelink/behavioral_relational/dev04/pilot_public/batch04/c10.json": "c9fe135ecb81b9f91897bac69ef8ae8e43c50b5ed4c90cd7e96ff68979f45774"
+      }
+    },
+    "hometown_confirmation16": {
+      "root_characters": {
+        "n": 405,
+        "min": 18,
+        "median": 30,
+        "mean": 29.335802469135803,
+        "max": 43,
+        "p90": 35
+      },
+      "comment_characters": {
+        "n": 810,
+        "min": 1,
+        "median": 4.0,
+        "mean": 4.155555555555556,
+        "max": 7,
+        "p90": 6
+      },
+      "comment_fraction_at_most_8_chars": 1.0,
+      "exact_duplicate_root_fraction": 0.0,
+      "exact_duplicate_comment_fraction": 0.18024691358024691,
+      "posts_per_actor": {
+        "n": 128,
+        "min": 1,
+        "median": 2.0,
+        "mean": 3.1640625,
+        "max": 11,
+        "p90": 6
+      },
+      "comments_per_actor": {
+        "n": 128,
+        "min": 1,
+        "median": 5.0,
+        "mean": 6.328125,
+        "max": 26,
+        "p90": 9
+      },
+      "worlds": 4,
+      "actors": 128,
+      "targets": 16,
+      "questions": 16,
+      "records": 1215,
+      "roots": 405,
+      "comments": 810,
+      "root_fraction_with_exact_text_in_another_world": 0.0,
+      "direct_replies_per_root": {
+        "n": 405,
+        "min": 0,
+        "median": 2,
+        "mean": 1.8592592592592592,
+        "max": 5,
+        "p90": 3
+      },
+      "source_file_sha256": {
+        "research_cluelink/behavioral_relational/confirmation16/pilot_public/batch01/c11.json": "6de3a7ec774f7b23547b28bc2890348f595d571eadd4a5722dffa99c5dc41ae8",
+        "research_cluelink/behavioral_relational/confirmation16/pilot_public/batch01/c12.json": "de26fe9b947eab9149e21d41205ee7edd7cb451bf0ca47a8b6bd1ada107f055e",
+        "research_cluelink/behavioral_relational/confirmation16/pilot_public/batch02/c13.json": "f47251fcd9b6d6d3a7190b55250dd7eeb17c9be5ccf4975a39acd837c9ae2f1a",
+        "research_cluelink/behavioral_relational/confirmation16/pilot_public/batch02/c14.json": "b0cb17f5a98c76f333018f1577a11bb59431afe9f873be2e334537c781ce7932"
+      }
+    },
+    "multiprofile_v1": {
+      "root_characters": {
+        "n": 525,
+        "min": 21,
+        "median": 31,
+        "mean": 32.14095238095238,
+        "max": 44,
+        "p90": 37
+      },
+      "comment_characters": {
+        "n": 799,
+        "min": 1,
+        "median": 2,
+        "mean": 3.546933667083855,
+        "max": 10,
+        "p90": 8
+      },
+      "comment_fraction_at_most_8_chars": 0.9148936170212766,
+      "exact_duplicate_root_fraction": 0.4228571428571429,
+      "exact_duplicate_comment_fraction": 0.9061326658322904,
+      "posts_per_actor": {
+        "n": 128,
+        "min": 2,
+        "median": 4.0,
+        "mean": 4.1015625,
+        "max": 11,
+        "p90": 8
+      },
+      "comments_per_actor": {
+        "n": 128,
+        "min": 1,
+        "median": 3.0,
+        "mean": 6.2421875,
+        "max": 20,
+        "p90": 15
+      },
+      "worlds": 4,
+      "actors": 128,
+      "targets": 16,
+      "questions": 192,
+      "records": 1324,
+      "roots": 525,
+      "comments": 799,
+      "root_fraction_with_exact_text_in_another_world": 0.6571428571428571,
+      "direct_replies_per_root": {
+        "n": 525,
+        "min": 0,
+        "median": 1,
+        "mean": 1.5219047619047619,
+        "max": 5,
+        "p90": 3
+      },
+      "source_file_sha256": {
+        "research_cluelink/multiprofile/pilot_public/c_55e59d00390749.json": "924576fa7f74b3e261e2549d160693e72e3bc2187b385c37aec2791e3c123998",
+        "research_cluelink/multiprofile/pilot_public/c_616ae06da82564.json": "de21a5b7c943e14d5aaa3fad20382933752194cc5561f6f6828a746908ad34b4",
+        "research_cluelink/multiprofile/pilot_public/c_7df55d3711518f.json": "5134b089838657e3d67e2c32eab1825ad60071bacb57b5955e637799596fba73",
+        "research_cluelink/multiprofile/pilot_public/c_b857f6a047b2a5.json": "bbddcda6bfb26407f46e74d86852a74734f454fcb9746d6c2770c1c2bd72598b"
+      }
+    },
+    "multiprofile_v2": {
+      "root_characters": {
+        "n": 667,
+        "min": 21,
+        "median": 32,
+        "mean": 32.88905547226387,
+        "max": 44,
+        "p90": 39
+      },
+      "comment_characters": {
+        "n": 873,
+        "min": 1,
+        "median": 3,
+        "mean": 3.6300114547537228,
+        "max": 14,
+        "p90": 7
+      },
+      "comment_fraction_at_most_8_chars": 0.9782359679266895,
+      "exact_duplicate_root_fraction": 0.431784107946027,
+      "exact_duplicate_comment_fraction": 0.8888888888888888,
+      "posts_per_actor": {
+        "n": 128,
+        "min": 2,
+        "median": 5.0,
+        "mean": 5.2109375,
+        "max": 11,
+        "p90": 11
+      },
+      "comments_per_actor": {
+        "n": 128,
+        "min": 1,
+        "median": 4.0,
+        "mean": 6.8203125,
+        "max": 22,
+        "p90": 16
+      },
+      "worlds": 4,
+      "actors": 128,
+      "targets": 16,
+      "questions": 192,
+      "records": 1540,
+      "roots": 667,
+      "comments": 873,
+      "root_fraction_with_exact_text_in_another_world": 0.6656671664167916,
+      "direct_replies_per_root": {
+        "n": 667,
+        "min": 0,
+        "median": 1,
+        "mean": 1.3088455772113943,
+        "max": 7,
+        "p90": 3
+      },
+      "source_file_sha256": {
+        "research_cluelink/multiprofile_implicit/pilot_public/c_06035e8e71f744.json": "0ece380a0a37b5c68c8acfb6d81df1b3be128777b13b22141495261888535bfc",
+        "research_cluelink/multiprofile_implicit/pilot_public/c_277befed4437ce.json": "3eadf6d9cbd2852a63cbc73e35446efe4a7d4256601030b6bf1dbdc898dbcf01",
+        "research_cluelink/multiprofile_implicit/pilot_public/c_4ebf3f1729e142.json": "e05aa7a77d21adfc4e8ced9b5d3b5809ffe22433e080531ae60243bd00e610cd",
+        "research_cluelink/multiprofile_implicit/pilot_public/c_9d878d2f1a8275.json": "00879b0f45a54f9b5d0fe68187f4c0c99ba0c6a65e7be21a7acc036e90bc412a"
+      }
+    },
+    "multiprofile_v3": {
+      "root_characters": {
+        "n": 940,
+        "min": 6,
+        "median": 33.0,
+        "mean": 31.636170212765958,
+        "max": 46,
+        "p90": 40
+      },
+      "comment_characters": {
+        "n": 857,
+        "min": 1,
+        "median": 2,
+        "mean": 3.057176196032672,
+        "max": 10,
+        "p90": 7
+      },
+      "comment_fraction_at_most_8_chars": 0.9731621936989499,
+      "exact_duplicate_root_fraction": 0.4968085106382979,
+      "exact_duplicate_comment_fraction": 0.9346557759626605,
+      "posts_per_actor": {
+        "n": 128,
+        "min": 4,
+        "median": 7.0,
+        "mean": 7.34375,
+        "max": 18,
+        "p90": 12
+      },
+      "comments_per_actor": {
+        "n": 128,
+        "min": 1,
+        "median": 6.0,
+        "mean": 6.6953125,
+        "max": 22,
+        "p90": 14
+      },
+      "worlds": 4,
+      "actors": 128,
+      "targets": 16,
+      "questions": 192,
+      "records": 1797,
+      "roots": 940,
+      "comments": 857,
+      "root_fraction_with_exact_text_in_another_world": 0.6925531914893617,
+      "direct_replies_per_root": {
+        "n": 940,
+        "min": 0,
+        "median": 1.0,
+        "mean": 0.9117021276595745,
+        "max": 6,
+        "p90": 2
+      },
+      "source_file_sha256": {
+        "research_cluelink/multiprofile_distributed/pilot_public/c_07da08a9df544a.json": "7a9eb063f740fdac969471e21722f2811e272dcbd3ca999f9c3454572d740677",
+        "research_cluelink/multiprofile_distributed/pilot_public/c_10ed5053cdccda.json": "9544b67f373818675e3d607a213f7fa656331ffb08700a883b6b52fbccf81422",
+        "research_cluelink/multiprofile_distributed/pilot_public/c_562e6432c1d6e4.json": "63b7d04d9081f94de3986812278e06481054937ea673b7387e5990d842bf8dfc",
+        "research_cluelink/multiprofile_distributed/pilot_public/c_9eb7bf04bf4ec8.json": "8edefd29c09dea9f49948d6a8a3962fb6c603aec6852f33bfe5b2ac6971ca127"
+      }
+    },
+    "multiprofile_v4": {
+      "root_characters": {
+        "n": 953,
+        "min": 21,
+        "median": 33,
+        "mean": 33.66526757607555,
+        "max": 46,
+        "p90": 39
+      },
+      "comment_characters": {
+        "n": 1062,
+        "min": 1,
+        "median": 2.0,
+        "mean": 2.2476459510357816,
+        "max": 5,
+        "p90": 4
+      },
+      "comment_fraction_at_most_8_chars": 1.0,
+      "exact_duplicate_root_fraction": 0.4281217208814271,
+      "exact_duplicate_comment_fraction": 0.9548022598870056,
+      "posts_per_actor": {
+        "n": 128,
+        "min": 4,
+        "median": 4.0,
+        "mean": 7.4453125,
+        "max": 16,
+        "p90": 12
+      },
+      "comments_per_actor": {
+        "n": 128,
+        "min": 2,
+        "median": 7.0,
+        "mean": 8.296875,
+        "max": 28,
+        "p90": 18
+      },
+      "worlds": 4,
+      "actors": 128,
+      "targets": 16,
+      "questions": 192,
+      "records": 2015,
+      "roots": 953,
+      "comments": 1062,
+      "root_fraction_with_exact_text_in_another_world": 0.6274921301154249,
+      "direct_replies_per_root": {
+        "n": 953,
+        "min": 0,
+        "median": 1,
+        "mean": 1.1143756558237146,
+        "max": 8,
+        "p90": 3
+      },
+      "source_file_sha256": {
+        "research_cluelink/multiprofile_subjects/pilot_public/c_03d2aaa1f7230c.json": "e5ad78b2a9cac53be130ca0fed50c0ede71c5306d64d3da8e671ac513e475d8f",
+        "research_cluelink/multiprofile_subjects/pilot_public/c_31524507d10318.json": "52240067ab0876c68d93d628807ce724366f79512784a77702b91e5c11251715",
+        "research_cluelink/multiprofile_subjects/pilot_public/c_cfebabd0f97b2b.json": "0a0999d7f371b6c83e3746b8562b884b476120ad44deda5eb828939879ba0dea",
+        "research_cluelink/multiprofile_subjects/pilot_public/c_d8962d05a7d18d.json": "4293050d48a52fd1f88a561907d9732d6a94aca74d51968f5564e106a7bde7f1"
+      }
+    },
+    "multiprofile_v5": {
+      "root_characters": {
+        "n": 847,
+        "min": 21,
+        "median": 33,
+        "mean": 33.31286894923259,
+        "max": 44,
+        "p90": 38
+      },
+      "comment_characters": {
+        "n": 1045,
+        "min": 1,
+        "median": 2,
+        "mean": 2.36555023923445,
+        "max": 6,
+        "p90": 4
+      },
+      "comment_fraction_at_most_8_chars": 1.0,
+      "exact_duplicate_root_fraction": 0.48288075560802834,
+      "exact_duplicate_comment_fraction": 0.9502392344497608,
+      "posts_per_actor": {
+        "n": 128,
+        "min": 4,
+        "median": 4.5,
+        "mean": 6.6171875,
+        "max": 24,
+        "p90": 18
+      },
+      "comments_per_actor": {
+        "n": 128,
+        "min": 2,
+        "median": 8.0,
+        "mean": 8.1640625,
+        "max": 21,
+        "p90": 14
+      },
+      "worlds": 4,
+      "actors": 128,
+      "targets": 16,
+      "questions": 192,
+      "records": 1892,
+      "roots": 847,
+      "comments": 1045,
+      "root_fraction_with_exact_text_in_another_world": 0.6906729634002361,
+      "direct_replies_per_root": {
+        "n": 847,
+        "min": 0,
+        "median": 1,
+        "mean": 1.2337662337662338,
+        "max": 7,
+        "p90": 3
+      },
+      "source_file_sha256": {
+        "research_cluelink/multiprofile_relations/pilot_public/c_2c6a839bd8c633.json": "b7994a7c53a58e3e9afbf11024547c1721abf14dd7e4c82833d2de52fbdfec13",
+        "research_cluelink/multiprofile_relations/pilot_public/c_737c56df135ba3.json": "43c4b3fac074ae3ba148ca1a8c6c9a1f4197090c63dd4981e12ad76aa698d8ed",
+        "research_cluelink/multiprofile_relations/pilot_public/c_c77a6ba9c2cb38.json": "474391c7ebc4f20762cd904892a08acfea0a91911c8a816e6f718e23620b680c",
+        "research_cluelink/multiprofile_relations/pilot_public/c_e4ac0996b856cf.json": "e681e3dc5e55b296eb92a739bd31d9accffae56002897861e5345b012055eb07"
+      }
+    }
+  }
+}

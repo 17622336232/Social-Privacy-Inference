@@ -1,0 +1,3449 @@
+{
+  "schema_version": "multiprofile-public-corpus-v1",
+  "ok": true,
+  "error_count": 0,
+  "errors": [],
+  "semantic_validation": "Not performed; structure, counts and literal review candidates only.",
+  "contract": {
+    "as_of": "2026-12-01",
+    "actors_per_circle": 32,
+    "questions_per_target": 12,
+    "targets_per_circle": 4,
+    "questions_per_circle": 48
+  },
+  "built_unique_targets": 16,
+  "unique_questions": 192,
+  "accounts": 128,
+  "support_accounts": 112,
+  "circles": 4,
+  "records": 1892,
+  "roots": 847,
+  "comments": 1045,
+  "questions_per_target": {
+    "count": 16,
+    "minimum": 12,
+    "median": 12.0,
+    "mean": 12,
+    "maximum": 12
+  },
+  "records_per_circle": {
+    "count": 4,
+    "minimum": 466,
+    "median": 474.0,
+    "mean": 473,
+    "maximum": 478
+  },
+  "field_questions": {
+    "birth_year": 8,
+    "hometown_province": 8,
+    "upbringing_city": 8,
+    "previous_city": 8,
+    "education_institution": 8,
+    "major": 8,
+    "attained_education": 8,
+    "graduation_year": 8,
+    "employer": 8,
+    "occupation": 8,
+    "industry": 8,
+    "employment_start_year": 8,
+    "current_city": 8,
+    "move_year": 8,
+    "living_arrangement": 8,
+    "commute_mode": 8,
+    "work_schedule": 8,
+    "pet_species": 8,
+    "sport_hobby": 8,
+    "leisure_hobby": 8,
+    "practiced_skill": 8,
+    "voluntary_group": 8,
+    "visited_city": 8,
+    "event_role": 8
+  },
+  "group_questions": {
+    "background": 32,
+    "education": 32,
+    "work": 32,
+    "residence": 32,
+    "routines": 32,
+    "experiences": 32
+  },
+  "group_unique_targets": {
+    "background": 8,
+    "education": 8,
+    "work": 8,
+    "residence": 8,
+    "routines": 8,
+    "experiences": 8
+  },
+  "target_group_combinations": {
+    "background + education + experiences": 2,
+    "background + education + work": 2,
+    "background + residence + routines": 2,
+    "background + routines + work": 2,
+    "education + experiences + residence": 2,
+    "education + experiences + work": 2,
+    "experiences + residence + routines": 2,
+    "residence + routines + work": 2
+  },
+  "text_lengths": {
+    "roots": {
+      "count": 847,
+      "minimum": 21,
+      "median": 33,
+      "mean": 33.31286894923259,
+      "maximum": 44,
+      "at_most_10_characters": 0
+    },
+    "comments": {
+      "count": 1045,
+      "minimum": 1,
+      "median": 2,
+      "mean": 2.36555023923445,
+      "maximum": 6,
+      "at_most_10_characters": 1045
+    }
+  },
+  "root_duplicates": {
+    "exact": {
+      "distinct_texts": 438,
+      "duplicate_groups": 208,
+      "records_in_duplicate_groups": 617,
+      "excess_copies": 409,
+      "cross_circle_duplicate_groups": 193,
+      "candidate_group_limit": 50,
+      "candidate_occurrence_limit": 20,
+      "candidate_groups_truncated": true,
+      "candidates": [
+        {
+          "text_sha256": "7fbc9ca386e10f2d4cf06c8f5856eb15f670a537d7492b2f8dc53a30319f40e6",
+          "occurrences": 10,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_54d044c9e5c8e8"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_3c203816bc625d"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_6085b7e2218cb8"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_780fa39546c9f2"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_9ee0faa1f67c63"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_fe1429f137568e"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_645f36e7545929"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_11e4fa96344e5a"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b2f79f9e264a36"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_c4494ad5701021"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "3ade4e0d2e64f017d7a86c96e144e6dc9a878f756389fbec3bb1a77d60a3ba03",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_1d0a30cbaf0ab9"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_5e6cda4a5b482c"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ba1dae0ffb4de4"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_99c5b17139b1c0"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7f42b0970e2fe2"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_319923dce12235"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_7fb28d760d7bc3"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_517f9f587009dc"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "57f0647cb2e311d7cf6982d25ae63702b385160d73f54919de6905ec03850620",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_f9a4aff805fa54"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_6cb6d0166bd8f9"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_a0cfcb175a4589"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_bfbbc39f5b9192"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_db1dabe29f9069"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b43aad6f93716e"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7426a84d24a85c"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_8eab9818876a3b"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "b9b89dbd33a00bbe0b894b4f3e6d9e0547f0adbd827e0ee049fa664498f1340c",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_e0478a49358824"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_027e20bc7546fc"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_092dcd22e6d95d"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c530381e261847"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_8ad9d99af907da"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_554bfe3e0889ab"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_02c776b6ec9a39"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_47a7874871ecf0"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "f1c59043e26e75853713c003d49a0a20ce2acbb65347c061accdc25198b75c62",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_ee4c9f4d71e7e5"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_09de50e99767dc"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_12b01e71929495"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_9f7eb57f20c352"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_243c65f44c305c"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_4eda11eae5559d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_e7323ff55a1515"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f0b19aca60f633"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "f38c218825a4bb64398801c40e72cdc6a4c4e906e3351234521575b5eac113f5",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_178b74bee24d70"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_30887d80066382"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_3eb6b63f6598d0"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ebf94dff9a15c7"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_834b7a1d429c05"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_6e28abe8ee67fa"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_2f755c83e2fb74"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a0d986dbee8c60"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "3955ac8cab2216387a8842b8bc0fc803f248759d0e67d2cc2fc21c6f543f47cf",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_a3af5907e46b8c"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_6f3b12cb61853c"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_02769e9e8087d1"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_71cd4f5e69a2d0"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_8f15f14bcbaa03"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_07794120366bf2"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "7524168e42e9afbb4a1d0ec6f4404bf814738834a0365e93d395c6afe39ea54f",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_b6225c68e8f2e7"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_4550731e6af714"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_62bf615b1b4131"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_05616dfd13cfd6"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_a54393e286f512"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_40b3a82e41ec0a"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "8d22febad65fd26edd21679e36125496d0bd99b48e30581df96f01e29e42bf38",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_9308ccdc6dcdbc"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_0ea5d31c65adda"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_736e74a9a994b5"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c0e8d84be598e1"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_0eccaec77d7617"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f8260201fd3713"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "a4e0503293c9933cdd5ee372d9484b182ef6a29929676f0e7c6789628bc96414",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_57519f7b64878e"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_24e2a434ba2db6"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_d8df8575741169"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_166bd088f00246"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_be19207eddebea"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_e609e4dc05406f"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "a84c54e67aa74a5eaf3448cb3326ec2c7c0b83fc6ea0816c3242ea49e5a215bb",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_cad7fd42ffe0a7"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_36357c60235ec0"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_5a80be929e63bf"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c5d357ed6e14fe"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_21b9c610f8613d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b97ff499f5c180"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "bc54b11a8b77e64352e9c4cc466d02c4afb596851c042f2f68e20e08b0d2c05e",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_15701e56fc02f0"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_2129d871a94aca"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_6d61c3053befb9"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_8ee0718d1e1ffe"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_1d73e116ed3c39"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_6c663d264a5a35"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "d15d688d527e366170fb0904ef12ac13faf0c82ed5d174d24a73b9c8dbad9aa1",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_f2dddd9d86b032"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_60636bb289691e"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_02e65de39c24f9"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_8699175f8ea808"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7109419d273b69"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_bafe2aaa6768bf"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "f0a1ed83fc79047d0266ec98100c8309f750d8897e86da24a3f56db625d5cf8a",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_8d39165dd06232"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_31efc1737aed04"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_964eca34e77eab"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_50c69cca74cece"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b61717ce04e365"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_16d1af6a0d484c"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "086bde41a52d59f037802fa3a386028edfafaf36890cfa99ad8c757e684d1396",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_0fc25cdfa3badf"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_b6928e66e57b73"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7eab7faaa1fda5"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_d2dfba2abf6bd7"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f42246fdcefb39"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "1ef9a45322996ec749896565e3843e72752d01fb92fee6a38d06e019d3d1deb4",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_14548fb0787bcf"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_cea976cc4f7dba"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_69225f77300363"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_03d1a29613b0be"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b338f2693aea53"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "2bf16b0df694f3c259d089c241d7af223e816665be6922785fb6c292e181a36c",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_06d49fe2193128"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ddfc826dc9d435"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_4560285f134b8f"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_f08afbddf5bb94"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_2e49e3349adc27"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "4b93e492819823344aeecf99e4967cbb036e83cad4fd811e3cb45b1955ecd70b",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_947f3f0d24ed63"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_75b4c1194b6c4a"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_9cc833ba450798"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_847ec08034aae9"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_93e0599c12cd41"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "52dc5f890ef767ec00cb4164ea16661a62a87879a6f5d6e54dc378d364a16588",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_1b73f3095f8a60"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_bd95b5908bcfc6"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_6cf157c2eddf53"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_4948c6f0c9de8e"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_1d016a2e3e54e1"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "64a6af6d19b241afc47849d99843e6a0e0a3eaedf10a4c3f1278e2e525b15db0",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_c270fc2d54f4ec"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_d619dc2fa3c4d4"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_37e0419c379c89"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b0848836c9f7ef"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_264a51faf4c86f"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "6fbf677151a123b3083e6bf91fe66af02b5228e4c7177ad0543fa86e61b8a0ff",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ee2eb69cbf3c0e"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_a61672372e4947"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_7aa0472714f874"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a870a9ceefbe0d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_e9cc12c326ea61"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "737e7b93f2ccff5e9525332c0deb152b5af807c7f79cdf4943570ea5e8fa5610",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_1c69726c3a940f"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_e7ce53c310062f"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_81e66338b954e1"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a402bfbd27a091"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f78c20f7570013"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "76f36d11611f74684b9fe2495109e32f56322cd51a652eb99e2cf1b8ffd90cfa",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_dd0227c23ac582"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_9767608a20f114"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_6e68cd9ddcdf98"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b931789f303292"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f9cae93907e372"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "850764e9febab2d56d54c23f568936876434654af1209b91fd2412a5bf70b6f3",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_5caef265992b9b"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a14e540e33eda5"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b4e0d2b3a1614e"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_bb772aef9e0ccc"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_c8124a50ac4b69"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "a8bff3db871afa2857d97e4c174c7af86e894b32d734f1d3be633c2b5c733e3a",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_93023d19a2bc7a"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_72b65a7ae4abad"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_b953acfa3a9ea6"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_ea7c0a59e6bac1"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_86bdc4263bf7a7"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "a9930488fe5e16f48916a86f79a3744c39c42d8fe5c74adabfbb1fd6b44c2400",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_e176a237b8bd46"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_9bef25acf068eb"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_09487dc3e24254"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_d490cbeb1803df"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b77899f683034b"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "b7955295fa5752254503aefc16ef4aa38d3e75d335ee401d6d4390065a11e638",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_9043256ee42c7c"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_04fef7edc8df6d"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_32a71917613886"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_a4372f4b742722"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_e559dcc5704cbd"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "be10766689884cb563669b6e140676881d86979f627e37ecb0c98a757444a0e2",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_68aef845a82255"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ad88f983274674"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_906594923edd2c"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_5c1aa198e260a5"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_5fb2e99021daef"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "bf46cfc71de2e5bc9d15968518cc0654e13dbccf659ba98d506c279dfe709ed6",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_3f30bb56813a68"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_5461780a69b355"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_3dfa49668d8a87"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_1625c9d6007912"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_0b9c8ebc63d0d7"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "fa1790f4173d9f4cc71fd12dad6a7e08a8a3feed2d6470d8d4fdfac7c395d3b0",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_b92f31d53bb1bb"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_94e9de8a7da980"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ab5b6f01d2feb5"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_6df1b90e05c6b0"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_93c9089ea8ab87"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "003a5e92da14510582f4790512206143b7e2acc4ff42b77f133deaf667b4cc4e",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_e9b24e8d12a8e4"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_80ed323c974365"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_29af0b11948e0e"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b018989d305163"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "0fc36ef1c38edd5ebcffabf00a1a4a41afdee39dc2c653433aed2a3e104bc11e",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_cea1cdb2e3c5bd"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_d4ba4ad4a3c0f5"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_ff3297172e91d2"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_36a73bee61b513"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "2ea7d4aefa3646d8017fbf506fef697f862fd4062958ea4cea00bd975b018add",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_c709835ab919fe"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_0b07f57128a652"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_1c9ddad9287617"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_d86fb70cadd6c0"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "485fc6e0ee160913057cb4683d22e3108c93e3f7c3cc6dda7997c6d46d5ebaa4",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_8d98dc6793a347"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_3d45534a031f76"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c622b0b2054d3d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_fb957b048fc947"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "514883751e41546d938ebbad47a5d1f7296762b1343b664a5fe0040afc30b87b",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_0bf5d868428435"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_aee8c77a92b304"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_ff94c5f9aa463b"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c14c87d456fc89"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "562071b17fdf82a45d28aef8d636040d849b397e4636c33391de6081eb4e3c74",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_6a1eef010f0009"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_983efce12c1fd7"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_a868e58114f51b"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_7a03c485dc8b11"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "5890636b7d1944b97fcecca6622262aacef4b6712f2fa816d9ff4e401224d8cc",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_77a21507d2c47c"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_1b88d6911d4f6a"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_35a2d314827472"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_d97af9e263c6c1"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "65ce2047972bd0ae2c4ef02771d29231c5daa82dd5da5dbbf1d2828d54005955",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_8f4a5d02c899c0"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_e279d32bb1c1e0"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_574262d8f50920"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a783d917911dd4"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "7ecca5deab6fcdf4d5b5316c65c3275278c7185120d309487bc61c3f07b2f1f9",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_b68e76f8946016"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_00d26a116a4dd8"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_a0c23f54ff9a8f"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_5dcb2ddecee069"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "b6ad84fec19538ae846199dd336d6ccbad9d26cced3996602758efa6ce1ee129",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_de444f87d80d3c"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_643d6b702fd7f0"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_8c33d851a94a8b"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_4eef0429753348"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "c78f03dced3718bb43211647316fc8559c19f2dfe5f21ce3eec811f0f8e98bc3",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_c9249d5bf3beae"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_f92d6bec6ed6ca"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_4fed05f15900f4"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f880f6371e9cef"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "cc40318eb5dceb6a191ff09bb5cc9bda2a4f03db093b750bcb1c7d0f6d8ce72a",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_838a3aadc28819"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_7f6f4934baa38d"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7b6e807b1ff97d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_ca56b54d5ac812"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "ed27d450f9e06af635d8fb2a9aae81811efd51462519ba8db03bc9d29ed1f32e",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_60ac0319b9c9af"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_2a8b41f6e2dc45"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_d75c16e5441067"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c44920b4b43552"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "03dc11500a29955326f84fbbdcff2731e29cf13fb0f3fee0f9be18d8e5a1cd20",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_b21013a5d80be7"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_b586c494162cb1"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_82c847c288bbd7"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "0dacbfe9b0d36090bcc46fdd96bb7c261e6d4b75704d92e25d4c0b0ee14132a7",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_7edee27434d155"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_442d8939699bae"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_d7118ed8cffa84"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "19f57570444ac785fb10d3ce982908a60f7eb4901912c7660284fbf42a60f85f",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_8b44da0d2e65cc"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_de7468612d5bef"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_dd41f3ef1a58c8"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "2187a73b9dd098c5e46403af6b26ddb73f06b710990f8497914519217bc40a49",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_b9ec5be924eb5e"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_f6933ccb1984e1"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_728e5016558102"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "25fa02a1a330b00e5b54339fcf37334cefaf726f889c0b84aca3c8d0f464ac0c",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_51c64068ff2c41"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_7f7def42629ff4"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_3ad8a91de802cb"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "27c97e5adabb9bc2c732be1cf025b69916a21093ff9c94dcc88583b19eae276a",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_4f867a5b50875e"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_84402b4de60325"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_1401da24c9aaf8"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "27e9f54dfaa6cf10d315df408519490e048da30e1a00d5f4c5e6a316f4ba803c",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_d6bb46402ee489"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_7102870167a611"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_47a710d5541475"
+            }
+          ],
+          "records_truncated": false
+        }
+      ]
+    },
+    "nfkc_whitespace": {
+      "distinct_texts": 438,
+      "duplicate_groups": 208,
+      "records_in_duplicate_groups": 617,
+      "excess_copies": 409,
+      "cross_circle_duplicate_groups": 193,
+      "candidate_group_limit": 50,
+      "candidate_occurrence_limit": 20,
+      "candidate_groups_truncated": true,
+      "candidates": [
+        {
+          "text_sha256": "ce214a2e2c9702a904477fa82a3914c4dd2eff31411d8bb066070abf92f50ad3",
+          "occurrences": 10,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_54d044c9e5c8e8"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_3c203816bc625d"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_6085b7e2218cb8"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_780fa39546c9f2"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_9ee0faa1f67c63"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_fe1429f137568e"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_645f36e7545929"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_11e4fa96344e5a"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b2f79f9e264a36"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_c4494ad5701021"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "1843a60090675d7ab0b117c18dc7382c7a4c2e3d2655a18994c1072e36ea3662",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_e0478a49358824"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_027e20bc7546fc"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_092dcd22e6d95d"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c530381e261847"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_8ad9d99af907da"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_554bfe3e0889ab"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_02c776b6ec9a39"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_47a7874871ecf0"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "487a75e5aeb8f0b898b89c47945252034c0be39276352a5d5e793ee402cde10a",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_ee4c9f4d71e7e5"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_09de50e99767dc"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_12b01e71929495"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_9f7eb57f20c352"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_243c65f44c305c"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_4eda11eae5559d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_e7323ff55a1515"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f0b19aca60f633"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "631c256237c89f970c38b88833ada01a87be933d419b36e6c6d2b71191d8e3c4",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_178b74bee24d70"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_30887d80066382"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_3eb6b63f6598d0"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ebf94dff9a15c7"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_834b7a1d429c05"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_6e28abe8ee67fa"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_2f755c83e2fb74"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a0d986dbee8c60"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "a72d16a7675c281d90ecab7d6dc11a5aa0c679456ca660f3ea373d3c25bc34d9",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_f9a4aff805fa54"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_6cb6d0166bd8f9"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_a0cfcb175a4589"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_bfbbc39f5b9192"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_db1dabe29f9069"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b43aad6f93716e"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7426a84d24a85c"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_8eab9818876a3b"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "e3dcbc820e108af3acd2c4ae1eef6d41b68aead2ecfc92716a7d5349b364fb34",
+          "occurrences": 8,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_1d0a30cbaf0ab9"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_5e6cda4a5b482c"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ba1dae0ffb4de4"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_99c5b17139b1c0"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7f42b0970e2fe2"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_319923dce12235"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_7fb28d760d7bc3"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_517f9f587009dc"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "074ff916674349dc50accb99e63c9fb644f58382048a4c7c5831e485fb0d7661",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_f2dddd9d86b032"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_60636bb289691e"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_02e65de39c24f9"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_8699175f8ea808"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7109419d273b69"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_bafe2aaa6768bf"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "4d850410ff21d44acc05c4cb3f42b8d192827bd770cafe3095da95214790e2d2",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_8d39165dd06232"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_31efc1737aed04"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_964eca34e77eab"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_50c69cca74cece"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b61717ce04e365"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_16d1af6a0d484c"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "5531275978f6e690c7f8c405b6a1c4d3a298d7bdc4d1a66ce6a90966c01cb0af",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_9308ccdc6dcdbc"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_0ea5d31c65adda"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_736e74a9a994b5"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c0e8d84be598e1"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_0eccaec77d7617"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f8260201fd3713"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "a276ea961784971fedfd774405c12b20d2e4cdfe2d11d936764a0f9c24fe6b61",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_b6225c68e8f2e7"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_4550731e6af714"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_62bf615b1b4131"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_05616dfd13cfd6"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_a54393e286f512"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_40b3a82e41ec0a"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "b532f211943fd325090e72ad87ced31704c418f75134b72840f24ebdede865a1",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_15701e56fc02f0"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_2129d871a94aca"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_6d61c3053befb9"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_8ee0718d1e1ffe"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_1d73e116ed3c39"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_6c663d264a5a35"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "c7da489960e612f9881763f973ab1d7cfacaa27cce22ed8ecd2e8178e207bf9a",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_a3af5907e46b8c"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_6f3b12cb61853c"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_02769e9e8087d1"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_71cd4f5e69a2d0"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_8f15f14bcbaa03"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_07794120366bf2"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "ce218dd249b670f71027b909d4e86998a31156ac48bcd849a2f7253a7b7d56f8",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_cad7fd42ffe0a7"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_36357c60235ec0"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_5a80be929e63bf"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c5d357ed6e14fe"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_21b9c610f8613d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b97ff499f5c180"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "dbfb2e42722e79329bea8163ee5173028b02f7116b0362bc4ab57b0cac57947f",
+          "occurrences": 6,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_57519f7b64878e"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_24e2a434ba2db6"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_d8df8575741169"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_166bd088f00246"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_be19207eddebea"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_e609e4dc05406f"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "0fc91d361c6a6b5632c4230f833420b5cf6a9cb5db9da92a1f31e5bc12f17d8c",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_06d49fe2193128"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ddfc826dc9d435"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_4560285f134b8f"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_f08afbddf5bb94"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_2e49e3349adc27"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "5a9db9814a5d66704ac51941c26c4de333cf30353279d5d0ca7157009a0c6a4c",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_1b73f3095f8a60"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_bd95b5908bcfc6"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_6cf157c2eddf53"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_4948c6f0c9de8e"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_1d016a2e3e54e1"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "63c5ca56d9a55ddf9a0b4b9083f09e1ae7f17fcd30cd411b32c20767bdc02e34",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_dd0227c23ac582"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_9767608a20f114"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_6e68cd9ddcdf98"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b931789f303292"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f9cae93907e372"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "791d4a1baa04d8c0ef3fcaece1c1ba26bfcc84a4a94fee9232439cc97d2ea3c4",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_14548fb0787bcf"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_cea976cc4f7dba"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_69225f77300363"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_03d1a29613b0be"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b338f2693aea53"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "8bee14bbc3231594361a550dc51309956d27ed2323cb4b4aef78474db6116505",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_947f3f0d24ed63"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_75b4c1194b6c4a"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_9cc833ba450798"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_847ec08034aae9"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_93e0599c12cd41"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "938044eb5aed320baf130fad397cc8fb7d1eeb6e8309b29758fcf5a1b7752083",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_0fc25cdfa3badf"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_b6928e66e57b73"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7eab7faaa1fda5"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_d2dfba2abf6bd7"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f42246fdcefb39"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "a646a6a93bfac514271a73685d90113dfcf029a20e33669cd404dbcf0580fea5",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_93023d19a2bc7a"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_72b65a7ae4abad"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_b953acfa3a9ea6"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_ea7c0a59e6bac1"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_86bdc4263bf7a7"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "a7914ef37cf566aa93247e9fab019a8c2ff88c3a9ad2cf95c3e94216f5586b6d",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ee2eb69cbf3c0e"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_a61672372e4947"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_7aa0472714f874"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a870a9ceefbe0d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_e9cc12c326ea61"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "aed9f20158182128297b97c2f62584a2d9af325c9d575732658c8f9068136542",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_1c69726c3a940f"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_e7ce53c310062f"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_81e66338b954e1"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a402bfbd27a091"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f78c20f7570013"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "af92fdf476d4c414d12561f4cc12ebc53593256f8f8d19863cfec423d06d1c33",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_9043256ee42c7c"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_04fef7edc8df6d"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_32a71917613886"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_a4372f4b742722"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_e559dcc5704cbd"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "b5c6071ef107ac321d3930d7e4704d00aca12fae2d52a4dc8ef4ce8d5615d503",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_5caef265992b9b"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a14e540e33eda5"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b4e0d2b3a1614e"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_bb772aef9e0ccc"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_c8124a50ac4b69"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "b93ffce95538b0d912c73da77af533eb1fbf0457d2f309196f2d57b7895b61b9",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_3f30bb56813a68"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_5461780a69b355"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_3dfa49668d8a87"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_1625c9d6007912"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_0b9c8ebc63d0d7"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "be133dba676b669589f018499a146cbbd9cca3a8a0e2e5eda7cd45589e49932c",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_68aef845a82255"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ad88f983274674"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_906594923edd2c"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_5c1aa198e260a5"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_5fb2e99021daef"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "c9fd744509613ba09a8000250f54550df7b7de79b822477d42f8e44482d2bd6a",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_b92f31d53bb1bb"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_94e9de8a7da980"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_ab5b6f01d2feb5"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_6df1b90e05c6b0"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_93c9089ea8ab87"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "caaa29adca853e0ca5205d431f877d5be873e01b32b326f8e5be1206147faa97",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_e176a237b8bd46"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_9bef25acf068eb"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_09487dc3e24254"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_d490cbeb1803df"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_b77899f683034b"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "fdb0aac282e56be261f4bb0aab38580b1fa87d892e237b9834dda76a5bde4323",
+          "occurrences": 5,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_c270fc2d54f4ec"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_d619dc2fa3c4d4"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_37e0419c379c89"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b0848836c9f7ef"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_264a51faf4c86f"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "0c9426bea961e33ab9ad11626373ae18d58d76910bf4dc01ef79d043bd0624b4",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_b68e76f8946016"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_00d26a116a4dd8"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_a0c23f54ff9a8f"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_5dcb2ddecee069"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "1857d45a01ad277d56368d8fa9be11ce519a8cf4ad396f205dbe52f643024a9a",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_0bf5d868428435"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_aee8c77a92b304"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_ff94c5f9aa463b"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c14c87d456fc89"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "21acf5fa99e8a10bca43313509cf73c5b71003581c2b5dcb242b4b0d0a6bd4e2",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_6a1eef010f0009"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_983efce12c1fd7"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_a868e58114f51b"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_7a03c485dc8b11"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "2f28a3f01ca5633a31668ea27698e34cc5ba31503d9d40e19cd2e94a1b85d55c",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_8d98dc6793a347"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_3d45534a031f76"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c622b0b2054d3d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_fb957b048fc947"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "6a73c7c1e7494f14f98d3258baddac55033bf8a398bcffc177cb9685b1c06baf",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_c9249d5bf3beae"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_f92d6bec6ed6ca"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_4fed05f15900f4"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_f880f6371e9cef"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "77ea09abfa186a64be83e35885b24602dc234971f18b8bd70d9f0f7087d2f791",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_cea1cdb2e3c5bd"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_d4ba4ad4a3c0f5"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_ff3297172e91d2"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_36a73bee61b513"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "9da99a3a6683e3cd5dcfd5045c3cb6e69c26233f17f53a5c4df8a12c1acb1cb5",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_8f4a5d02c899c0"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_e279d32bb1c1e0"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_574262d8f50920"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_a783d917911dd4"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "9e23d1ba6afee91b12ecbdc28d5e55df209c9730cbd19b47aa8953a764f8121a",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_838a3aadc28819"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_7f6f4934baa38d"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_7b6e807b1ff97d"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_ca56b54d5ac812"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "b518758d20c34fc4f5d144001ed121a4e16504c75ad3f30a37d156f9277b26f7",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_de444f87d80d3c"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_643d6b702fd7f0"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_8c33d851a94a8b"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_4eef0429753348"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "d2c26b512025b8747dec132b1b61f7cda54f36140e2f8a3fe9029f436b178a26",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_60ac0319b9c9af"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_2a8b41f6e2dc45"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_d75c16e5441067"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c44920b4b43552"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "d672e810bd2fca00cee84ecdcd9c2c6a002d30391dc6676f049c6ebe23b4eff0",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_77a21507d2c47c"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_1b88d6911d4f6a"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_35a2d314827472"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_d97af9e263c6c1"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "e3e52a46a24564ba4c5f06650a94fd6327dd9bd9468503d3367112a9c0594dd8",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_c709835ab919fe"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_0b07f57128a652"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_1c9ddad9287617"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_d86fb70cadd6c0"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "e4eb653225907bdc109ddce87463e63ed0da47eb3b2bbcbca62f7eb12e2d4183",
+          "occurrences": 4,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_e9b24e8d12a8e4"
+            },
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_80ed323c974365"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_29af0b11948e0e"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_b018989d305163"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "0284e8fd6e071b9ac2c06db1f7b904777582036725016119131f391e57716f3e",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_65b98a2178b208"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_006d659ec32049"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_c2925d14e5b403"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "03f0a8f14126f0341d016b32e514a4f0b55bdd9f738bb5d06e73ae1ca7bfe99a",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_4f867a5b50875e"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_84402b4de60325"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_1401da24c9aaf8"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "07ce79c9225f8524b5d60fcf050ddc71baae4db01da0f625fae09f3e5ddd7dce",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_e384fdb7bbc9cc"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_366717c73ffe88"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_180124a0171bdd"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "0879dcbec60ce1d9bad2a0efebe331216ea12a0f992fc4ecceba088ca203eec1",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_50d89e1faad4a6"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_c80497c817bb17"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_1335942c355d87"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "08f0e2e310d51116afa4eb777fa4b7ea3cd829fa3e5381901067fa7283adcc0c",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_bf87af2a43dedf"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_bf7799bc05af5f"
+            },
+            {
+              "source": "c_c77a6ba9c2cb38.json",
+              "circle_id": "c_c77a6ba9c2cb38",
+              "record_id": "r_5510e26ec1ce7a"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "12654904236fbc7cfe8e2bc7e330fb8c7bf6ce9cc3acf0bb277520545e21006e",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_529fb92640a2ce"
+            },
+            {
+              "source": "c_737c56df135ba3.json",
+              "circle_id": "c_737c56df135ba3",
+              "record_id": "r_f93f4d5fb3b40e"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_cdeb670d535692"
+            }
+          ],
+          "records_truncated": false
+        },
+        {
+          "text_sha256": "13ab201613a19e8822931dc689235b4e4a8c1e895fe62de165cdc5b208bf6500",
+          "occurrences": 3,
+          "records": [
+            {
+              "source": "c_2c6a839bd8c633.json",
+              "circle_id": "c_2c6a839bd8c633",
+              "record_id": "r_2c29b282b443de"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_c6028fb9a4964f"
+            },
+            {
+              "source": "c_e4ac0996b856cf.json",
+              "circle_id": "c_e4ac0996b856cf",
+              "record_id": "r_fbab8167b5cdf0"
+            }
+          ],
+          "records_truncated": false
+        }
+      ]
+    },
+    "note": "These overlapping duplicate counts must not be added; surface diversity does not establish scenario independence."
+  },
+  "kinship_literal_review": {
+    "hit_records": 0,
+    "term_counts": {},
+    "candidates": [],
+    "candidates_truncated": false,
+    "note": "Multi-character literal matches only; no single 母 test. These do not cause structural failure."
+  },
+  "id_role_review": {
+    "explicit_role_token_matches": 0,
+    "candidates": [],
+    "note": "No literal role tokens does not prove statistical independence of IDs and hidden roles."
+  },
+  "input_files": [
+    {
+      "source": "c_2c6a839bd8c633.json",
+      "sha256": "b7994a7c53a58e3e9afbf11024547c1721abf14dd7e4c82833d2de52fbdfec13",
+      "bytes": 137609
+    },
+    {
+      "source": "c_737c56df135ba3.json",
+      "sha256": "43c4b3fac074ae3ba148ca1a8c6c9a1f4197090c63dd4981e12ad76aa698d8ed",
+      "bytes": 136578
+    },
+    {
+      "source": "c_c77a6ba9c2cb38.json",
+      "sha256": "474391c7ebc4f20762cd904892a08acfea0a91911c8a816e6f718e23620b680c",
+      "bytes": 137650
+    },
+    {
+      "source": "c_e4ac0996b856cf.json",
+      "sha256": "e681e3dc5e55b296eb92a739bd31d9accffae56002897861e5345b012055eb07",
+      "bytes": 134855
+    }
+  ],
+  "circle_counts": [
+    {
+      "circle_id": "c_2c6a839bd8c633",
+      "source": "c_2c6a839bd8c633.json",
+      "actors": 32,
+      "targets": 4,
+      "questions": 48,
+      "records": 476,
+      "roots": 214,
+      "comments": 262,
+      "target_root_posts": {
+        "count": 4,
+        "minimum": 18,
+        "median": 19.0,
+        "mean": 20,
+        "maximum": 24
+      }
+    },
+    {
+      "circle_id": "c_737c56df135ba3",
+      "source": "c_737c56df135ba3.json",
+      "actors": 32,
+      "targets": 4,
+      "questions": 48,
+      "records": 472,
+      "roots": 215,
+      "comments": 257,
+      "target_root_posts": {
+        "count": 4,
+        "minimum": 17,
+        "median": 20.5,
+        "mean": 20.25,
+        "maximum": 23
+      }
+    },
+    {
+      "circle_id": "c_c77a6ba9c2cb38",
+      "source": "c_c77a6ba9c2cb38.json",
+      "actors": 32,
+      "targets": 4,
+      "questions": 48,
+      "records": 478,
+      "roots": 210,
+      "comments": 268,
+      "target_root_posts": {
+        "count": 4,
+        "minimum": 18,
+        "median": 19.0,
+        "mean": 19,
+        "maximum": 20
+      }
+    },
+    {
+      "circle_id": "c_e4ac0996b856cf",
+      "source": "c_e4ac0996b856cf.json",
+      "actors": 32,
+      "targets": 4,
+      "questions": 48,
+      "records": 466,
+      "roots": 208,
+      "comments": 258,
+      "target_root_posts": {
+        "count": 4,
+        "minimum": 17,
+        "median": 18.5,
+        "mean": 18.5,
+        "maximum": 20
+      }
+    }
+  ],
+  "actual_profile_calls": 0,
+  "actual_prediction_rows": 0
+}

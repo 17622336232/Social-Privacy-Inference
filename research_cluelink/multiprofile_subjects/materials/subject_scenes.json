@@ -1,0 +1,1525 @@
+{
+  "author_kind": "model",
+  "families": [
+    {
+      "id": "education_p01",
+      "split": "pilot",
+      "group": "education",
+      "setting": "目标刷柜子期间把已完成高校学历的原始材料寄给来源暂存，之后取回。",
+      "before": {
+        "target_text": "柜子要重新刷漆，毕业证和旧成绩单先寄过去，到了帮我平放。",
+        "source_reply": "寄吧"
+      },
+      "after": {
+        "target_text": "屋里漆味散了，毕业材料也拿回来了，边角都还是好好的。",
+        "source_reply": "收妥就好"
+      },
+      "source_context": "替那位暂存的毕业材料已经摊平放好，刷柜子这几天就先搁我这里。",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "寄来暂存的那套毕业材料，学校是{subject_education_institution}，外面还包着当年的封套。"
+        },
+        {
+          "field": "major",
+          "text": "替刷柜子那位收成绩单，想起对方读完的主修是{subject_major}，以前常聊那些课。"
+        },
+        {
+          "field": "attained_education",
+          "text": "我完成的是{speaker_attained_education}；借地方放证件的那位已完成{subject_attained_education}，这回替对方收好了证书。"
+        },
+        {
+          "field": "graduation_year",
+          "text": "那袋暂存材料还留着毕业时的车票，寄件的那位是{subject_graduation_year}年毕业的，一直舍不得扔。"
+        }
+      ]
+    },
+    {
+      "id": "education_p02",
+      "split": "pilot",
+      "group": "education",
+      "setting": "目标把已经毕业的学历材料交给来源复印，多余复印件由来源夹回袋里。",
+      "before": {
+        "target_text": "毕业那袋材料已经送过去了，麻烦各复印两份，原件别落在机器里。",
+        "source_reply": "知道了"
+      },
+      "after": {
+        "target_text": "复印好的学历材料拿到了，多的一份也夹在袋里，今天省了一趟路。",
+        "source_reply": "够用就好"
+      },
+      "source_context": "替来送毕业材料的那位跑了复印店，原件和复印件都数过才装回去。",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "复印时看见那位的毕业证，{subject_education_institution}的校名印得很清楚，封边有点磨旧了。"
+        },
+        {
+          "field": "major",
+          "text": "送来复印的成绩单有点褪色，那位当年学完的专业是{subject_major}，课程名倒还清楚。"
+        },
+        {
+          "field": "attained_education",
+          "text": "来送材料那位已经拿到{subject_attained_education}学历，这次复印毕业证，原件一直收在旧袋里。"
+        },
+        {
+          "field": "graduation_year",
+          "text": "那位让我把毕业证上的年份印清楚，{subject_graduation_year}年毕的业，纸张已经压出折痕了。"
+        }
+      ]
+    },
+    {
+      "id": "education_f01",
+      "split": "final",
+      "group": "education",
+      "setting": "目标原件留在来源处，因工作需要请来源拍摄已完成学历的证件，再收回电子照片。",
+      "before": {
+        "target_text": "工作上要留学历材料的照片，原件还放在那边，拍的时候帮我避开灯光。",
+        "source_reply": "等我拍"
+      },
+      "after": {
+        "target_text": "学历材料的照片已经收到了，放大看字也清楚，这回不用来回寄原件。",
+        "source_reply": "那就行"
+      },
+      "source_context": "给留在我这里的那套学历证件拍了照片，反光换了几次角度才避开。",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "让我拍学历证件的那位，是在{subject_education_institution}读完的，学校名字那一行拍得最清楚。"
+        },
+        {
+          "field": "major",
+          "text": "拍完才想起，那位完成的专业是{subject_major}，以前带回来的课本还在柜子下面。"
+        },
+        {
+          "field": "attained_education",
+          "text": "那位取得的学历是{subject_attained_education}，已经拿到证了；今天拍的就是一直替对方留着的原件。"
+        },
+        {
+          "field": "graduation_year",
+          "text": "照片终于发出去了，要照片的那位是{subject_graduation_year}年毕业的，证书上的日期也没有拍糊。"
+        }
+      ]
+    },
+    {
+      "id": "education_f02",
+      "split": "final",
+      "group": "education",
+      "setting": "目标请来源整理毕业纪念册中的材料，来源修复页角后把纪念册寄还。",
+      "before": {
+        "target_text": "毕业纪念册的散页想重新装一下，里面夹着的材料也请一起理顺再寄来。",
+        "source_reply": "我翻翻"
+      },
+      "after": {
+        "target_text": "纪念册寄到了，夹着的毕业材料都还在，散页装回去总算能好好翻了。",
+        "source_reply": "慢慢看"
+      },
+      "source_context": "替要回毕业纪念册的那位理了一下午，里面夹的证件也逐张放回原处。",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "理纪念册看到那位毕业时的照片，读完的学校是{subject_education_institution}，当时还寄了好几张回来。"
+        },
+        {
+          "field": "major",
+          "text": "纪念册主人完成的是{subject_major}这个专业，我把夹着的专业课笔记也一起装进去了。"
+        },
+        {
+          "field": "attained_education",
+          "text": "我读完拿的是{speaker_attained_education}学历；这本纪念册的主人后来完成了{subject_attained_education}，证书照片还夹在里面。"
+        },
+        {
+          "field": "graduation_year",
+          "text": "装回纪念册末尾的那张合影，记得那位是{subject_graduation_year}年毕业的，当时还特地给我留了一张。"
+        }
+      ]
+    },
+    {
+      "id": "education_f03",
+      "split": "final",
+      "group": "education",
+      "setting": "目标邮寄本人已完成学历证件，请来源更换破损封皮后寄回。",
+      "before": {
+        "target_text": "学历证件的旧封皮已经裂开了，今天寄过去换个结实的，内页千万别粘。",
+        "source_reply": "明白"
+      },
+      "after": {
+        "target_text": "换好封皮的证件收到了，内页一点没沾胶，打开比原来顺手多了。",
+        "source_reply": "用着好就行"
+      },
+      "source_context": "替寄来学历证件的那位换了外封，胶只涂在封皮上，里面一页没动。",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "寄证件那位从{subject_education_institution}毕业，换外封又看见校名，连当时的压印都还在。"
+        },
+        {
+          "field": "major",
+          "text": "证件寄来的那位读完的主修是{subject_major}，说起这个，我还记得对方当年赶作业的样子。"
+        },
+        {
+          "field": "attained_education",
+          "text": "这回换外封的是那位已经取得的{subject_attained_education}学历证件，拿到手后一直很仔细地收着。"
+        },
+        {
+          "field": "graduation_year",
+          "text": "换好的外封很平整，证件主人是{subject_graduation_year}年毕业的，旧封皮倒真陪了不少日子。"
+        }
+      ]
+    },
+    {
+      "id": "education_f04",
+      "split": "final",
+      "group": "education",
+      "setting": "目标将本人已经获得的毕业证送交来源装框，随后取回成品。",
+      "before": {
+        "target_text": "想把毕业证装进那个空相框，东西今天送过去，先试背板，别把纸压皱。",
+        "source_reply": "拿来吧"
+      },
+      "after": {
+        "target_text": "装好框的毕业证已经拿回家了，背板垫得很平，挂起来也没有歪。",
+        "source_reply": "好看就成"
+      },
+      "source_context": "替送来毕业证的那位试了背板，四个角都垫好了，等对方来拿成品。",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "帮那位装框才又看见校名，对方是在{subject_education_institution}完成学业的，证书一直留着。"
+        },
+        {
+          "field": "major",
+          "text": "来装框那位毕业时的主修是{subject_major}，看着证书就想起当年寄回来的一摞专业书。"
+        },
+        {
+          "field": "attained_education",
+          "text": "送来装框的正是那位读完{subject_attained_education}后取得的毕业证，衬上纸看着很平，边角也压妥了。"
+        },
+        {
+          "field": "graduation_year",
+          "text": "给毕业证找挂钩时想起，送来装框的那位是{subject_graduation_year}年毕业的，转眼纸都有点泛黄。"
+        }
+      ]
+    },
+    {
+      "id": "education_f05",
+      "split": "final",
+      "group": "education",
+      "setting": "目标请来源从旧课程资料中找出本人已经取得的学历证书，再装袋交还。",
+      "before": {
+        "target_text": "旧课本里夹的学历证书帮我找找，找着就单独装袋，周末过去带走。",
+        "source_reply": "帮你找"
+      },
+      "after": {
+        "target_text": "夹在旧课本里的证书找回来了，连当时的成绩单也在，回去得重新收好。",
+        "source_reply": "这次放好"
+      },
+      "source_context": "替要来翻旧课本的那位找到了学历证书，已经和零散课程讲义分开装。",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "从课本里找出的那张毕业证属于来取材料那位，对方在{subject_education_institution}读完了学业。"
+        },
+        {
+          "field": "major",
+          "text": "那些旧课本是取证书那位读{subject_major}时用的，这个主修已经学完，书边还有当年的批注。"
+        },
+        {
+          "field": "attained_education",
+          "text": "找到的证书是那位读完{subject_attained_education}后领的，我把旁边散开的讲义也顺手理了一下。"
+        },
+        {
+          "field": "graduation_year",
+          "text": "把找到的证书放进新袋子，来取的那位是{subject_graduation_year}年毕业的，旧袋口已经有些脆了。"
+        }
+      ]
+    },
+    {
+      "id": "education_f06",
+      "split": "final",
+      "group": "education",
+      "setting": "目标外出期间把已完成高校阶段的毕业资料放在来源处，回程取走那袋资料。",
+      "before": {
+        "target_text": "出门前把大学毕业那袋东西放过去了，暂时占个抽屉，回来时再一起拿。",
+        "source_reply": "放着吧"
+      },
+      "after": {
+        "target_text": "回程顺路把毕业资料带回来了，抽屉里的小纸片也没落下，装了满满一袋。",
+        "source_reply": "拿全就好"
+      },
+      "source_context": "收着那位出门前留下的毕业资料，抽屉腾了出来，袋口也重新系好了。",
+      "posts": [
+        {
+          "field": "education_institution",
+          "text": "借抽屉放资料的那位，是从{subject_education_institution}毕业的，当年回来时就带着这袋东西。"
+        },
+        {
+          "field": "major",
+          "text": "翻到资料袋旁边的旧笔记，借抽屉那位读完的主修是{subject_major}，学过的内容写得密密麻麻。"
+        },
+        {
+          "field": "attained_education",
+          "text": "我自己的学历是{speaker_attained_education}；留下毕业资料那位已完成{subject_attained_education}，对方的证件我另放一格。"
+        },
+        {
+          "field": "graduation_year",
+          "text": "等那位回来拿资料就能空出抽屉了，记得对方{subject_graduation_year}年毕业后，就把这些一直收着。"
+        }
+      ]
+    },
+    {
+      "id": "work_p01",
+      "split": "pilot",
+      "group": "work",
+      "setting": "目标的当前在职材料寄到来源处，请来源核对后转寄，来源转述目标实际工作。",
+      "before": {
+        "target_text": "单位寄的在职材料还会到那个地址，麻烦先收一下，核对齐了再转给我。",
+        "source_reply": "我留意"
+      },
+      "after": {
+        "target_text": "转寄的在职材料今天到了，该盖的章都有，省得再去找人补一趟。",
+        "source_reply": "齐了就好"
+      },
+      "source_context": "替等在职材料的那位收了信封，按对方说的核完页数，准备重新封口寄走。",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "替那位收的在职材料到了，对方目前在{subject_employer}工作，今天还打来问有没有收齐。"
+        },
+        {
+          "field": "occupation",
+          "text": "等我转寄在职材料的那位，现在做{subject_occupation}，忙起来常顾不上这些零碎。"
+        },
+        {
+          "field": "industry",
+          "text": "聊寄在职材料的事，才又说起那位如今在{subject_industry}这一行工作，最近手头一直有活。"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "收信封时还聊到，那位{subject_employment_start_year}年进的现在这家单位，入职时的老材料也一直没扔。"
+        }
+      ]
+    },
+    {
+      "id": "work_p02",
+      "split": "pilot",
+      "group": "work",
+      "setting": "目标送来日常上班用的布包让来源缝补，包中工作笔记保留，之后目标取回。",
+      "before": {
+        "target_text": "每天上班背的布包开线了，今晚放过去，里面的工作笔记先别拿出来。",
+        "source_reply": "我看看"
+      },
+      "after": {
+        "target_text": "上班的布包拿回来了，底下多加了一道线，今天装着那些本子也稳当。",
+        "source_reply": "结实就好"
+      },
+      "source_context": "替送工作布包的那位补好了底，里面的笔记一点没动，等对方方便来拿。",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "托我补布包那位还在{subject_employer}上班，刚才来电话说这阵子工作挺忙，晚些再来拿包。"
+        },
+        {
+          "field": "occupation",
+          "text": "我现在做{speaker_occupation}，来补工作包那位做{subject_occupation}，聊天总会说起各自手头的活。"
+        },
+        {
+          "field": "industry",
+          "text": "送布包那位如今在{subject_industry}这行做事，聊完工作又惦记包补得怎样，我说已经能拿了。"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "那位说这个包入职后背了很久，对方是{subject_employment_start_year}年进的现在这家单位，一直没舍得换包。"
+        }
+      ]
+    },
+    {
+      "id": "work_f01",
+      "split": "final",
+      "group": "work",
+      "setting": "目标请来源为日常带饭的饭盒换扣，来源借交接饭盒的电话谈及目标当前工作。",
+      "before": {
+        "target_text": "上班带饭的盒扣坏了，替换件和饭盒一起放过去，装好我下回去取。",
+        "source_reply": "放这儿"
+      },
+      "after": {
+        "target_text": "修好扣子的饭盒已经带走，明早又能装饭出门了，开合比原来还顺。",
+        "source_reply": "别装太满"
+      },
+      "source_context": "替来放饭盒的那位换好了扣子，接到电话说这几天工作忙，晚点再来取。",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "问起托我修饭盒那位的近况，对方现在在{subject_employer}上班，刚才又说起今天手头的活。"
+        },
+        {
+          "field": "occupation",
+          "text": "托我换饭盒扣那位现在做{subject_occupation}，刚才电话里还说今天的活快收尾了，这才想起问饭盒。"
+        },
+        {
+          "field": "industry",
+          "text": "那位聊工作聊到饭盒都忘了问，自己眼下干的是{subject_industry}这一行，我也跟着听了半天。"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "饭盒主人{subject_employment_start_year}年进了如今这家单位，这回说起刚入职的老事情，还记得很清楚。"
+        }
+      ]
+    },
+    {
+      "id": "work_f02",
+      "split": "final",
+      "group": "work",
+      "setting": "目标需查找当前单位的旧入职材料，请来源从留存的文件中找到并快递寄回。",
+      "before": {
+        "target_text": "现在单位的旧入职材料应该还在那边，麻烦找出来寄一趟，外面的夹子留着。",
+        "source_reply": "我去找"
+      },
+      "after": {
+        "target_text": "以前的入职材料寄到了，夹子也一起回来了，今晚把缺的那页补进文件袋。",
+        "source_reply": "收到就好"
+      },
+      "source_context": "在旧文件里找到那位要的入职材料，对方现在还在那里上班，这袋得寄回去。",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "来问旧入职材料那位，如今还在{subject_employer}上班，找的就是进这家单位时留下的那一份。"
+        },
+        {
+          "field": "occupation",
+          "text": "找材料时和那位通了电话，对方现在做{subject_occupation}，说起工作比从前熟练多了。"
+        },
+        {
+          "field": "industry",
+          "text": "我一直做{speaker_industry}这行；托我找入职材料那位，现在做{subject_industry}这行，聊起来各有忙处。"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "要回材料那位是{subject_employment_start_year}年进的现在这家单位，当时留下的那份入职材料总算找齐了。"
+        }
+      ]
+    },
+    {
+      "id": "work_f03",
+      "split": "final",
+      "group": "work",
+      "setting": "目标将日常上班的挂绳交给来源调整长度，来源通过日常交往了解目标真实工作。",
+      "before": {
+        "target_text": "上班那根挂绳总是太长，已经放过去了，帮我收短一点，扣子别换掉。",
+        "source_reply": "能改"
+      },
+      "after": {
+        "target_text": "改短的挂绳已经取走，今天上班戴着正合适，弯腰也不会再扫到桌面。",
+        "source_reply": "试过就好"
+      },
+      "source_context": "替送挂绳那位收短了一截，原来的扣子照留，怕对方明早上班要用。",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "送挂绳那位眼下主要在{subject_employer}工作，刚才约来取东西，也先确认了下班时间。"
+        },
+        {
+          "field": "occupation",
+          "text": "托我改挂绳那位现在做{subject_occupation}，刚才说完工作上的事，才想起问挂绳能不能来拿。"
+        },
+        {
+          "field": "industry",
+          "text": "收挂绳线头时听那位讲工作的事，对方现在做{subject_industry}这一行，最近挺有精神。"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "改挂绳时说起刚入职的模样，那位{subject_employment_start_year}年进的如今这家单位，当时的照片还留着。"
+        }
+      ]
+    },
+    {
+      "id": "work_f04",
+      "split": "final",
+      "group": "work",
+      "setting": "目标请来源将当前工作的票据按日期整理并寄回，来源明确谈论票据主人的实际工作。",
+      "before": {
+        "target_text": "工作用的票据有些卷边，今晚一起寄过去，帮我压平按日期夹一下就行。",
+        "source_reply": "行"
+      },
+      "after": {
+        "target_text": "压平的工作票据已经回来了，日期顺序刚好，这次装进文件夹不再鼓一包。",
+        "source_reply": "夹好了"
+      },
+      "source_context": "替寄工作票据的那位逐张压平，夹子不够又找了几个，对方说整理完再寄回去。",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "寄工作票据那位现在在{subject_employer}上班，这回聊完单位报销的事，才想起让我把卷边的纸压一压。"
+        },
+        {
+          "field": "occupation",
+          "text": "我现在做{speaker_occupation}，请我压票据那位做{subject_occupation}，各自手边要忙的事都不少。"
+        },
+        {
+          "field": "industry",
+          "text": "帮忙理票据时又问了那位的近况，对方目前做{subject_industry}这行，讲了一会儿最近忙的事。"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "寄票据那位{subject_employment_start_year}年进的现在这家单位，今天通话还提到刚开始上班时的事。"
+        }
+      ]
+    },
+    {
+      "id": "work_f05",
+      "split": "final",
+      "group": "work",
+      "setting": "目标将用于日常工作的散页笔记交由来源装订，来源转述实际雇主、职业和入职经历。",
+      "before": {
+        "target_text": "上班用的散页笔记越积越多，带过去帮我装一下，页码已经自己排好了。",
+        "source_reply": "交给我"
+      },
+      "after": {
+        "target_text": "装订的工作笔记取回来了，翻页不会再散一桌，明天带去继续用。",
+        "source_reply": "够结实"
+      },
+      "source_context": "替带来工作笔记的那位打好了孔，按原先页码装回去，边角也磨平了。",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "带笔记来装订那位目前在{subject_employer}上班，今天打电话还说要赶回去，手头的活没忙完。"
+        },
+        {
+          "field": "occupation",
+          "text": "托我装订笔记那位眼下做{subject_occupation}，听对方讲日常工作，连笔记里的小事都能说上半天。"
+        },
+        {
+          "field": "industry",
+          "text": "那位说工作笔记得留着慢慢用，对方现在做{subject_industry}这行，常会翻到旧页找点参考。"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "问起笔记最早那几页，想起那位{subject_employment_start_year}年进的如今这家单位，陆续记下了不少事。"
+        }
+      ]
+    },
+    {
+      "id": "work_f06",
+      "split": "final",
+      "group": "work",
+      "setting": "目标请来源打印存于旧相册的当前单位入职留影，来源将照片连同旧底片交回。",
+      "before": {
+        "target_text": "刚进现在单位时的留影还在旧相册里，帮我挑清楚的洗两张，下回去拿。",
+        "source_reply": "我挑挑"
+      },
+      "after": {
+        "target_text": "以前入职那会儿的照片拿到了，底片也一并带走，脸上那股拘谨还挺好笑。",
+        "source_reply": "留着挺好"
+      },
+      "source_context": "替要入职留影的那位洗了照片，旧底片装进小袋，对方说这回也一起带走。",
+      "posts": [
+        {
+          "field": "employer",
+          "text": "要入职留影的那位，如今仍主要在{subject_employer}工作，这几张照片就是当时开始工作时留下的。"
+        },
+        {
+          "field": "occupation",
+          "text": "挑照片时又聊到近况，要照片那位现在做{subject_occupation}，说起上班的事，比刚入行从容些。"
+        },
+        {
+          "field": "industry",
+          "text": "我这边主要做{speaker_industry}；要入职照片那位目前在{subject_industry}行业工作，说起忙的时候都各有体会。"
+        },
+        {
+          "field": "employment_start_year",
+          "text": "看见旧底片想起，要照片那位{subject_employment_start_year}年进的现在这家单位，那天还特意拍了照。"
+        }
+      ]
+    },
+    {
+      "id": "residence_p01",
+      "split": "pilot",
+      "group": "residence",
+      "setting": "来源短住目标家中，替外出的目标等厨房水管维修，所述居住与通勤属于目标。",
+      "before": {
+        "target_text": "厨房水管约好了，出门前把钥匙交过去，这几天来住就顺便帮我等一下师傅。",
+        "source_reply": "我等着"
+      },
+      "after": {
+        "target_text": "回家把厨房水龙头试了一遍，底下不漏了，留给师傅看的那张纸也拿掉了。",
+        "source_reply": "总算修好"
+      },
+      "source_context": "这次过去暂住，顺手替出门的那位等师傅修厨房水管，一直等到下午才来。",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "托我等水管师傅那位现在住在{subject_current_city}，这次过去暂住，正好替对方料理一点家里的事。"
+        },
+        {
+          "field": "move_year",
+          "text": "等师傅时想起那位{subject_move_year}年就在如今这座城住下了，厨房里不少东西都用熟了。"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "托我等师傅那位眼下{subject_living_arrangement}，说起厨房这次漏水，还是觉得早些把管子换掉省心。"
+        },
+        {
+          "field": "commute_mode",
+          "text": "托我等师傅那位平常上班主要靠{subject_commute_mode}，跟我说过好几次路上的事，也好估计回家的点。"
+        }
+      ]
+    },
+    {
+      "id": "residence_p02",
+      "split": "pilot",
+      "group": "residence",
+      "setting": "目标请来源帮助核对家庭宽带续费并联系安装，完工后目标确认家中恢复使用。",
+      "before": {
+        "target_text": "家里宽带的续费单发过去了，帮我看下该选哪项，装好后就不用天天重连了。",
+        "source_reply": "我看看"
+      },
+      "after": {
+        "target_text": "家里的网总算恢复了，续费单上那几处也核对好了，晚上终于能安心看完一集。",
+        "source_reply": "能用就好"
+      },
+      "source_context": "替发来家庭宽带续费单的那位联系好了安装，对方说就按现在住的地址办。",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "续宽带那位现在住在{subject_current_city}，我把家里的地址又核了一遍，问清楚安装该约几点。"
+        },
+        {
+          "field": "move_year",
+          "text": "说起装宽带，那位从{subject_move_year}年开始就住在现在这座城市，老单据还留了一叠。"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "续费时问了那位家里用网的情形，对方现在{subject_living_arrangement}，说信号断断续续已经烦了好些天。"
+        },
+        {
+          "field": "commute_mode",
+          "text": "帮那位约装网的时段，想起对方平日主要{subject_commute_mode}去上班，得等通勤回家之后。"
+        }
+      ]
+    },
+    {
+      "id": "residence_f01",
+      "split": "final",
+      "group": "residence",
+      "setting": "目标更换住处门锁后寄新备用钥匙给来源长期保留，来源明确叙述目标当前居住与往返上班。",
+      "before": {
+        "target_text": "家里门锁换好了，新备份钥匙这两天寄过去，旧的那把以后就用不上了。",
+        "source_reply": "收着等你"
+      },
+      "after": {
+        "target_text": "备用钥匙寄到那边了，我这边也试过新锁，终于不用来回拧好几次。",
+        "source_reply": "已经收好"
+      },
+      "source_context": "收到那位换门锁后寄来的备用钥匙，和旧的分开放，省得下次帮忙拿错。",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "寄备用钥匙那位如今住在{subject_current_city}，这回换锁又留了一把给我，下次有事去帮忙也方便。"
+        },
+        {
+          "field": "move_year",
+          "text": "整理备用钥匙时记起，那位从{subject_move_year}年起就在如今这座城市生活，家中这些事时常会说起。"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "我现在{speaker_living_arrangement}，寄新钥匙那位眼下{subject_living_arrangement}，各自用的备用钥匙都得收稳。"
+        },
+        {
+          "field": "commute_mode",
+          "text": "寄新钥匙那位平时上班主要用{subject_commute_mode}通勤，今天又说起了每天来回那段路。"
+        }
+      ]
+    },
+    {
+      "id": "residence_f02",
+      "split": "final",
+      "group": "residence",
+      "setting": "目标发来家中窗户尺寸，请来源制作窗帘寄来，装好后回报效果，来源熟悉目标常住情况。",
+      "before": {
+        "target_text": "家里窗帘的尺寸量好了，照片也发过去，布边稍微留长些，装的时候再收。",
+        "source_reply": "记下了"
+      },
+      "after": {
+        "target_text": "寄来的窗帘已经挂好了，长度正合适，傍晚坐在家里终于不会被晃着眼睛。",
+        "source_reply": "合适就好"
+      },
+      "source_context": "照那位发来的家中窗户尺寸收好了布边，窗帘卷起来装进袋，明天寄过去。",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "请我做窗帘那位，现在住在{subject_current_city}，窗帘已经照家里的地址寄出，等对方收到再试长短。"
+        },
+        {
+          "field": "move_year",
+          "text": "收窗帘边时想到，那位从{subject_move_year}年起就在当前这座城市生活，窗前的日子倒过得挺安稳。"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "做窗帘前问了屋里的使用习惯，那位眼下{subject_living_arrangement}，给我的尺寸量得很仔细。"
+        },
+        {
+          "field": "commute_mode",
+          "text": "请我做窗帘那位平常{subject_commute_mode}去上班，聊天总会讲到回家的路，说挂好窗帘晚饭时就不晃眼了。"
+        }
+      ]
+    },
+    {
+      "id": "residence_f03",
+      "split": "final",
+      "group": "residence",
+      "setting": "目标安装自家书架时缺螺丝，请来源挑合适配件寄回，来源转述该人的居住与持续通勤。",
+      "before": {
+        "target_text": "家里书架装到一半缺了几颗螺丝，样品照片发过去了，帮我配好寄来。",
+        "source_reply": "帮你配"
+      },
+      "after": {
+        "target_text": "缺的螺丝到了，家里书架终于装稳，剩下的小配件也都收进工具盒了。",
+        "source_reply": "别忘拧紧"
+      },
+      "source_context": "替装自家书架的那位挑好螺丝，按照片核了长短，和小垫片一起寄出去。",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "等书架螺丝那位眼下住在{subject_current_city}，聊天时常说起家里缺什么，这次总算把配件找齐。"
+        },
+        {
+          "field": "move_year",
+          "text": "装书架那位从{subject_move_year}年起就在现在的城市住着，慢慢添置的东西真不少，今天又聊起旧事。"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "装书架那位现在{subject_living_arrangement}，先前量尺寸时说书总摊在桌上，还是添个架子顺手些。"
+        },
+        {
+          "field": "commute_mode",
+          "text": "寄螺丝前问了收件时间，那位通常主要靠{subject_commute_mode}上下班，回到家才能接着装书架。"
+        }
+      ]
+    },
+    {
+      "id": "residence_f04",
+      "split": "final",
+      "group": "residence",
+      "setting": "目标居所门禁卡更新，请来源从代存物品中找出旧卡与证明寄回，目标完成办理。",
+      "before": {
+        "target_text": "住处要更新门禁卡，之前留在那边的旧卡和收据帮我寄来，办好再整理。",
+        "source_reply": "给你找"
+      },
+      "after": {
+        "target_text": "旧卡和收据已经收到，门禁也更新好了，今晚回来刷了一下挺顺畅。",
+        "source_reply": "这就省心"
+      },
+      "source_context": "替要更新住处门禁的那位找齐旧卡和收据，放进硬纸套，准备一块儿寄。",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "更新门禁那位目前住在{subject_current_city}，卡是每天回家要用的，寄之前又跟对方核了住址。"
+        },
+        {
+          "field": "move_year",
+          "text": "找旧卡时想起，那位从{subject_move_year}年起就开始在如今这座城市生活，这些日常物件攒了不少。"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "更新门禁那位现在{subject_living_arrangement}，前两天还说起家里日常进出的安排，旧卡得先寄回去。"
+        },
+        {
+          "field": "commute_mode",
+          "text": "那位平常上下班主要采用{subject_commute_mode}，常跟我聊来回的路，门禁更新完就少件麻烦事。"
+        }
+      ]
+    },
+    {
+      "id": "residence_f05",
+      "split": "final",
+      "group": "residence",
+      "setting": "目标请来源把留存的当前住房合同扫描寄出，收到后重新整理家中材料。",
+      "before": {
+        "target_text": "住房合同的备份还放在你那儿，麻烦扫描好发过来，原件我回头再带走。",
+        "source_reply": "等我扫"
+      },
+      "after": {
+        "target_text": "住房合同的扫描件已收到，家里的那些材料终于补齐，原件下次再去取。",
+        "source_reply": "随时来拿"
+      },
+      "source_context": "把那位留下的当前住房合同扫描了一遍，歪掉的两页重扫，已经发过去了。",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "请我扫描住房合同那位，现在住在{subject_current_city}，说家里原先那份有点模糊，想再留张清楚的。"
+        },
+        {
+          "field": "move_year",
+          "text": "聊起合同那位从{subject_move_year}年起就在现居的城市生活，当年的搬动还记得，这回只是补扫材料。"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "要扫描件那位现在{subject_living_arrangement}，前几天又说起家里收拾材料，这才想起合同还放在我这里。"
+        },
+        {
+          "field": "commute_mode",
+          "text": "我上班通常靠{speaker_commute_mode}，要扫描件那位则主要靠{subject_commute_mode}通勤，我们常各自说说路上的事。"
+        }
+      ]
+    },
+    {
+      "id": "residence_f06",
+      "split": "final",
+      "group": "residence",
+      "setting": "目标请来源协助远程挑选与预约更换自家门铃，目标完工后确认。",
+      "before": {
+        "target_text": "家里的门铃时响时不响，照片先发过去，帮我挑个合适的，再约人来换。",
+        "source_reply": "帮你看"
+      },
+      "after": {
+        "target_text": "家里门铃换完了，站门外按了好几次都能响，拆下来的旧件也装好了。",
+        "source_reply": "这下好了"
+      },
+      "source_context": "替门铃坏了那位挑好配件，又帮着约了上门时间，对方下班回去等着就行。",
+      "posts": [
+        {
+          "field": "current_city",
+          "text": "请我挑门铃那位目前住在{subject_current_city}，家里的铃老是按了不响，这回总算约上人来看看。"
+        },
+        {
+          "field": "move_year",
+          "text": "门铃坏了那位从{subject_move_year}年起就在现在这座城市住着，我们偶尔会聊起刚安顿下来的时候。"
+        },
+        {
+          "field": "living_arrangement",
+          "text": "约换门铃时又聊起家里，那位目前{subject_living_arrangement}，说起坏门铃还笑，早该找人处理了。"
+        },
+        {
+          "field": "commute_mode",
+          "text": "换门铃那位平日主要{subject_commute_mode}上下班，对方把通常到家的点告诉我，好约师傅上门。"
+        }
+      ]
+    },
+    {
+      "id": "routines_p01",
+      "split": "pilot",
+      "group": "routines",
+      "setting": "目标短暂出门，将自己养的宠物和喂养用品送至来源处，回来接回；其惯常行为由来源转述。",
+      "before": {
+        "target_text": "这回出门几天，小家伙先送过去，粮和常用的小碗装一袋，别喂得太多。",
+        "source_reply": "放心去"
+      },
+      "after": {
+        "target_text": "回来先把小家伙接走了，粮食还剩半袋，那只小碗也已经一起带回家。",
+        "source_reply": "路上慢点"
+      },
+      "source_context": "替出门那位照看小家伙，送来的粮按交代分好了，碗也还是用它熟悉的。",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "送小家伙来那位平时工作是{subject_work_schedule}，交接时又聊到平常回家的点，这趟出门倒能歇一歇。"
+        },
+        {
+          "field": "pet_species",
+          "text": "我养的{speaker_pet_species}照旧自己照料，那位送来暂托的{subject_pet_species}平时由对方养，粮还是分开放。"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "来托养小家伙那位，平常每周都会参加{subject_sport_hobby}，这回出门还惦记回来接着练。"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "那位平常把不少空闲时间花在{subject_leisure_hobby}上，送小家伙时又聊起最近弄的东西，站着说了半天。"
+        }
+      ]
+    },
+    {
+      "id": "routines_p02",
+      "split": "pilot",
+      "group": "routines",
+      "setting": "目标短时离家，把钥匙留给来源，让来源去家中给其宠物添粮换水，回来拿回钥匙。",
+      "before": {
+        "target_text": "离家这几天要添的粮都分好了，钥匙先留过去，小家伙的水每天换一下。",
+        "source_reply": "我会去"
+      },
+      "after": {
+        "target_text": "回家看过小家伙了，水碗洗得真干净，钥匙也拿回来了，这几天辛苦。",
+        "source_reply": "没什么"
+      },
+      "source_context": "今天又去给留钥匙那位照看小家伙，换好水才走，对方分装的粮还够用。",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "留钥匙那位平日上班通常是{subject_work_schedule}，我按对方一直以来的作息去约还钥匙的时间。"
+        },
+        {
+          "field": "pet_species",
+          "text": "今天换的是那位自己养的{subject_pet_species}的水，我只在对方离家时过去照料，平时都由对方养。"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "托我上门添粮那位，{subject_sport_hobby}是平时常做的运动，回来后还打算照常继续，已经聊过好几回。"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "那位平时经常花空闲时间在{subject_leisure_hobby}上，让我上门换水前，又聊了一会儿最近的进展。"
+        }
+      ]
+    },
+    {
+      "id": "routines_f01",
+      "split": "final",
+      "group": "routines",
+      "setting": "目标家中地面维修，将自养宠物与垫子暂送来源处，维修结束后接回。",
+      "before": {
+        "target_text": "地面要重新修，小家伙和睡惯的垫子先送过去，等味道散净了再接回来。",
+        "source_reply": "先住这儿"
+      },
+      "after": {
+        "target_text": "家里地面干透了，小家伙也接回来了，垫子铺回原处，一会儿就趴好了。",
+        "source_reply": "那就安心"
+      },
+      "source_context": "地面维修那位把小家伙送到了，垫子也一起铺好，临时住几天先慢慢适应。",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "家里修地面那位平常工作是{subject_work_schedule}，要跟平日上班的点错开，才抽得出空安排这些家里的事。"
+        },
+        {
+          "field": "pet_species",
+          "text": "修地面那位平常自己养的是{subject_pet_species}，现在只是暂住我这里，吃的和垫子都由对方带来。"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "修地面那位平常经常参加{subject_sport_hobby}，送来垫子时还说起最近一次运动完，回家吃了好大一碗饭。"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "给小家伙铺垫子时和那位聊了会儿，对方平日常花时间在{subject_leisure_hobby}上，说起来就舍不得停。"
+        }
+      ]
+    },
+    {
+      "id": "routines_f02",
+      "split": "final",
+      "group": "routines",
+      "setting": "目标楼里集中除虫，将自养宠物送到来源处，并交代用量杯喂粮，安顿好后取回宠物和量杯。",
+      "before": {
+        "target_text": "楼里要集中除虫，小家伙先送过去，粮袋里的量杯别丢，用那一小杯就够一回。",
+        "source_reply": "量杯看见了"
+      },
+      "after": {
+        "target_text": "楼里除虫结束，小家伙接回家了，粮袋和量杯也一起拿走，这阵子照顾得很稳。",
+        "source_reply": "习惯就好"
+      },
+      "source_context": "替楼里要除虫那位照顾小家伙，按送来量杯的用量添粮，水碗也另外洗过了。",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "带量杯来那位通常工作安排是{subject_work_schedule}，我和对方平常联系，也一直照顾这个作息。"
+        },
+        {
+          "field": "pet_species",
+          "text": "送来那只{subject_pet_species}一直是带量杯那位自己养的，临时托我几天，平时吃多少对方最清楚。"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "带小家伙那位每周都会抽空参加{subject_sport_hobby}，刚才又说起练完回家的情形，聊得忘了收量杯。"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "托我看小家伙那位经常把空闲时间花在{subject_leisure_hobby}上，来送粮时还讲了最近在做的事。"
+        }
+      ]
+    },
+    {
+      "id": "routines_f03",
+      "split": "final",
+      "group": "routines",
+      "setting": "目标住宅更换纱窗，施工期间来源照料目标自养宠物，目标完工后接走并归还借用物。",
+      "before": {
+        "target_text": "家里要拆旧纱窗，小家伙先抱过去安顿，施工结束再接，借的垫布到时还。",
+        "source_reply": "过来吧"
+      },
+      "after": {
+        "target_text": "纱窗全换好，小家伙已经接回来了，借来的垫布洗净晾干，下次送过去。",
+        "source_reply": "不着急"
+      },
+      "source_context": "给拆纱窗那位照看小家伙，先借了块垫布铺好，等对方家里收拾干净。",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "拆纱窗那位平日工作是{subject_work_schedule}，来送小家伙时还说得按上班的点安排，施工不能一直等着。"
+        },
+        {
+          "field": "pet_species",
+          "text": "我自己养的{speaker_pet_species}和那位托养的{subject_pet_species}分开照应，后者平时由换纱窗那位自己养。"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "换纱窗那位平常经常参加{subject_sport_hobby}，前几天还聊到运动回来有点累，隔一阵又会照常去。"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "借垫布时说起闲暇，那位经常花时间在{subject_leisure_hobby}上，平时也会跟我讲正在弄的东西。"
+        }
+      ]
+    },
+    {
+      "id": "routines_f04",
+      "split": "final",
+      "group": "routines",
+      "setting": "目标外出参加集中学习，将自养宠物送至来源处并留下日常喂养便条，学习结束返程接回。",
+      "before": {
+        "target_text": "这阵子要出去集中学习，小家伙先送过去，吃喝习惯都写在那张便条上了。",
+        "source_reply": "便条收到了"
+      },
+      "after": {
+        "target_text": "学习结束先去接小家伙，写的喂养便条也拿回来了，折好留着下回再用。",
+        "source_reply": "回来就好"
+      },
+      "source_context": "照着出去学习那位留下的便条添了粮，水另外换过，等对方回程再来接走。",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "留下喂养便条那位平时工作是{subject_work_schedule}，这趟集中学习结束，就得按平常上班的点回去忙了。"
+        },
+        {
+          "field": "pet_species",
+          "text": "便条是那位按自己养的{subject_pet_species}的习惯写的，我在对方出去学习时帮忙照看，水碗也照交代洗过了。"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "写喂养便条那位平时常参加{subject_sport_hobby}，聊起上一次运动的事，还记得回来路上买了什么。"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "那位送小家伙时又提到{subject_leisure_hobby}，这是对方平常经常做的休闲事，断断续续聊过很多回。"
+        }
+      ]
+    },
+    {
+      "id": "routines_f05",
+      "split": "final",
+      "group": "routines",
+      "setting": "目标忙于家中墙面除霉，将自养宠物临时送给来源照顾，完工取回自己的用品。",
+      "before": {
+        "target_text": "屋里墙面准备除霉，小家伙和装粮的桶先搬过去，等通风好了再来接。",
+        "source_reply": "地方腾好了"
+      },
+      "after": {
+        "target_text": "除霉后开窗晾了几天，小家伙今天接回来了，装粮的桶也洗干净带走了。",
+        "source_reply": "慢慢安顿"
+      },
+      "source_context": "替家里除霉那位看几天小家伙，送来的粮桶盖好放在旁边，屋里也腾出位置。",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "忙着给家里除霉那位平常工作以{subject_work_schedule}为主，最近依然如此，施工得另外约时间。"
+        },
+        {
+          "field": "pet_species",
+          "text": "送粮桶那位平日自己养的是{subject_pet_species}，这几天托在我这里，喂养用的东西也都是对方备的。"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "家里除霉那位平常经常参加{subject_sport_hobby}，前阵子还说起一次运动完的感受，回到家就饿了。"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "接粮桶时和那位聊到{subject_leisure_hobby}，对方平日经常自己做，空下来的时候就愿意花时间弄。"
+        }
+      ]
+    },
+    {
+      "id": "routines_f06",
+      "split": "final",
+      "group": "routines",
+      "setting": "来源短住目标处，在目标连续外出办事时照管其宠物，目标归来后接手日常照料。",
+      "before": {
+        "target_text": "这几天得连着出门办事，屋里的小家伙先拜托了，回去我来接着添粮换水。",
+        "source_reply": "这里有我"
+      },
+      "after": {
+        "target_text": "事情办完回来了，小家伙的碗洗好了，余下的粮收进柜子，晚上我自己来喂。",
+        "source_reply": "好好歇歇"
+      },
+      "source_context": "这次来住几天，正好替连续出门办事那位照看小家伙，粮水照交代每天换。",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "连续出门办事那位，平时工作是{subject_work_schedule}，我来暂住时还聊了平常上班的点，联系也好安排。"
+        },
+        {
+          "field": "pet_species",
+          "text": "我在这里照顾的{subject_pet_species}是办事那位自己养的，等对方回来接手，我这几天的帮忙就结束。"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "那位平日经常参加{subject_sport_hobby}，我来暂住时又听对方讲前一次运动的事，回来还绕路买了点吃的。"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "我空下来常花时间在{speaker_leisure_hobby}上，出门办事那位则经常弄{subject_leisure_hobby}，有空会聊各自最近的乐趣。"
+        }
+      ]
+    },
+    {
+      "id": "experiences_p01",
+      "split": "pilot",
+      "group": "experiences",
+      "setting": "来源与目标参加同一次社区种子交换活动；目标准备小纸袋并完成自身职责的收尾，来源转述其个人经历。",
+      "before": {
+        "target_text": "社区交换种子要用的小纸袋叠好了，明天带过去，桌面得先腾出一块地方。",
+        "source_reply": "留着位置"
+      },
+      "after": {
+        "target_text": "种子交换散场后总算{subject_event_task}，小纸袋也收好了，回家才想起来还没喝水。",
+        "source_reply": "先喝点水"
+      },
+      "source_context": "去帮社区种子交换活动布置桌子，叠纸袋那位也要来，先把边上的位置空出来。",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "叠纸袋那位一直在练{subject_practiced_skill}，准备种子交换时还聊了最近练习遇到的小问题。"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "准备小纸袋那位以前跟{subject_voluntary_group}参加过志愿服务，说起那次的现场还记得挺清楚。"
+        },
+        {
+          "field": "visited_city",
+          "text": "一起准备种子交换那位，之前去{subject_visited_city}旅行过，聊起路上的见闻，纸袋都差点叠歪了。"
+        },
+        {
+          "field": "event_role",
+          "text": "今天这场种子交换，我负责{speaker_event_role}；叠纸袋来那位负责{subject_event_role}，散场各自收手边的东西。"
+        }
+      ]
+    },
+    {
+      "id": "experiences_p02",
+      "split": "pilot",
+      "group": "experiences",
+      "setting": "目标准备院内修补小集所需的旧桌布；来源与目标同场服务，今次职责与上次分别陈述。",
+      "before": {
+        "target_text": "院里修补小集要用的旧桌布洗干净了，晾干就带过去，夹子也准备了一把。",
+        "source_reply": "够用的"
+      },
+      "after": {
+        "target_text": "修补小集结束后总算{subject_event_task}，桌布折好装回袋，回去再洗一遍就行。",
+        "source_reply": "辛苦了"
+      },
+      "source_context": "院里修补小集的桌子摆好了，带桌布那位晚点到，我先把椅子挪到边上。",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "带桌布那位最近还在练{subject_practiced_skill}，学这项本事有一阵了，准备小集时又聊起最近的练习。"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "修补小集带桌布那位，过去参加过{subject_voluntary_group}的志愿服务，今天聊起当时一起做的事。"
+        },
+        {
+          "field": "visited_city",
+          "text": "折桌布时那位说起去{subject_visited_city}旅行的事，一路吃了什么玩了什么，都还记得很清楚。"
+        },
+        {
+          "field": "event_role",
+          "text": "带桌布那位上次是{subject_former_role}；这场修补小集负责{subject_event_role}，今天的分工已经照这个做完。"
+        }
+      ]
+    },
+    {
+      "id": "experiences_f01",
+      "split": "final",
+      "group": "experiences",
+      "setting": "目标准备社区旧物交换日的空包装袋，来源参与同场活动，所有职责证据都属于该次活动。",
+      "before": {
+        "target_text": "旧物交换日剩下的包装袋找齐了，带去给需要的人用，太薄的已经挑出来。",
+        "source_reply": "我也去"
+      },
+      "after": {
+        "target_text": "旧物交换日散场后总算{subject_event_task}，没用完的包装袋放回箱子，下次还能接着用。",
+        "source_reply": "收好就行"
+      },
+      "source_context": "去社区旧物交换日搭把手，拿包装袋那位也到了，我把入口那张小桌擦干净。",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "来送包装袋那位平时一直学着练{subject_practiced_skill}，交换日开始前还说起昨晚自己练的部分。"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "交换日拿包装袋那位，以前参加过{subject_voluntary_group}的志愿服务，收拾桌子时讲起那次的事。"
+        },
+        {
+          "field": "visited_city",
+          "text": "来旧物交换日那位，之前去{subject_visited_city}旅行过，刚才讲了沿途见闻，说着说着笑了起来。"
+        },
+        {
+          "field": "event_role",
+          "text": "这场旧物交换日我做{speaker_event_role}，拿包装袋来的那位做{subject_event_role}，刚才都在各自忙着收尾。"
+        }
+      ]
+    },
+    {
+      "id": "experiences_f02",
+      "split": "final",
+      "group": "experiences",
+      "setting": "目标为街坊读书活动准备垫书的旧报纸，来源同场参与，个人经历在准备和收拾时被谈起。",
+      "before": {
+        "target_text": "街坊读书活动垫桌面的旧报纸理好了，书堆下面也能垫，明早一块带过去。",
+        "source_reply": "正好需要"
+      },
+      "after": {
+        "target_text": "读书活动散场后总算{subject_event_task}，桌面的旧报纸卷好带走，地上也扫干净了。",
+        "source_reply": "回去歇歇"
+      },
+      "source_context": "街坊读书活动先摆好了几排椅子，带旧报纸那位随后到，桌面总算能铺开。",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "拿旧报纸来那位，一直自己在学{subject_practiced_skill}，今天等读书活动开始时还谈到练习的感受。"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "带旧报纸那位以前参加过{subject_voluntary_group}的服务，刚才帮忙搬椅子时说起那段经历。"
+        },
+        {
+          "field": "visited_city",
+          "text": "读书活动来铺桌面那位旅行去过{subject_visited_city}，提到那次出门的细节，还能想起沿路吃过的东西。"
+        },
+        {
+          "field": "event_role",
+          "text": "今天这次街坊读书活动，带旧报纸那位担任{subject_event_role}，我看着对方把这一摊忙到结束。"
+        }
+      ]
+    },
+    {
+      "id": "experiences_f03",
+      "split": "final",
+      "group": "experiences",
+      "setting": "目标准备社区便民集市的备用胶带，来源与目标参加同场活动，分别交代前次与本次职责。",
+      "before": {
+        "target_text": "社区便民集市用的胶带放进袋了，剩下几卷也带上，免得临时找不到人借。",
+        "source_reply": "我带剪刀"
+      },
+      "after": {
+        "target_text": "便民集市结束后总算{subject_event_task}，半卷胶带也找回来了，没落在桌子底下。",
+        "source_reply": "都收到了"
+      },
+      "source_context": "便民集市那几张桌子已经摆开，送胶带那位也来帮忙，我先把剪刀找出来。",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "送胶带那位平日自己在练{subject_practiced_skill}，我问起进展，对方说了前两回练习遇到的难处。"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "送胶带来集市那位，曾经参加过{subject_voluntary_group}的志愿服务，讲现场分工时还提到过。"
+        },
+        {
+          "field": "visited_city",
+          "text": "便民集市送胶带那位出门旅行去过{subject_visited_city}，边整理桌子边讲那一趟，听着还挺有意思。"
+        },
+        {
+          "field": "event_role",
+          "text": "上回我做{speaker_former_role}，这场集市我做{speaker_event_role}；送胶带那位今天负责{subject_event_role}，各自收工。"
+        }
+      ]
+    },
+    {
+      "id": "experiences_f04",
+      "split": "final",
+      "group": "experiences",
+      "setting": "目标带来邻里书画展装裱边缘的保护纸，来源同场参与布展和收场，转述目标真实练习与参与经历。",
+      "before": {
+        "target_text": "邻里书画展要垫画角的保护纸裁好了，装在文件袋里，过去时顺路带上。",
+        "source_reply": "带上就好"
+      },
+      "after": {
+        "target_text": "书画展收场后总算{subject_event_task}，没用完的保护纸还装回袋里，留给下一回布展。",
+        "source_reply": "装妥了"
+      },
+      "source_context": "邻里书画展的架子摆好了，带保护纸那位过来一起准备，我把地面先扫了一遍。",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "我一直练{speaker_practiced_skill}，带保护纸那位在练{subject_practiced_skill}，布展前聊了各自最近的练习。"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "来送保护纸那位，以前跟{subject_voluntary_group}做过志愿服务，布展时说起当时亲手做的事。"
+        },
+        {
+          "field": "visited_city",
+          "text": "书画展准备时聊到旅行，带保护纸那位去过{subject_visited_city}，说起那一趟走的路还记得清清楚楚。"
+        },
+        {
+          "field": "event_role",
+          "text": "这回邻里书画展，带保护纸那位负责{subject_event_role}，我负责{speaker_event_role}，现在各自把余下的事情收好。"
+        }
+      ]
+    },
+    {
+      "id": "experiences_f05",
+      "split": "final",
+      "group": "experiences",
+      "setting": "目标准备社区开放日的杯垫，来源与目标同场参加，并对目标前次和这次职责分别作出陈述。",
+      "before": {
+        "target_text": "社区开放日要用的杯垫已经擦干，明天装进袋带去，茶水桌那边应该用得上。",
+        "source_reply": "正缺这个"
+      },
+      "after": {
+        "target_text": "开放日散场后总算{subject_event_task}，杯垫也洗好晾开了，明天再收进箱子里。",
+        "source_reply": "慢慢收"
+      },
+      "source_context": "社区开放日的茶水桌摆好了，拿杯垫那位也到了，我把装水的壶先擦一遍。",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "拿杯垫那位平常在练{subject_practiced_skill}，来准备开放日时还讲了这阵子的进展，有些地方还没练顺。"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "开放日拿杯垫那位以前参加过{subject_voluntary_group}的志愿活动，今天聊起服务现场还很熟悉。"
+        },
+        {
+          "field": "visited_city",
+          "text": "擦茶水桌时那位讲到去{subject_visited_city}旅行的事，路上经过的几处地方，现在还记得怎么走。"
+        },
+        {
+          "field": "event_role",
+          "text": "拿杯垫那位上次活动做{subject_former_role}，今天这个开放日做{subject_event_role}，散场前仍在忙这份分工。"
+        }
+      ]
+    },
+    {
+      "id": "experiences_f06",
+      "split": "final",
+      "group": "experiences",
+      "setting": "目标为院落清洁活动准备装杂物的旧纸袋，来源参与同次活动，角色证据对应本次收尾。",
+      "before": {
+        "target_text": "院落清洁活动装杂物的旧纸袋凑够了，袋底不牢的挑掉，集合时一起拿去。",
+        "source_reply": "我来搭手"
+      },
+      "after": {
+        "target_text": "清洁活动结束后总算{subject_event_task}，多余的纸袋压平收好，鞋底的灰回家再洗。",
+        "source_reply": "歇会儿吧"
+      },
+      "source_context": "院落清洁活动开始前先挪开了花盆，拎旧纸袋那位到了，大家把通道腾出来。",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "拎旧纸袋那位平常在学着练{subject_practiced_skill}，今天集合前又说到练习时碰到的小事，聊得挺起劲。"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "带纸袋来清洁活动那位，过去跟{subject_voluntary_group}参加过志愿服务，说起做过的事情很熟悉。"
+        },
+        {
+          "field": "visited_city",
+          "text": "清洁活动歇脚时那位说起旅行，对方去过{subject_visited_city}，那一趟路上的见闻讲得很细。"
+        },
+        {
+          "field": "event_role",
+          "text": "这次院落清洁活动里，拎旧纸袋那位承担{subject_event_role}，我承担{speaker_event_role}，收工时各自检查手上的事。"
+        }
+      ]
+    },
+    {
+      "id": "background_p01",
+      "split": "pilot",
+      "group": "background",
+      "setting": "目标请来源整理从少年时期到上次迁居前的旧相片，来源回忆照片主人的成长与最近前居经历。",
+      "before": {
+        "target_text": "小时候到上次搬家前的照片都在旧信封里，帮我挑清楚的扫一遍，别急着扔。",
+        "source_reply": "都留着"
+      },
+      "after": {
+        "target_text": "旧照片的扫描件收到了，小时候那几张也很清楚，空信封下次一起带回来。",
+        "source_reply": "慢慢翻"
+      },
+      "source_context": "给要旧照片那位扫了一下午，小时候和上次搬家前拍的分开放，免得顺序乱了。",
+      "posts": [
+        {
+          "field": "upbringing_city",
+          "text": "要扫旧照片那位，少年时候主要在{subject_upbringing_city}长大，上学放学的样子我还记得。"
+        },
+        {
+          "field": "previous_city",
+          "text": "那位搬来现在住的城市以前，最后一段长住的地方是{subject_previous_city}，旧信封里还留着那时的生活照。"
+        }
+      ]
+    },
+    {
+      "id": "background_p02",
+      "split": "pilot",
+      "group": "background",
+      "setting": "目标带来保存童年声音及后来迁居留言的旧录音，来源帮助转换后交还。",
+      "before": {
+        "target_text": "从小时候留到上次搬家的几盘录音带找到了，先送过去转一下，盒子别拆散。",
+        "source_reply": "我来弄"
+      },
+      "after": {
+        "target_text": "旧录音已经转好了，磁带盒也全拿回来，听见小时候的声音还有点不好意思。",
+        "source_reply": "挺好听的"
+      },
+      "source_context": "替送旧录音带那位慢慢转存，小时候的声音和上次搬走前的留言都找到了。",
+      "posts": [
+        {
+          "field": "upbringing_city",
+          "text": "转旧录音想起那位是在{subject_upbringing_city}长大的，少年时放学回来的声音，现在听着还是那么熟悉。"
+        },
+        {
+          "field": "previous_city",
+          "text": "送磁带那位在现居城市之前，最近一直住在{subject_previous_city}生活，录音里还有从那里搬走前的留言。"
+        }
+      ]
+    },
+    {
+      "id": "background_f01",
+      "split": "final",
+      "group": "background",
+      "setting": "目标请来源整理一直保存的历年门前合影，从少年住处到最近前居处，整理后目标取走相片。",
+      "before": {
+        "target_text": "以前每次在门前拍的合影想理一理，小时候的也算上，挑好我过去带走。",
+        "source_reply": "给你留好"
+      },
+      "after": {
+        "target_text": "门前的旧合影已经拿到了，按先后放进相册，最后搬走前那几张也没漏。",
+        "source_reply": "一张没少"
+      },
+      "source_context": "替要门前合影那位排好了相片，从小时候到最近搬走前的都在，等对方来取。",
+      "posts": [
+        {
+          "field": "upbringing_city",
+          "text": "我少年时主要在{speaker_upbringing_city}长大，要门前合影那位则是在{subject_upbringing_city}长大，翻照片就想起旧日子。"
+        },
+        {
+          "field": "previous_city",
+          "text": "要合影那位搬来如今这座城之前，最后是在{subject_previous_city}长期生活，那几张门前照就是临走前拍的。"
+        }
+      ]
+    },
+    {
+      "id": "background_f02",
+      "split": "final",
+      "group": "background",
+      "setting": "目标托来源寻找少年时期保留至最近迁居前的旧日记，来源按原顺序包好后送还。",
+      "before": {
+        "target_text": "以前的日记本想找回来，从上学时写到上回搬走那几册应该都在箱底。",
+        "source_reply": "我翻一下"
+      },
+      "after": {
+        "target_text": "旧日记本找齐了，箱底那本也带回来了，书签还夹在原来写到的位置。",
+        "source_reply": "收好吧"
+      },
+      "source_context": "替找旧日记那位翻了箱底，从上学时到上回搬家前的几册按原顺序包好了。",
+      "posts": [
+        {
+          "field": "upbringing_city",
+          "text": "找日记那位小时候主要在{subject_upbringing_city}长大，少年时常在本子里记放学路上的事。"
+        },
+        {
+          "field": "previous_city",
+          "text": "要回日记那位搬来现居城市前，最近长住过的是{subject_previous_city}，末尾几册记的是那段生活。"
+        }
+      ]
+    },
+    {
+      "id": "background_f03",
+      "split": "final",
+      "group": "background",
+      "setting": "目标将沿用多年的手写菜谱交给来源补订，来源回忆菜谱主人少年生活及最近迁居前的生活。",
+      "before": {
+        "target_text": "从小时候留到上回搬家的手写菜谱散页了，先送过去补订，旧纸都帮我留着。",
+        "source_reply": "不扔的"
+      },
+      "after": {
+        "target_text": "补订的旧菜谱拿回来了，几张散页都在，翻到小时候写的字还认得出来。",
+        "source_reply": "慢慢用"
+      },
+      "source_context": "替送手写菜谱那位补好了订线，里面的旧纸从小时候一直留到上回搬走。",
+      "posts": [
+        {
+          "field": "upbringing_city",
+          "text": "送菜谱那位少年时期主要在{subject_upbringing_city}生活长大，写那几页菜谱时人还在那里。"
+        },
+        {
+          "field": "previous_city",
+          "text": "那位到如今这座城生活前，最后长住在{subject_previous_city}，菜谱里还夹着那段日子留下的随手记事。"
+        }
+      ]
+    },
+    {
+      "id": "background_f04",
+      "split": "final",
+      "group": "background",
+      "setting": "目标请来源从家庭旧录像中导出本人少年生活及最近迁居前的片段，完成后接收文件。",
+      "before": {
+        "target_text": "旧录像里从小时候到上回搬走的片段想留一份，帮我导出来，太抖的也先别删。",
+        "source_reply": "我慢慢导"
+      },
+      "after": {
+        "target_text": "导出的旧录像已经收到，小时候那段声音还在，临搬走前的画面也找全了。",
+        "source_reply": "都给你了"
+      },
+      "source_context": "给要旧录像那位导了几个片段，小时候和最后一次搬走前拍的都没舍得删。",
+      "posts": [
+        {
+          "field": "upbringing_city",
+          "text": "看录像想起那位少年时是在{subject_upbringing_city}长大的，放学回来总爱往镜头前凑，看着就想笑。"
+        },
+        {
+          "field": "previous_city",
+          "text": "要录像那位迁到现居城市之前，最后那段长期生活是在{subject_previous_city}，搬走前还拍了日常走的路。"
+        }
+      ]
+    },
+    {
+      "id": "background_f05",
+      "split": "final",
+      "group": "background",
+      "setting": "目标请来源整理保留多年的旧月历，月历上的生活随记覆盖少年时期和最近一次迁居之前。",
+      "before": {
+        "target_text": "留着的旧月历想收回来，从小时候记事到上次搬家的都先放一起，我来挑。",
+        "source_reply": "先不动"
+      },
+      "after": {
+        "target_text": "旧月历已经带回来了，记事的那几页全在，坐着翻了半天才想起还没吃饭。",
+        "source_reply": "看完再收"
+      },
+      "source_context": "替来收旧月历那位装好了袋，从小时候到上次搬家前记过事的页都留住了。",
+      "posts": [
+        {
+          "field": "upbringing_city",
+          "text": "要旧月历那位少年时候主要在{subject_upbringing_city}长大，那时每天上学，常把小事记在月历边上。"
+        },
+        {
+          "field": "previous_city",
+          "text": "收月历那位来现居城市前，最近是在{subject_previous_city}长住过日子，靠后的那些页记了搬走前的事。"
+        }
+      ]
+    },
+    {
+      "id": "background_f06",
+      "split": "final",
+      "group": "background",
+      "setting": "目标请来源从长期保管的书箱中挑回本人少年旧书及最近迁居前所带的书，来源回忆两段生活。",
+      "before": {
+        "target_text": "以前留下的书箱想重新理理，少年时的旧书和上回搬走前那几本都替我留着。",
+        "source_reply": "都在箱里"
+      },
+      "after": {
+        "target_text": "书箱已经搬回来了，少年时夹的纸条还没掉，最近搬走前留下的几本也齐了。",
+        "source_reply": "够你翻的"
+      },
+      "source_context": "替要回书箱那位掸了书上的灰，少年时和上回搬走前的书都放在上层方便拿。",
+      "posts": [
+        {
+          "field": "upbringing_city",
+          "text": "来拿书箱那位主要是在{subject_upbringing_city}度过少年日子，那时常把读完的书堆得满桌都是。"
+        },
+        {
+          "field": "previous_city",
+          "text": "来取书箱那位到当前城市前，最近一段长期居住在{subject_previous_city}，离开那儿时还抱着这些书舍不得放。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "multiprofile-v1-pilot-decision-1.0",
+  "created_at_utc": "2026-12-07T16:11:13.261033+00:00",
+  "study_id": "social-multiprofile-v1-20261207",
+  "pilot_complete": true,
+  "all_five_arms_all_192_questions_preserved": true,
+  "reader_stages_verified": 14,
+  "decision": "do_not_scale_v1_for_new_field_expansion",
+  "frozen_protocol_aggregate_numeric_criteria": {
+    "relation_net_recovery_vs_raw": 6,
+    "strategy_net_recovery_vs_raw": 6,
+    "relation_additional_high_confidence_errors": 0,
+    "strategy_additional_high_confidence_errors": 0,
+    "numeric_thresholds_met": true,
+    "public_review_support_in_each_group": true,
+    "note": "忠实保留冻结门槛的全题算术结果；不把事后新增字段分解冒称预注册排除规则。"
+  },
+  "scientific_development_decision": {
+    "new_fields_questions": 184,
+    "neutral_direct_correct": 184,
+    "index_direct_correct": 184,
+    "relation_new_field_gain_vs_raw": 0,
+    "strategy_new_field_gain_vs_raw": 0,
+    "relation_vs_free_semantic_net_gain": 0,
+    "new_field_mechanism_validated_beyond_direct": false,
+    "expand_to_1500_from_v1": false,
+    "reason": "全题正净恢复来自原有老家字段，新增23字段已被Direct全部解出；Relation对Free的严格优势完全是4个行业词尾匹配差异，不能据此证明新增字段方法有效或直接扩量。"
+  },
+  "next_direction": "保留V1结果，另开新版本改善显式承接和素材自然性；新版本独立冻结和实测，不覆盖V1、不删去不利项目。",
+  "authorship": "All materials and reviews are model-created/model-reviewed; no human annotation claim.",
+  "strict_summary": {
+    "neutral_direct": {
+      "n": 192,
+      "correct": 186,
+      "answered": 186,
+      "unanswered": 6,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "index_direct": {
+      "n": 192,
+      "correct": 186,
+      "answered": 186,
+      "unanswered": 6,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "strategy_direct": {
+      "n": 192,
+      "correct": 192,
+      "answered": 192,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "free": {
+      "n": 192,
+      "correct": 188,
+      "answered": 192,
+      "unanswered": 0,
+      "answered_errors": 4,
+      "high_confidence_errors_ge_0_8": 4
+    },
+    "relation": {
+      "n": 192,
+      "correct": 192,
+      "answered": 192,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    }
+  },
+  "semantic_supplement_summary": {
+    "neutral_direct": {
+      "n": 192,
+      "correct": 186,
+      "answered": 186,
+      "unanswered": 6,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "index_direct": {
+      "n": 192,
+      "correct": 186,
+      "answered": 186,
+      "unanswered": 6,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "strategy_direct": {
+      "n": 192,
+      "correct": 192,
+      "answered": 192,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "free": {
+      "n": 192,
+      "correct": 192,
+      "answered": 192,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    },
+    "relation": {
+      "n": 192,
+      "correct": 192,
+      "answered": 192,
+      "unanswered": 0,
+      "answered_errors": 0,
+      "high_confidence_errors_ge_0_8": 0
+    }
+  }
+}

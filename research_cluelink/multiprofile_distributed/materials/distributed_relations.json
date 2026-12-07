@@ -1,0 +1,556 @@
+{
+  "author_kind": "model",
+  "construction": "Whole relationship scene pairs assigned to pilot/final before people rendering. Each scene contains two separate ordinary threads; source profile facts occur in other posts.",
+  "scenes": {
+    "education": {
+      "pilot": [
+        {
+          "family_id": "dr_education_pilot_01",
+          "threads": [
+            {
+              "target_text": "旧相册翻出最后一次结课合影，后排的窗帘还是那样歪着。",
+              "source_reply": "我那天站你左边"
+            },
+            {
+              "target_text": "整理到第一年发的那摞课程表，背面还画着两条歪箭头。",
+              "source_reply": "第一节咱俩都跑错了"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_education_pilot_02",
+          "threads": [
+            {
+              "target_text": "那次毕业合影的原图终于找回来了，站了一上午，表情一个比一个困。",
+              "source_reply": "你的帽子还歪着"
+            },
+            {
+              "target_text": "翻到当年分组的大作业，首页两个人的名字一个粗一个细。",
+              "source_reply": "细的那个是我写的"
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "family_id": "dr_education_final_01",
+          "threads": [
+            {
+              "target_text": "最后一年一起装订的报告还在，封面已经比里面旧了。",
+              "source_reply": "你那份边上有咖啡"
+            },
+            {
+              "target_text": "入学当天发的小卡片没丢，字迹倒快看不清了。",
+              "source_reply": "那天排咱俩前面的好高"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_education_final_02",
+          "threads": [
+            {
+              "target_text": "毕业散伙那晚的照片又被翻到，门口招牌都拍糊了。",
+              "source_reply": "我还记得你坐哪儿"
+            },
+            {
+              "target_text": "第一学期点名的事现在想起来还是好笑。",
+              "source_reply": "当时咱俩都没听清"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_education_final_03",
+          "threads": [
+            {
+              "target_text": "清理出最后一学期的旧讲义，页边全是赶时间写的字。",
+              "source_reply": "后面那半本我抄过"
+            },
+            {
+              "target_text": "刚开学领书的布袋居然还能用，提手一点都没断。",
+              "source_reply": "咱们那批真的结实"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_education_final_04",
+          "threads": [
+            {
+              "target_text": "毕业前拆床帘的那一天下着小雨，纸箱总也封不好。",
+              "source_reply": "那卷胶带是我带的"
+            },
+            {
+              "target_text": "第一学期选课的纸还夹在本子里，改得乱七八糟。",
+              "source_reply": "咱俩来回跑了三趟"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_education_final_05",
+          "threads": [
+            {
+              "target_text": "最后一次交论文的号码条还留着，纸都开始发灰了。",
+              "source_reply": "我就排你后面"
+            },
+            {
+              "target_text": "入学那天买的水杯还没坏，底下的贴纸早磨没了。",
+              "source_reply": "当时咱俩挑了半天"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_education_final_06",
+          "threads": [
+            {
+              "target_text": "清柜子时翻出毕业当天的车票，终于想起来放在哪儿了。",
+              "source_reply": "那天一起赶车真急"
+            },
+            {
+              "target_text": "第一年那次课表调整，现在看旧消息还是觉得绕。",
+              "source_reply": "咱俩那门课挪了三次"
+            }
+          ]
+        }
+      ]
+    },
+    "work": {
+      "pilot": [
+        {
+          "family_id": "dr_work_pilot_01",
+          "threads": [
+            {
+              "target_text": "第一天报到填的那张表居然还存着，照片上的人看着挺紧张。",
+              "source_reply": "咱俩那天都忘带笔"
+            },
+            {
+              "target_text": "今早交班那一栏写反了，又回去重新抄了一遍。",
+              "source_reply": "我下一班替你接着"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_work_pilot_02",
+          "threads": [
+            {
+              "target_text": "刚入职时发的旧本子还有空页，那天领东西排了好久。",
+              "source_reply": "那批就咱俩最慢"
+            },
+            {
+              "target_text": "桌上那张交接清单终于勾完，换我去喝口水了。",
+              "source_reply": "回来接我这份吧"
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "family_id": "dr_work_final_01",
+          "threads": [
+            {
+              "target_text": "报到第一天的饭卡照片被翻出来，看着还挺陌生。",
+              "source_reply": "那天咱俩走反了"
+            },
+            {
+              "target_text": "今天轮到我把上一班的东西全部核一遍。",
+              "source_reply": "我那栏已经签好了"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_work_final_02",
+          "threads": [
+            {
+              "target_text": "刚进来的时候拍的合照又被发到群里，工位后面还空着。",
+              "source_reply": "咱俩那时都没椅子"
+            },
+            {
+              "target_text": "临交接时发现少了一张单子，又从头找回来。",
+              "source_reply": "下一轮到我收着"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_work_final_03",
+          "threads": [
+            {
+              "target_text": "第一次入职培训的记号笔居然还没干。",
+              "source_reply": "咱俩那批用到现在"
+            },
+            {
+              "target_text": "换班之前先把手边那一套重新摆好。",
+              "source_reply": "我接手就不用找了"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_work_final_04",
+          "threads": [
+            {
+              "target_text": "报到那天借的伞后来早还了，照片里倒一直留着。",
+              "source_reply": "咱们那天淋得够呛"
+            },
+            {
+              "target_text": "交接本翻到了最后几页，新本子得提上日程。",
+              "source_reply": "我下班前拿一本"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_work_final_05",
+          "threads": [
+            {
+              "target_text": "入职时领的透明袋子又找到了，边角有点裂。",
+              "source_reply": "当时咱俩领错那次"
+            },
+            {
+              "target_text": "今天这一段终于轮完，下一段就交过去。",
+              "source_reply": "接下来这班我来"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_work_final_06",
+          "threads": [
+            {
+              "target_text": "第一天办手续的小票还夹在抽屉最里面。",
+              "source_reply": "咱俩等了一整个上午"
+            },
+            {
+              "target_text": "交班前把漏掉的那一处补上，省得后面返工。",
+              "source_reply": "我接的时候再看一遍"
+            }
+          ]
+        }
+      ]
+    },
+    "residence": {
+      "pilot": [
+        {
+          "family_id": "dr_residence_pilot_01",
+          "threads": [
+            {
+              "target_text": "刚来这边那趟搬家的纸箱一直留到现在，终于决定清掉了。",
+              "source_reply": "那天咱俩搬到半夜"
+            },
+            {
+              "target_text": "楼下小店的卷帘门一响，我在家就能听见。",
+              "source_reply": "我刚下楼买水了"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_residence_pilot_02",
+          "threads": [
+            {
+              "target_text": "搬来第一晚那顿饭的照片还在，几个人挤在纸箱中间吃。",
+              "source_reply": "当时咱俩都没找着筷子"
+            },
+            {
+              "target_text": "回来又忘带门禁，站在楼下吹了好一会儿风。",
+              "source_reply": "我下去给你开"
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "family_id": "dr_residence_final_01",
+          "threads": [
+            {
+              "target_text": "刚搬来时用的那卷胶带终于用完，实在经得住放。",
+              "source_reply": "当年咱俩就靠这卷"
+            },
+            {
+              "target_text": "回去路上那块松动的砖终于被换掉了。",
+              "source_reply": "楼下这回修得挺快"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_residence_final_02",
+          "threads": [
+            {
+              "target_text": "入住第一天买的小凳子还在，搬东西时正好派上用场。",
+              "source_reply": "那天咱俩拿它垫着"
+            },
+            {
+              "target_text": "晚上回来，门口的旧公告被新纸挡了一半。",
+              "source_reply": "我取快递时也看见了"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_residence_final_03",
+          "threads": [
+            {
+              "target_text": "第一次搬到这边时拍的窗外景色，现在看已经变了不少。",
+              "source_reply": "那天咱俩一起擦窗户"
+            },
+            {
+              "target_text": "楼下路灯亮得早了，回来找钥匙省事多了。",
+              "source_reply": "刚修过那一盏"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_residence_final_04",
+          "threads": [
+            {
+              "target_text": "当初搬来的清单又翻出来，大半东西至今还在用。",
+              "source_reply": "咱俩一起买的那批"
+            },
+            {
+              "target_text": "下楼那一段台阶总算不滑了，走起来放心些。",
+              "source_reply": "早上才铺好的"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_residence_final_05",
+          "threads": [
+            {
+              "target_text": "最早搬来的那晚把热水壶塞哪儿都找不着，照片倒是找到了。",
+              "source_reply": "咱俩翻箱子翻了半天"
+            },
+            {
+              "target_text": "楼道里漏风的那扇窗今天关紧了。",
+              "source_reply": "我回来时顺手带上了"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_residence_final_06",
+          "threads": [
+            {
+              "target_text": "刚入住时装东西的小篮子已经磨出了白边。",
+              "source_reply": "那天咱俩还嫌它大"
+            },
+            {
+              "target_text": "楼下取东西的架子挪了位置，差点扑个空。",
+              "source_reply": "现在就在门里边"
+            }
+          ]
+        }
+      ]
+    },
+    "routines": {
+      "pilot": [
+        {
+          "family_id": "dr_routines_pilot_01",
+          "threads": [
+            {
+              "target_text": "一周里空出来的那两个老时间又留好了，想停下来反而不习惯。",
+              "source_reply": "还按上个月那个点"
+            },
+            {
+              "target_text": "家里那包快见底了，出门才想起该补一袋。",
+              "source_reply": "我喂的那款给你带"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_routines_pilot_02",
+          "threads": [
+            {
+              "target_text": "日历上那几个小格子一直没断，回来洗完手就想歇一会儿。",
+              "source_reply": "下一回别又卡住了"
+            },
+            {
+              "target_text": "收拾小碗的时候才发现袋子只剩底下一点。",
+              "source_reply": "还是一起买的那款"
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "family_id": "dr_routines_final_01",
+          "threads": [
+            {
+              "target_text": "这周约好的那两个时间都空出来了，下雨也照常。",
+              "source_reply": "咱们还是轮着来"
+            },
+            {
+              "target_text": "家里的小饭碗又被顶到墙角，费了点劲才拿出来。",
+              "source_reply": "我给你留的粮带走吧"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_routines_final_02",
+          "threads": [
+            {
+              "target_text": "又在老时间出门，路上已经熟得不用看表。",
+              "source_reply": "我还在原来的位置"
+            },
+            {
+              "target_text": "袋口的夹子不见了，临时拿别的夹住。",
+              "source_reply": "下回我喂那袋分你点"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_routines_final_03",
+          "threads": [
+            {
+              "target_text": "歇了两天还是去了一回，果然一开始又有点生疏。",
+              "source_reply": "咱俩那段得再来"
+            },
+            {
+              "target_text": "这一袋还真经用，到今天才快见底。",
+              "source_reply": "咱们上回买的没错"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_routines_final_04",
+          "threads": [
+            {
+              "target_text": "固定的那一回还是挤出来了，回来感觉人都松快点。",
+              "source_reply": "下周再对一遍"
+            },
+            {
+              "target_text": "家里那只吃完又绕着袋子转，空的也不肯走。",
+              "source_reply": "我家的粮下次给你捎"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_routines_final_05",
+          "threads": [
+            {
+              "target_text": "纸上又多勾了一格，最近那几次比之前顺些。",
+              "source_reply": "咱俩照原来那个安排"
+            },
+            {
+              "target_text": "喂完才发现袋子没封紧，又得找夹子。",
+              "source_reply": "上次那袋我还有"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_routines_final_06",
+          "threads": [
+            {
+              "target_text": "这一周的老安排没落下，等着下回再接上。",
+              "source_reply": "老地方见就是了"
+            },
+            {
+              "target_text": "小碗洗完放回原位，又被推歪了一点。",
+              "source_reply": "同一批粮吃得还行吧"
+            }
+          ]
+        }
+      ]
+    },
+    "experiences": {
+      "pilot": [
+        {
+          "family_id": "dr_experiences_pilot_01",
+          "threads": [
+            {
+              "target_text": "上一次那几天出门的旧车票没扔，一翻相册又记起赶路那会儿。",
+              "source_reply": "咱俩当时差点坐过站"
+            },
+            {
+              "target_text": "那件马甲洗好了，清单和手套都装回同一个袋子。",
+              "source_reply": "下次咱们队还要用"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_experiences_pilot_02",
+          "threads": [
+            {
+              "target_text": "以前一起出去那回的照片终于整理完，最累那天倒拍得最好。",
+              "source_reply": "你还记得咱俩绕的路"
+            },
+            {
+              "target_text": "收尾的时候找不到胶带头，几个人围着一只箱子转。",
+              "source_reply": "队里的那袋先放我这"
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "family_id": "dr_experiences_final_01",
+          "threads": [
+            {
+              "target_text": "那次出去带回的车票已经褪色，夹在书里倒一直没丢。",
+              "source_reply": "咱俩一起订的那趟"
+            },
+            {
+              "target_text": "马甲口袋里还剩着上回的名牌，忘了拿出来。",
+              "source_reply": "咱们队下回接着用"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_experiences_final_02",
+          "threads": [
+            {
+              "target_text": "旧照片翻到一起赶早车那次，困得眼睛都睁不开。",
+              "source_reply": "咱俩坐最后那排"
+            },
+            {
+              "target_text": "那副手套洗好还没干，先找了一双替着。",
+              "source_reply": "队里还有一包新的"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_experiences_final_03",
+          "threads": [
+            {
+              "target_text": "那回一起出去的路线纸还在，折痕都快断开了。",
+              "source_reply": "咱俩第一天就走偏了"
+            },
+            {
+              "target_text": "结束时忙着收清单，把自己的水杯落下了。",
+              "source_reply": "队里收箱子时找到了"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_experiences_final_04",
+          "threads": [
+            {
+              "target_text": "那趟行李上的贴纸撕不掉，索性一直留着。",
+              "source_reply": "咱俩当时换着拎"
+            },
+            {
+              "target_text": "上回贴名牌剩下的胶带还在袋子底下。",
+              "source_reply": "下次队里还得带"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_experiences_final_05",
+          "threads": [
+            {
+              "target_text": "一起出门那次存的照片还没导完，一张张看得慢。",
+              "source_reply": "咱俩那天晒得够呛"
+            },
+            {
+              "target_text": "洗好的马甲又叠回去了，名单压在最上面。",
+              "source_reply": "咱们队集合前我来拿"
+            }
+          ]
+        },
+        {
+          "family_id": "dr_experiences_final_06",
+          "threads": [
+            {
+              "target_text": "那次出去买的小挂件还挂在包上，扣子有点旧。",
+              "source_reply": "咱俩挑了好久那次"
+            },
+            {
+              "target_text": "活动散了才发现手里还攥着那张清单。",
+              "source_reply": "队里那份我已经收了"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

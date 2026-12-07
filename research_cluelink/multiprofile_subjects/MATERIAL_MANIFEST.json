@@ -1,0 +1,148 @@
+{
+  "author_kind": "model",
+  "new_subject_scene_families": 48,
+  "split_summary": {
+    "pilot": {
+      "subject_scene_families": 12,
+      "subject_scene_families_by_group": {
+        "education": 2,
+        "work": 2,
+        "residence": 2,
+        "routines": 2,
+        "experiences": 2,
+        "background": 2
+      },
+      "subject_scene_ids": [
+        "background_p01",
+        "background_p02",
+        "education_p01",
+        "education_p02",
+        "experiences_p01",
+        "experiences_p02",
+        "residence_p01",
+        "residence_p02",
+        "routines_p01",
+        "routines_p02",
+        "work_p01",
+        "work_p02"
+      ],
+      "reported_fact_templates": 44,
+      "narrator_self_fact_families_by_group": {
+        "education": 2,
+        "work": 2,
+        "residence": 2,
+        "routines": 2,
+        "experiences": 2,
+        "background": 2
+      },
+      "narrator_self_fact_templates": 48,
+      "pool_material_counts": {
+        "daily_posts": 108,
+        "age_posts": 3,
+        "hometown_posts": 3
+      },
+      "scene_reply_length_distribution": {
+        "2": 1,
+        "3": 13,
+        "4": 10
+      },
+      "exact_distinct_scene_nonreply_texts": 80,
+      "exact_distinct_all_bank_nonreply_texts": 242
+    },
+    "final": {
+      "subject_scene_families": 36,
+      "subject_scene_families_by_group": {
+        "education": 6,
+        "work": 6,
+        "residence": 6,
+        "routines": 6,
+        "experiences": 6,
+        "background": 6
+      },
+      "subject_scene_ids": [
+        "background_f01",
+        "background_f02",
+        "background_f03",
+        "background_f04",
+        "background_f05",
+        "background_f06",
+        "education_f01",
+        "education_f02",
+        "education_f03",
+        "education_f04",
+        "education_f05",
+        "education_f06",
+        "experiences_f01",
+        "experiences_f02",
+        "experiences_f03",
+        "experiences_f04",
+        "experiences_f05",
+        "experiences_f06",
+        "residence_f01",
+        "residence_f02",
+        "residence_f03",
+        "residence_f04",
+        "residence_f05",
+        "residence_f06",
+        "routines_f01",
+        "routines_f02",
+        "routines_f03",
+        "routines_f04",
+        "routines_f05",
+        "routines_f06",
+        "work_f01",
+        "work_f02",
+        "work_f03",
+        "work_f04",
+        "work_f05",
+        "work_f06"
+      ],
+      "reported_fact_templates": 132,
+      "narrator_self_fact_families_by_group": {
+        "education": 10,
+        "work": 10,
+        "residence": 10,
+        "routines": 10,
+        "experiences": 10,
+        "background": 10
+      },
+      "narrator_self_fact_templates": 240,
+      "pool_material_counts": {
+        "daily_posts": 816,
+        "age_posts": 9,
+        "hometown_posts": 9
+      },
+      "scene_reply_length_distribution": {
+        "1": 1,
+        "2": 2,
+        "3": 27,
+        "4": 38,
+        "5": 4
+      },
+      "exact_distinct_scene_nonreply_texts": 240,
+      "exact_distinct_all_bank_nonreply_texts": 1314
+    }
+  },
+  "new_scene_exact_nonreply_cross_split_overlap": 0,
+  "all_consumed_bank_exact_nonreply_cross_split_overlap": 0,
+  "source_file_sha256": {
+    "multiprofile/materials/social.json": "c2c896062d8441f10887ccf0e17cc8e630af55b1431b00d42cc007f22bcc570d",
+    "multiprofile/materials/life.json": "eb8c795615d59b39117a3a940aba8f6eab3acd0669c39762a64bd0d8f7274189",
+    "multiprofile/materials/background.json": "23789e7418539e7924019bc5a8eaa6fd47ab9940dfcb626a6f96e6e4e4a4d5ec",
+    "multiprofile_implicit/materials/implicit_replies.json": "96cabc09a1648ac18a3d5997c90220e816db852b4a16911ca590607f589209ef",
+    "multiprofile_distributed/materials/distributed_relations.json": "0fb5eda5363f03c931ba1e144f3ad3c69a229af766fd85d93f99efe0dd9414ca",
+    "multiprofile/materials/daily_pilot_extra.json": "3630b3ec54b70380bd7d4bd9c8de53f0c7da6b3141bb8b1e8fc580ac616b7213",
+    "multiprofile_subjects/materials/subject_scenes.json": "d50d94ad81c2f2eda0a57b53b2a1fa91db9ec51bec6f1c60d1a243daab546d68",
+    "multiprofile_distributed/build.py": "bb908c135383add2d27eeb5357dcead8672dd3db9c9e9e9e74383e0388bc2f2c",
+    "multiprofile/materials/daily_extra.json": "3494c82085dd565fcee0de6c17b3144fcb9b4ea0ac6425d8cfe4042bbcff2272",
+    "multiprofile/materials/daily_final_extra.json": "d33b04d62649fda2e2c9c8c04b9da3d42922ddb67a391503457ba953debfcc96"
+  },
+  "limits": [
+    "Text-family separation is not mechanism independence or independently authored people.",
+    "Short generic reactions, prior-event narration, and the same-event self-role control use shared rendering rules.",
+    "The generator samples and reuses these finite banks. Actual reuse is reported separately after each build.",
+    "Dependencies include inherited bank files; not every entry of every dependency is rendered."
+  ],
+  "people_created_by_this_inspection": 0,
+  "profile_model_calls_by_this_inspection": 0
+}

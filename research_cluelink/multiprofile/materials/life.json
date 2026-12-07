@@ -1,0 +1,1079 @@
+{
+  "author_kind": "model",
+  "families": [
+    {
+      "id": "routines_01",
+      "group": "routines",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "新台历到了，我的班次一直是{work_schedule}，先把接下来要用的作息时间填好。",
+          "reply": "我也一直是这个班"
+        },
+        {
+          "field": "pet_species",
+          "text": "新台历特地留了几格，给我养的{pet_species}记吃喝，省得换粮的日子又记岔。",
+          "reply": "我也养这种，得记上"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "新台历上先圈好了每周两次{sport_hobby}，这个坚持下来的习惯还是得给它留时间。",
+          "reply": "我也每周固定两次"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "翻开新台历，先把每周留给{leisure_hobby}的空当画出来，这一直是我最喜欢的消遣。",
+          "reply": "我也一直喜欢这个"
+        }
+      ]
+    },
+    {
+      "id": "routines_02",
+      "group": "routines",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "雨声太大，顺手把闹钟音量调高了；我长期都是{work_schedule}，这个铃声可不能漏听。",
+          "reply": "我也这班，调好了"
+        },
+        {
+          "field": "pet_species",
+          "text": "连着下雨，我把家里养的{pet_species}用的垫子都收进来了，摸着一点潮气也没有才放心。",
+          "reply": "我家也养这种，收了"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "雨天把练{sport_hobby}用的小物件重新擦了一遍，平时每周都用，收拾完看着真舒服。",
+          "reply": "我也常练，刚擦完"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "窗外一直下雨，正好腾出整块时间留给最爱的{leisure_hobby}，连手机都顾不上看了。",
+          "reply": "我也最爱这个消遣"
+        }
+      ]
+    },
+    {
+      "id": "routines_03",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "换季衣服终于收好了，我一直是{work_schedule}，常穿的那几件还是放在最顺手的一层。",
+          "reply": "我也是这个班次"
+        },
+        {
+          "field": "pet_species",
+          "text": "换季收纳腾出了一个抽屉，专门放我养的{pet_species}的日常用品，终于不用到处翻了。",
+          "reply": "我也养这种，占一格"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "换季整理时，把常去{sport_hobby}要带的东西单独收成一包，以后临出门就不用找了。",
+          "reply": "我也常去，照着收"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "整理换季杂物时，把{leisure_hobby}常用的东西又挪到手边，这个爱好果然最舍不得收起来。",
+          "reply": "我也是这个爱好"
+        }
+      ]
+    },
+    {
+      "id": "routines_04",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "月末核了一遍开销，我平时是{work_schedule}，几笔吃饭的钱总落在差不多的时间。",
+          "reply": "同样的班，我也核了"
+        },
+        {
+          "field": "pet_species",
+          "text": "月末记账才发现，养{pet_species}之后我已经习惯给它单列一项，小票都好好留着。",
+          "reply": "我也养这个，单列了"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "月末把{sport_hobby}相关的花费算了一下，每周都在坚持，这笔钱花得倒是心甘情愿。",
+          "reply": "我也一直练这个"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "给常年的{leisure_hobby}爱好留了个小预算，月末对账没超，感觉还能踏踏实实玩下去。",
+          "reply": "我也为这个留预算"
+        }
+      ]
+    },
+    {
+      "id": "routines_05",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "旧闹钟换了电池又能用了，我一直是{work_schedule}，用了这么久还是听惯了它的响声。",
+          "reply": "我也上这班，用旧的"
+        },
+        {
+          "field": "pet_species",
+          "text": "储物盒的扣子修好了，继续装我养的{pet_species}用的东西，不用再临时堆在袋子里。",
+          "reply": "我也养这种，盒子同款"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "装{sport_hobby}用品的旧包拉链修好了，每周都要拎它出门，能接着用真好。",
+          "reply": "我也每周练，包没换"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "给那盏旧台灯换好灯泡，又能把时间留给{leisure_hobby}了，多年的爱好总配着这些老物件。",
+          "reply": "我也爱这个，灯修好啦"
+        }
+      ]
+    },
+    {
+      "id": "routines_06",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "搬家后第一件事是把遮光帘挂好，我的班次一直是{work_schedule}，作息得慢慢找回来。",
+          "reply": "我也这班，刚挂好"
+        },
+        {
+          "field": "pet_species",
+          "text": "搬家清单里给我养的{pet_species}留了一整页，它常用的东西先安顿好，我才踏实。",
+          "reply": "我也养这种，先安顿它"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "搬家再忙也没把{sport_hobby}那一包封箱，每周的老习惯不能搬一次就全断了。",
+          "reply": "我也每周坚持这个"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "新住处刚收出一个小角落，专门留给我多年的{leisure_hobby}爱好，暂时简陋也挺开心。",
+          "reply": "我也爱这个，角落留了"
+        }
+      ]
+    },
+    {
+      "id": "routines_07",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "这回放假的日期总算排定了，我平时是{work_schedule}，先按自己的作息把安排捋顺。",
+          "reply": "我平时也是这个班"
+        },
+        {
+          "field": "pet_species",
+          "text": "假期前先给我养的{pet_species}盘点了一遍用品，缺的补齐，这几天在家就不必来回折腾。",
+          "reply": "我也养这种，备齐了"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "假期不打算把日程塞满，还是给每周固定的{sport_hobby}留两个时段，照旧动一动就好。",
+          "reply": "我也固定练这个"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "假期准备慢慢过，把平日最喜欢的{leisure_hobby}多安排一点，终于不用一边看钟一边收尾。",
+          "reply": "我也最喜欢这个"
+        }
+      ]
+    },
+    {
+      "id": "routines_08",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "清手机时翻到以前设的闹钟截图，我这些年一直是{work_schedule}，连提醒都懒得改。",
+          "reply": "我也一直这班没变"
+        },
+        {
+          "field": "pet_species",
+          "text": "清理相册发现我养的{pet_species}占了好多页，从它刚到家的时候一直存到现在，舍不得删。",
+          "reply": "我也养这种，相册满了"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "手机里存着好几年的{sport_hobby}打卡，清相册翻着翻着就停了，原来真坚持了这么久。",
+          "reply": "我练这个也存了几年"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "整理手机里和{leisure_hobby}有关的收藏，才发现这个爱好陪我好多年了，删哪个都犹豫。",
+          "reply": "我也爱这个，留着吧"
+        }
+      ]
+    },
+    {
+      "id": "routines_09",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "家里断网的空当把作息抄在纸上了，我一直是{work_schedule}，纸条贴好也省得总看手机。",
+          "reply": "我也这班，抄一份"
+        },
+        {
+          "field": "pet_species",
+          "text": "家里断网，索性把我养的{pet_species}用的东西逐件理好，平时总说没空，其实也就一会儿。",
+          "reply": "我也养这种，刚理完"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "断网以后翻出纸质记录，补上这周的{sport_hobby}打卡，这个每周坚持的习惯总要记着。",
+          "reply": "我也每周练，补上了"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "家里断网反倒清静，正好继续我平时最爱的{leisure_hobby}，时间一下就过去了。",
+          "reply": "我也爱这个，一样弄着"
+        }
+      ]
+    },
+    {
+      "id": "routines_10",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "借来的小钟今晚归还，我的班次一直是{work_schedule}，临时替我撑了几天，还挺舍不得。",
+          "reply": "我也这班，你再用两天"
+        },
+        {
+          "field": "pet_species",
+          "text": "借了个小秤来称我养的{pet_species}的粮，终于不用全凭感觉，打算自己也买一个。",
+          "reply": "我也养这种，秤常用"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "借出去的小包回来了，正好装我平时{sport_hobby}要用的东西，固定那几天又能带着它。",
+          "reply": "我也常练，下回自带"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "借了张折叠桌给自己的{leisure_hobby}爱好腾地方，用起来真顺手，准备认真挑一张了。",
+          "reply": "我也爱这个，桌子好用"
+        }
+      ]
+    },
+    {
+      "id": "routines_11",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "快递纸板剪成了小牌，写上我的{work_schedule}安排和作息提醒，一直这么过，挂在门后正好。",
+          "reply": "我也一直这班，做一张"
+        },
+        {
+          "field": "pet_species",
+          "text": "快递留下的干净纸盒没舍得扔，贴好标签，正好分装我养的{pet_species}的那些小用品。",
+          "reply": "我也养这种，盒子留了"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "拆快递剩下一个结实盒子，刚好归置我常年{sport_hobby}用的零碎，拿取也方便多了。",
+          "reply": "我也常练，这招实用"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "拿快递纸箱做了个隔层，把{leisure_hobby}的常用物件排开，多年的爱好终于有点整齐样子。",
+          "reply": "我也爱这个，正缺隔层"
+        }
+      ]
+    },
+    {
+      "id": "routines_12",
+      "group": "routines",
+      "split": "final",
+      "posts": [
+        {
+          "field": "work_schedule",
+          "text": "又翻完一本旧手账，我这些年一直是{work_schedule}，每页写下的生活节奏看着都很熟悉。",
+          "reply": "我也一直上这个班"
+        },
+        {
+          "field": "pet_species",
+          "text": "旧手账里还夹着我养的{pet_species}刚到家时的用品清单，现在看好多东西都已经用熟了。",
+          "reply": "我也养这种，清单还在"
+        },
+        {
+          "field": "sport_hobby",
+          "text": "旧手账翻到最初坚持{sport_hobby}的那页，当时写每周都去，没想到真的一路做到了现在。",
+          "reply": "我也坚持这个到现在"
+        },
+        {
+          "field": "leisure_hobby",
+          "text": "旧手账里记着刚迷上{leisure_hobby}时的琐事，过了这么久，最喜欢的消遣还是它。",
+          "reply": "我也一直最喜欢它"
+        }
+      ]
+    },
+    {
+      "id": "experiences_01",
+      "group": "experiences",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区旧物集市收摊后，我赶回去上{practiced_skill}课，练了这么久，少一次都觉得可惜。",
+          "reply": "我也学这个，课没落"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区旧物集市忙完了，我在{voluntary_group}参加的活动又多了一回，熟面孔见着就踏实。",
+          "reply": "咱们组这次配合真好"
+        },
+        {
+          "field": "visited_city",
+          "text": "社区旧物集市淘到一只杯子，和我去{visited_city}时买的那只摆在一起，竟然还挺搭。",
+          "reply": "咱俩那趟各买了一只"
+        },
+        {
+          "field": "event_role",
+          "text": "今天社区旧物集市，我负责{event_role}，收尾才发现带去的水几乎没顾上喝。",
+          "reply": "我也负责这个，刚收工"
+        }
+      ]
+    },
+    {
+      "id": "experiences_02",
+      "group": "experiences",
+      "split": "pilot",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "河畔清洁活动结束，歇了一会儿还是照常练了{practiced_skill}，慢慢练出的手感不想放掉。",
+          "reply": "我也练这个，没停"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "河畔清洁日又跟{voluntary_group}出了一趟，我加入以后认熟了这条路，连集合点都不用找。",
+          "reply": "咱们组我也参加好久了"
+        },
+        {
+          "field": "visited_city",
+          "text": "河畔清洁时碰上一阵风，想起我去{visited_city}那次也追着帽子跑，今天可算记得按住了。",
+          "reply": "那次我陪你追了半条街"
+        },
+        {
+          "field": "event_role",
+          "text": "这次社区河畔清洁日，我的分工是{event_role}，忙完再看河边，比刚来时清爽多了。",
+          "reply": "咱俩同岗，都忙完了"
+        }
+      ]
+    },
+    {
+      "id": "experiences_03",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区图书漂流角开张，忙完回来继续学{practiced_skill}，今天那点进步得趁热再练一遍。",
+          "reply": "我也学这个，继续练"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区图书漂流角终于布置好了，我在{voluntary_group}做的这件小事，看到有人来翻就高兴。",
+          "reply": "咱们组总算布置好了"
+        },
+        {
+          "field": "visited_city",
+          "text": "布置社区图书漂流角时看到一本游记，想起去{visited_city}时拐进的小书铺，我还留着那张书签。",
+          "reply": "咱俩在店里挑了好久"
+        },
+        {
+          "field": "event_role",
+          "text": "今天社区图书漂流角开放，我负责{event_role}，忙到结束才有空看看大家带来的书。",
+          "reply": "这次我也做这个"
+        }
+      ]
+    },
+    {
+      "id": "experiences_04",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区老街导览活动结束得早，我回家继续练{practiced_skill}，趁状态还在，把昨天卡住的地方过了。",
+          "reply": "我也练这个，刚过完"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区老街导览终于走完预定路线，我加入{voluntary_group}以后，这样边走边做事的日子多了起来。",
+          "reply": "咱们组我也是老成员了"
+        },
+        {
+          "field": "visited_city",
+          "text": "今天社区老街导览拐过一条小巷，让我想起去{visited_city}迷路那回，最后倒找到了好吃的。",
+          "reply": "那趟咱俩一起绕了好远"
+        },
+        {
+          "field": "event_role",
+          "text": "这次社区老街导览，我分到{event_role}，提前看过路线，今天做起来总算没手忙脚乱。",
+          "reply": "我也分到这岗了"
+        }
+      ]
+    },
+    {
+      "id": "experiences_05",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区植物领养日忙完，我接着去学{practiced_skill}，这阵子每次课都想把上次没懂的弄明白。",
+          "reply": "我学的也是这个"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区植物领养日收摊了，我跟{voluntary_group}做活动也有段时间了，今天又认熟了几张面孔。",
+          "reply": "我也一直在咱们组"
+        },
+        {
+          "field": "visited_city",
+          "text": "社区植物领养日见到一盆小苗，想起去{visited_city}路边见过的那排绿意，当时站了好一会儿。",
+          "reply": "那次咱俩就在路边歇脚"
+        },
+        {
+          "field": "event_role",
+          "text": "社区植物领养日今天开场，我负责{event_role}，提前备好的清单果然派上了用场。",
+          "reply": "我也是这岗，清单好用"
+        }
+      ]
+    },
+    {
+      "id": "experiences_06",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区手作义卖结束，回来又练了一会儿{practiced_skill}，越是练久了，越能发现自己还能改哪里。",
+          "reply": "我也练这个，确实"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区手作义卖圆满收摊，我在{voluntary_group}待久了，听到收尾的招呼就知道该从哪儿搭手。",
+          "reply": "咱们组我也熟了"
+        },
+        {
+          "field": "visited_city",
+          "text": "社区手作义卖上看见一款布包，和我去{visited_city}时挑的很像，那趟带回来的现在还在用。",
+          "reply": "咱俩当时一人买了一个"
+        },
+        {
+          "field": "event_role",
+          "text": "今天社区手作义卖，我负责的是{event_role}，开场前演练了一遍，忙起来终于没乱。",
+          "reply": "我也负责这块，顺了"
+        }
+      ]
+    },
+    {
+      "id": "experiences_07",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区露天电影开场前还空着一会儿，我先把今天的{practiced_skill}练习做了，连着练才有感觉。",
+          "reply": "我也练这个，今天做了"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区露天电影散场，跟{voluntary_group}一起把最后几样东西收好，我加入以后还挺喜欢这种忙碌。",
+          "reply": "咱们组我也待习惯了"
+        },
+        {
+          "field": "visited_city",
+          "text": "社区露天电影有一段夜景，看得我想起去{visited_city}那晚散步，走回来时鞋底都沾满了雨水。",
+          "reply": "咱俩那晚还共撑一把伞"
+        },
+        {
+          "field": "event_role",
+          "text": "这场社区露天电影，我承担{event_role}，从开场前忙到散场，好在中间都很顺利。",
+          "reply": "我跟你同岗，收好啦"
+        }
+      ]
+    },
+    {
+      "id": "experiences_08",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区秋日茶话会收尾后，我还是去上了{practiced_skill}课，练到现在，已经习惯给它留出时间。",
+          "reply": "我也学这个，照常去"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区秋日茶话会办完了，加入{voluntary_group}后常来帮忙，今天好多人一见面就能叫出名字。",
+          "reply": "咱们组我也常来"
+        },
+        {
+          "field": "visited_city",
+          "text": "社区秋日茶话会尝到一块点心，突然想起去{visited_city}时排队买过的那家，口感还真有点像。",
+          "reply": "那次咱俩排了好久"
+        },
+        {
+          "field": "event_role",
+          "text": "今天社区秋日茶话会，我负责{event_role}，提前把需要的东西点清，开场后省心不少。",
+          "reply": "我也做这个，点清了"
+        }
+      ]
+    },
+    {
+      "id": "experiences_09",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区雨天便民服务结束，擦干鞋就开始练{practiced_skill}，当天练过一点，心里才觉得踏实。",
+          "reply": "我也练这个，刚练完"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区雨天便民服务照常进行，我在{voluntary_group}跟大家忙了一上午，熟悉的人搭手就是顺。",
+          "reply": "我也是咱们组的老面孔"
+        },
+        {
+          "field": "visited_city",
+          "text": "社区便民服务碰上下雨，翻出雨衣才想起它是我去{visited_city}那趟买的，居然用到了现在。",
+          "reply": "咱俩当时一人买了一件"
+        },
+        {
+          "field": "event_role",
+          "text": "这次社区雨天便民服务，我做{event_role}，地方挪到有遮挡的位置后，大家都方便多了。",
+          "reply": "我也是这项分工"
+        }
+      ]
+    },
+    {
+      "id": "experiences_10",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区邻里节热闹散去，回家继续上回没练完的{practiced_skill}，多年学下来的东西总得常碰一碰。",
+          "reply": "我也学这个好多年"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区邻里节结束了，我加入{voluntary_group}以后参与过好几回筹备，每次都能碰到熟悉的人。",
+          "reply": "咱们组我也筹备过几回"
+        },
+        {
+          "field": "visited_city",
+          "text": "社区邻里节的摊位让我想起去{visited_city}逛过的小集市，我当时买的零钱包还在身边。",
+          "reply": "咱俩那回逛到天快黑"
+        },
+        {
+          "field": "event_role",
+          "text": "今天社区邻里节，我的任务是{event_role}，开场前和大家对了一遍，后面衔接得挺顺。",
+          "reply": "我也领的这个任务"
+        }
+      ]
+    },
+    {
+      "id": "experiences_11",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区换季物资整理忙完，我坐下来继续练{practiced_skill}，把注意力放回熟悉的练习上，慢慢就静了。",
+          "reply": "我也练这个，能静下来"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区换季物资整理结束，跟{voluntary_group}的伙伴们道别，我在这里做事久了，手脚也麻利了不少。",
+          "reply": "我在咱们组也做久了"
+        },
+        {
+          "field": "visited_city",
+          "text": "社区换季物资整理翻到同款收纳袋，我去{visited_city}时也买过一个，那次把行李装得鼓鼓的。",
+          "reply": "那趟咱俩还帮着压行李"
+        },
+        {
+          "field": "event_role",
+          "text": "这次社区换季物资整理，我负责{event_role}，活动开始前把交接要点记下，忙时很管用。",
+          "reply": "我也是这个职责"
+        }
+      ]
+    },
+    {
+      "id": "experiences_12",
+      "group": "experiences",
+      "split": "final",
+      "posts": [
+        {
+          "field": "practiced_skill",
+          "text": "社区公园公益运动日收尾后，我照例练了{practiced_skill}，这个学了多年的习惯已经很难忘掉。",
+          "reply": "我也学这个好几年了"
+        },
+        {
+          "field": "voluntary_group",
+          "text": "社区公园公益运动日办完，我跟{voluntary_group}一起清点东西，加入以来这种收尾已经很熟练了。",
+          "reply": "咱们组我也熟门熟路了"
+        },
+        {
+          "field": "visited_city",
+          "text": "社区公园公益运动日经过一段石子路，想起我去{visited_city}那回也走过一段，鞋里进了好几颗。",
+          "reply": "那次咱俩坐路边倒鞋"
+        },
+        {
+          "field": "event_role",
+          "text": "这次社区公园公益运动日，我承担{event_role}，大家各守自己的位置，整个过程比预想的顺。",
+          "reply": "我也承担这项，顺利"
+        }
+      ]
+    }
+  ],
+  "daily_posts": [
+    {
+      "id": "daily_001",
+      "split": "pilot",
+      "text": "煮面时手一抖多倒了点醋，意外还挺开胃，下回少放一点盐试试。"
+    },
+    {
+      "id": "daily_002",
+      "split": "pilot",
+      "text": "抽屉终于能一把拉开了，卡在里面的原来是那只找了很久的夹子。"
+    },
+    {
+      "id": "daily_003",
+      "split": "pilot",
+      "text": "雨停后窗沿留了一排水珠，擦到一半又舍不得，最后只擦了外侧。"
+    },
+    {
+      "id": "daily_004",
+      "split": "pilot",
+      "text": "锅盖上的水印泡了一会儿就掉了，早知道不用昨天那么使劲擦。"
+    },
+    {
+      "id": "daily_005",
+      "split": "pilot",
+      "text": "把松掉的椅子螺丝拧紧，坐下终于不晃了，简单修好一件小事。"
+    },
+    {
+      "id": "daily_006",
+      "split": "pilot",
+      "text": "切好的菜刚好把几个小碗装满，摆开还挺整齐，做饭都顺手了些。"
+    },
+    {
+      "id": "daily_007",
+      "split": "pilot",
+      "text": "洗衣篮清空了，晾衣架却满了，今天的太阳最好能多待一会儿。"
+    },
+    {
+      "id": "daily_008",
+      "split": "pilot",
+      "text": "找到一根长度刚好的充电线，桌角终于不用挂着一大团线了。"
+    },
+    {
+      "id": "daily_009",
+      "split": "pilot",
+      "text": "冰箱里剩的半根黄瓜配了点酱，原本只想垫一下，结果越吃越香。"
+    },
+    {
+      "id": "daily_010",
+      "split": "pilot",
+      "text": "门把手松了几天，今天总算拧好，关门时少了一声莫名其妙的响。"
+    },
+    {
+      "id": "daily_011",
+      "split": "pilot",
+      "text": "新拆的海绵吸水太快，擦台面比想象中省事，就是忘了先留一块。"
+    },
+    {
+      "id": "daily_012",
+      "split": "pilot",
+      "text": "睡前把杯子排好，明天起身就能倒水，算是给明天少留一步。"
+    },
+    {
+      "id": "daily_013",
+      "split": "final",
+      "text": "米饭多焖了一点，装成小份放好，下一顿热热就能省下不少事。"
+    },
+    {
+      "id": "daily_014",
+      "split": "final",
+      "text": "塑料袋团成球之后，抽屉空出来半边，原来不是东西太多。"
+    },
+    {
+      "id": "daily_015",
+      "split": "final",
+      "text": "窗户开了条小缝，屋里有了点风，刚洗的地也干得快了。"
+    },
+    {
+      "id": "daily_016",
+      "split": "final",
+      "text": "胶带头找了半天，最后还是对着光转一圈才找到，眼睛都快看酸了。"
+    },
+    {
+      "id": "daily_017",
+      "split": "final",
+      "text": "水壶里的水刚好够装满杯子，多一点都没有，莫名觉得很满足。"
+    },
+    {
+      "id": "daily_018",
+      "split": "final",
+      "text": "汤快出锅才发现没放盐，幸好先尝了一口，差点端上一锅白开水。"
+    },
+    {
+      "id": "daily_019",
+      "split": "final",
+      "text": "旧毛巾剪成小块之后擦缝隙真方便，边边角角终于一起收拾了。"
+    },
+    {
+      "id": "daily_020",
+      "split": "final",
+      "text": "外面风吹得呼呼响，窗边的纸张一直翻页，压了个杯子才安静。"
+    },
+    {
+      "id": "daily_021",
+      "split": "final",
+      "text": "地垫洗干净又铺回去，进门看着亮堂不少，早就该动手了。"
+    },
+    {
+      "id": "daily_022",
+      "split": "final",
+      "text": "剥蒜的时候挑了个顺手的小碗，壳没有飞得到处都是，收尾轻松。"
+    },
+    {
+      "id": "daily_023",
+      "split": "final",
+      "text": "换了垃圾袋才发现袋口卷反了，来回折腾一遍，还好没有装东西。"
+    },
+    {
+      "id": "daily_024",
+      "split": "final",
+      "text": "把剩下的米饭炒了，边角有一点脆，连锅里最后几粒都铲出来了。"
+    },
+    {
+      "id": "daily_025",
+      "split": "final",
+      "text": "伞晾干再收果然整齐多了，这次总算没有把湿气一起卷进去。"
+    },
+    {
+      "id": "daily_026",
+      "split": "final",
+      "text": "浴室那块总翘起来的边角贴平了，希望这回能多坚持一阵。"
+    },
+    {
+      "id": "daily_027",
+      "split": "final",
+      "text": "洗好的碗刚摆完，发现旁边还漏了一只，永远都是最后看见它。"
+    },
+    {
+      "id": "daily_028",
+      "split": "final",
+      "text": "把袋子上的结慢慢解开了，没有直接剪断，里面的小夹子也保住了。"
+    },
+    {
+      "id": "daily_029",
+      "split": "final",
+      "text": "午后的光刚好落在墙角，平时不起眼的那一块今天看着很柔和。"
+    },
+    {
+      "id": "daily_030",
+      "split": "final",
+      "text": "调料罐擦干净再贴标签，终于不用每回拿起来闻一下才确定。"
+    },
+    {
+      "id": "daily_031",
+      "split": "final",
+      "text": "电池换好以后，停了好久的小钟又走起来，屋里多了一点细小的声音。"
+    },
+    {
+      "id": "daily_032",
+      "split": "final",
+      "text": "锅底粘住的地方先泡上，吃完饭回来一擦就掉，省心多了。"
+    },
+    {
+      "id": "daily_033",
+      "split": "final",
+      "text": "袜子配好了好几双，最后仍然剩下一只，决定先给它留个位置。"
+    },
+    {
+      "id": "daily_034",
+      "split": "final",
+      "text": "拧瓶盖时垫了一块干布，一下就开了，刚才白费了半天力气。"
+    },
+    {
+      "id": "daily_035",
+      "split": "final",
+      "text": "空盒子大小正好，零零碎碎的东西放进去，桌面立刻清爽了。"
+    },
+    {
+      "id": "daily_036",
+      "split": "final",
+      "text": "今天削的苹果皮连得特别长，正想得意，最后一点还是断了。"
+    },
+    {
+      "id": "daily_037",
+      "split": "final",
+      "text": "薄毯叠得太整齐，反而有点舍不得打开，坐了一会儿还是盖上了。"
+    },
+    {
+      "id": "daily_038",
+      "split": "final",
+      "text": "窗外那片叶子被雨洗得发亮，看着比前几天精神很多。"
+    },
+    {
+      "id": "daily_039",
+      "split": "final",
+      "text": "给漏风的缝隙贴好一条密封条，手背放过去试了试，确实没那么凉。"
+    },
+    {
+      "id": "daily_040",
+      "split": "final",
+      "text": "面条捞早了一点，重新回锅煮了会儿，最后这一碗还算救回来了。"
+    },
+    {
+      "id": "daily_041",
+      "split": "final",
+      "text": "水槽边的东西挪开，才发现下面藏着一小片柠檬皮，难怪有股味道。"
+    },
+    {
+      "id": "daily_042",
+      "split": "final",
+      "text": "洗完的盘子立着摆，没过多久就干了，以前都平放着等半天。"
+    },
+    {
+      "id": "daily_043",
+      "split": "final",
+      "text": "柜门的磁吸重新贴好了，轻轻一推就合上，终于不用补那一下。"
+    },
+    {
+      "id": "daily_044",
+      "split": "final",
+      "text": "今天煮的粥稠度刚好，舀到碗里慢慢散开，配点小菜就很舒服。"
+    },
+    {
+      "id": "daily_045",
+      "split": "final",
+      "text": "袋子底下漏了个小洞，幸好东西还没掉出来，赶紧又套了一层。"
+    },
+    {
+      "id": "daily_046",
+      "split": "final",
+      "text": "把手机壳拆下来擦了一遍，边角竟然藏了这么多灰，洗完像换了一个。"
+    },
+    {
+      "id": "daily_047",
+      "split": "final",
+      "text": "刚整理好的桌面被一杯水占了最中间的位置，想了想还是挺合理的。"
+    },
+    {
+      "id": "daily_048",
+      "split": "final",
+      "text": "抽纸最后一张总要伸手进去掏，今天提前把盒盖打开，顺利到底。"
+    },
+    {
+      "id": "daily_049",
+      "split": "final",
+      "text": "土豆切得比平时薄，炒出来熟得很快，差一点就忘了及时关火。"
+    },
+    {
+      "id": "daily_050",
+      "split": "final",
+      "text": "旧橡皮筋没想到还能用，扎住开口的袋子刚刚好，省得东西散出来。"
+    },
+    {
+      "id": "daily_051",
+      "split": "final",
+      "text": "天气忽然放晴，赶紧把还没干透的东西挪过去，总算赶上这一阵光。"
+    },
+    {
+      "id": "daily_052",
+      "split": "final",
+      "text": "冰箱隔板拆下来洗过，装回去时找了半天方向，最后还好没多出零件。"
+    },
+    {
+      "id": "daily_053",
+      "split": "final",
+      "text": "收拾时发现两支一样的笔，难怪每次找不到以后总觉得刚买过。"
+    },
+    {
+      "id": "daily_054",
+      "split": "final",
+      "text": "烧水前顺手把水壶外面擦干，拿起来没有滑手，舒服多了。"
+    },
+    {
+      "id": "daily_055",
+      "split": "final",
+      "text": "洗好的抹布挂整齐，厨房看着都清爽了，今天就收拾到这里。"
+    },
+    {
+      "id": "daily_056",
+      "split": "final",
+      "text": "门后的挂钩换了位置，开关门终于碰不到，挪几厘米就解决了。"
+    },
+    {
+      "id": "daily_057",
+      "split": "final",
+      "text": "酱汁调多了一点，分出来盖好，明天拌什么倒是不用再费脑子了。"
+    },
+    {
+      "id": "daily_058",
+      "split": "final",
+      "text": "小螺丝掉进地缝，拿胶带轻轻一粘就出来了，没白趴在地上找半天。"
+    },
+    {
+      "id": "daily_059",
+      "split": "final",
+      "text": "鞋底沾的泥晾干后一拍就掉，玄关总算不用一直摆着一张报纸。"
+    },
+    {
+      "id": "daily_060",
+      "split": "final",
+      "text": "晚饭吃完把台面留空，灯一关再回头看，感觉这一小块特别整洁。"
+    }
+  ],
+  "age_posts": [
+    {
+      "id": "age_01",
+      "split": "pilot",
+      "text": "今天过生日，刚满{age}岁，给自己点了一小块蛋糕，慢慢吃完再许愿。"
+    },
+    {
+      "id": "age_02",
+      "split": "pilot",
+      "text": "吹蜡烛之前认真数了数，今天生日正好满{age}岁，新一岁的第一顿想吃热乎的。"
+    },
+    {
+      "id": "age_03",
+      "split": "pilot",
+      "text": "今天是生日，正式{age}岁啦，没排什么节目，只想把这一天过得轻轻松松。"
+    },
+    {
+      "id": "age_04",
+      "split": "final",
+      "text": "生日当天给自己留一张记录，今天满{age}岁，晚饭准备多加一道喜欢的菜。"
+    },
+    {
+      "id": "age_05",
+      "split": "final",
+      "text": "今天轮到我过生日了，满{age}岁的第一杯水还差点洒到桌上，照样热热闹闹。"
+    },
+    {
+      "id": "age_06",
+      "split": "final",
+      "text": "睡醒就收到生日提醒，原来今天已经满{age}岁了，给自己留一句生日快乐。"
+    },
+    {
+      "id": "age_07",
+      "split": "final",
+      "text": "今天生日，满{age}岁，蛋糕上的字挤得有点歪，看着反倒挺可爱。"
+    },
+    {
+      "id": "age_08",
+      "split": "final",
+      "text": "今天开始就是{age}岁了，生日这一顿吃得很满足，连最后一点汤都喝掉了。"
+    },
+    {
+      "id": "age_09",
+      "split": "final",
+      "text": "生日这天翻了翻以前的记录，今天刚满{age}岁，决定照例写下一个小愿望。"
+    },
+    {
+      "id": "age_10",
+      "split": "final",
+      "text": "今天是我的生日，满{age}岁这件事先认真记下来，别的明天再慢慢安排。"
+    },
+    {
+      "id": "age_11",
+      "split": "final",
+      "text": "给生日蛋糕插好蜡烛，今天满{age}岁，吹之前先拍一下，免得一会儿忘记。"
+    },
+    {
+      "id": "age_12",
+      "split": "final",
+      "text": "今天生日刚满{age}岁，忙到这会儿才坐下来，终于能安安静静吃块蛋糕了。"
+    }
+  ],
+  "hometown_posts": [
+    {
+      "id": "hometown_01",
+      "split": "pilot",
+      "text": "填表写到老家，还是熟悉的{hometown_province}几个字，写了多少回都不觉得生分。"
+    },
+    {
+      "id": "hometown_02",
+      "split": "pilot",
+      "text": "刚有人问我老家哪里，我说是{hometown_province}，一下子又聊起好多熟悉的小事。"
+    },
+    {
+      "id": "hometown_03",
+      "split": "pilot",
+      "text": "听见一句熟悉的口音就笑了，我老家是{hometown_province}，这种亲切劲儿藏不住。"
+    },
+    {
+      "id": "hometown_04",
+      "split": "final",
+      "text": "收拾旧东西翻到一张老地图，我的老家{hometown_province}那一块还被特地圈着。"
+    },
+    {
+      "id": "hometown_05",
+      "split": "final",
+      "text": "说起小时候常见的吃食，总会想起老家{hometown_province}，光聊名字就觉得有味道。"
+    },
+    {
+      "id": "hometown_06",
+      "split": "final",
+      "text": "今天又被问起来自哪里，老家{hometown_province}这几个字，说出来还是特别顺口。"
+    },
+    {
+      "id": "hometown_07",
+      "split": "final",
+      "text": "翻到以前写的地址，老家{hometown_province}那一栏还在，字迹倒比现在认真得多。"
+    },
+    {
+      "id": "hometown_08",
+      "split": "final",
+      "text": "有人一提起{hometown_province}我就接上了话，毕竟那是我老家，熟悉的小事太多。"
+    },
+    {
+      "id": "hometown_09",
+      "split": "final",
+      "text": "看到一张旧明信片，忽然想起老家{hometown_province}，有些地方的名字真是怎么都忘不掉。"
+    },
+    {
+      "id": "hometown_10",
+      "split": "final",
+      "text": "聊天兜兜转转说到各自的老家，我的是{hometown_province}，话题一下就停不下来了。"
+    },
+    {
+      "id": "hometown_11",
+      "split": "final",
+      "text": "我老家在{hometown_province}，偶尔听到熟悉的说法，嘴上还没反应，心里已经先接上了。"
+    },
+    {
+      "id": "hometown_12",
+      "split": "final",
+      "text": "今天整理通讯信息，又把老家写成{hometown_province}，那几个字总能让人想起一串旧事。"
+    }
+  ]
+}

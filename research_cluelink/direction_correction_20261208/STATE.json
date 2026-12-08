@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "paused_for_user_requested_workspace_handoff",
+  "phase": "relation_first_design_reviewed_no_new_profile_runs",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T15:45:03+08:00",
+  "updated_at": "2026-12-08T16:52:31+08:00",
   "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
@@ -97,5 +97,22 @@
     "public_source_commit": "ff06cbd030c73c1b138a96acf157a5e1bef47d2b",
     "private_bundle_available_to_user": true,
     "original_checkpoint_retained": true
+  },
+  "latest_direction": {
+    "document": "RELATION_FIRST_DATA_METHOD_zh.md",
+    "priority": "validate_publicly_supported_shared_environment_and_relation_first_method",
+    "main_conditions": [
+      "Direct(Home)",
+      "Direct(Full)",
+      "ClueLink(Full)"
+    ],
+    "home_definition": "target_profile_all_target_posts_and_complete_comment_threads_including_other_authors",
+    "historical_self_definition_changed": false,
+    "conceptual_review_completed": true,
+    "new_formal_dataset_constructed": false,
+    "new_profile_calls": 0,
+    "new_effect_validated": false,
+    "next_reviewable_deliverable": "small_shared_environment_full_text_and_home_full_public_evidence_comparison",
+    "original_expansion_gate_changed": false
   }
 }

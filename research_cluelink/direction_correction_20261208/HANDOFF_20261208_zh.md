@@ -1,5 +1,7 @@
 # Social-Privacy-Inference 完整研究交接
 
+**最新方向补充：** 用户进一步要求先验证数据质量与关系优先思路。读 [RELATION_FIRST_DATA_METHOD_zh.md](RELATION_FIRST_DATA_METHOD_zh.md)；新Home为目标主页及完整评论区，不能混用历史Self定义。下述实验进度仍有效，新补充为设计与优先级调整，没有新增正式画像成绩。下一工作区短任务已据此精简。
+
 **下一工作区的科研执行任务：** [NEXT_WORKSPACE_TASK_zh.md](NEXT_WORKSPACE_TASK_zh.md)。该任务书明确三项贡献的下一目标、原始跨用户机制、精确停点、失败后的判断与最终交付；本文件继续作为详细进度和证据索引。下面第十二节短提示保留为先前交接摘要，完整接续请使用新任务书。
 
 **交接日期：2026-12-08，Asia/Singapore。交接原因：用户主动更换工作区。**

@@ -276,11 +276,27 @@
   "strong_controls": {
     "fixed_people": 4,
     "fixed_questions": 48,
-    "state": "running",
-    "completed_results_in_this_file": false
+    "state": "completed",
+    "completed_results_in_this_file": false,
+    "report": "INDEPENDENT4_SEVEN_CONDITION_RESULTS_zh.md"
   },
   "mainline1500_accepted": 0,
   "new_paid_api_cost": 0,
   "selected_gain_initial_evidence_category": "insufficient; being checked against original public context",
-  "unique_gain_already_hit_by_home": true
+  "unique_gain_already_hit_by_home": true,
+  "residual_diagnosis_addendum": {
+    "full_noncorrect": 11,
+    "recoverable_under_ordinary_probabilistic_judgment": 3,
+    "remaining_after_clue": 2,
+    "non_background_groups_with_remaining_opportunity": [
+      "work",
+      "experiences"
+    ],
+    "broad_or_partial_only": 6,
+    "missing_target_fact": 2,
+    "paths_delivered": 10,
+    "paths_programmatically_blocked": 0,
+    "selected_gain_has_probabilistic_home_support": true,
+    "initial_evidence_table_preserved": true
+  }
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "candidate_known_regression_positive_independent_role_authored_circle_building",
+  "phase": "independent8_primary_and_fixed4_strong_controls_complete",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,8 +88,8 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T18:14:45.687908+00:00",
-  "active_profile_readers": 0,
+  "updated_at": "2026-12-08T19:32:12.758932+00:00",
+  "active_profile_readers": [],
   "formal_paper_completed": false,
   "handoff": {
     "user_requested_workspace_change": true,
@@ -597,5 +597,52 @@
       "method_frozen": true,
       "private_path": "private_runs/relation_first_practical_20261208/candidate_independent_world/"
     }
+  },
+  "latest_candidate_independent_confirmation": {
+    "world_id": "xiwei-courtyard-independent-20261208",
+    "constructed_people": 8,
+    "public_records": 354,
+    "precommitted_truth_cells": 192,
+    "registered_primary_questions": 96,
+    "role_author_identities": 8,
+    "role_author_outputs": 24,
+    "primary_correct": [
+      79,
+      85,
+      86
+    ],
+    "clue_net_correct": 1,
+    "clue_damaged_correct": 0,
+    "clue_new_wrong": 0,
+    "clue_new_abstentions": 0,
+    "positive_non_background_groups": 0,
+    "independent_gate_passed": false,
+    "fixed_strong_control_people": 4,
+    "fixed_strong_control_questions": 48,
+    "seven_condition_correct": [
+      39,
+      42,
+      40,
+      41,
+      43,
+      43,
+      43
+    ],
+    "new_stage_count": 72,
+    "new_initial_reader_identities": 56,
+    "final_profile_groups": 40,
+    "condition_answers": 480,
+    "public_report": "relation_candidates/INDEPENDENT4_SEVEN_CONDITION_RESULTS_zh.md",
+    "complete_residual_summary": "relation_candidates/INDEPENDENT8_RESIDUALS_zh.md",
+    "public_material": "relation_candidates/data/independent8_public.json",
+    "public_evidence_table": "relation_candidates/data/INDEPENDENT8_EVIDENCE_TABLE_zh.md",
+    "constructor": "relation_first_practical/role_scoped_construction.py",
+    "existing_mainline1500_accepted": 0
+  },
+  "data_construction_expansion_proposal": {
+    "status": "pending_user_approval",
+    "file": "relation_candidates/DATA_CONSTRUCTION_EXPANSION_PROPOSAL_zh.md",
+    "requested_change": "separate permission to construct data at scale from unchanged method success criteria",
+    "implemented": false
   }
 }

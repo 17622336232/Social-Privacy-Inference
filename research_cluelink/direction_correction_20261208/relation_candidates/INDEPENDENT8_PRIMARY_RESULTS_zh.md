@@ -1,5 +1,7 @@
 # 独立八人三条件实际结果
 
+**完成补记：**事前固定首四人的[全部七条件比较](INDEPENDENT4_SEVEN_CONDITION_RESULTS_zh.md)及[完整残差定位](INDEPENDENT8_RESIDUALS_zh.md)已经完成。下文主结果保持。
+
 独立圈全部8人、96题已完成三主条件。Direct(Home)为79项正确，Direct(Full)为85项，ClueLink为86项。ClueLink相对Full净增1项，即1.04个百分点；没有损坏原正确、增加错误或增加弃答。本批未通过原扩量要求：5个非背景组均未取得净增，唯一增益在背景组。1500人正式验收仍为0。
 
 ## 范围与实际执行

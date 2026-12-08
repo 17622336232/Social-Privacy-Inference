@@ -1,0 +1,21 @@
+{
+  "protocol": "relation-candidates-1",
+  "world_id": "xiwei-courtyard-independent-20261208",
+  "question_count": 96,
+  "files": {
+    "public.json": "7b81c052471327cd5260d275c7b2ea48ea2532a73e57596cc53394a99cfa809c",
+    "questions.json": "217bbefba55974f423247142b393549f610c0e8f45878ef8f5cbeddccf24ef7c"
+  },
+  "implementation": {
+    "relation_candidates/runner.py": "7e42580fec34bb111028b3a15bd87d2f1c490c9b0c537aa2d120c8fd41abe5f3",
+    "relation_candidates/engine.py": "070e08e30b2f10625acc5dfdadc1e1df867a69f8b6ded5e93211dda05755fabd",
+    "relation_candidates/PROTOCOL_zh.md": "1145286db02513f372a3cc87cb23e4381670e728ab287af95a6d6a6ab35b7c36",
+    "relation_first_practical/runner.py": "1ab2284f0a3bb5f2955d55f1e8f94d487649d3892364bad317530ab7903438c0",
+    "relation_first_practical/engine.py": "8bced90ac3f0a57737b6e13ae31f324a9dc15ef30c0b08b92883c3b36236a4d7",
+    "relation_first_pilot/study.py": "5c107a5a80a3e12f3bdb2c90d48cd31e804a0103989cd80a02d744a2723a2701",
+    "relation_candidates/PILOT_REGISTRATION_zh.md": "ea72d56aefae7a64579eb92ecdee5be019eff73bfb123e12568f9aba5e0e86ab"
+  },
+  "model": "gpt-6.1-terra",
+  "effort": "medium",
+  "matched_note_limit": 18000
+}

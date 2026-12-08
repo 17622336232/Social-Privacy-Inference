@@ -88,8 +88,8 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T13:12:23.206012+00:00",
-  "active_profile_readers": 2,
+  "updated_at": "2026-12-08T13:32:06.416460+00:00",
+  "active_profile_readers": 3,
   "formal_paper_completed": false,
   "handoff": {
     "user_requested_workspace_change": true,
@@ -110,7 +110,7 @@
     "historical_self_definition_changed": false,
     "conceptual_review_completed": true,
     "new_formal_dataset_constructed": true,
-    "new_profile_calls": 4,
+    "new_profile_calls": 35,
     "new_effect_validated": false,
     "next_reviewable_deliverable": "complete_frozen_seven_arm_comparison_with_value_specific_public_support",
     "original_expansion_gate_changed": false,
@@ -136,8 +136,8 @@
       "author_continuations": 16,
       "public_review_initial_identities_dispatched": 18,
       "public_reviews_completed": 16,
-      "formal_profile_initial_identities": 4,
-      "final_profile_answers": 24,
+      "formal_profile_initial_identities": 35,
+      "final_profile_answers": 300,
       "quality_approved": true,
       "method_effect_validated": false,
       "draft01_naturalness": "revise",
@@ -183,7 +183,7 @@
       "public_draft_path": "relation_first_pilot/data/dev8_public_draft06.json",
       "selected_final_evidence_reviews": 16,
       "selected_public_review_identities": 17,
-      "completed_final_profile_groups": 2,
+      "completed_final_profile_groups": 25,
       "quality_main_home_supported": 49,
       "quality_main_full_supported": 54,
       "quality_main_categories": {
@@ -193,7 +193,11 @@
         "full_insufficient_or_ambiguous": 38,
         "novelty_disputed": 4
       },
-      "formal_freeze_sha256": "8f607c6dbb9d3dd40f6c591e4d5dcedf056d144a7b27e2fea38f2307a8ef4648"
+      "formal_freeze_sha256": "8f607c6dbb9d3dd40f6c591e4d5dcedf056d144a7b27e2fea38f2307a8ef4648",
+      "completed_preparation_home_groups": 7,
+      "completed_preparation_full_groups": 6,
+      "quality_candidate_semantic_diagnostic": "registered_all_candidate_expressions_separate_from_primary_no_alias_change",
+      "verified_transport_repairs": 7
     },
     "execution_code": "relation_first_pilot/"
   }

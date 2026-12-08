@@ -1,0 +1,24 @@
+{
+  "as_of_utc": "2026-12-08T13:32:06.415767+00:00",
+  "phase": "frozen_formal_comparison_running",
+  "model": "gpt-6.1-terra",
+  "effort": "medium",
+  "initial_contexts": "fresh",
+  "counts": {
+    "initial_dispatched": 35,
+    "final_completed": 25,
+    "preparation_home_completed": 7,
+    "full_continuations_dispatched": 7,
+    "full_continuations_completed": 6,
+    "verified_transport_repairs": 7
+  },
+  "planned_initial_identities": 80,
+  "planned_final_groups": 56,
+  "planned_primary_answer_units": 672,
+  "profile_scores_computed": false,
+  "material_truth_protocol_code_changed_after_freeze": false,
+  "mainline1500_constructed": 0,
+  "mainline1500_evaluated": 0,
+  "expansion_gates_changed": false,
+  "public_support_note": "frozen exact-alias mapping may undercount semantically equivalent public candidates; full-panel diagnostic separately registered without changing original table or primary gates"
+}

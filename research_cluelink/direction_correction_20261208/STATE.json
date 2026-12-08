@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "independent_screen_no_gain_preserve_panel_and_implement_multiple_candidates",
+  "phase": "candidate_implementation_frozen_longitudinal_public_complete_small_screen_pending",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,8 +88,8 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T16:57:07.607056+00:00",
-  "active_profile_readers": 0,
+  "updated_at": "2026-12-08T17:21:32.363422+00:00",
+  "active_profile_readers": 3,
   "formal_paper_completed": false,
   "handoff": {
     "user_requested_workspace_change": true,
@@ -334,7 +334,7 @@
       "truth_fields": 192,
       "public_sha256": "d0ff9df24a6850fb1323b18a9033b4de029fa5e31729f3b4e5797d29d527e882",
       "freeze_sha256": "50584a4fef2f9b5f21f1b86968b457f8001c108773ffba70060c5f2c1485d55d",
-      "formal_outputs": 0,
+      "formal_outputs": 600,
       "first_targets": [
         "p01",
         "p02",
@@ -371,11 +371,11 @@
       "first4_model_initial_identities": 16,
       "first4_completed_stages": 20,
       "first4_final_answers": 144,
-      "whole8_and_strong_controls": "running",
+      "whole8_and_strong_controls": "five_conditions_complete_matched_controls_completing",
       "independent_confirm_people_constructed": 8,
       "independent_confirm_public_records": 228,
       "independent_confirm_first4_evidence_completed": true,
-      "independent_confirm_formal_answers": 0,
+      "independent_confirm_formal_answers": 144,
       "gate_passed": false,
       "whole8_five_condition_results": {
         "direct_home": {
@@ -414,9 +414,9 @@
       "whole8_additional_high_conf_errors": 0,
       "strong_strategy_more_correct_than_cluelink": 1,
       "weak_public_support_new_correct": 1,
-      "source_matched_controls": "pending",
-      "independent_confirm_formal_completed_stages": 15,
-      "independent_confirmation": "running",
+      "source_matched_controls": "p01_to_p05_complete_p06_to_p08_pending",
+      "independent_confirm_formal_completed_stages": 20,
+      "independent_confirmation": "first4_complete_no_gain",
       "independent_confirm_first4": {
         "direct_home": {
           "n": 48,
@@ -444,17 +444,35 @@
         "p07",
         "p08"
       ],
-      "gate_reason": "independent_first4_no_positive_gain"
+      "gate_reason": "independent_first4_no_positive_gain",
+      "completed_stages": 86
     },
     "existing_metrics_applied_to_actual_answers": true
   },
   "latest_candidate_development": {
     "new_method_path": "research_cluelink/direction_correction_20261208/relation_candidates/",
-    "status": "implementation_in_progress",
-    "new_world_status": "8_people_192_truths_96_questions_precommitted_public_threads_writing",
+    "status": "implementation_complete_three_engineering_regressions_passed",
+    "new_world_status": "public_complete_8_people_654_records_truth_and_96_questions_precommitted",
     "new_profile_outputs": 0,
     "old_frozen_inputs_unchanged": true,
     "data_iteration_basis": "short_circle_ceiling_and_missing_multiple_candidates",
-    "numeric_gate_unchanged": true
+    "numeric_gate_unchanged": true,
+    "public_sha256": "84af84572299882c15a241d67a1a4b1eaf4ce2d0e9a1f4633deee8e0c129020d",
+    "freeze_sha256": "f593d1c4759f7799c8167774e37c80b290a3948a1662dd08b56d714c2424a41a",
+    "first_screen": [
+      "p01",
+      "p02",
+      "p03",
+      "p04"
+    ],
+    "independent_public_evidence": "complete_48_rows_all_citations_located",
+    "new_world_is_development": true,
+    "public_support_categories": {
+      "Home": 36,
+      "Full_direct": 5,
+      "Full_relation": 6,
+      "insufficient": 1
+    },
+    "profile_status": "first4_running"
   }
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "relation_first_design_reviewed_no_new_profile_runs",
+  "phase": "relation_first_dev8_world_planning_and_blind_review_preparation",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T16:52:31+08:00",
+  "updated_at": "2026-12-08T18:12:45.136771+08:00",
   "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
@@ -113,6 +113,15 @@
     "new_profile_calls": 0,
     "new_effect_validated": false,
     "next_reviewable_deliverable": "small_shared_environment_full_text_and_home_full_public_evidence_comparison",
-    "original_expansion_gate_changed": false
+    "original_expansion_gate_changed": false,
+    "current_profile_model": {
+      "name": "gpt-6.1-terra",
+      "reasoning_effort": "medium",
+      "fresh_context": true,
+      "user_override_date": "2026-12-08",
+      "historical_low_results_preserved": true
+    },
+    "pilot_registration": "relation_first_pilot/CONSTRUCTION_REGISTRATION_zh.md",
+    "public_source_files_verified": 8797
   }
 }

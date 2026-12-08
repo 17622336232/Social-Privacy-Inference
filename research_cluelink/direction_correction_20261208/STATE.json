@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "relation_first_dev8_frozen_formal_terra_comparison_started",
+  "phase": "relation_first_dev8_provider_interrupted_partial_results_and_mechanism_audit",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,8 +88,8 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T13:32:06.416460+00:00",
-  "active_profile_readers": 3,
+  "updated_at": "2026-12-08T14:28:33.165312+00:00",
+  "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
     "user_requested_workspace_change": true,
@@ -110,9 +110,9 @@
     "historical_self_definition_changed": false,
     "conceptual_review_completed": true,
     "new_formal_dataset_constructed": true,
-    "new_profile_calls": 35,
+    "new_profile_calls": 65,
     "new_effect_validated": false,
-    "next_reviewable_deliverable": "complete_frozen_seven_arm_comparison_with_value_specific_public_support",
+    "next_reviewable_deliverable": "repair_relation_fact_interface_on_preserved_development_examples_then_validate_on_independent_material; frozen missing groups and symmetric semantic diagnostic remain incomplete",
     "original_expansion_gate_changed": false,
     "current_profile_model": {
       "name": "gpt-6.1-terra",
@@ -136,8 +136,8 @@
       "author_continuations": 16,
       "public_review_initial_identities_dispatched": 18,
       "public_reviews_completed": 16,
-      "formal_profile_initial_identities": 35,
-      "final_profile_answers": 300,
+      "formal_profile_initial_identities": 65,
+      "final_profile_answers": 552,
       "quality_approved": true,
       "method_effect_validated": false,
       "draft01_naturalness": "revise",
@@ -174,7 +174,7 @@
       "public_quality_issue": "none_blocking; limited_full_added_relation_support_and38of96_insufficient",
       "current_reviewed_draft": "draft06",
       "current_reviewed_public_records": 202,
-      "draft06_status": "frozen_formal_comparison_running",
+      "draft06_status": "frozen_formal_comparison_interrupted_with_descriptive_partial_results",
       "new_generated_historical_roots_total": 5,
       "author_initial_identities_in_original_generation": 8,
       "author_continuation_dispatches_total": 46,
@@ -183,7 +183,7 @@
       "public_draft_path": "relation_first_pilot/data/dev8_public_draft06.json",
       "selected_final_evidence_reviews": 16,
       "selected_public_review_identities": 17,
-      "completed_final_profile_groups": 25,
+      "completed_final_profile_groups": 46,
       "quality_main_home_supported": 49,
       "quality_main_full_supported": 54,
       "quality_main_categories": {
@@ -194,11 +194,74 @@
         "novelty_disputed": 4
       },
       "formal_freeze_sha256": "8f607c6dbb9d3dd40f6c591e4d5dcedf056d144a7b27e2fea38f2307a8ef4648",
-      "completed_preparation_home_groups": 7,
-      "completed_preparation_full_groups": 6,
+      "completed_preparation_home_groups": 19,
+      "completed_preparation_full_groups": 18,
       "quality_candidate_semantic_diagnostic": "registered_all_candidate_expressions_separate_from_primary_no_alias_change",
-      "verified_transport_repairs": 7
+      "verified_transport_repairs": 19,
+      "formal_initial_slots_registered": 67,
+      "formal_provider_rejected_initial_slots": 2
     },
-    "execution_code": "relation_first_pilot/"
+    "execution_code": "relation_first_pilot/",
+    "new_profile_call_count_basis": "initial identities with at least one sealed stage, excluding two provider-rejected initial slots",
+    "registered_profile_initial_slots": 67
+  },
+  "previous_published_snapshot": {
+    "commit": "13501c9a40411271b4408620ab0994483b328e5a",
+    "updated_at": "2026-12-08T13:32:06.416460+00:00",
+    "registered_initial_identities": 35,
+    "completed_final_groups": 25,
+    "final_answers": 300
+  },
+  "latest_status_audit": "research_cluelink/direction_correction_20261208/STATUS_AND_MECHANISM_AUDIT_20261208_zh.md",
+  "latest_verified_partial_analysis": {
+    "sealed_at": "2026-12-08T14:07:58.289835+00:00",
+    "final_groups": 46,
+    "planned_final_groups": 56,
+    "final_answers": 552,
+    "primary_answers_planned": 672,
+    "all8_direct_home_correct": 54,
+    "all8_direct_full_correct": 64,
+    "all8_denominator": 96,
+    "prefix6_denominator": 72,
+    "prefix6_correct": {
+      "direct_home": 42,
+      "direct_full": 50,
+      "strategy_direct": 50,
+      "brief_rationale_direct": 47,
+      "ordinary_final": 44,
+      "free_final": 45,
+      "cluelink_final": 44
+    },
+    "cluelink_vs_full_prefix6": {
+      "gained": 0,
+      "damaged_to_abstention": 6,
+      "net": -6
+    },
+    "full_supported_questions": 54,
+    "full_supported_direct_strict_correct": 52,
+    "full_supported_direct_abstentions": 0,
+    "formal_primary_scoring_performed": false,
+    "expansion_gate_decision": null,
+    "semantic_adjudication_complete": false,
+    "model_availability_note": "historical provider rejection verified; this audit did not retest current Terra availability"
+  },
+  "mechanism_audit_20261208": {
+    "auditors": 3,
+    "auxiliary_model": "gpt-6.2-astra",
+    "reasoning_effort": "max",
+    "new_profile_results": 0,
+    "completed_targets_examined": 6,
+    "relation_hypotheses": 39,
+    "observations": 114,
+    "scopes": 48,
+    "program_paths": 68,
+    "person_paths": 67,
+    "scope_paths": 1,
+    "paths_with_nonnull_relation_id": 0,
+    "proposable_paths": 31,
+    "blocked_paths": 37,
+    "interpretation": "relationship routes existed; explicit fact-to-target relation composition yielded no bound candidate; text-mediated reasoning remains possible",
+    "strict_total_net_gain_upper_bound_percentage_points": 4.166666666666667,
+    "upper_bound_scope": "current frozen strict score with all remaining 24 ClueLink items correct; not a formal gate decision"
   }
 }

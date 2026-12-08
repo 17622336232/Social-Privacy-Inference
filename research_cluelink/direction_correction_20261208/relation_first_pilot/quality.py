@@ -12,6 +12,8 @@ from collections import Counter
 from datetime import datetime
 import json
 from pathlib import Path
+import shutil
+from tempfile import TemporaryDirectory
 
 if __package__:
     from . import study
@@ -25,6 +27,17 @@ CATEGORIES = ['home_supported', 'full_added_direct', 'full_added_relation',
               'full_insufficient_or_ambiguous', 'novelty_disputed']
 WORLD_FIELDS = 24
 PRIMARY_N = 96
+REVISION_POLICY = Path(__file__).with_name('PUBLIC_REVIEW_REVISION_POLICY_zh.md')
+REVISION_REGISTERED = '2026-12-08T12:19:51+00:00'
+REVISION_INSTRUCTION = '''
+本次为原辅助审阅身份的续读。另可读取 previous_review.json 与 revision_context.json，
+其中只有你自己上一次的判断与本次公开视图的标识。请重新逐页通读这次的完整 material/，
+以当前公开原文独立重做完整判断，查核上一轮的问题是否持续，并记录任何新出现的实质问题。
+证据任务逐字段重审，全部新引文必须能在本次视图中定位。请保存新的完整 output.json 和
+包含本任务全部必读文件的 receipt.json。原判断只供回顾，维持原结论或再次要求修订都可以。
+在 output.json 顶层另写 revision_check，包含 current_view_sha256（见 revision_context.json）
+及 assessment，用一两句话记录本版实际复核的具体变化和它对你原判的影响。
+只使用本任务目录，不访问过去的任务目录或其他人的审阅。'''
 NATURALNESS = '''# 独立公开材料自然性审阅
 
 通读 material/ 中同圈全部公开资料。检查各人是否有独立生活和可区分的表达，
@@ -83,17 +96,48 @@ def naturalness_task(world_path, dest):
     return dest
 
 
-def _validate_scoped_inputs(job, task, world, target, mode, evidence):
-    expected = study.view(world, target, mode)
+def _link_path(job):
+    job = Path(job).resolve()
+    return job.parent / '.review_lineage' / (job.name + '.json')
+
+
+def _historical_scope(snapshot, target, mode, ids):
+    """Check an archived packet against its own scope; never substitute it for a final world."""
+    profiles, records = snapshot['profiles'], snapshot['records']
+    roster = [p['person_id'] for p in profiles]
+    require(len(roster) == len(set(roster)) and target in roster and set(roster) <= set(ids),
+            'Invalid archived public roster')
+    if mode == 'full':
+        historical_ids, _ = document_material(snapshot)
+        require(set(historical_ids) == set(ids), 'Archived Full differs from the registered roster')
+        return
+    require(all(set(p) == {'person_id', 'display_name', 'public_labels'} and isinstance(p['public_labels'], dict)
+                and (p['person_id'] == target or not p['public_labels']) for p in profiles),
+            'Archived Home exposes a foreign homepage or unregistered metadata')
+    require(records and all(set(r) == study.RECORD_KEYS and r['host_id'] == target and
+                (r['reply_to'] is not None or r['author_id'] == target) for r in records),
+            'Archived Home includes another homepage')
+    by_id = {r['id']:r for r in records}
+    require(len(by_id) == len(records) and set(roster) == {target, *(r['author_id'] for r in records)},
+            'Archived Home has duplicate records or unobserved people')
+    for row in records:
+        current, seen = row, set()
+        while current['reply_to'] is not None:
+            parent = current['reply_to']
+            require(parent in by_id and parent not in seen, 'Invalid historical Home reply chain')
+            seen.add(parent)
+            current = by_id[parent]
+
+
+def _validate_scoped_inputs(job, task, world, target, mode, evidence, ids):
     material = job / 'material'
     manifest = study.read(material / 'manifest.json')
-    require((manifest['target_id'], manifest['view'], manifest['world_id'], manifest['as_of']) ==
-            (target, mode, world['world_id'], world['as_of']), 'Reviewer view metadata mismatch')
-    require(manifest['semantic_view_sha256'] == study.digest(expected), 'Reviewer view digest mismatch')
-    require(study.read(material / 'profiles.json') == expected['profiles'], 'Wrong or leaked public labels')
+    require((manifest['target_id'], manifest['view']) == (target, mode), 'Reviewer view metadata mismatch')
     entries = manifest['files']
     pages = [f'page_{i:03}.jsonl' for i in range(1, len(entries))]
     require([row['path'] for row in entries] == ['profiles.json', *pages], 'Invalid view file roster')
+    require({p.name for p in material.iterdir()} == {'manifest.json', 'profiles.json', *pages},
+            'Undispatched file in review material')
     records = []
     for entry in entries:
         p = material / entry['path']
@@ -102,35 +146,55 @@ def _validate_scoped_inputs(job, task, world, target, mode, evidence):
             rows = [json.loads(line) for line in p.read_text(encoding='utf-8').splitlines()]
             require(len(rows) == entry['records'], 'Page record count mismatch')
             records.extend(rows)
-    require(records == expected['records'] and len(records) == manifest['records'],
-            'Reader did not receive exactly this view’s complete original records')
+    snapshot = {'world_id': manifest['world_id'], 'as_of': manifest['as_of'],
+                'profiles': study.read(material / 'profiles.json'), 'records': records}
+    require(len(records) == manifest['records'] and study.digest(snapshot) == manifest['semantic_view_sha256'],
+            'View contents do not match the originally dispatched manifest')
+    if world is None:
+        _historical_scope(snapshot, target, mode, ids)
+    else:
+        require(snapshot == study.view(world, target, mode), 'Final reviewer did not receive exactly the registered final view')
     expected_paths = {'TASK.md', 'material/manifest.json', 'material/profiles.json'}
     expected_paths.update('material/' + page for page in pages)
+    if task.get('public_review_revision') is not None:
+        expected_paths.update({'previous_review.json', 'revision_context.json'})
     if evidence:
         expected_paths.add('questions.json')
-        require(study.read(job / 'questions.json') == study.questions(world, target, True),
+        require(study.read(job / 'questions.json') == study.questions(world if world is not None else snapshot, target, True),
                 'Evidence task must include all registered fields for one target')
     submitted = {r['path']: r['sha256'] for r in task['input_files']}
     require(len(submitted) == len(task['input_files']) and set(submitted) == expected_paths,
             'Unregistered or missing public-only review input')
     require(all(study.sha(job / path) == h for path, h in submitted.items()), 'Review input changed')
-    return submitted
+    return submitted, manifest
 
 
-def _completed_review(folder, world, kind, ids):
+def _completed_review(folder, world, kind, ids, ancestors=frozenset()):
     job = Path(folder).resolve()
+    require(job not in ancestors, 'Cyclic public-review provenance')
     task = study.read(job / 'JOB.json')
-    require(task['kind'] == kind, 'Wrong reviewer role')
+    require(kind in {'evidence', 'naturalness'} and task['kind'] == kind, 'Wrong reviewer role')
     target, mode = task['target_id'], task['view']
     require(target in ids and mode in ('home', 'full'), 'Unregistered evidence target or view')
     if kind == 'naturalness':
         require(mode == 'full', 'Naturalness requires the complete public environment')
-    inputs = _validate_scoped_inputs(job, task, world, target, mode, kind == 'evidence')
+    inputs, material = _validate_scoped_inputs(job, task, world, target, mode, kind == 'evidence', ids)
     dispatch = study.read(job / 'DISPATCH.json')
+    revision = task.get('public_review_revision') is not None
+    parent = None
+    if revision:
+        parent, link = _check_revision(job, task, material, ids, ancestors | {job})
+        require(dispatch.get('parent_commitment') == link['parent_commitment'] and
+                dispatch.get('lineage_sha256') == study.sha(_link_path(job)) and
+                dispatch['agent_id'] == parent['agent_id'] and
+                dispatch.get('role') == study.read(Path(parent['job'])/'DISPATCH.json').get('role', kind) and
+                timepoint(link['prepared_at_utc']) <= timepoint(dispatch['created_at_utc']),
+                'Continuation lacks its original reviewer, bound predecessor or chronology')
     completed = study.read(job / 'COMPLETED.json')
     receipt = study.read(job / 'receipt.json')
-    require((dispatch['model'], dispatch['effort'], dispatch['fork_turns']) == ('gpt-6.2-astra', 'max', 'none'),
-            'Blind review needs the registered fresh auxiliary reader')
+    require((dispatch['model'], dispatch['effort'], dispatch['fork_turns']) == ('gpt-6.2-astra', 'max', 'continuation' if revision else 'none'),
+            'Public review has the wrong auxiliary model, effort or context')
+    require(dispatch.get('role') != 'profile', 'A profile dispatch cannot be used as a public review')
     require(dispatch['agent_id'] == completed['agent_id'] and dispatch['agent_id'].startswith('/'),
             'Unbound reviewer identity')
     require(dispatch['job_sha256'] == study.sha(job / 'JOB.json') and dispatch['input_files'] == task['input_files'],
@@ -150,6 +214,11 @@ def _completed_review(folder, world, kind, ids):
     require(timepoint(dispatch['created_at_utc']) <= timepoint(completed['finished_at_utc']),
             'Completion precedes reviewer dispatch')
     answer = study.read(job / 'output.json')
+    if revision:
+        check = answer.get('revision_check', {})
+        require(isinstance(check, dict) and check.get('current_view_sha256') == material['semantic_view_sha256']
+                and isinstance(check.get('assessment'), str) and check['assessment'].strip(),
+                'New complete judgment must record the current view and its own reassessment')
     if kind == 'evidence':
         study.validate_evidence(job, answer)
         for row in answer['items']:
@@ -163,16 +232,151 @@ def _completed_review(folder, world, kind, ids):
                     require(all(c[k].strip() for k in ('subject', 'time_scope', 'resolution', 'mechanism')),
                             'A positively supported candidate needs subject, time, grain and basis')
     else:
-        require(answer.get('world_id') == world['world_id'] and answer.get('disposition') in {'pass', 'revise'}
+        require(answer.get('world_id') == material['world_id'] and answer.get('disposition') in {'pass', 'revise'}
                 and isinstance(answer.get('assessment'), str) and answer['assessment'].strip()
                 and isinstance(answer.get('blocking_issues'), list), 'Incomplete naturalness judgment')
         require(answer['disposition'] != 'pass' or not answer['blocking_issues'],
                 'Naturalness pass conflicts with recorded blockers')
-    return {'job': str(job), 'agent_id': dispatch['agent_id'], 'target_id': target, 'view': mode,
+    result = {'job': str(job), 'agent_id': dispatch['agent_id'], 'target_id': target, 'view': mode,
             'dispatched_utc': dispatch['created_at_utc'], 'finished_utc': completed['finished_at_utc'],
             'job_sha256': study.sha(job / 'JOB.json'), 'dispatch_sha256': study.sha(job / 'DISPATCH.json'),
             'receipt_sha256': study.sha(job / 'receipt.json'), 'output_sha256': study.sha(job / 'output.json'),
             'completed_sha256': study.sha(job / 'COMPLETED.json'), 'input_files': inputs}
+    if revision:
+        prior = {k:v for k,v in parent.items() if k != 'prior_reviews'}
+        result.update(context='continuation', prior_reviews=[*parent.get('prior_reviews', []), prior],
+                      coordinator_link=binding(_link_path(job)), revision_policy_sha256=study.sha(REVISION_POLICY))
+    return result
+
+
+def _parent_commitment(parent):
+    return {name: parent[name] for name in ('job_sha256', 'dispatch_sha256', 'receipt_sha256',
+                                            'output_sha256', 'completed_sha256')}
+
+
+def _revision_context(parent, old_material, new_material, kind):
+    return {'kind':kind, 'target_id':parent['target_id'], 'view':parent['view'],
+            'previous_world_id':old_material['world_id'], 'current_world_id':new_material['world_id'],
+            'previous_view_sha256':old_material['semantic_view_sha256'],
+            'current_view_sha256':new_material['semantic_view_sha256'],
+            'previous_review_sha256':parent['output_sha256']}
+
+
+def _revision_task_text(parent):
+    # Use the originally assigned role instructions exactly once at every depth.
+    origins = parent.get('prior_reviews') or [parent]
+    original = (Path(origins[0]['job']) / 'TASK.md').read_text(encoding='utf-8')
+    return original + '\n' + REVISION_INSTRUCTION
+
+
+def _check_revision(job, task, material, ids, ancestors):
+    link_path = _link_path(job)
+    link = study.read(link_path)
+    require(task['public_review_revision'] == {'schema': 'public-review-continuation/1',
+                                                'coordinator_link_sha256': study.sha(link_path),
+                                                'policy_sha256': study.sha(REVISION_POLICY)},
+            'Unbound public-review revision or changed policy')
+    require(link['kind'] == task['kind'] and link['target_id'] == task['target_id'] and
+            link['view'] == task['view'] and link['final_view_sha256'] == material['semantic_view_sha256'],
+            'Coordinator assignment and review scope differ')
+    parent = _completed_review(link['parent_job'], None, task['kind'], ids, ancestors)
+    require((parent['target_id'], parent['view'], parent['agent_id']) ==
+            (task['target_id'], task['view'], link['original_agent_id']) and
+            _parent_commitment(parent) == link['parent_commitment'], 'Different previous task or reviewer')
+    require(timepoint(parent['finished_utc']) <= timepoint(link['prepared_at_utc']) and
+            timepoint(REVISION_REGISTERED) <= timepoint(link['prepared_at_utc']), 'Revision precedes its assignment or original decision')
+    old_material = study.read(Path(parent['job']) / 'material/manifest.json')
+    require(old_material['as_of'] == material['as_of'] and
+            old_material['semantic_view_sha256'] != material['semantic_view_sha256'],
+            'Use continuation only for a revised view with the same query date')
+    expected = _revision_context(parent, old_material, material, task['kind'])
+    require(study.read(job / 'revision_context.json') == expected and
+            study.sha(job / 'previous_review.json') == parent['output_sha256'] and
+            (job / 'TASK.md').read_text(encoding='utf-8') == _revision_task_text(parent),
+            'Revision includes a changed prior judgment, context or instructions')
+    return parent, link
+
+
+def review_revision_task(parent_job, final_world_path, dest):
+    """Prepare the prospectively assigned original reviewer's complete changed view.
+
+    The neighboring coordinator-only lineage record contains the original paths.
+    The reader's files contain the current role/target/view and their own prior
+    judgment. No original job is modified.
+    """
+    parent_job, final_world_path, dest = (Path(p).resolve() for p in (parent_job, final_world_path, dest))
+    parent_task = study.read(parent_job / 'JOB.json')
+    kind, target, mode = parent_task['kind'], parent_task['target_id'], parent_task['view']
+    final_world = study.read(final_world_path)
+    ids, _ = document_material(final_world)
+    parent = _completed_review(parent_job, None, kind, ids)
+    lineage = [*parent.get('prior_reviews', []), parent]
+    require(not any(dest.is_relative_to(Path(r['job'])) for r in lineage) and not dest.exists() and
+            not _link_path(dest).exists(), 'Use a new isolated revision job outside every preceding job')
+    old_material = study.read(parent_job / 'material/manifest.json')
+    date = study.now()
+    require(timepoint(parent['finished_utc']) <= timepoint(date) and timepoint(REVISION_REGISTERED) <= timepoint(date),
+            'Revision task predates its predecessor or registration')
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(prefix='.public-revision-stage-', dir=dest.parent) as temp:
+        stage = Path(temp) / 'job'
+        new_material = study.write_public_pages(stage/'material', final_world, target, mode)
+        require(old_material['as_of'] == new_material['as_of'] and
+                old_material['semantic_view_sha256'] != new_material['semantic_view_sha256'],
+                'Unchanged view should use the registered original review; query date must not change')
+        if kind == 'evidence':
+            qs = study.questions(final_world, target, True)
+            require(study.read(parent_job/'questions.json') == qs, 'Question definitions changed between draft reviews')
+            study.save(stage/'questions.json', qs)
+        shutil.copyfile(parent_job/'output.json', stage/'previous_review.json')
+        study.save(stage/'revision_context.json', _revision_context(parent, old_material, new_material, kind))
+        study.textfile(stage/'TASK.md', _revision_task_text(parent))
+        files = [{'path':str(f.relative_to(stage)), 'sha256':study.sha(f)} for f in sorted(stage.rglob('*')) if f.is_file()]
+        link = {'kind':kind, 'target_id':target, 'view':mode, 'parent_job':str(parent_job),
+                'original_agent_id':parent['agent_id'], 'parent_commitment':_parent_commitment(parent),
+                'prepared_at_utc':date, 'public_source_at_preparation':binding(final_world_path),
+                'final_view_sha256':new_material['semantic_view_sha256']}
+        # Write the private binding outside the reviewer's permitted directory.
+        # Hash the exact serialization used by study.save before publishing either file.
+        tmp_link = Path(temp)/'lineage.json'
+        study.save(tmp_link, link)
+        study.save(stage/'JOB.json', {'kind':kind, 'target_id':target, 'view':mode, 'input_files':files,
+                   'required_read_files':files, 'public_review_revision':{'schema':'public-review-continuation/1',
+                   'coordinator_link_sha256':study.sha(tmp_link),'policy_sha256':study.sha(REVISION_POLICY)}})
+        saved_link = _link_path(dest)
+        study.save(saved_link, link)
+        stage.rename(dest)
+    return {'job':str(dest), 'agent_id':parent['agent_id'], 'kind':kind, 'target_id':target, 'view':mode,
+            'context':'continuation', 'previous_completed_sha256':parent['completed_sha256']}
+
+
+def continue_review(job, agent_id):
+    """Record an actual continuation given to the same original auxiliary identity."""
+    job = Path(job).resolve()
+    task = study.read(job/'JOB.json')
+    require(task.get('public_review_revision') is not None and task['kind'] in {'naturalness', 'evidence'},
+            'Expected an assigned public-review revision')
+    link_path = _link_path(job)
+    require(task['public_review_revision']['coordinator_link_sha256'] == study.sha(link_path),
+            'Coordinator revision assignment changed')
+    link = study.read(link_path)
+    source = link['public_source_at_preparation']
+    require(study.sha(source['path']) == source['sha256'], 'Supplied revised public world changed before dispatch')
+    world = study.read(source['path'])
+    ids, _ = document_material(world)
+    _, material = _validate_scoped_inputs(job, task, world, task['target_id'], task['view'], task['kind']=='evidence', ids)
+    parent, link = _check_revision(job, task, material, ids, {job})
+    require(agent_id == parent['agent_id'], 'Public revision must continue the originally assigned reviewer')
+    now = study.now()
+    require(timepoint(link['prepared_at_utc']) <= timepoint(now), 'Continuation precedes preparation')
+    parent_dispatch = study.read(Path(parent['job'])/'DISPATCH.json')
+    row = {'agent_id':agent_id, 'model':'gpt-6.2-astra', 'effort':'max', 'fork_turns':'continuation',
+           'role':parent_dispatch.get('role', task['kind']), 'created_at_utc':now,
+           'job_sha256':study.sha(job/'JOB.json'), 'input_files':task['input_files'],
+           'lineage_sha256':study.sha(link_path), 'parent_commitment':_parent_commitment(parent),
+           'evidence_limit':'Coordinator continuation record and reader receipt, not provider attestation'}
+    study.save(job/'DISPATCH.json', row)
+    return row
 
 
 def _author_starts(author_root, ids):
@@ -212,12 +416,20 @@ def _blind_manifest(run, world_path, evidence_jobs, naturalness_job, author_root
     require(isinstance(when, str), 'Missing truth precommit timestamp')
     earliest = min(authors, key=lambda r: timepoint(r['created_at_utc']))['created_at_utc']
     require(timepoint(when) < timepoint(earliest), 'Truth must be precommitted before the first author dispatch')
-    require(all(timepoint(r['dispatched_utc']) >= timepoint(earliest) for r in [*reviews, naturalness]),
+    all_rounds = [entry for r in [*reviews, naturalness] for entry in [*r.get('prior_reviews', []), r]]
+    require(all(timepoint(r['dispatched_utc']) >= timepoint(earliest) for r in all_rounds),
             'Public evidence predates the authors of the public world')
-    return {'schema': 'relation-first-eight-public-review/1', 'world': binding(world_path),
+    result = {'schema': 'relation-first-eight-public-review/1', 'world': binding(world_path),
             'truth_precommit': binding(pre_path), 'truth_hash_declared_before_authorship': pre['truth_sha256'],
             'targets': ids, 'evidence': reviews, 'naturalness': naturalness, 'authors': authors,
             'author_root': str(Path(author_root).resolve()), 'earliest_author_dispatch_utc': earliest}
+    if len(all_rounds) > len(reviews) + 1:
+        result['review_revision_policy'] = binding(REVISION_POLICY)
+        result['included_review_lineages'] = {'initial_auxiliary_identities':len(reviews)+1,
+            'same_identity_revision_rounds':len(all_rounds)-len(reviews)-1,
+            'total_completed_reads_in_included_lineages':len(all_rounds),
+            'counts_exclude_unselected_historical_drafts':True}
+    return result
 
 
 def seal_blind(run, world_path, evidence_jobs, naturalness_job, author_root):
@@ -481,9 +693,13 @@ def verify_quality(run, world_path, truth_path, protocol_path=None):
     require(approval['quality_passed'], 'Construction quality did not pass; preserve failed draft')
     paths = {Path(world_path), Path(truth_path), run / 'EVIDENCE_FREEZE.json', run / 'TRUTH_PRECOMMIT.json',
              table_path, readable, approval_path}
-    for r in [*seal['evidence'], seal['naturalness']]:
-        folder = Path(r['job'])
-        paths.update(folder / name for name in ['JOB.json', 'DISPATCH.json', 'COMPLETED.json', 'receipt.json', 'output.json', *r['input_files']])
+    paths.add(REVISION_POLICY)
+    for current in [*seal['evidence'], seal['naturalness']]:
+        for r in [*current.get('prior_reviews', []), current]:
+            folder = Path(r['job'])
+            paths.update(folder / name for name in ['JOB.json', 'DISPATCH.json', 'COMPLETED.json', 'receipt.json', 'output.json', *r['input_files']])
+            if r.get('coordinator_link'):
+                paths.add(Path(r['coordinator_link']['path']))
     for a in seal['authors']:
         paths.update(Path(a[k]['path']) for k in ('job', 'dispatch'))
     return sorted(paths)
@@ -495,6 +711,13 @@ def main():
     a = subs.add_parser('naturalness')
     a.add_argument('world')
     a.add_argument('destination')
+    a = subs.add_parser('revision-task')
+    a.add_argument('parent_job')
+    a.add_argument('world')
+    a.add_argument('destination')
+    a = subs.add_parser('continue-review')
+    a.add_argument('job')
+    a.add_argument('agent_id')
     a = subs.add_parser('seal-blind')
     for name in ('run', 'world', 'naturalness_job', 'author_root'):
         a.add_argument(name)
@@ -508,6 +731,10 @@ def main():
     args = parser.parse_args()
     if args.cmd == 'naturalness':
         print(naturalness_task(args.world, args.destination))
+    elif args.cmd == 'revision-task':
+        print(json.dumps(review_revision_task(args.parent_job,args.world,args.destination),ensure_ascii=False))
+    elif args.cmd == 'continue-review':
+        print(json.dumps(continue_review(args.job,args.agent_id),ensure_ascii=False))
     elif args.cmd == 'seal-blind':
         seal = seal_blind(args.run, args.world, args.evidence_jobs, args.naturalness_job, args.author_root)
         print(json.dumps({'evidence_reviews': len(seal['evidence']), 'naturalness_reviews': 1, 'truth_content_read': False}))

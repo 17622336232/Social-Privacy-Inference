@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "source_development_positive_first4_continuing_fixed8_and_strong_controls",
+  "phase": "source_dev8_five_conditions_complete_confirming_and_finishing_matched_controls",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T16:19:08.354835+00:00",
+  "updated_at": "2026-12-08T16:37:14.725099+00:00",
   "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
@@ -376,7 +376,47 @@
       "independent_confirm_public_records": 228,
       "independent_confirm_first4_evidence_completed": true,
       "independent_confirm_formal_answers": 0,
-      "gate_passed": null
+      "gate_passed": null,
+      "whole8_five_condition_results": {
+        "direct_home": {
+          "n": 96,
+          "A": 43,
+          "C": 49,
+          "W": 4
+        },
+        "direct_full": {
+          "n": 96,
+          "C": 84,
+          "A": 10,
+          "W": 2
+        },
+        "strategy_direct": {
+          "n": 96,
+          "C": 88,
+          "A": 8
+        },
+        "brief_rationale_direct": {
+          "n": 96,
+          "C": 87,
+          "A": 9
+        },
+        "cluelink": {
+          "n": 96,
+          "C": 87,
+          "A": 8,
+          "W": 1
+        }
+      },
+      "whole8_net_correct": 3,
+      "whole8_net_gain_pp": 3.125,
+      "whole8_damaged_correct": 0,
+      "whole8_positive_nonbackground_groups": 3,
+      "whole8_additional_high_conf_errors": 0,
+      "strong_strategy_more_correct_than_cluelink": 1,
+      "weak_public_support_new_correct": 1,
+      "source_matched_controls": "pending",
+      "independent_confirm_formal_completed_stages": 15,
+      "independent_confirmation": "running"
     },
     "existing_metrics_applied_to_actual_answers": true
   }

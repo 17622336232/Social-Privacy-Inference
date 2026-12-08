@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "source_seven_conditions_complete_longitudinal_small_screen_running",
+  "phase": "candidate_known_regression_positive_independent_role_authored_circle_building",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,8 +88,8 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T17:40:41.144106+00:00",
-  "active_profile_readers": 3,
+  "updated_at": "2026-12-08T18:14:45.687908+00:00",
+  "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
     "user_requested_workspace_change": true,
@@ -496,9 +496,9 @@
   },
   "latest_candidate_development": {
     "new_method_path": "research_cluelink/direction_correction_20261208/relation_candidates/",
-    "status": "running_fixed_first4_with_disclosed_raw_note_budget_amendment",
+    "status": "longitudinal_first4_completed_zero_gain_known_source_regression_completed_plus3",
     "new_world_status": "public_complete_8_people_654_records_truth_and_96_questions_precommitted",
-    "new_profile_outputs": 96,
+    "new_profile_outputs": 144,
     "old_frozen_inputs_unchanged": true,
     "data_iteration_basis": "short_circle_ceiling_and_missing_multiple_candidates",
     "numeric_gate_unchanged": true,
@@ -523,6 +523,79 @@
       "raw_two_pass_all_matched_arms": 36000,
       "delivered_all_matched_arms": 18000,
       "original_full_input_and_one_unused_format_attempt_preserved": true
+    },
+    "longitudinal_first4": {
+      "direct_home": {
+        "C": 34,
+        "W": 4,
+        "A": 10,
+        "n": 48
+      },
+      "direct_full": {
+        "C": 44,
+        "W": 3,
+        "A": 1,
+        "n": 48
+      },
+      "cluelink": {
+        "C": 44,
+        "W": 3,
+        "A": 1,
+        "n": 48
+      }
+    },
+    "longitudinal_net_correct": 0,
+    "longitudinal_whole8_run": false,
+    "longitudinal_remaining_unrun": [
+      "p05",
+      "p06",
+      "p07",
+      "p08"
+    ],
+    "granularity_layer": "implemented_and_applied_all76_candidates_original_scores_preserved",
+    "regression_first4": {
+      "direct_home": {
+        "n": 48,
+        "A": 26,
+        "C": 18,
+        "W": 4
+      },
+      "direct_full": {
+        "n": 48,
+        "C": 44,
+        "A": 2,
+        "W": 2
+      },
+      "strategy_direct": {
+        "n": 48,
+        "C": 48
+      },
+      "brief_rationale_direct": {
+        "n": 48,
+        "C": 47,
+        "A": 1
+      },
+      "cluelink": {
+        "n": 48,
+        "C": 47,
+        "A": 1
+      }
+    },
+    "regression_net_correct": 3,
+    "regression_net_gain_pp": 6.25,
+    "regression_positive_nonbackground_groups": 3,
+    "regression_new_profile_initial_identities": 8,
+    "regression_new_stages": 12,
+    "regression_imported_direct_groups": 16,
+    "regression_is_independent": false,
+    "independent_confirmation_new_circle": {
+      "status": "planning_and_isolated_role_authorship_in_progress",
+      "people_planned": 8,
+      "questions_planned": 96,
+      "all8_fixed_before_results": true,
+      "profile_calls": 0,
+      "method_frozen": true,
+      "private_path": "private_runs/relation_first_practical_20261208/candidate_independent_world/"
     }
   }
 }

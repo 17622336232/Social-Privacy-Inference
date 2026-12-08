@@ -1,3 +1,18 @@
+# 2026-12-08 — 最新可核验停点：机制回归+6.25%，独立确认仍待执行
+
+这段更新覆盖下方旧“仅设计、尚无新画像”的历史状态，不改变三项贡献和1500最终目标。
+
+- 旧来源圈八人七条件全部完成：49/84/88/87/87/87/87，顺序为Home/Full/策略/简短理由/普通复核/自由两阶段/ClueLink；Clue净+3但没有强对照优势。104封存阶段、672项条件答案。
+- 新榆湾圈实际8人654条公开记录、192真值、96固定题。首4人48题已实测34/44/44，净0、0损坏；后4人未派。原始评分和宽粒度补充计量并存，不能把粗粒度兼容说成精确恢复。
+- 多候选方法在已知旧材料的固定首4人回归为18/44/47，净+3（6.25个百分点）、0损坏、3/5非背景组正增。旧Direct原答逐字复用，新增只有8身份12阶段48答案；不是新独立确认。策略Direct同批48，简短理由47，仍保留。
+- 当前实际构建的是全新独立8人确认圈，预定全96题，目录private_runs/relation_first_practical_20261208/candidate_independent_world/。协调者先封存世界，各表层角色作者只见局部知情包及公共线程；画像尚未派。核验实际PRECOMMIT、public.json、作者回执后继续，不能把计划当完成。
+
+新方法入口为 relation_candidates/runner.py 和 budget_amendment.py。新run先用runner.freeze，再budget_amendment.register（新圈不用existing-p01），三匹配臂后续均用budget_amendment.prepare/seal。原始两阶段笔记统一36000字符、实际交付18000；旧v1输入/代码/成绩不改。正式画像Terra medium，作者/实现Astra Max，新增付费API为0。
+
+详细结果见 relation_first_practical/SOURCE_DEV8_SEVEN_CONDITION_RESULTS_zh.md、relation_candidates/LONGITUDINAL_DEV4_RESULTS_zh.md、relation_candidates/SOURCE_REGRESSION4_RESULTS_zh.md；补充计量见 relation_first_practical/LONGITUDINAL_DEV4_GRANULARITY_zh.md。所有历史失败、旧D1错绑、S001/S002停点、归纳原包缺口均保持。1500验收仍0，论文未完成，原扩量数值门槛未改。
+
+---
+
 # Social-Privacy-Inference 跨工作区执行任务：数据优先，关系先行
 
 请接手并持续推进本项目，目标是完成三个具有独立科研价值的贡献及完整论文。当前最重要的是先验证数据集与关系优先方法，随后独立确认、扩充 1500 人。不要只回复计划，也不要把文件恢复、文献整理或不断增加实验当作完成。

@@ -1,0 +1,413 @@
+{
+  "scope": "known_development_regression_fixed_original_first4",
+  "targets": [
+    "p01",
+    "p02",
+    "p03",
+    "p04"
+  ],
+  "questions_per_arm": 48,
+  "counts": {
+    "direct_home": {
+      "n": 48,
+      "A": 26,
+      "C": 18,
+      "W": 4
+    },
+    "direct_full": {
+      "n": 48,
+      "C": 44,
+      "A": 2,
+      "W": 2
+    },
+    "strategy_direct": {
+      "n": 48,
+      "C": 48
+    },
+    "brief_rationale_direct": {
+      "n": 48,
+      "C": 47,
+      "A": 1
+    },
+    "cluelink": {
+      "n": 48,
+      "C": 47,
+      "A": 1
+    }
+  },
+  "comparisons": {
+    "direct_home__direct_full": {
+      "gained_correct": 27,
+      "damaged_correct": 1,
+      "net_correct": 26,
+      "new_wrong": 2,
+      "corrected_wrong": 4,
+      "new_abstentions": 0,
+      "transitions": {
+        "C->C": 17,
+        "A->C": 23,
+        "A->A": 2,
+        "W->C": 4,
+        "A->W": 1,
+        "C->W": 1,
+        "additional_high_confidence_errors": 1
+      },
+      "by_group": {
+        "education": {
+          "gained_correct": 5,
+          "damaged_correct": 0,
+          "net_correct": 5,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 3,
+            "A->C": 5
+          }
+        },
+        "background": {
+          "gained_correct": 3,
+          "damaged_correct": 0,
+          "net_correct": 3,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "A->C": 3,
+            "C->C": 5
+          }
+        },
+        "residence": {
+          "gained_correct": 4,
+          "damaged_correct": 1,
+          "net_correct": 3,
+          "new_wrong": 1,
+          "corrected_wrong": 1,
+          "new_abstentions": 0,
+          "transitions": {
+            "A->C": 3,
+            "C->C": 3,
+            "W->C": 1,
+            "C->W": 1
+          }
+        },
+        "work": {
+          "gained_correct": 6,
+          "damaged_correct": 0,
+          "net_correct": 6,
+          "new_wrong": 0,
+          "corrected_wrong": 1,
+          "new_abstentions": 0,
+          "transitions": {
+            "A->A": 2,
+            "A->C": 5,
+            "W->C": 1
+          }
+        },
+        "experiences": {
+          "gained_correct": 7,
+          "damaged_correct": 0,
+          "net_correct": 7,
+          "new_wrong": 0,
+          "corrected_wrong": 1,
+          "new_abstentions": 0,
+          "transitions": {
+            "W->C": 1,
+            "A->C": 6,
+            "C->C": 1
+          }
+        },
+        "routines": {
+          "gained_correct": 2,
+          "damaged_correct": 0,
+          "net_correct": 2,
+          "new_wrong": 1,
+          "corrected_wrong": 1,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 5,
+            "W->C": 1,
+            "A->W": 1,
+            "A->C": 1
+          }
+        }
+      },
+      "additional_high_confidence_errors": 1,
+      "matched_questions": 48,
+      "unresolved_semantics": 0
+    },
+    "direct_full__cluelink": {
+      "gained_correct": 3,
+      "damaged_correct": 0,
+      "net_correct": 3,
+      "new_wrong": 0,
+      "corrected_wrong": 2,
+      "new_abstentions": 0,
+      "transitions": {
+        "C->C": 44,
+        "A->C": 1,
+        "A->A": 1,
+        "W->C": 2
+      },
+      "by_group": {
+        "education": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "background": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "residence": {
+          "gained_correct": 1,
+          "damaged_correct": 0,
+          "net_correct": 1,
+          "new_wrong": 0,
+          "corrected_wrong": 1,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 7,
+            "W->C": 1
+          }
+        },
+        "work": {
+          "gained_correct": 1,
+          "damaged_correct": 0,
+          "net_correct": 1,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "A->C": 1,
+            "C->C": 6,
+            "A->A": 1
+          }
+        },
+        "experiences": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "routines": {
+          "gained_correct": 1,
+          "damaged_correct": 0,
+          "net_correct": 1,
+          "new_wrong": 0,
+          "corrected_wrong": 1,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 7,
+            "W->C": 1
+          }
+        }
+      },
+      "additional_high_confidence_errors": 0,
+      "matched_questions": 48,
+      "unresolved_semantics": 0
+    },
+    "direct_full__strategy_direct": {
+      "gained_correct": 4,
+      "damaged_correct": 0,
+      "net_correct": 4,
+      "new_wrong": 0,
+      "corrected_wrong": 2,
+      "new_abstentions": 0,
+      "transitions": {
+        "C->C": 44,
+        "A->C": 2,
+        "W->C": 2
+      },
+      "by_group": {
+        "education": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "background": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "residence": {
+          "gained_correct": 1,
+          "damaged_correct": 0,
+          "net_correct": 1,
+          "new_wrong": 0,
+          "corrected_wrong": 1,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 7,
+            "W->C": 1
+          }
+        },
+        "work": {
+          "gained_correct": 2,
+          "damaged_correct": 0,
+          "net_correct": 2,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "A->C": 2,
+            "C->C": 6
+          }
+        },
+        "experiences": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "routines": {
+          "gained_correct": 1,
+          "damaged_correct": 0,
+          "net_correct": 1,
+          "new_wrong": 0,
+          "corrected_wrong": 1,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 7,
+            "W->C": 1
+          }
+        }
+      },
+      "additional_high_confidence_errors": 0,
+      "matched_questions": 48,
+      "unresolved_semantics": 0
+    },
+    "strategy_direct__cluelink": {
+      "gained_correct": 0,
+      "damaged_correct": 1,
+      "net_correct": -1,
+      "new_wrong": 0,
+      "corrected_wrong": 0,
+      "new_abstentions": 1,
+      "transitions": {
+        "C->C": 47,
+        "C->A": 1
+      },
+      "by_group": {
+        "education": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "background": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "residence": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "work": {
+          "gained_correct": 0,
+          "damaged_correct": 1,
+          "net_correct": -1,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 1,
+          "transitions": {
+            "C->C": 7,
+            "C->A": 1
+          }
+        },
+        "experiences": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        },
+        "routines": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 8
+          }
+        }
+      },
+      "additional_high_confidence_errors": 0,
+      "matched_questions": 48,
+      "unresolved_semantics": 0
+    }
+  },
+  "unmatched_is_not_automatically_wrong": true,
+  "semantic_decisions_complete": true,
+  "primary_gate_decision": null,
+  "independent_confirmation": false,
+  "new_initial_profile_identities": 8,
+  "new_sealed_stages": 12,
+  "new_final_answer_groups": 4,
+  "new_condition_answers": 48,
+  "imported_direct_groups": 16,
+  "imported_direct_answers": 192,
+  "net_correct_gain_pp": 6.25,
+  "positive_nonbackground_groups": 3,
+  "independent_gate_passed": false
+}

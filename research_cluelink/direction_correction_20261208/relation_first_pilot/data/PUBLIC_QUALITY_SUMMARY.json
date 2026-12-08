@@ -1,0 +1,41 @@
+{
+  "targets": [
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08"
+  ],
+  "home_reviewed_fields": 192,
+  "full_reviewed_fields": 192,
+  "paired_fields": 192,
+  "main_question_count": 96,
+  "main_full_supported": 54,
+  "main_home_supported": 49,
+  "main_categories": {
+    "home_supported": 49,
+    "full_added_direct": 1,
+    "full_added_relation": 4,
+    "full_insufficient_or_ambiguous": 38,
+    "novelty_disputed": 4
+  },
+  "candidate_level_citations_validated": true,
+  "public_review_frozen_before_truth_check": true,
+  "naturalness_passed": true,
+  "blocking_issues": [],
+  "quality_passed": true,
+  "public_sha256": "42e60146b8b2c43334a7e25db5ffe99b7748189b7e5dd639771f4e38d4145781",
+  "semantic_support_certified_by_program": false,
+  "profile_calls_by_program": 0,
+  "created_at_utc": "2026-12-08T13:05:27.894785+00:00",
+  "scope": "one fictional development circle; not final1500",
+  "quality_pass_is_not_method_validation": true,
+  "multi_member_categories_are_not_value_specific_novelty": "actual predicted members must be analyzed separately",
+  "public_review_identities": 17,
+  "reviewer_author_identity_overlap": 0,
+  "same_identity_public_revisions": 3,
+  "method_effect_validated": false
+}

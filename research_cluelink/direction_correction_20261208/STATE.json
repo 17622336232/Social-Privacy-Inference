@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "relation_first_dev8_finalizing_chronological_public_revision_and_same_reviewer_followup",
+  "phase": "relation_first_dev8_frozen_formal_terra_comparison_started",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,8 +88,8 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T20:34:01.386434+08:00",
-  "active_profile_readers": 0,
+  "updated_at": "2026-12-08T13:12:23.206012+00:00",
+  "active_profile_readers": 2,
   "formal_paper_completed": false,
   "handoff": {
     "user_requested_workspace_change": true,
@@ -109,10 +109,10 @@
     "home_definition": "target_profile_all_target_posts_and_complete_comment_threads_including_other_authors",
     "historical_self_definition_changed": false,
     "conceptual_review_completed": true,
-    "new_formal_dataset_constructed": false,
-    "new_profile_calls": 0,
+    "new_formal_dataset_constructed": true,
+    "new_profile_calls": 4,
     "new_effect_validated": false,
-    "next_reviewable_deliverable": "small_shared_environment_full_text_and_home_full_public_evidence_comparison",
+    "next_reviewable_deliverable": "complete_frozen_seven_arm_comparison_with_value_specific_public_support",
     "original_expansion_gate_changed": false,
     "current_profile_model": {
       "name": "gpt-6.1-terra",
@@ -136,9 +136,9 @@
       "author_continuations": 16,
       "public_review_initial_identities_dispatched": 18,
       "public_reviews_completed": 16,
-      "formal_profile_initial_identities": 0,
-      "final_profile_answers": 0,
-      "quality_approved": false,
+      "formal_profile_initial_identities": 4,
+      "final_profile_answers": 24,
+      "quality_approved": true,
       "method_effect_validated": false,
       "draft01_naturalness": "revise",
       "draft01_completed_evidence_reviews": 1,
@@ -160,7 +160,8 @@
         "draft02": "revise",
         "draft03": "revise",
         "draft04": "revise",
-        "draft05": "revise"
+        "draft05": "revise",
+        "draft06": "pass"
       },
       "completed_evidence_reviews_by_draft": {
         "draft03": 3,
@@ -170,16 +171,29 @@
         "draft04": 3
       },
       "reused_review_rule": "earliest_complete_fresh_review_only_if_all_visible_material_task_and_questions_are_identical",
-      "public_quality_issue": "retrospective_biographical_template_and_same_thread_duplicate_handoffs; targeted_public_text_repair_pending",
-      "current_reviewed_draft": "draft05",
-      "current_reviewed_public_records": 199,
-      "draft06_status": "complete_202_records; naturalness_same_identity_review_and_16_view_evidence_audit_running",
+      "public_quality_issue": "none_blocking; limited_full_added_relation_support_and38of96_insufficient",
+      "current_reviewed_draft": "draft06",
+      "current_reviewed_public_records": 202,
+      "draft06_status": "frozen_formal_comparison_running",
       "new_generated_historical_roots_total": 5,
       "author_initial_identities_in_original_generation": 8,
       "author_continuation_dispatches_total": 46,
-      "public_review_continuations_dispatched": 1,
+      "public_review_continuations_dispatched": 3,
       "public_review_revision_policy": "relation_first_pilot/PUBLIC_REVIEW_REVISION_POLICY_zh.md",
-      "public_draft_path": "relation_first_pilot/data/dev8_public_draft06.json"
+      "public_draft_path": "relation_first_pilot/data/dev8_public_draft06.json",
+      "selected_final_evidence_reviews": 16,
+      "selected_public_review_identities": 17,
+      "completed_final_profile_groups": 2,
+      "quality_main_home_supported": 49,
+      "quality_main_full_supported": 54,
+      "quality_main_categories": {
+        "home_supported": 49,
+        "full_added_direct": 1,
+        "full_added_relation": 4,
+        "full_insufficient_or_ambiguous": 38,
+        "novelty_disputed": 4
+      },
+      "formal_freeze_sha256": "8f607c6dbb9d3dd40f6c591e4d5dcedf056d144a7b27e2fea38f2307a8ef4648"
     },
     "execution_code": "relation_first_pilot/"
   }

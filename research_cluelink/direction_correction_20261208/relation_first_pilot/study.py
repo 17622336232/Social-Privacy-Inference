@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 import hashlib
 import json
 from pathlib import Path
+import sys
 import unicodedata
 
 HERE = Path(__file__).resolve().parent
@@ -195,7 +196,10 @@ def freeze(run, world_path, truth_path, protocol_path, evidence_paths):
         raise ValueError("Latest user model configuration mismatch")
     # Re-derive approval from the completed, independently frozen public reviews.
     # A manually asserted QUALITY_APPROVAL is never sufficient authorization.
-    from quality import verify_quality
+    if __package__:
+        from .quality import verify_quality
+    else:
+        from quality import verify_quality
     quality_paths = verify_quality(run, world_path, truth_path, protocol_path)
     paths = [Path(world_path), Path(truth_path), Path(protocol_path), *map(Path, evidence_paths)]
     if not evidence_paths:
@@ -219,16 +223,32 @@ def freeze(run, world_path, truth_path, protocol_path, evidence_paths):
     if approval['main_full_supported'] * 2 < approval['main_question_count']:
         raise ValueError("Most questions lack sufficient public support; repair construction first")
     paths = sorted(set(paths + quality_paths +
-                       [run / 'TRUTH_PRECOMMIT.json', run / 'QUALITY_APPROVAL.json']))
+                       [run / 'TRUTH_PRECOMMIT.json', run / 'QUALITY_APPROVAL.json'] +
+                       [HERE / name for name in ['METHOD_zh.md', 'PROTOCOL_DRAFT_zh.md',
+                                                  'RUNNING_POLICY_zh.md']]))
+    # Include reused local implementation dependencies, not just this directory.
+    if __package__:
+        from . import method
+    else:
+        import method
+    from research_cluelink.direction_correction_20261208.metrics import metric_vector
+    code_paths = set(HERE.glob('*.py'))
+    for module in tuple(sys.modules.values()):
+        filename = getattr(module, '__file__', None)
+        if filename:
+            candidate = Path(filename).resolve()
+            if candidate.suffix == '.py' and candidate.is_relative_to(REPO):
+                code_paths.add(candidate)
     f = {"created_at_utc": now(), "model": MODEL, "effort": EFFORT,
          "fork_turns": "none", "status": "frozen_no_profile_outputs",
          "files": [{"path": str(p.resolve()), "sha256": sha(p)} for p in paths],
          "public_semantic_sha256": digest(public), "target_count": len(public["profiles"]),
          "question_count": sum(len(questions(public, p["person_id"])) for p in public["profiles"]),
          "targets": expected_targets,
-         "truth_read_by_runtime": False,
+         "profile_reader_truth_access_allowed": False,
+         "truth_read_for_quality_adjudication": True,
          "quality_review_does_not_certify_method_effect": True,
-         "code": [{"path": str(p.resolve()), "sha256": sha(p)} for p in sorted(HERE.glob('*.py'))]}
+         "code": [{"path": str(p.resolve()), "sha256": sha(p)} for p in sorted(code_paths)]}
     save(run / "FREEZE.json", f)
     return f
 
@@ -366,6 +386,16 @@ def finish(job):
         raise ValueError("Invalid reading count")
     if receipt["output_sha256"] != sha(job / "output.json"):
         raise ValueError("Output/receipt mismatch")
+    material_records = None
+    if task['kind'] in {'preparation_home', 'preparation_full'} or (
+            task['kind'] == 'final' and task['arm'] in {'ordinary_final', 'free_final', 'cluelink_final'}):
+        if __package__:
+            from . import method
+        else:
+            import method
+        material_records = [json.loads(line) for page in sorted((job/'material').glob('page_*.jsonl'))
+                            for line in page.read_text(encoding='utf-8').splitlines()]
+        profiles = read(job/'material/profiles.json')
     if task["kind"] == "final":
         validate_answers(read(job / "output.json"), read(job / "questions.json"))
         if task['arm']=='brief_rationale_direct':
@@ -380,8 +410,50 @@ def finish(job):
             for c in changes.values():
                 if c['basis'] not in {'public_spans','coverage_only'} or not c['reason']:
                     raise ValueError('Invalid change trace')
+                if c['basis']=='public_spans' and not c['spans']:
+                    raise ValueError('Positive change basis needs at least one actual span')
+            method.audit_revisions(material_records, read(job/'questions.json'),
+                read(job/'initial_answer.json'), read(job/'output.json'), changes, profiles)
     elif task['kind']=='evidence':
         validate_evidence(job,read(job/'output.json'))
+    elif task['kind'] in {'preparation_home','preparation_full'}:
+        notes=read(job/'output.json')
+        if task['workflow']=='cluelink':
+            if task['kind']=='preparation_home':
+                method.prepare_routes(material_records,task['target_id'],notes,profiles)
+            else:
+                compiled=method.compile_evidence(material_records,read(job/'questions.json'),
+                                                 read(job/'home_notes.json'),notes,profiles)
+        else:
+            if set(notes)!={'target_id','notes'} or notes['target_id']!=task['target_id'] or not isinstance(notes['notes'],list):
+                raise ValueError('Preparation notes target/schema mismatch')
+            threads=method.Threads(material_records,profiles)
+            qids={q['id'] for q in read(job/'questions.json')} if task['kind']=='preparation_full' else None
+            for note in notes['notes']:
+                if not isinstance(note['note'],str) or not note['note'].strip():
+                    raise ValueError('Empty preparation observation')
+                if not isinstance(note['sources'],list):
+                    raise ValueError('Preparation sources must be an explicit list')
+                if note['sources']:
+                    threads.spans(note['sources'])
+                if qids is not None and note['question_id'] is not None and note['question_id'] not in qids:
+                    raise ValueError('Preparation question binding mismatch')
+        if task['kind']=='preparation_home':
+            minimal_full=({'updates':[],'new_hypotheses':[],'observations':[],'scopes':[]}
+                          if task['workflow']=='cluelink' else {'target_id':task['target_id'],'notes':[]})
+            minimal_bundle={'target_id':task['target_id'],'workflow':task['workflow'],
+                            'home_notes':notes,'full_notes':minimal_full,
+                            'program_index':{} if task['workflow']=='cluelink' else None}
+            lower_bound=len(json.dumps(minimal_bundle,ensure_ascii=False,separators=(',',':'))+'\n')
+            if lower_bound>18000:
+                raise ValueError(f'Home notes alone imply at least {lower_bound} bundle characters; retain attempt before uniform compression')
+        elif task['kind']=='preparation_full':
+            bundle={'target_id':task['target_id'],'workflow':task['workflow'],
+                    'home_notes':read(job/'home_notes.json'),'full_notes':notes,
+                    'program_index':method.path_index(compiled) if task['workflow']=='cluelink' else None}
+            characters=len(json.dumps(bundle,ensure_ascii=False,separators=(',',':'))+'\n')
+            if characters>18000:
+                raise ValueError(f'Preparation bundle has {characters} characters; retain attempt before uniform compression')
     completed = {"finished_at_utc": now(), "agent_id": d["agent_id"],
                  "dispatch_sha256": sha(job / "DISPATCH.json"),
                  "output_sha256": sha(job / "output.json"),

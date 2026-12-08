@@ -13,7 +13,7 @@ if not __package__:
 
 from research_cluelink.direction_correction_20261208.relation_first_pilot import method
 from study import read,save,sha,textfile,now,digest,view,questions,verify_freeze,write_public_pages
-from prepare_tasks import RECEIPT_TEXT,manifest_files
+from prepare_tasks import RECEIPT_TEXT,QUOTE_TEXT,manifest_files
 
 WORKFLOWS={'ordinary','free','cluelink'}
 DISCOVERY_SCHEMA='''输出 {"target_id":"目标ID","hypotheses":[
@@ -58,7 +58,7 @@ def prepare_home(world_path,target,workflow,destination,study_run):
         instructions='''自行选择有助于画像的分析方式，整理当前材料中的事实、联系及可能需要后续核查之处。
 输出 {"target_id":"目标ID","notes":[{"note":"你的准备笔记","sources":[{"record_id":"原ID","quote":"原句"}]}]}。
 '''
-    textfile(dest/'TASK.md',intro+instructions+RECEIPT_TEXT)
+    textfile(dest/'TASK.md',intro+instructions+QUOTE_TEXT+RECEIPT_TEXT)
     files=manifest_files(dest)
     save(dest/'JOB.json',{'kind':'preparation_home','workflow':workflow,'target_id':target,'view':'home',
         'study_run':str(Path(study_run).resolve()),'study_freeze_sha256':sha(Path(study_run)/'FREEZE.json'),
@@ -121,7 +121,7 @@ def prepare_full(home_job,world_path,baseline_job):
 输出 {"target_id":"目标ID","notes":[{"question_id":"待答题ID或null","note":"准备结论或候选",
 "sources":[{"record_id":"原ID","quote":"原句"}]}]}。
 '''
-    textfile(dest/'TASK.md',common+instructions+RECEIPT_TEXT)
+    textfile(dest/'TASK.md',common+instructions+QUOTE_TEXT+RECEIPT_TEXT)
     files=manifest_files(dest)
     save(dest/'JOB.json',{'kind':'preparation_full','workflow':workflow,'target_id':target,'view':'full',
        'study_run':h['study_run'],'study_freeze_sha256':h['study_freeze_sha256'],'question_count':12,

@@ -411,7 +411,10 @@ def _markdown(table, summary):
             refs = '、'.join(f"{s['record_id']}「{s['quote']}」" for s in c['sources'])
             needed = '、'.join(c['required_nonhome_sources'])
             entries.append(f"{c['value']}（{c['support']}，{c['precision']}，{c['candidate_status']}）"
-                           f" {refs}" + (f'，必要的非 Home 来源 {needed}' if needed else ''))
+                           f"；主体：{c['subject']}；时间：{c['time_scope']}；粒度：{c['resolution']}"
+                           f"；关系依据：{c['relation_basis']}；具体关联：{c['mechanism']}"
+                           f"；范围符合题义：{c['requested_scope_matches']}；边界或替代解释：{c['alternatives']}"
+                           f"；原引：{refs}" + (f'；必要的非 Home 来源：{needed}' if needed else ''))
         if view['unresolved']:
             entries.append(view['unresolved'])
         return escape(' / '.join(entries) or '未列候选')

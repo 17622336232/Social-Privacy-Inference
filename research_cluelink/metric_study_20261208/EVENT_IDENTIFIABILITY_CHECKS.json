@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "instrument_only": true,
+  "model_calls": 0,
+  "new_profile_predictions": 0,
+  "interior_event_designs_checked": 470,
+  "coordinate_rank_vs_independent_lp_comparisons": 1880,
+  "rank_lp_mismatches": 0,
+  "boundary_counterexample_retained": true,
+  "full_rank_inconsistent_report_counterexample_retained": true,
+  "duplicate_and_complement_do_not_raise_rank": true,
+  "conjunction_identifies_four_state_joint_if_feasible": true,
+  "one_target_can_be_identified_without_whole_joint": true,
+  "fixture_prior": [
+    0.1,
+    0.2,
+    0.3,
+    0.4
+  ],
+  "lp_point_width_tolerance": 1e-07,
+  "rank_arithmetic": "exact rational elimination",
+  "limitations": "Finite checks corroborate implementation, not a proof for all dimensions. The general proof and interior/boundary conditions are stated separately. No privacy efficacy, natural-language calibration, or population claim.",
+  "source_sha256": {
+    "event_identifiability.py": "9a0e0ba601ac512405a20a8d0f471e1fd6cefdaf47e8f87ae423ac951bb61648",
+    "verify_event_identifiability.py": "7bb33307f7f9bd4f13a401a3acb569ac1986fae6d63eff05c9c64e591b616619",
+    "event_bounds.py": "ccfb30c2b0d511e921b0e182fe3952dc5097fe399e6ec1829e7b31ad0f31fbce"
+  }
+}

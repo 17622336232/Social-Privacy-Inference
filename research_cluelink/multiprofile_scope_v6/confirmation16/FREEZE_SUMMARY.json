@@ -1,0 +1,42 @@
+{
+  "status": "independent_confirmation_frozen_and_started",
+  "frozen_at_utc": "2026-12-07T22:39:19.937366+00:00",
+  "freeze_sha256": "985e5575c28d99e14a22e61f44bf97f5775120806cc68f2c35acfcfce191b967",
+  "public_records": 413,
+  "people": 16,
+  "worlds": 2,
+  "questions": 192,
+  "primary_planned_initial_identities": 14,
+  "primary_planned_final_answers": 960,
+  "registered_legal_values": 262,
+  "all_original_canonical_values_retained": true,
+  "truth_annotation_quality_review_before_predictions": {
+    "original_legal_values": 222,
+    "additional_legal_values": 40,
+    "existing_private_world_annotation_omissions_or_granularity": 39,
+    "explicitly_adopted_surface_detail": 1,
+    "new_canonical_values": 0,
+    "changes_based_on_profile_outputs": 0
+  },
+  "public_text_changes_in_final_annotation_review": 0,
+  "independent_model_public_and_truth_reviews_completed": true,
+  "gate": {
+    "comparator": "neutral_direct",
+    "overall_net_gain_positive": true,
+    "positive_nonbackground_groups_min": 3,
+    "nonbackground_groups": 5,
+    "additional_high_confidence_errors_max": 2,
+    "high_confidence_threshold": 0.8,
+    "public_source_review_required": true,
+    "same_gate_on_independent_confirmation": true,
+    "not_unique_method_superiority_test": true
+  },
+  "secondary_exposure": {
+    "reused_people": 8,
+    "reused_questions": 96,
+    "planned_initial_identities": 16,
+    "planned_answers": 192,
+    "outside_five_arm_gate": true
+  },
+  "scope_note": "Freeze records preparation; actual completions are separately recorded. No final score yet, no 1500-person construction."
+}

@@ -1,0 +1,129 @@
+{
+  "status": "read_only_posthoc_activation_audit",
+  "rows": [
+    {
+      "batch": "batch001",
+      "candidates": 34,
+      "canonical_output_characters": 16857,
+      "note_cap": 18000,
+      "cap_fraction": 0.9365,
+      "questions": 96,
+      "questions_explicitly_linked": 59,
+      "linked_by_field": {
+        "commute_mode": 3,
+        "event_role": 3,
+        "major": 4,
+        "current_city": 1,
+        "industry": 4,
+        "sport_hobby": 3,
+        "living_arrangement": 2,
+        "visited_city": 4,
+        "graduation_year": 4,
+        "employment_start_year": 4,
+        "leisure_hobby": 1,
+        "hometown_province": 1,
+        "employer": 4,
+        "education_institution": 3,
+        "practiced_skill": 3,
+        "pet_species": 1,
+        "birth_year": 4,
+        "work_schedule": 1,
+        "occupation": 4,
+        "upbringing_city": 2,
+        "move_year": 1,
+        "attained_education": 1,
+        "previous_city": 1
+      },
+      "kinds": {
+        "observation": 34
+      },
+      "time_status": {
+        "unknown": 34
+      },
+      "explicit_start_count": 0,
+      "explicit_end_count": 0,
+      "role_nonnull": 0,
+      "event_nonnull": 0,
+      "premise_edges": 0,
+      "composition_rules": {
+        "none": 34
+      },
+      "question_scopes": {
+        "unspecified": 34
+      },
+      "source_references": 78,
+      "unique_cited_records": 72,
+      "literal_quotes_count": 0,
+      "scope_text_characters": 646,
+      "claim_text_characters": 1018,
+      "other_representation_characters": 15193,
+      "input_sha256": "b0a483d7477a094e03e4a351ca3fc73d9c4134d7aa5df9eb33895c01f2516ced"
+    },
+    {
+      "batch": "batch002",
+      "candidates": 32,
+      "canonical_output_characters": 15554,
+      "note_cap": 18000,
+      "cap_fraction": 0.8641111111111112,
+      "questions": 96,
+      "questions_explicitly_linked": 44,
+      "linked_by_field": {
+        "industry": 2,
+        "work_schedule": 2,
+        "visited_city": 4,
+        "employer": 2,
+        "birth_year": 3,
+        "sport_hobby": 4,
+        "event_role": 4,
+        "occupation": 2,
+        "hometown_province": 1,
+        "pet_species": 3,
+        "commute_mode": 2,
+        "practiced_skill": 4,
+        "leisure_hobby": 4,
+        "living_arrangement": 2,
+        "upbringing_city": 1,
+        "current_city": 1,
+        "move_year": 1,
+        "employment_start_year": 1,
+        "previous_city": 1
+      },
+      "kinds": {
+        "observation": 31,
+        "hypothesis": 1
+      },
+      "time_status": {
+        "unknown": 32
+      },
+      "explicit_start_count": 0,
+      "explicit_end_count": 0,
+      "role_nonnull": 6,
+      "event_nonnull": 6,
+      "premise_edges": 2,
+      "composition_rules": {
+        "none": 31,
+        "coexistence": 1
+      },
+      "question_scopes": {
+        "time_invariant": 3,
+        "state_at_query": 8,
+        "unspecified": 9,
+        "historical_event": 12
+      },
+      "source_references": 86,
+      "unique_cited_records": 75,
+      "literal_quotes_count": 0,
+      "scope_text_characters": 725,
+      "claim_text_characters": 752,
+      "other_representation_characters": 14077,
+      "input_sha256": "8b17a6c247cafe1986d8b2acfb614eed5e616897b7315b321d590be457df80a4"
+    }
+  ],
+  "new_model_calls": 0,
+  "interpretation": [
+    "Explicit question linkage is a candidate-schema count, not semantic coverage or final reader access: all final readers still see all original material.",
+    "Unknown time is permitted and is not an incorrect interval. Zero extraction activation means no evidence that interval composition caused improvement.",
+    "Character allocation describes serialized outputs; it does not measure thought, effective compute or waste.",
+    "Budget not saturated in both outputs would refute a claim that the hard cap alone forced all omissions."
+  ]
+}

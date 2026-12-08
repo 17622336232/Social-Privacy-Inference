@@ -1,0 +1,22 @@
+{
+  "schema": "natural-report-revision-002-status-v1",
+  "status": "prepared_not_executed_pending_independent_rereview",
+  "source_revision_id": "source_revision_002",
+  "source_revision_sha256": "9bfd3d04175fadcce19022a5e671ddcc50971f3d8c02af37c57925aa5f4504fb",
+  "source_hash_map_sha256": "b24483342f68c025c8537cab361dd03af6c920574523388eb755772216e9e666",
+  "source_files": 15,
+  "original_protected_private_files": 40,
+  "byte_identical_payloads": 37,
+  "unchanged_dispatch_messages": 12,
+  "actual_reader_calls": 0,
+  "actual_prediction_records": 0,
+  "formal_freeze_created": false,
+  "original_groups_passed": 15,
+  "revision_001_groups_passed": 9,
+  "prior_independent_cases_passed": 39,
+  "RR1_cases_passed": 7,
+  "RR2_cases_passed": 17,
+  "source_chain_checks_passed": 8,
+  "all_checks_are_instruments_not_reader_results": true,
+  "new_independent_review_required": true
+}

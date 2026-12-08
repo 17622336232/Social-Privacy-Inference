@@ -1,0 +1,26 @@
+{
+  "scope": "Saved characters only, not tokens or hidden compute; three-file payload includes TASK, INPUT, OUTPUT_SCHEMA. Dispatch text counted separately; system context and internal rereads unavailable.",
+  "actual_initial_identities": 12,
+  "actual_complete_saved_reports": 160,
+  "provider_token_usage": null,
+  "extra_paid_api_cost": 0,
+  "parent_transport_continuations": 0,
+  "by_split": {
+    "dev": {
+      "identities": 4,
+      "records": 32,
+      "three_task_files_characters": 29500,
+      "dispatch_message_characters": 2110,
+      "prediction_file_characters": 5358,
+      "receipt_file_characters": 3552
+    },
+    "test": {
+      "identities": 8,
+      "records": 128,
+      "three_task_files_characters": 97616,
+      "dispatch_message_characters": 4228,
+      "prediction_file_characters": 21294,
+      "receipt_file_characters": 8828
+    }
+  }
+}

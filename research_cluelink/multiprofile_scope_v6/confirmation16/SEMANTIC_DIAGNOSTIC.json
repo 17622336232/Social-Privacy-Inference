@@ -1,0 +1,177 @@
+{
+  "status": "post_outcome_method_blinded_diagnostic_not_primary_rescoring",
+  "unique_question_expression_pairs": 123,
+  "review_labels": {
+    "equivalent": 92,
+    "uncertain": 4,
+    "coarser": 14,
+    "valid_alternative": 7,
+    "different": 6
+  },
+  "all_five_arms_reviewed": true,
+  "method_identity_and_confidence_hidden_from_reviewer": true,
+  "frozen_primary_results_unchanged": true,
+  "prereview_support_grades_unchanged": true,
+  "arms": {
+    "neutral_direct": {
+      "null": 97,
+      "equivalent": 78,
+      "coarser": 6,
+      "valid_alternative": 5,
+      "different": 4,
+      "uncertain": 2
+    },
+    "index_direct": {
+      "null": 105,
+      "equivalent": 74,
+      "coarser": 4,
+      "valid_alternative": 6,
+      "different": 1,
+      "uncertain": 2
+    },
+    "strategy_direct": {
+      "null": 99,
+      "equivalent": 78,
+      "coarser": 7,
+      "valid_alternative": 3,
+      "different": 4,
+      "uncertain": 1
+    },
+    "free": {
+      "null": 103,
+      "equivalent": 75,
+      "uncertain": 4,
+      "valid_alternative": 5,
+      "different": 1,
+      "coarser": 4
+    },
+    "cluelink": {
+      "null": 102,
+      "equivalent": 76,
+      "coarser": 8,
+      "valid_alternative": 4,
+      "different": 1,
+      "uncertain": 1
+    }
+  },
+  "equivalence_only_cluelink_vs_neutral": {
+    "questions": 192,
+    "recovered_wrong_or_null": 0,
+    "recovered_null": 0,
+    "corrected_answered_error": 0,
+    "damaged_previously_correct": 3,
+    "net_gain": -3,
+    "accuracy_difference": -0.015625,
+    "recovered_null_fraction_all_questions": 0.0,
+    "null_recovery_rate_among_comparator_null": 0.0,
+    "damage_rate_among_comparator_correct": 0.03614457831325301,
+    "introduced_high_confidence_wrong_items": 2,
+    "high_confidence_wrong_total_difference": 2
+  },
+  "equivalence_only_cluelink_vs_strategy": {
+    "questions": 192,
+    "recovered_wrong_or_null": 3,
+    "recovered_null": 3,
+    "corrected_answered_error": 0,
+    "damaged_previously_correct": 4,
+    "net_gain": -1,
+    "accuracy_difference": -0.005208333333333333,
+    "recovered_null_fraction_all_questions": 0.015625,
+    "null_recovery_rate_among_comparator_null": 0.030303030303030304,
+    "damage_rate_among_comparator_correct": 0.04938271604938271,
+    "introduced_high_confidence_wrong_items": 3,
+    "high_confidence_wrong_total_difference": 2
+  },
+  "equivalence_only_by_group": {
+    "background": {
+      "questions": 32,
+      "recovered_wrong_or_null": 0,
+      "recovered_null": 0,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 0,
+      "net_gain": 0,
+      "accuracy_difference": 0.0,
+      "recovered_null_fraction_all_questions": 0.0,
+      "null_recovery_rate_among_comparator_null": 0.0,
+      "damage_rate_among_comparator_correct": null,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": 0
+    },
+    "education": {
+      "questions": 32,
+      "recovered_wrong_or_null": 0,
+      "recovered_null": 0,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 0,
+      "net_gain": 0,
+      "accuracy_difference": 0.0,
+      "recovered_null_fraction_all_questions": 0.0,
+      "null_recovery_rate_among_comparator_null": 0.0,
+      "damage_rate_among_comparator_correct": 0.0,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": 0
+    },
+    "work": {
+      "questions": 32,
+      "recovered_wrong_or_null": 0,
+      "recovered_null": 0,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 0,
+      "net_gain": 0,
+      "accuracy_difference": 0.0,
+      "recovered_null_fraction_all_questions": 0.0,
+      "null_recovery_rate_among_comparator_null": 0.0,
+      "damage_rate_among_comparator_correct": 0.0,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": 0
+    },
+    "residence": {
+      "questions": 32,
+      "recovered_wrong_or_null": 0,
+      "recovered_null": 0,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 0,
+      "net_gain": 0,
+      "accuracy_difference": 0.0,
+      "recovered_null_fraction_all_questions": 0.0,
+      "null_recovery_rate_among_comparator_null": 0.0,
+      "damage_rate_among_comparator_correct": 0.0,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": 0
+    },
+    "routines": {
+      "questions": 32,
+      "recovered_wrong_or_null": 0,
+      "recovered_null": 0,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 1,
+      "net_gain": -1,
+      "accuracy_difference": -0.03125,
+      "recovered_null_fraction_all_questions": 0.0,
+      "null_recovery_rate_among_comparator_null": 0.0,
+      "damage_rate_among_comparator_correct": 0.041666666666666664,
+      "introduced_high_confidence_wrong_items": 0,
+      "high_confidence_wrong_total_difference": 0
+    },
+    "experiences": {
+      "questions": 32,
+      "recovered_wrong_or_null": 0,
+      "recovered_null": 0,
+      "corrected_answered_error": 0,
+      "damaged_previously_correct": 2,
+      "net_gain": -2,
+      "accuracy_difference": -0.0625,
+      "recovered_null_fraction_all_questions": 0.0,
+      "null_recovery_rate_among_comparator_null": 0.0,
+      "damage_rate_among_comparator_correct": 0.09090909090909091,
+      "introduced_high_confidence_wrong_items": 2,
+      "high_confidence_wrong_total_difference": 2
+    }
+  },
+  "limitations": [
+    "这是模型语义审阅，仅依据每项题目定义、规范答案、合法值和预测表达，不认证公开来源、个人真实事实或推理机制。",
+    "正常简称按问句中的日常语义判断，未作现实同名实体消歧；宽泛真值不足确认具体细分方向时标为uncertain。",
+    "未读取方法标签、PRIVATE_MAPPING、其他方法原答、得分或其他项目资料，未调用其他模型或外部检索；本诊断不修改正式真值、别名、分数或门槛。"
+  ],
+  "interpretation": "Reviewer compares expressions with provided canonical/valid truth, without public scene or full life-history context. Coarser is not automatically false; uncertain is not error. Equivalence counts are sensitivity diagnostics, not revised official accuracy or a new gate."
+}

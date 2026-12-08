@@ -1,0 +1,36 @@
+{
+  "schema": "natural-report-v1",
+  "status": "instrument_checks_only_not_reader_results",
+  "instrument_model_calls": 0,
+  "test_fixture_predictions_written_to_reader_directories": 0,
+  "checks_passed": 15,
+  "checks": [
+    "exact_joint_law_normalized_full_support_64_atoms",
+    "exact_posteriors_and_non_target_null_channel",
+    "rendering_injective_in_observations_and_not_private_truth",
+    "deterministic_fixture_public_view_and_event_order_alignment",
+    "oracle_fixture_decomposition_and_coherent_actual_interface",
+    "marginal_ambiguity_and_unbounded_log_ratio_preserved",
+    "tiny_positive_primary_mass_is_not_rounded_to_zero_by_LP_tolerance",
+    "independently_inconsistent_synonym_is_not_averaged_or_dropped",
+    "infeasible_conjunction_has_no_fabricated_joint_prediction",
+    "complement_inconsistency_retained",
+    "declared_error_bands_are_separate_sensitivity_not_repair",
+    "zero_support_infinities_undefined_and_smoothing_separately_kept",
+    "invalid_missing_duplicate_boolean_probability_failures_keep_denominator",
+    "independent_E_and_J_disagreement_is_observable_not_tautological",
+    "aggregate_counts_missing_worlds_and_does_not_make_finite_only_overall_mean"
+  ],
+  "prepared_data_audit": {
+    "status": "passed",
+    "source_files": 8,
+    "private_files": 40,
+    "reconstructed_payloads": 37,
+    "byte_identical": true,
+    "reader_inputs_no_truth_or_oracle_fields": true,
+    "prepared_reader_jobs": 12,
+    "actual_dispatch_records": 0,
+    "formal_freeze_created": false,
+    "original_prediction_files": 0
+  }
+}

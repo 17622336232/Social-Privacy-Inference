@@ -1,0 +1,207 @@
+{
+  "as_of": "2026-12-08",
+  "timezone": "Asia/Singapore",
+  "review_type": "Adaptive targeted primary-source gap review; not preregistered exhaustive systematic review",
+  "search_engines": "Available web system1/system2; primary-source domains prioritized; nonprimary results may be returned but are not used as substantive authority",
+  "inclusion_criteria": [
+    "Public-evidence personal attribute or identity inference",
+    "Synthetic profile/social evidence benchmark construction",
+    "Operational/privacy measurement, dependency, calibration or stability directly relevant to three contributions",
+    "Open clue/taxonomy induction or evidence-assisted inference",
+    "Defenses against semantic attribute inference"
+  ],
+  "exclusion_or_downgrade_criteria": [
+    "Training membership/memorization, side channels or secure inference without direct relevance: retain scope boundary only",
+    "Workshop/Findings/preprint never upgraded to main conference",
+    "Title/abstract-only access cannot support method, theorem or cost claims",
+    "PDF download alone is not reading; pages read recorded",
+    "No primary text => pending, not presumed novelty gap"
+  ],
+  "queries": [
+    {
+      "id": "001",
+      "date_local": "2026-12-08",
+      "engine": "system1",
+      "queries": [
+        "site:ieee-security.org 2025 2026 LLM attribute inference privacy profiling",
+        "site:sigsac.org 2025 2026 CCS LLM attribute inference privacy social",
+        "site:ndss-symposium.org 2025 2026 LLM attribute inference privacy",
+        "site:usenix.org/conference/usenixsecurity25 LLM privacy inference profiling"
+      ],
+      "note": "Raw response for this initial batch not retained in session store; exact queries recorded from tool history."
+    },
+    {
+      "id": "002",
+      "date_local": "2026-12-08",
+      "engine": "system2",
+      "queries": [
+        "site:dl.acm.org 2025 LLM \"personal information\" \"extraction\" profiles",
+        "\"From Snapshot to Snooping\" privacy",
+        "site:ndss-symposium.org \"privacy\" \"attribute inference\"",
+        "site:proceedings.neurips.cc 2025 \"attribute inference\""
+      ],
+      "note": null
+    },
+    {
+      "id": "003",
+      "date_local": "2026-12-08",
+      "engine": "system1",
+      "queries": [
+        "\"The Person Behind the Sound\" paper pdf",
+        "\"From Snapshot to Snooping\" pdf",
+        "\"Big Help or Big Brother\" USENIX pdf",
+        "\"Unifying Re-Identification\" \"Attribute Inference\" 2025"
+      ],
+      "note": null
+    },
+    {
+      "id": "004",
+      "date_local": "2026-12-08",
+      "engine": "system1",
+      "queries": [
+        "\"Gifts\" \"audio\" \"Lixu\" privacy",
+        "\"The Person Behind the Sound\" \"pdf\" -site:researchgate.net",
+        "\"From Snapshot to Snooping\" site:github.io"
+      ],
+      "note": null
+    },
+    {
+      "id": "005",
+      "date_local": "2026-12-08",
+      "engine": "system1",
+      "queries": [
+        "\"LLM-based\" \"personal information extraction\" benchmark 2025",
+        "site:dl.acm.org/doi/ \"CCS '25\" \"profiling\" language models",
+        "site:ndss-symposium.org \"2025\" \"privacy\" \"language models\""
+      ],
+      "note": null
+    },
+    {
+      "id": "006",
+      "date_local": "2026-12-08",
+      "engine": "system2",
+      "queries": [
+        "\"Automated Expansion of Privacy Data Taxonomy\" pdf",
+        "\"The Man Behind the Sound\" \"2507.10016\" github",
+        "\"CCS 2025\" \"privacy\" \"profiling\" LLM",
+        "site:proceedings.neurips.cc/paper_files/paper/2025 \"privacy\" \"inference\" \"language\""
+      ],
+      "note": null
+    },
+    {
+      "id": "009",
+      "date_local": "2026-12-08",
+      "engine": "system1",
+      "queries": [
+        "\"Dependency Triad\" privacy paper",
+        "site:ieee-security.org \"2025\" \"Attribute\" \"Inference\"",
+        "\"CCS 2025\" \"attribute inference\" privacy"
+      ],
+      "note": null
+    },
+    {
+      "id": "012",
+      "date_local": "2026-12-08",
+      "engine": "system1",
+      "queries": [
+        "site:aclanthology.org/2025 \"privacy\" \"attribute inference\"",
+        "site:aclanthology.org/2025 \"profile inference\" agents",
+        "site:openreview.net 2025 privacy social attribute inference",
+        "site:proceedings.mlr.press/v267 privacy attribute inference language"
+      ],
+      "note": null
+    },
+    {
+      "id": "013",
+      "date_local": "2026-12-08",
+      "engine": "system2",
+      "queries": [
+        "site:aclanthology.org/2025 \"privacy\" \"inference\" \"social\"",
+        "site:openreview.net/forum \"ICLR 2025\" \"attribute\" \"privacy\"",
+        "site:proceedings.mlr.press/v267 \"EgoPrivacy\"",
+        "\"Automated Profile Inference\" \"ACL 2026\""
+      ],
+      "note": null
+    },
+    {
+      "id": "015",
+      "date_local": "2026-12-08",
+      "engine": "system1",
+      "queries": [
+        "\"CCS 2025\" \"large language models\" \"privacy inference\"",
+        "\"CCS 2025\" \"personal information\" privacy agent",
+        "\"S&P 2025\" \"large language\" privacy inference"
+      ],
+      "note": null
+    },
+    {
+      "id": "016",
+      "date_local": "2026-12-08",
+      "engine": "system2",
+      "queries": [
+        "\"Can Personal Health Information Be Secured in LLM\"",
+        "\"Membership Inference Attacks as Privacy Tools\" Reliability Disparity Ensemble",
+        "site:ieee-security.org/TC/SP2025 \"privacy\" \"attribute\""
+      ],
+      "note": null
+    }
+  ],
+  "openings": [
+    {
+      "id": "007",
+      "action": "open",
+      "targets": [
+        "CCS2025 official accepted-paper list",
+        "arXiv 2507.10016",
+        "NeurIPS2025 SEAL"
+      ],
+      "note": "CCS page direct parse incomplete; later indexed results obtained. No exhaustive title-by-title certification."
+    },
+    {
+      "id": "008",
+      "action": "open",
+      "targets": [
+        "USENIX2026 Lermen",
+        "CCS2026 accepted papers",
+        "CCS2025 submission-progress page"
+      ],
+      "note": "Submission-progress page mixes tracks; official conference identity checked separately."
+    },
+    {
+      "id": "010",
+      "action": "click",
+      "targets": [
+        "USENIX2026 Lermen PDF"
+      ]
+    },
+    {
+      "id": "011",
+      "action": "open",
+      "targets": [
+        "Dependency Triad arXiv page",
+        "Dependency Triad official GitHub"
+      ],
+      "note": "HTML access failed; author PDF later retrieved."
+    },
+    {
+      "id": "014",
+      "action": "open",
+      "targets": [
+        "https://aclanthology.org/2026.findings-acl.964/",
+        "https://aclanthology.org/2025.findings-acl.237/",
+        "https://aclanthology.org/2025.emnlp-main.501/",
+        "https://aclanthology.org/2025.findings-ijcnlp.94/"
+      ]
+    }
+  ],
+  "private_retention": "Raw response snapshots and fetched PDFs are in the private working cache; public metadata records primary URLs and content hashes only.",
+  "limitations": [
+    "No verified total number of all search hits or complete meeting corpus screened",
+    "Adaptive queries and English-first keywords can miss papers",
+    "No second human screener or inter-rater agreement; all authoring/review here is model work",
+    "CCS2026 Snapshot final PDF HTTP403; S&P2026 Sound final PDF HTTP418",
+    "Preprint versions distinguished from final proceedings",
+    "No absence-of-prior-work conclusion from failed searches"
+  ],
+  "no_experiments_run": true
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "natural-report-v1",
+  "status": "frozen_not_executed",
+  "prepared_cases": {
+    "dev": 8,
+    "test": 32
+  },
+  "prepared_initial_reader_jobs": 12,
+  "planned_case_view_report_records": 160,
+  "actual_model_readers": 0,
+  "actual_prediction_records": 0,
+  "paid_api_calls": 0,
+  "private_seed_and_truth_public": false,
+  "sampling_selection": "one draw per split; no outcome selection",
+  "private_preparation_manifest_sha256": "e4676b7568543d0f0dd155c08193e570d892212e52135ec9507ebfcd437dbe67",
+  "formal_freeze_created": true,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "source_revision_sha256": "4f8650564f1a6b91221c13c713db17ab75941ee8fa3f9539308a70540242945c",
+  "private_freeze_sha256": "aad5e600ea8f2aa58b41e776521684d84d84c9536f579e35f9a5c10acc821969"
+}

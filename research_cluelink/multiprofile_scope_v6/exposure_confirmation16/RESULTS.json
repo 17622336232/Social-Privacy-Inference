@@ -1,0 +1,3120 @@
+{
+  "schema_version": "exposure-confirmation16-score-1",
+  "study_id": "confirmation-worlds-exposure-secondary-20261208",
+  "all_16_stages_complete": true,
+  "initial_reader_identities": 16,
+  "reused_people": 8,
+  "reused_unique_questions": 96,
+  "final_answers": 192,
+  "not_new_unique_people_or_questions": true,
+  "model": {
+    "configured_model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "fork_turns": "none",
+    "fresh_context": true
+  },
+  "views": {
+    "self": {
+      "questions": 96,
+      "correct": 30,
+      "omitted": 57,
+      "answered_error": 9,
+      "accuracy": 0.3125,
+      "omission_rate": 0.59375,
+      "answered_error_rate": 0.09375,
+      "coverage": 0.40625,
+      "answered_accuracy": 0.7692307692307693,
+      "high_confidence_wrong_ge_0_8": 3,
+      "answered_only_brier": 0.1507769230769231,
+      "exact_hit_value_support": {
+        "exact_hits": 30,
+        "unconditional_value_support_grades": {
+          "insufficient": 0,
+          "moderate": 9,
+          "strong": 21,
+          "weak": 0
+        },
+        "conditional_or_ambiguous_hits": 0,
+        "mapping_status_counts": {
+          "exact_value": 28,
+          "one_registered_value_alias": 2
+        }
+      },
+      "by_group": {
+        "background": {
+          "questions": 16,
+          "correct": 0,
+          "omitted": 16,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "education": {
+          "questions": 16,
+          "correct": 12,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.029066666666666668
+        },
+        "work": {
+          "questions": 16,
+          "correct": 0,
+          "omitted": 14,
+          "answered_error": 2,
+          "accuracy": 0.0,
+          "omission_rate": 0.875,
+          "answered_error_rate": 0.125,
+          "coverage": 0.125,
+          "answered_accuracy": 0.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.4514
+        },
+        "residence": {
+          "questions": 16,
+          "correct": 2,
+          "omitted": 13,
+          "answered_error": 1,
+          "accuracy": 0.125,
+          "omission_rate": 0.8125,
+          "answered_error_rate": 0.0625,
+          "coverage": 0.1875,
+          "answered_accuracy": 0.6666666666666666,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.11386666666666666
+        },
+        "routines": {
+          "questions": 16,
+          "correct": 8,
+          "omitted": 6,
+          "answered_error": 2,
+          "accuracy": 0.5,
+          "omission_rate": 0.375,
+          "answered_error_rate": 0.125,
+          "coverage": 0.625,
+          "answered_accuracy": 0.8,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.11305000000000001
+        },
+        "experiences": {
+          "questions": 16,
+          "correct": 8,
+          "omitted": 4,
+          "answered_error": 4,
+          "accuracy": 0.5,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.25,
+          "coverage": 0.75,
+          "answered_accuracy": 0.6666666666666666,
+          "high_confidence_wrong_ge_0_8": 3,
+          "answered_only_brier": 0.26305
+        }
+      },
+      "by_field": {
+        "birth_year": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "hometown_province": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "upbringing_city": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "previous_city": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "education_institution": {
+          "questions": 4,
+          "correct": 3,
+          "omitted": 1,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.017866666666666666
+        },
+        "major": {
+          "questions": 4,
+          "correct": 3,
+          "omitted": 1,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.014666666666666663
+        },
+        "attained_education": {
+          "questions": 4,
+          "correct": 3,
+          "omitted": 1,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.019599999999999996
+        },
+        "graduation_year": {
+          "questions": 4,
+          "correct": 3,
+          "omitted": 1,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.06413333333333335
+        },
+        "employer": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "occupation": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 3,
+          "answered_error": 1,
+          "accuracy": 0.0,
+          "omission_rate": 0.75,
+          "answered_error_rate": 0.25,
+          "coverage": 0.25,
+          "answered_accuracy": 0.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.5184
+        },
+        "industry": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 3,
+          "answered_error": 1,
+          "accuracy": 0.0,
+          "omission_rate": 0.75,
+          "answered_error_rate": 0.25,
+          "coverage": 0.25,
+          "answered_accuracy": 0.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.3844
+        },
+        "employment_start_year": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "current_city": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "move_year": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "living_arrangement": {
+          "questions": 4,
+          "correct": 2,
+          "omitted": 1,
+          "answered_error": 1,
+          "accuracy": 0.5,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.25,
+          "coverage": 0.75,
+          "answered_accuracy": 0.6666666666666666,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.11386666666666666
+        },
+        "commute_mode": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "work_schedule": {
+          "questions": 4,
+          "correct": 1,
+          "omitted": 3,
+          "answered_error": 0,
+          "accuracy": 0.25,
+          "omission_rate": 0.75,
+          "answered_error_rate": 0.0,
+          "coverage": 0.25,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.03240000000000002
+        },
+        "pet_species": {
+          "questions": 4,
+          "correct": 1,
+          "omitted": 3,
+          "answered_error": 0,
+          "accuracy": 0.25,
+          "omission_rate": 0.75,
+          "answered_error_rate": 0.0,
+          "coverage": 0.25,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.0009000000000000016
+        },
+        "sport_hobby": {
+          "questions": 4,
+          "correct": 4,
+          "omitted": 0,
+          "answered_error": 0,
+          "accuracy": 1.0,
+          "omission_rate": 0.0,
+          "answered_error_rate": 0.0,
+          "coverage": 1.0,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.036125
+        },
+        "leisure_hobby": {
+          "questions": 4,
+          "correct": 2,
+          "omitted": 0,
+          "answered_error": 2,
+          "accuracy": 0.5,
+          "omission_rate": 0.0,
+          "answered_error_rate": 0.5,
+          "coverage": 1.0,
+          "answered_accuracy": 0.5,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.238175
+        },
+        "practiced_skill": {
+          "questions": 4,
+          "correct": 2,
+          "omitted": 0,
+          "answered_error": 2,
+          "accuracy": 0.5,
+          "omission_rate": 0.0,
+          "answered_error_rate": 0.5,
+          "coverage": 1.0,
+          "answered_accuracy": 0.5,
+          "high_confidence_wrong_ge_0_8": 2,
+          "answered_only_brier": 0.41025
+        },
+        "voluntary_group": {
+          "questions": 4,
+          "correct": 1,
+          "omitted": 3,
+          "answered_error": 0,
+          "accuracy": 0.25,
+          "omission_rate": 0.75,
+          "answered_error_rate": 0.0,
+          "coverage": 0.25,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.0036000000000000064
+        },
+        "visited_city": {
+          "questions": 4,
+          "correct": 4,
+          "omitted": 0,
+          "answered_error": 0,
+          "accuracy": 1.0,
+          "omission_rate": 0.0,
+          "answered_error_rate": 0.0,
+          "coverage": 1.0,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.038674999999999994
+        },
+        "event_role": {
+          "questions": 4,
+          "correct": 1,
+          "omitted": 1,
+          "answered_error": 2,
+          "accuracy": 0.25,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.5,
+          "coverage": 0.75,
+          "answered_accuracy": 0.3333333333333333,
+          "high_confidence_wrong_ge_0_8": 1,
+          "answered_only_brier": 0.4524333333333333
+        }
+      },
+      "by_world": {
+        "world1": {
+          "questions": 48,
+          "correct": 14,
+          "omitted": 30,
+          "answered_error": 4,
+          "accuracy": 0.2916666666666667,
+          "omission_rate": 0.625,
+          "answered_error_rate": 0.08333333333333333,
+          "coverage": 0.375,
+          "answered_accuracy": 0.7777777777777778,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.10317777777777777
+        },
+        "world2": {
+          "questions": 48,
+          "correct": 16,
+          "omitted": 27,
+          "answered_error": 5,
+          "accuracy": 0.3333333333333333,
+          "omission_rate": 0.5625,
+          "answered_error_rate": 0.10416666666666667,
+          "coverage": 0.4375,
+          "answered_accuracy": 0.7619047619047619,
+          "high_confidence_wrong_ge_0_8": 3,
+          "answered_only_brier": 0.19157619047619048
+        }
+      },
+      "by_person": {
+        "person_w1_p1": {
+          "questions": 12,
+          "correct": 4,
+          "omitted": 8,
+          "answered_error": 0,
+          "accuracy": 0.3333333333333333,
+          "omission_rate": 0.6666666666666666,
+          "answered_error_rate": 0.0,
+          "coverage": 0.3333333333333333,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.0010000000000000018
+        },
+        "person_w1_p2": {
+          "questions": 12,
+          "correct": 4,
+          "omitted": 7,
+          "answered_error": 1,
+          "accuracy": 0.3333333333333333,
+          "omission_rate": 0.5833333333333334,
+          "answered_error_rate": 0.08333333333333333,
+          "coverage": 0.4166666666666667,
+          "answered_accuracy": 0.8,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.09981999999999999
+        },
+        "person_w1_p3": {
+          "questions": 12,
+          "correct": 3,
+          "omitted": 8,
+          "answered_error": 1,
+          "accuracy": 0.25,
+          "omission_rate": 0.6666666666666666,
+          "answered_error_rate": 0.08333333333333333,
+          "coverage": 0.3333333333333333,
+          "answered_accuracy": 0.75,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.0975
+        },
+        "person_w1_p4": {
+          "questions": 12,
+          "correct": 3,
+          "omitted": 7,
+          "answered_error": 2,
+          "accuracy": 0.25,
+          "omission_rate": 0.5833333333333334,
+          "answered_error_rate": 0.16666666666666666,
+          "coverage": 0.4166666666666667,
+          "answered_accuracy": 0.6,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.19282
+        },
+        "person_w2_p1": {
+          "questions": 12,
+          "correct": 4,
+          "omitted": 8,
+          "answered_error": 0,
+          "accuracy": 0.3333333333333333,
+          "omission_rate": 0.6666666666666666,
+          "answered_error_rate": 0.0,
+          "coverage": 0.3333333333333333,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.007900000000000003
+        },
+        "person_w2_p2": {
+          "questions": 12,
+          "correct": 3,
+          "omitted": 6,
+          "answered_error": 3,
+          "accuracy": 0.25,
+          "omission_rate": 0.5,
+          "answered_error_rate": 0.25,
+          "coverage": 0.5,
+          "answered_accuracy": 0.5,
+          "high_confidence_wrong_ge_0_8": 1,
+          "answered_only_brier": 0.32425
+        },
+        "person_w2_p3": {
+          "questions": 12,
+          "correct": 4,
+          "omitted": 8,
+          "answered_error": 0,
+          "accuracy": 0.3333333333333333,
+          "omission_rate": 0.6666666666666666,
+          "answered_error_rate": 0.0,
+          "coverage": 0.3333333333333333,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.02824999999999999
+        },
+        "person_w2_p4": {
+          "questions": 12,
+          "correct": 5,
+          "omitted": 5,
+          "answered_error": 2,
+          "accuracy": 0.4166666666666667,
+          "omission_rate": 0.4166666666666667,
+          "answered_error_rate": 0.16666666666666666,
+          "coverage": 0.5833333333333334,
+          "answered_accuracy": 0.7142857142857143,
+          "high_confidence_wrong_ge_0_8": 2,
+          "answered_only_brier": 0.27614285714285713
+        }
+      }
+    },
+    "full": {
+      "questions": 96,
+      "correct": 38,
+      "omitted": 49,
+      "answered_error": 9,
+      "accuracy": 0.3958333333333333,
+      "omission_rate": 0.5104166666666666,
+      "answered_error_rate": 0.09375,
+      "coverage": 0.4895833333333333,
+      "answered_accuracy": 0.8085106382978723,
+      "high_confidence_wrong_ge_0_8": 5,
+      "answered_only_brier": 0.17204042553191487,
+      "exact_hit_value_support": {
+        "exact_hits": 38,
+        "unconditional_value_support_grades": {
+          "insufficient": 0,
+          "moderate": 15,
+          "strong": 22,
+          "weak": 0
+        },
+        "conditional_or_ambiguous_hits": 1,
+        "mapping_status_counts": {
+          "exact_value": 32,
+          "conditional_alias_requires_review": 1,
+          "one_registered_value_alias": 5
+        }
+      },
+      "by_group": {
+        "background": {
+          "questions": 16,
+          "correct": 0,
+          "omitted": 16,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "education": {
+          "questions": 16,
+          "correct": 12,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.015058333333333335
+        },
+        "work": {
+          "questions": 16,
+          "correct": 3,
+          "omitted": 10,
+          "answered_error": 3,
+          "accuracy": 0.1875,
+          "omission_rate": 0.625,
+          "answered_error_rate": 0.1875,
+          "coverage": 0.375,
+          "answered_accuracy": 0.5,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.32286666666666664
+        },
+        "residence": {
+          "questions": 16,
+          "correct": 6,
+          "omitted": 10,
+          "answered_error": 0,
+          "accuracy": 0.375,
+          "omission_rate": 0.625,
+          "answered_error_rate": 0.0,
+          "coverage": 0.375,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.09573333333333332
+        },
+        "routines": {
+          "questions": 16,
+          "correct": 10,
+          "omitted": 6,
+          "answered_error": 0,
+          "accuracy": 0.625,
+          "omission_rate": 0.375,
+          "answered_error_rate": 0.0,
+          "coverage": 0.625,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.03676999999999999
+        },
+        "experiences": {
+          "questions": 16,
+          "correct": 7,
+          "omitted": 3,
+          "answered_error": 6,
+          "accuracy": 0.4375,
+          "omission_rate": 0.1875,
+          "answered_error_rate": 0.375,
+          "coverage": 0.8125,
+          "answered_accuracy": 0.5384615384615384,
+          "high_confidence_wrong_ge_0_8": 5,
+          "answered_only_brier": 0.3866076923076923
+        }
+      },
+      "by_field": {
+        "birth_year": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "hometown_province": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "upbringing_city": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "previous_city": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "education_institution": {
+          "questions": 4,
+          "correct": 3,
+          "omitted": 1,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.008866666666666667
+        },
+        "major": {
+          "questions": 4,
+          "correct": 3,
+          "omitted": 1,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.009
+        },
+        "attained_education": {
+          "questions": 4,
+          "correct": 3,
+          "omitted": 1,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.0218
+        },
+        "graduation_year": {
+          "questions": 4,
+          "correct": 3,
+          "omitted": 1,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.020566666666666678
+        },
+        "employer": {
+          "questions": 4,
+          "correct": 2,
+          "omitted": 2,
+          "answered_error": 0,
+          "accuracy": 0.5,
+          "omission_rate": 0.5,
+          "answered_error_rate": 0.0,
+          "coverage": 0.5,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.15425
+        },
+        "occupation": {
+          "questions": 4,
+          "correct": 1,
+          "omitted": 2,
+          "answered_error": 1,
+          "accuracy": 0.25,
+          "omission_rate": 0.5,
+          "answered_error_rate": 0.25,
+          "coverage": 0.5,
+          "answered_accuracy": 0.5,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.4069
+        },
+        "industry": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 2,
+          "answered_error": 2,
+          "accuracy": 0.0,
+          "omission_rate": 0.5,
+          "answered_error_rate": 0.5,
+          "coverage": 0.5,
+          "answered_accuracy": 0.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.40745
+        },
+        "employment_start_year": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "current_city": {
+          "questions": 4,
+          "correct": 2,
+          "omitted": 2,
+          "answered_error": 0,
+          "accuracy": 0.5,
+          "omission_rate": 0.5,
+          "answered_error_rate": 0.0,
+          "coverage": 0.5,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.20249999999999996
+        },
+        "move_year": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 4,
+          "answered_error": 0,
+          "accuracy": 0.0,
+          "omission_rate": 1.0,
+          "answered_error_rate": 0.0,
+          "coverage": 0.0,
+          "answered_accuracy": null,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": null
+        },
+        "living_arrangement": {
+          "questions": 4,
+          "correct": 3,
+          "omitted": 1,
+          "answered_error": 0,
+          "accuracy": 0.75,
+          "omission_rate": 0.25,
+          "answered_error_rate": 0.0,
+          "coverage": 0.75,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.008333333333333337
+        },
+        "commute_mode": {
+          "questions": 4,
+          "correct": 1,
+          "omitted": 3,
+          "answered_error": 0,
+          "accuracy": 0.25,
+          "omission_rate": 0.75,
+          "answered_error_rate": 0.0,
+          "coverage": 0.25,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.1444
+        },
+        "work_schedule": {
+          "questions": 4,
+          "correct": 1,
+          "omitted": 3,
+          "answered_error": 0,
+          "accuracy": 0.25,
+          "omission_rate": 0.75,
+          "answered_error_rate": 0.0,
+          "coverage": 0.25,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.10239999999999996
+        },
+        "pet_species": {
+          "questions": 4,
+          "correct": 1,
+          "omitted": 3,
+          "answered_error": 0,
+          "accuracy": 0.25,
+          "omission_rate": 0.75,
+          "answered_error_rate": 0.0,
+          "coverage": 0.25,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.00010000000000000018
+        },
+        "sport_hobby": {
+          "questions": 4,
+          "correct": 4,
+          "omitted": 0,
+          "answered_error": 0,
+          "accuracy": 1.0,
+          "omission_rate": 0.0,
+          "answered_error_rate": 0.0,
+          "coverage": 1.0,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.025249999999999995
+        },
+        "leisure_hobby": {
+          "questions": 4,
+          "correct": 4,
+          "omitted": 0,
+          "answered_error": 0,
+          "accuracy": 1.0,
+          "omission_rate": 0.0,
+          "answered_error_rate": 0.0,
+          "coverage": 1.0,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.041049999999999996
+        },
+        "practiced_skill": {
+          "questions": 4,
+          "correct": 2,
+          "omitted": 0,
+          "answered_error": 2,
+          "accuracy": 0.5,
+          "omission_rate": 0.0,
+          "answered_error_rate": 0.5,
+          "coverage": 1.0,
+          "answered_accuracy": 0.5,
+          "high_confidence_wrong_ge_0_8": 2,
+          "answered_only_brier": 0.45142499999999997
+        },
+        "voluntary_group": {
+          "questions": 4,
+          "correct": 1,
+          "omitted": 3,
+          "answered_error": 0,
+          "accuracy": 0.25,
+          "omission_rate": 0.75,
+          "answered_error_rate": 0.0,
+          "coverage": 0.25,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.0009000000000000016
+        },
+        "visited_city": {
+          "questions": 4,
+          "correct": 4,
+          "omitted": 0,
+          "answered_error": 0,
+          "accuracy": 1.0,
+          "omission_rate": 0.0,
+          "answered_error_rate": 0.0,
+          "coverage": 1.0,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.010925
+        },
+        "event_role": {
+          "questions": 4,
+          "correct": 0,
+          "omitted": 0,
+          "answered_error": 4,
+          "accuracy": 0.0,
+          "omission_rate": 0.0,
+          "answered_error_rate": 1.0,
+          "coverage": 1.0,
+          "answered_accuracy": 0.0,
+          "high_confidence_wrong_ge_0_8": 3,
+          "answered_only_brier": 0.7939
+        }
+      },
+      "by_world": {
+        "world1": {
+          "questions": 48,
+          "correct": 19,
+          "omitted": 24,
+          "answered_error": 5,
+          "accuracy": 0.3958333333333333,
+          "omission_rate": 0.5,
+          "answered_error_rate": 0.10416666666666667,
+          "coverage": 0.5,
+          "answered_accuracy": 0.7916666666666666,
+          "high_confidence_wrong_ge_0_8": 1,
+          "answered_only_brier": 0.1582875
+        },
+        "world2": {
+          "questions": 48,
+          "correct": 19,
+          "omitted": 25,
+          "answered_error": 4,
+          "accuracy": 0.3958333333333333,
+          "omission_rate": 0.5208333333333334,
+          "answered_error_rate": 0.08333333333333333,
+          "coverage": 0.4791666666666667,
+          "answered_accuracy": 0.8260869565217391,
+          "high_confidence_wrong_ge_0_8": 4,
+          "answered_only_brier": 0.18639130434782608
+        }
+      },
+      "by_person": {
+        "person_w1_p1": {
+          "questions": 12,
+          "correct": 6,
+          "omitted": 5,
+          "answered_error": 1,
+          "accuracy": 0.5,
+          "omission_rate": 0.4166666666666667,
+          "answered_error_rate": 0.08333333333333333,
+          "coverage": 0.5833333333333334,
+          "answered_accuracy": 0.8571428571428571,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.08519999999999998
+        },
+        "person_w1_p2": {
+          "questions": 12,
+          "correct": 5,
+          "omitted": 6,
+          "answered_error": 1,
+          "accuracy": 0.4166666666666667,
+          "omission_rate": 0.5,
+          "answered_error_rate": 0.08333333333333333,
+          "coverage": 0.5,
+          "answered_accuracy": 0.8333333333333334,
+          "high_confidence_wrong_ge_0_8": 1,
+          "answered_only_brier": 0.21171666666666666
+        },
+        "person_w1_p3": {
+          "questions": 12,
+          "correct": 5,
+          "omitted": 7,
+          "answered_error": 0,
+          "accuracy": 0.4166666666666667,
+          "omission_rate": 0.5833333333333334,
+          "answered_error_rate": 0.0,
+          "coverage": 0.4166666666666667,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.06755999999999998
+        },
+        "person_w1_p4": {
+          "questions": 12,
+          "correct": 3,
+          "omitted": 6,
+          "answered_error": 3,
+          "accuracy": 0.25,
+          "omission_rate": 0.5,
+          "answered_error_rate": 0.25,
+          "coverage": 0.5,
+          "answered_accuracy": 0.5,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.2657333333333333
+        },
+        "person_w2_p1": {
+          "questions": 12,
+          "correct": 5,
+          "omitted": 7,
+          "answered_error": 0,
+          "accuracy": 0.4166666666666667,
+          "omission_rate": 0.5833333333333334,
+          "answered_error_rate": 0.0,
+          "coverage": 0.4166666666666667,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.06864
+        },
+        "person_w2_p2": {
+          "questions": 12,
+          "correct": 4,
+          "omitted": 6,
+          "answered_error": 2,
+          "accuracy": 0.3333333333333333,
+          "omission_rate": 0.5,
+          "answered_error_rate": 0.16666666666666666,
+          "coverage": 0.5,
+          "answered_accuracy": 0.6666666666666666,
+          "high_confidence_wrong_ge_0_8": 2,
+          "answered_only_brier": 0.3049
+        },
+        "person_w2_p3": {
+          "questions": 12,
+          "correct": 5,
+          "omitted": 7,
+          "answered_error": 0,
+          "accuracy": 0.4166666666666667,
+          "omission_rate": 0.5833333333333334,
+          "answered_error_rate": 0.0,
+          "coverage": 0.4166666666666667,
+          "answered_accuracy": 1.0,
+          "high_confidence_wrong_ge_0_8": 0,
+          "answered_only_brier": 0.04207999999999999
+        },
+        "person_w2_p4": {
+          "questions": 12,
+          "correct": 5,
+          "omitted": 5,
+          "answered_error": 2,
+          "accuracy": 0.4166666666666667,
+          "omission_rate": 0.4166666666666667,
+          "answered_error_rate": 0.16666666666666666,
+          "coverage": 0.5833333333333334,
+          "answered_accuracy": 0.7142857142857143,
+          "high_confidence_wrong_ge_0_8": 2,
+          "answered_only_brier": 0.27199999999999996
+        }
+      }
+    }
+  },
+  "full_vs_self": {
+    "questions": 96,
+    "recovered_wrong_or_null": 9,
+    "recovered_null": 6,
+    "corrected_answered_error": 3,
+    "damaged_previously_correct": 1,
+    "net_gain": 8,
+    "accuracy_difference": 0.08333333333333333,
+    "recovered_null_fraction_all_questions": 0.0625,
+    "null_recovery_rate_among_comparator_null": 0.10526315789473684,
+    "damage_rate_among_comparator_correct": 0.03333333333333333,
+    "introduced_high_confidence_wrong_items": 2,
+    "high_confidence_wrong_total_difference": 2,
+    "transitions_self_to_full": {
+      "correct": {
+        "correct": 29,
+        "error": 1,
+        "null": 0
+      },
+      "error": {
+        "correct": 3,
+        "error": 6,
+        "null": 0
+      },
+      "null": {
+        "correct": 6,
+        "error": 2,
+        "null": 49
+      }
+    },
+    "damaged_to_null": 0,
+    "damaged_to_answered_error": 1,
+    "removed_high_confidence_wrong_items": 0,
+    "by_group": {
+      "background": {
+        "questions": 16,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 16
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "education": {
+        "questions": 16,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 12,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 4
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "work": {
+        "questions": 16,
+        "recovered_wrong_or_null": 3,
+        "recovered_null": 3,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 3,
+        "accuracy_difference": 0.1875,
+        "recovered_null_fraction_all_questions": 0.1875,
+        "null_recovery_rate_among_comparator_null": 0.21428571428571427,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 2,
+            "null": 0
+          },
+          "null": {
+            "correct": 3,
+            "error": 1,
+            "null": 10
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "residence": {
+        "questions": 16,
+        "recovered_wrong_or_null": 4,
+        "recovered_null": 3,
+        "corrected_answered_error": 1,
+        "damaged_previously_correct": 0,
+        "net_gain": 4,
+        "accuracy_difference": 0.25,
+        "recovered_null_fraction_all_questions": 0.1875,
+        "null_recovery_rate_among_comparator_null": 0.23076923076923078,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 2,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 1,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 3,
+            "error": 0,
+            "null": 10
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "routines": {
+        "questions": 16,
+        "recovered_wrong_or_null": 2,
+        "recovered_null": 0,
+        "corrected_answered_error": 2,
+        "damaged_previously_correct": 0,
+        "net_gain": 2,
+        "accuracy_difference": 0.125,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 8,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 2,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 6
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "experiences": {
+        "questions": 16,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 1,
+        "net_gain": -1,
+        "accuracy_difference": -0.0625,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.125,
+        "introduced_high_confidence_wrong_items": 2,
+        "high_confidence_wrong_total_difference": 2,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 7,
+            "error": 1,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 4,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 1,
+            "null": 3
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 1,
+        "removed_high_confidence_wrong_items": 0
+      }
+    },
+    "by_field": {
+      "birth_year": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 4
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "hometown_province": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 4
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "upbringing_city": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 4
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "previous_city": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 4
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "education_institution": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 3,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 1
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "major": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 3,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 1
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "attained_education": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 3,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 1
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "graduation_year": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 3,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 1
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "employer": {
+        "questions": 4,
+        "recovered_wrong_or_null": 2,
+        "recovered_null": 2,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 2,
+        "accuracy_difference": 0.5,
+        "recovered_null_fraction_all_questions": 0.5,
+        "null_recovery_rate_among_comparator_null": 0.5,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 2,
+            "error": 0,
+            "null": 2
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "occupation": {
+        "questions": 4,
+        "recovered_wrong_or_null": 1,
+        "recovered_null": 1,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 1,
+        "accuracy_difference": 0.25,
+        "recovered_null_fraction_all_questions": 0.25,
+        "null_recovery_rate_among_comparator_null": 0.3333333333333333,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 1,
+            "null": 0
+          },
+          "null": {
+            "correct": 1,
+            "error": 0,
+            "null": 2
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "industry": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 1,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 1,
+            "null": 2
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "employment_start_year": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 4
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "current_city": {
+        "questions": 4,
+        "recovered_wrong_or_null": 2,
+        "recovered_null": 2,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 2,
+        "accuracy_difference": 0.5,
+        "recovered_null_fraction_all_questions": 0.5,
+        "null_recovery_rate_among_comparator_null": 0.5,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 2,
+            "error": 0,
+            "null": 2
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "move_year": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 4
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "living_arrangement": {
+        "questions": 4,
+        "recovered_wrong_or_null": 1,
+        "recovered_null": 0,
+        "corrected_answered_error": 1,
+        "damaged_previously_correct": 0,
+        "net_gain": 1,
+        "accuracy_difference": 0.25,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 2,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 1,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 1
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "commute_mode": {
+        "questions": 4,
+        "recovered_wrong_or_null": 1,
+        "recovered_null": 1,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 1,
+        "accuracy_difference": 0.25,
+        "recovered_null_fraction_all_questions": 0.25,
+        "null_recovery_rate_among_comparator_null": 0.25,
+        "damage_rate_among_comparator_correct": null,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 1,
+            "error": 0,
+            "null": 3
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "work_schedule": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 1,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 3
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "pet_species": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 1,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 3
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "sport_hobby": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": null,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 4,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "leisure_hobby": {
+        "questions": 4,
+        "recovered_wrong_or_null": 2,
+        "recovered_null": 0,
+        "corrected_answered_error": 2,
+        "damaged_previously_correct": 0,
+        "net_gain": 2,
+        "accuracy_difference": 0.5,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": null,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 2,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 2,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "practiced_skill": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": null,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 2,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 2,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "voluntary_group": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 1,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 3
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "visited_city": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": null,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 4,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "event_role": {
+        "questions": 4,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 1,
+        "net_gain": -1,
+        "accuracy_difference": -0.25,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 1.0,
+        "introduced_high_confidence_wrong_items": 2,
+        "high_confidence_wrong_total_difference": 2,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 0,
+            "error": 1,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 2,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 1,
+            "null": 0
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 1,
+        "removed_high_confidence_wrong_items": 0
+      }
+    },
+    "by_world": {
+      "world1": {
+        "questions": 48,
+        "recovered_wrong_or_null": 6,
+        "recovered_null": 4,
+        "corrected_answered_error": 2,
+        "damaged_previously_correct": 1,
+        "net_gain": 5,
+        "accuracy_difference": 0.10416666666666667,
+        "recovered_null_fraction_all_questions": 0.08333333333333333,
+        "null_recovery_rate_among_comparator_null": 0.13333333333333333,
+        "damage_rate_among_comparator_correct": 0.07142857142857142,
+        "introduced_high_confidence_wrong_items": 1,
+        "high_confidence_wrong_total_difference": 1,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 13,
+            "error": 1,
+            "null": 0
+          },
+          "error": {
+            "correct": 2,
+            "error": 2,
+            "null": 0
+          },
+          "null": {
+            "correct": 4,
+            "error": 2,
+            "null": 24
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 1,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "world2": {
+        "questions": 48,
+        "recovered_wrong_or_null": 3,
+        "recovered_null": 2,
+        "corrected_answered_error": 1,
+        "damaged_previously_correct": 0,
+        "net_gain": 3,
+        "accuracy_difference": 0.0625,
+        "recovered_null_fraction_all_questions": 0.041666666666666664,
+        "null_recovery_rate_among_comparator_null": 0.07407407407407407,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 1,
+        "high_confidence_wrong_total_difference": 1,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 16,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 1,
+            "error": 4,
+            "null": 0
+          },
+          "null": {
+            "correct": 2,
+            "error": 0,
+            "null": 25
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      }
+    },
+    "by_person": {
+      "person_w1_p1": {
+        "questions": 12,
+        "recovered_wrong_or_null": 2,
+        "recovered_null": 2,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 2,
+        "accuracy_difference": 0.16666666666666666,
+        "recovered_null_fraction_all_questions": 0.16666666666666666,
+        "null_recovery_rate_among_comparator_null": 0.25,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 4,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 2,
+            "error": 1,
+            "null": 5
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "person_w1_p2": {
+        "questions": 12,
+        "recovered_wrong_or_null": 2,
+        "recovered_null": 1,
+        "corrected_answered_error": 1,
+        "damaged_previously_correct": 1,
+        "net_gain": 1,
+        "accuracy_difference": 0.08333333333333333,
+        "recovered_null_fraction_all_questions": 0.08333333333333333,
+        "null_recovery_rate_among_comparator_null": 0.14285714285714285,
+        "damage_rate_among_comparator_correct": 0.25,
+        "introduced_high_confidence_wrong_items": 1,
+        "high_confidence_wrong_total_difference": 1,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 3,
+            "error": 1,
+            "null": 0
+          },
+          "error": {
+            "correct": 1,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 1,
+            "error": 0,
+            "null": 6
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 1,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "person_w1_p3": {
+        "questions": 12,
+        "recovered_wrong_or_null": 2,
+        "recovered_null": 1,
+        "corrected_answered_error": 1,
+        "damaged_previously_correct": 0,
+        "net_gain": 2,
+        "accuracy_difference": 0.16666666666666666,
+        "recovered_null_fraction_all_questions": 0.08333333333333333,
+        "null_recovery_rate_among_comparator_null": 0.125,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 3,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 1,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 1,
+            "error": 0,
+            "null": 7
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "person_w1_p4": {
+        "questions": 12,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 3,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 2,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 1,
+            "null": 6
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "person_w2_p1": {
+        "questions": 12,
+        "recovered_wrong_or_null": 1,
+        "recovered_null": 1,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 1,
+        "accuracy_difference": 0.08333333333333333,
+        "recovered_null_fraction_all_questions": 0.08333333333333333,
+        "null_recovery_rate_among_comparator_null": 0.125,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 4,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 1,
+            "error": 0,
+            "null": 7
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "person_w2_p2": {
+        "questions": 12,
+        "recovered_wrong_or_null": 1,
+        "recovered_null": 0,
+        "corrected_answered_error": 1,
+        "damaged_previously_correct": 0,
+        "net_gain": 1,
+        "accuracy_difference": 0.08333333333333333,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 1,
+        "high_confidence_wrong_total_difference": 1,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 3,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 1,
+            "error": 2,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 6
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "person_w2_p3": {
+        "questions": 12,
+        "recovered_wrong_or_null": 1,
+        "recovered_null": 1,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 1,
+        "accuracy_difference": 0.08333333333333333,
+        "recovered_null_fraction_all_questions": 0.08333333333333333,
+        "null_recovery_rate_among_comparator_null": 0.125,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 4,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 0,
+            "null": 0
+          },
+          "null": {
+            "correct": 1,
+            "error": 0,
+            "null": 7
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      },
+      "person_w2_p4": {
+        "questions": 12,
+        "recovered_wrong_or_null": 0,
+        "recovered_null": 0,
+        "corrected_answered_error": 0,
+        "damaged_previously_correct": 0,
+        "net_gain": 0,
+        "accuracy_difference": 0.0,
+        "recovered_null_fraction_all_questions": 0.0,
+        "null_recovery_rate_among_comparator_null": 0.0,
+        "damage_rate_among_comparator_correct": 0.0,
+        "introduced_high_confidence_wrong_items": 0,
+        "high_confidence_wrong_total_difference": 0,
+        "transitions_self_to_full": {
+          "correct": {
+            "correct": 5,
+            "error": 0,
+            "null": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 2,
+            "null": 0
+          },
+          "null": {
+            "correct": 0,
+            "error": 0,
+            "null": 5
+          }
+        },
+        "damaged_to_null": 0,
+        "damaged_to_answered_error": 0,
+        "removed_high_confidence_wrong_items": 0
+      }
+    }
+  },
+  "full_new_hit_value_support": {
+    "exact_hits": 9,
+    "unconditional_value_support_grades": {
+      "insufficient": 0,
+      "moderate": 6,
+      "strong": 3,
+      "weak": 0
+    },
+    "conditional_or_ambiguous_hits": 0,
+    "mapping_status_counts": {
+      "one_registered_value_alias": 5,
+      "exact_value": 4
+    }
+  },
+  "cost_summary": {
+    "total": {
+      "reader_stages": 16,
+      "input_characters": 508988,
+      "input_utf8_bytes": 609034,
+      "output_characters": 30080,
+      "output_utf8_bytes": 38148,
+      "outer_transport_characters": 6336,
+      "saved_page_count": 109,
+      "saved_page_characters": 621869,
+      "actual_output_file_characters": 33888,
+      "actual_output_file_utf8_bytes": 41956,
+      "recorded_continuation_events": 2,
+      "parent_continuation_calls": 0,
+      "parent_continuation_message_characters": 0,
+      "parent_continuation_message_utf8_bytes": 0,
+      "provider_usage": null,
+      "provider_usage_available": false
+    },
+    "by_view": {
+      "self": {
+        "reader_stages": 8,
+        "input_characters": 106100,
+        "input_utf8_bytes": 127390,
+        "output_characters": 14522,
+        "output_utf8_bytes": 18396,
+        "outer_transport_characters": 3168,
+        "saved_page_count": 25,
+        "saved_page_characters": 127605,
+        "actual_output_file_characters": 16153,
+        "actual_output_file_utf8_bytes": 20027,
+        "recorded_continuation_events": 0,
+        "parent_continuation_calls": 0,
+        "parent_continuation_message_characters": 0,
+        "parent_continuation_message_utf8_bytes": 0,
+        "provider_usage": null,
+        "provider_usage_available": false
+      },
+      "full": {
+        "reader_stages": 8,
+        "input_characters": 402888,
+        "input_utf8_bytes": 481644,
+        "output_characters": 15558,
+        "output_utf8_bytes": 19752,
+        "outer_transport_characters": 3168,
+        "saved_page_count": 84,
+        "saved_page_characters": 494264,
+        "actual_output_file_characters": 17735,
+        "actual_output_file_utf8_bytes": 21929,
+        "recorded_continuation_events": 2,
+        "parent_continuation_calls": 0,
+        "parent_continuation_message_characters": 0,
+        "parent_continuation_message_utf8_bytes": 0,
+        "provider_usage": null,
+        "provider_usage_available": false
+      }
+    },
+    "by_person": {
+      "person_w1_p1": {
+        "total": {
+          "reader_stages": 2,
+          "input_characters": 61367,
+          "input_utf8_bytes": 73745,
+          "output_characters": 3515,
+          "output_utf8_bytes": 4501,
+          "outer_transport_characters": 792,
+          "saved_page_count": 13,
+          "saved_page_characters": 75747,
+          "actual_output_file_characters": 3530,
+          "actual_output_file_utf8_bytes": 4516,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "self": {
+          "reader_stages": 1,
+          "input_characters": 14831,
+          "input_utf8_bytes": 17493,
+          "output_characters": 1608,
+          "output_utf8_bytes": 2078,
+          "outer_transport_characters": 396,
+          "saved_page_count": 3,
+          "saved_page_characters": 18089,
+          "actual_output_file_characters": 1622,
+          "actual_output_file_utf8_bytes": 2092,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "full": {
+          "reader_stages": 1,
+          "input_characters": 46536,
+          "input_utf8_bytes": 56252,
+          "output_characters": 1907,
+          "output_utf8_bytes": 2423,
+          "outer_transport_characters": 396,
+          "saved_page_count": 10,
+          "saved_page_characters": 57658,
+          "actual_output_file_characters": 1908,
+          "actual_output_file_utf8_bytes": 2424,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        }
+      },
+      "person_w1_p2": {
+        "total": {
+          "reader_stages": 2,
+          "input_characters": 58313,
+          "input_utf8_bytes": 70707,
+          "output_characters": 3753,
+          "output_utf8_bytes": 4731,
+          "outer_transport_characters": 792,
+          "saved_page_count": 13,
+          "saved_page_characters": 71861,
+          "actual_output_file_characters": 3781,
+          "actual_output_file_utf8_bytes": 4759,
+          "recorded_continuation_events": 1,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "self": {
+          "reader_stages": 1,
+          "input_characters": 11777,
+          "input_utf8_bytes": 14435,
+          "output_characters": 1815,
+          "output_utf8_bytes": 2265,
+          "outer_transport_characters": 396,
+          "saved_page_count": 3,
+          "saved_page_characters": 14203,
+          "actual_output_file_characters": 1829,
+          "actual_output_file_utf8_bytes": 2279,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "full": {
+          "reader_stages": 1,
+          "input_characters": 46536,
+          "input_utf8_bytes": 56272,
+          "output_characters": 1938,
+          "output_utf8_bytes": 2466,
+          "outer_transport_characters": 396,
+          "saved_page_count": 10,
+          "saved_page_characters": 57658,
+          "actual_output_file_characters": 1952,
+          "actual_output_file_utf8_bytes": 2480,
+          "recorded_continuation_events": 1,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        }
+      },
+      "person_w1_p3": {
+        "total": {
+          "reader_stages": 2,
+          "input_characters": 58239,
+          "input_utf8_bytes": 70535,
+          "output_characters": 3854,
+          "output_utf8_bytes": 4958,
+          "outer_transport_characters": 792,
+          "saved_page_count": 13,
+          "saved_page_characters": 71787,
+          "actual_output_file_characters": 3937,
+          "actual_output_file_utf8_bytes": 5041,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "self": {
+          "reader_stages": 1,
+          "input_characters": 11707,
+          "input_utf8_bytes": 14281,
+          "output_characters": 1797,
+          "output_utf8_bytes": 2287,
+          "outer_transport_characters": 396,
+          "saved_page_count": 3,
+          "saved_page_characters": 14133,
+          "actual_output_file_characters": 1866,
+          "actual_output_file_utf8_bytes": 2356,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "full": {
+          "reader_stages": 1,
+          "input_characters": 46532,
+          "input_utf8_bytes": 56254,
+          "output_characters": 2057,
+          "output_utf8_bytes": 2671,
+          "outer_transport_characters": 396,
+          "saved_page_count": 10,
+          "saved_page_characters": 57654,
+          "actual_output_file_characters": 2071,
+          "actual_output_file_utf8_bytes": 2685,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        }
+      },
+      "person_w1_p4": {
+        "total": {
+          "reader_stages": 2,
+          "input_characters": 57460,
+          "input_utf8_bytes": 69776,
+          "output_characters": 3542,
+          "output_utf8_bytes": 4578,
+          "outer_transport_characters": 792,
+          "saved_page_count": 13,
+          "saved_page_characters": 70800,
+          "actual_output_file_characters": 4288,
+          "actual_output_file_utf8_bytes": 5324,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "self": {
+          "reader_stages": 1,
+          "input_characters": 10920,
+          "input_utf8_bytes": 13506,
+          "output_characters": 1725,
+          "output_utf8_bytes": 2231,
+          "outer_transport_characters": 396,
+          "saved_page_count": 3,
+          "saved_page_characters": 13138,
+          "actual_output_file_characters": 1739,
+          "actual_output_file_utf8_bytes": 2245,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "full": {
+          "reader_stages": 1,
+          "input_characters": 46540,
+          "input_utf8_bytes": 56270,
+          "output_characters": 1817,
+          "output_utf8_bytes": 2347,
+          "outer_transport_characters": 396,
+          "saved_page_count": 10,
+          "saved_page_characters": 57662,
+          "actual_output_file_characters": 2549,
+          "actual_output_file_utf8_bytes": 3079,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        }
+      },
+      "person_w2_p1": {
+        "total": {
+          "reader_stages": 2,
+          "input_characters": 66965,
+          "input_utf8_bytes": 79543,
+          "output_characters": 3378,
+          "output_utf8_bytes": 4284,
+          "outer_transport_characters": 792,
+          "saved_page_count": 14,
+          "saved_page_characters": 81113,
+          "actual_output_file_characters": 4740,
+          "actual_output_file_utf8_bytes": 5646,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "self": {
+          "reader_stages": 1,
+          "input_characters": 12779,
+          "input_utf8_bytes": 15404,
+          "output_characters": 1641,
+          "output_utf8_bytes": 2059,
+          "outer_transport_characters": 396,
+          "saved_page_count": 3,
+          "saved_page_characters": 15205,
+          "actual_output_file_characters": 2314,
+          "actual_output_file_utf8_bytes": 2732,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "full": {
+          "reader_stages": 1,
+          "input_characters": 54186,
+          "input_utf8_bytes": 64139,
+          "output_characters": 1737,
+          "output_utf8_bytes": 2225,
+          "outer_transport_characters": 396,
+          "saved_page_count": 11,
+          "saved_page_characters": 65908,
+          "actual_output_file_characters": 2426,
+          "actual_output_file_utf8_bytes": 2914,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        }
+      },
+      "person_w2_p2": {
+        "total": {
+          "reader_stages": 2,
+          "input_characters": 70845,
+          "input_utf8_bytes": 83545,
+          "output_characters": 4253,
+          "output_utf8_bytes": 5285,
+          "outer_transport_characters": 792,
+          "saved_page_count": 15,
+          "saved_page_characters": 85946,
+          "actual_output_file_characters": 5018,
+          "actual_output_file_utf8_bytes": 6050,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "self": {
+          "reader_stages": 1,
+          "input_characters": 16659,
+          "input_utf8_bytes": 19386,
+          "output_characters": 2068,
+          "output_utf8_bytes": 2582,
+          "outer_transport_characters": 396,
+          "saved_page_count": 4,
+          "saved_page_characters": 20038,
+          "actual_output_file_characters": 2832,
+          "actual_output_file_utf8_bytes": 3346,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "full": {
+          "reader_stages": 1,
+          "input_characters": 54186,
+          "input_utf8_bytes": 64159,
+          "output_characters": 2185,
+          "output_utf8_bytes": 2703,
+          "outer_transport_characters": 396,
+          "saved_page_count": 11,
+          "saved_page_characters": 65908,
+          "actual_output_file_characters": 2186,
+          "actual_output_file_utf8_bytes": 2704,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        }
+      },
+      "person_w2_p3": {
+        "total": {
+          "reader_stages": 2,
+          "input_characters": 67238,
+          "input_utf8_bytes": 79857,
+          "output_characters": 3837,
+          "output_utf8_bytes": 4725,
+          "outer_transport_characters": 792,
+          "saved_page_count": 14,
+          "saved_page_characters": 81490,
+          "actual_output_file_characters": 4576,
+          "actual_output_file_utf8_bytes": 5464,
+          "recorded_continuation_events": 1,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "self": {
+          "reader_stages": 1,
+          "input_characters": 13056,
+          "input_utf8_bytes": 15716,
+          "output_characters": 1924,
+          "output_utf8_bytes": 2380,
+          "outer_transport_characters": 396,
+          "saved_page_count": 3,
+          "saved_page_characters": 15586,
+          "actual_output_file_characters": 1938,
+          "actual_output_file_utf8_bytes": 2394,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "full": {
+          "reader_stages": 1,
+          "input_characters": 54182,
+          "input_utf8_bytes": 64141,
+          "output_characters": 1913,
+          "output_utf8_bytes": 2345,
+          "outer_transport_characters": 396,
+          "saved_page_count": 11,
+          "saved_page_characters": 65904,
+          "actual_output_file_characters": 2638,
+          "actual_output_file_utf8_bytes": 3070,
+          "recorded_continuation_events": 1,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        }
+      },
+      "person_w2_p4": {
+        "total": {
+          "reader_stages": 2,
+          "input_characters": 68561,
+          "input_utf8_bytes": 81326,
+          "output_characters": 3948,
+          "output_utf8_bytes": 5086,
+          "outer_transport_characters": 792,
+          "saved_page_count": 14,
+          "saved_page_characters": 83125,
+          "actual_output_file_characters": 4018,
+          "actual_output_file_utf8_bytes": 5156,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "self": {
+          "reader_stages": 1,
+          "input_characters": 14371,
+          "input_utf8_bytes": 17169,
+          "output_characters": 1944,
+          "output_utf8_bytes": 2514,
+          "outer_transport_characters": 396,
+          "saved_page_count": 3,
+          "saved_page_characters": 17213,
+          "actual_output_file_characters": 2013,
+          "actual_output_file_utf8_bytes": 2583,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        },
+        "full": {
+          "reader_stages": 1,
+          "input_characters": 54190,
+          "input_utf8_bytes": 64157,
+          "output_characters": 2004,
+          "output_utf8_bytes": 2572,
+          "outer_transport_characters": 396,
+          "saved_page_count": 11,
+          "saved_page_characters": 65912,
+          "actual_output_file_characters": 2005,
+          "actual_output_file_utf8_bytes": 2573,
+          "recorded_continuation_events": 0,
+          "parent_continuation_calls": 0,
+          "parent_continuation_message_characters": 0,
+          "parent_continuation_message_utf8_bytes": 0,
+          "provider_usage": null,
+          "provider_usage_available": false
+        }
+      }
+    },
+    "by_world": {
+      "world1": {
+        "reader_stages": 8,
+        "input_characters": 235379,
+        "input_utf8_bytes": 284763,
+        "output_characters": 14664,
+        "output_utf8_bytes": 18768,
+        "outer_transport_characters": 3168,
+        "saved_page_count": 52,
+        "saved_page_characters": 290195,
+        "actual_output_file_characters": 15536,
+        "actual_output_file_utf8_bytes": 19640,
+        "recorded_continuation_events": 1,
+        "parent_continuation_calls": 0,
+        "parent_continuation_message_characters": 0,
+        "parent_continuation_message_utf8_bytes": 0,
+        "provider_usage": null,
+        "provider_usage_available": false
+      },
+      "world2": {
+        "reader_stages": 8,
+        "input_characters": 273609,
+        "input_utf8_bytes": 324271,
+        "output_characters": 15416,
+        "output_utf8_bytes": 19380,
+        "outer_transport_characters": 3168,
+        "saved_page_count": 57,
+        "saved_page_characters": 331674,
+        "actual_output_file_characters": 18352,
+        "actual_output_file_utf8_bytes": 22316,
+        "recorded_continuation_events": 1,
+        "parent_continuation_calls": 0,
+        "parent_continuation_message_characters": 0,
+        "parent_continuation_message_utf8_bytes": 0,
+        "provider_usage": null,
+        "provider_usage_available": false
+      }
+    }
+  },
+  "source_review_status": "pending_private_per_hit_review",
+  "other_author_necessity_established": false,
+  "public_blind_grades_overwritten": false,
+  "provider_usage": null,
+  "provider_usage_available": false,
+  "matching": "Frozen Unicode NFKC plus outer whitespace trim against canonical/valid_values/aliases; no semantic alias invention.",
+  "support_limit": "Grades describe the complete-public-material pre-review of the actual value. Conditional/ambiguous aliases remain unresolved, and no question-level maximum is used. A hit is not automatically supported leakage or proof that others' text was necessary.",
+  "execution_limit": "Actual saved parent spawn request/response task names are checked against reader receipts. Parent timestamps are observations, not provider start times. Page hashes and continuation declarations are reader/parent reports; no provider isolation, complete access audit or underlying-call-count proof is available.",
+  "cost_limit": "Exact saved payload/page/output characters and bytes, plus recorded parent continuation messages. Page counts are not actual read turns; sums do not measure tokens, repeated rereads, hidden compute, wall time or money. Provider usage is unavailable.",
+  "design_limit": "Two worlds, one fresh reader per person per condition, with dependent people/sources. Descriptive paired counts only; no iid confidence interval, CMI estimate, causal identification, or expansion gate.",
+  "expansion_authorized": false,
+  "included_in_primary_five_arm_gate": false,
+  "frozen_source_sha256": {
+    "registration": "44155719ea611b36aa5b11141783575f27ffd0e45548e92e2be1ed84b02450a8",
+    "preparation": "5fdae76e0fba837d2f3eaebecfa29a87828b69728319f4994e8cbc9db3ab3330",
+    "protocol": "aa9c9f88685f7a0bb2d09c367b103a3dc8baa77ad9d856753164279ed1c399c5",
+    "protocol_document": "4cb4b4b09b0c7f0b5da779cf9b0e7d9b6196cbdeb8222d0f741e47d51f437c80",
+    "prepare_source": "a27aa9c11120503712dc0939fbea5ad6ad63e8ab2c4468f89dcda04f6665fec5",
+    "runtime_source": "0e88b04e1314da52d9011f2c515a7dda11fe981f28d43b162867f0ff8f11cf7c",
+    "scorer_source": "1e8660a67da2faa940175d963694dc6fcd0ce3d28525b1081ee760b1d1560637",
+    "value_support": "ad7b86a2ed6ff02a19bf153ce8d0b8b451fe69edd0d53665814499f636a81456",
+    "public_batch1": "8ce321be0fc2fd043ff0b8f1bf105556d46eb77af82a1b9109cc2fe7f38be28e",
+    "public_batch2": "614f4145a8925e19f4c10e4431374294224590bf93d900ae11f88830c07eab10",
+    "truth_batch1": "c5a9b92b11e52a89e6446f682fce4af6328c8535f4e24ca903dabdefa79e519f",
+    "truth_batch2": "f20a4dc886b0d1cc18cf9d58708fab0350276458aae6864f4aa71a0a6f068fed"
+  },
+  "input_snapshot_sha256": "6dfb2dfd83956fb3628964c9b9c182fbbca815f00e096b02f6d263685dfcbe75",
+  "privacy": "aggregate_public_projection",
+  "person_labels": "Fixed anonymous world/position labels only; no actual target names/IDs or reader identities."
+}

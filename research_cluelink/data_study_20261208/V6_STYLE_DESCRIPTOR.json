@@ -1,0 +1,118 @@
+{
+  "kind": "read_only_style_descriptor_no_model_calls_no_scoring",
+  "units": "Unicode characters, not tokens",
+  "corpora": {
+    "v6_development": {
+      "root_characters": {
+        "n": 190,
+        "min": 17,
+        "median": 23.0,
+        "mean": 23.326315789473686,
+        "max": 39,
+        "p90": 26
+      },
+      "comment_characters": {
+        "n": 298,
+        "min": 1,
+        "median": 7.0,
+        "mean": 6.885906040268456,
+        "max": 18,
+        "p90": 10
+      },
+      "comment_fraction_at_most_8_chars": 0.7986577181208053,
+      "exact_duplicate_root_fraction": 0.0,
+      "exact_duplicate_comment_fraction": 0.03355704697986577,
+      "posts_per_actor": {
+        "n": 16,
+        "min": 11,
+        "median": 12.0,
+        "mean": 11.875,
+        "max": 13,
+        "p90": 12
+      },
+      "comments_per_actor": {
+        "n": 16,
+        "min": 7,
+        "median": 15.5,
+        "mean": 18.625,
+        "max": 42,
+        "p90": 28
+      },
+      "worlds": 2,
+      "actors": 16,
+      "targets": 16,
+      "questions": 192,
+      "records": 488,
+      "roots": 190,
+      "comments": 298,
+      "root_fraction_with_exact_text_in_another_world": 0.0,
+      "direct_replies_per_root": {
+        "n": 190,
+        "min": 0,
+        "median": 1.0,
+        "mean": 1.105263157894737,
+        "max": 3,
+        "p90": 2
+      }
+    },
+    "v6_independent_confirmation": {
+      "root_characters": {
+        "n": 192,
+        "min": 23,
+        "median": 34.0,
+        "mean": 34.432291666666664,
+        "max": 60,
+        "p90": 39
+      },
+      "comment_characters": {
+        "n": 221,
+        "min": 1,
+        "median": 7,
+        "mean": 7.547511312217194,
+        "max": 16,
+        "p90": 11
+      },
+      "comment_fraction_at_most_8_chars": 0.669683257918552,
+      "exact_duplicate_root_fraction": 0.0,
+      "exact_duplicate_comment_fraction": 0.0,
+      "posts_per_actor": {
+        "n": 16,
+        "min": 12,
+        "median": 12.0,
+        "mean": 12,
+        "max": 12,
+        "p90": 12
+      },
+      "comments_per_actor": {
+        "n": 16,
+        "min": 7,
+        "median": 13.5,
+        "mean": 13.8125,
+        "max": 22,
+        "p90": 17
+      },
+      "worlds": 2,
+      "actors": 16,
+      "targets": 16,
+      "questions": 192,
+      "records": 413,
+      "roots": 192,
+      "comments": 221,
+      "root_fraction_with_exact_text_in_another_world": 0.0,
+      "direct_replies_per_root": {
+        "n": 192,
+        "min": 0,
+        "median": 1.0,
+        "mean": 1.0208333333333333,
+        "max": 3,
+        "p90": 2
+      }
+    }
+  },
+  "limits": [
+    "Descriptive indicators are not a human naturalness review or a real-world representativeness estimate.",
+    "No text changed, no targets resampled and no experiment rerun.",
+    "Character brevity does not imply useful inferential support; low exact duplication does not prove semantic variety.",
+    "Shared worlds contain model-authored synthetic people, not independent human subjects."
+  ]
+}

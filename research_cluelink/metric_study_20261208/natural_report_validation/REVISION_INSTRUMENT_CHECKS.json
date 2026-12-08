@@ -1,0 +1,95 @@
+{
+  "schema": "natural-report-prereader-revision-checks-v1",
+  "status": "all_prereader_revision_checks_passed",
+  "instrument_test_only": true,
+  "actual_reader_calls": 0,
+  "official_reader_predictions_written": 0,
+  "official_dispatch_records_written": 0,
+  "formal_study_freeze_created": false,
+  "existing_checks_passed": 15,
+  "existing_checks": [
+    "exact_joint_law_normalized_full_support_64_atoms",
+    "exact_posteriors_and_non_target_null_channel",
+    "rendering_injective_in_observations_and_not_private_truth",
+    "deterministic_fixture_public_view_and_event_order_alignment",
+    "oracle_fixture_decomposition_and_coherent_actual_interface",
+    "marginal_ambiguity_and_unbounded_log_ratio_preserved",
+    "tiny_positive_primary_mass_is_not_rounded_to_zero_by_LP_tolerance",
+    "independently_inconsistent_synonym_is_not_averaged_or_dropped",
+    "infeasible_conjunction_has_no_fabricated_joint_prediction",
+    "complement_inconsistency_retained",
+    "declared_error_bands_are_separate_sensitivity_not_repair",
+    "zero_support_infinities_undefined_and_smoothing_separately_kept",
+    "invalid_missing_duplicate_boolean_probability_failures_keep_denominator",
+    "independent_E_and_J_disagreement_is_observable_not_tautological",
+    "aggregate_counts_missing_worlds_and_does_not_make_finite_only_overall_mean"
+  ],
+  "revision_groups_passed": 9,
+  "revision_findings": {
+    "R1": {
+      "honest_unavailable_numeric_usable": 1,
+      "access_unverified": true,
+      "unsupported_complete_log_claim_rejected": true
+    },
+    "R2": {
+      "infeasible_MD_ALL_membership": "not_applicable_infeasible_event_set",
+      "near_agreement_not_relabelled_membership": true
+    },
+    "R3": {
+      "raw_positive_over_zero": "+infinity",
+      "positive_domain_comparable_n": 0,
+      "positive_domain_contained_n": 0,
+      "attainable_zero_over_positive_negative_infinity_retained": true
+    },
+    "R4": {
+      "symmetric_decimal_boundaries": [
+        {
+          "vector": "[0.99999999,0,0,0]",
+          "accepted": true
+        },
+        {
+          "vector": "[1,1e-8,0,0]",
+          "accepted": true
+        },
+        {
+          "vector": "[0.999999989999,0,0,0]",
+          "accepted": false
+        },
+        {
+          "vector": "[1,0.000000010001,0,0]",
+          "accepted": false
+        }
+      ],
+      "complement_gap_exact": "1/25000000000000000",
+      "complement_gap_display": 4e-17,
+      "positive_1e_minus_1000_domain_not_underflowed_to_zero": true
+    },
+    "R5": {
+      "all_review_counterexample_failures_detected": true,
+      "required_detected_failures": [
+        "dispatch_timestamp_invalid",
+        "receipt_additional_model_calls_must_be_integer_zero_not_bool",
+        "receipt_paid_api_calls_must_be_integer_zero_not_bool",
+        "receipt_required_field_missing:provider_usage",
+        "self_reported_forbidden_task_data_file_access"
+      ]
+    },
+    "R6": {
+      "duplicate_probability_and_event_keys_rejected": true,
+      "extra_top_and_row_fields_rejected": true,
+      "complete_but_ambiguous_JSON_cannot_be_replaced_as_transport_repair": true
+    },
+    "C1": {
+      "raw_event_zero_one_and_joint_zero_support_counts_preserved": true
+    },
+    "C2": {
+      "one_transport_completion_after_missing_output_allowed": true,
+      "first_complete_snapshot_and_unchanged_other_file_enforced": true,
+      "second_semantic_answer_cannot_replace_primary": true
+    },
+    "C3": {
+      "revise_verdict_and_wrong_revision_pass_rejected": true,
+      "no_formal_study_freeze_created": true
+    }
+  }
+}

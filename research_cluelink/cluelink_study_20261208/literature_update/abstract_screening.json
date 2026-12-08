@@ -1,0 +1,137 @@
+{
+  "as_of": "2026-12-08",
+  "notes": "All entries below are official/author abstract or metadata screening, not full-paper reading. Some abbreviated titles are retained as encountered.",
+  "entries": [
+    {
+      "id": "S01",
+      "title": "IDT: Dual-Task Adversarial Rewriting for Attribute Anonymization",
+      "venue": "Computational Linguistics 2025 journal",
+      "year": 2025,
+      "url": "https://aclanthology.org/2025.cl-4.3/",
+      "level": "A",
+      "decision": "retain_defense_candidate",
+      "reason": "Attribute anonymization is adjacent; journal, not ACL main; no full-paper claims."
+    },
+    {
+      "id": "S02",
+      "title": "EgoPrivacy",
+      "venue": "ICML 2025",
+      "year": 2025,
+      "url": "https://proceedings.mlr.press/v267/li25ds.html",
+      "level": "A",
+      "decision": "retain_benchmark_candidate",
+      "reason": "Egocentric privacy tasks; abstract only in this update."
+    },
+    {
+      "id": "S03",
+      "title": "Unveiling Privacy Risks in Multi-modal Large Language Models: Task-specific Vulnerabilities and Mitigation Challenges",
+      "venue": "Findings of ACL 2025",
+      "year": 2025,
+      "url": "https://aclanthology.org/2025.findings-acl.237/",
+      "level": "A",
+      "decision": "retain_adjacent",
+      "reason": "MM-Privacy disclosure/retention tasks; not same shared-social-world estimand."
+    },
+    {
+      "id": "S04",
+      "title": "AI Knows Where You Are: Exposure, Bias, and Inference in Multimodal Geolocation with KoreaGEO",
+      "venue": "EMNLP 2025 main conference",
+      "year": 2025,
+      "url": "https://aclanthology.org/2025.emnlp-main.501/",
+      "level": "A",
+      "decision": "retain_adjacent",
+      "reason": "Multimodal/caption geolocation and bias; webpage lists newer version; no detailed algorithm claim."
+    },
+    {
+      "id": "S05",
+      "title": "HearSay Benchmark: Do Audio LLMs Leak What They Hear?",
+      "venue": "Findings of ACL 2026",
+      "year": 2026,
+      "url": "https://aclanthology.org/2026.findings-acl.964/",
+      "level": "A",
+      "decision": "retain_adjacent",
+      "reason": "Audio privacy and reasoning risks; not full text read."
+    },
+    {
+      "id": "S06",
+      "title": "How do we measure privacy in text? A survey of text anonymization metrics",
+      "venue": "Findings of IJCNLP-AACL 2025",
+      "year": 2025,
+      "url": "https://aclanthology.org/2025.findings-ijcnlp.94/",
+      "level": "A",
+      "decision": "retain_survey_pointer",
+      "reason": "Survey's own scope is primary; not used as proof of individual original metrics."
+    },
+    {
+      "id": "S07",
+      "title": "Web-Browsing LLMs Can Access Social Media Profiles and Infer User Demographics",
+      "venue": "arXiv preprint",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2507.12372",
+      "level": "A",
+      "decision": "retain_direct_candidate",
+      "reason": "Public profile inference; no conference acceptance verified and full text not read."
+    },
+    {
+      "id": "S08",
+      "title": "AgentDAM",
+      "venue": "WCUA 2025 workshop",
+      "year": 2025,
+      "url": "https://openreview.net/forum?id=SP0X5rm6f3",
+      "level": "A",
+      "decision": "retain_adjacent_workshop",
+      "reason": "Agent data minimization; workshop, not ICLR main conference."
+    },
+    {
+      "id": "S09",
+      "title": "Through Their Eyes",
+      "venue": "HAIPS 2025 workshop co-located with CCS",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3733816.3760751",
+      "level": "A",
+      "decision": "retain_harm_context",
+      "reason": "Participant perceptions; co-location does not imply CCS main; no method conclusions."
+    },
+    {
+      "id": "S10",
+      "title": "Scaling Laws for Differentially Private Language Models",
+      "venue": "ICML 2025",
+      "year": 2025,
+      "url": "https://proceedings.mlr.press/v267/mckenna25a.html",
+      "level": "A",
+      "decision": "exclude_core_comparison",
+      "reason": "Training privacy/scaling rather than inference from public social evidence."
+    },
+    {
+      "id": "S11",
+      "title": "Can Personal Health Information Be Secured in LLM? Privacy Attack and Defense in the Medical Domain",
+      "venue": "ACM CCS 2025",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3719027.3765105",
+      "code": "https://github.com/yujinKang32/Private_Med_LLM",
+      "level": "A",
+      "decision": "exclude_core_comparison",
+      "reason": "Medical training data leakage/red teaming rather than fixed public social-source inference; retain threat boundary."
+    },
+    {
+      "id": "S12",
+      "title": "Prompt Inversion Attack against Collaborative Inference of Large Language Models",
+      "venue": "IEEE S&P 2025",
+      "year": 2025,
+      "url": "https://github.com/ygZhou02/DEML",
+      "level": "A",
+      "decision": "exclude_core_comparison",
+      "reason": "Official implementation abstract: inversion of transmitted activations in distributed computation, not semantic inference from public posts."
+    },
+    {
+      "id": "S13",
+      "title": "Membership Inference Attacks on Sequence Models",
+      "venue": "DLSP 2025 workshop co-located with IEEE S&P",
+      "year": 2025,
+      "url": "https://www.michaelaerni.com/publications/2025-membership-inference-sequence-models/",
+      "level": "A",
+      "decision": "exclude_core_comparison",
+      "reason": "Author-hosted abstract; training membership with sequence correlations; workshop not S&P main."
+    }
+  ]
+}

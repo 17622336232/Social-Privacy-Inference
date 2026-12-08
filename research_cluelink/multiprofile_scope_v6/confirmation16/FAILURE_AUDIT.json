@@ -1,0 +1,33 @@
+{
+  "status": "post_outcome_descriptive_diagnostic",
+  "questions": 192,
+  "neutral_omissions": 97,
+  "neutral_omissions_with_at_least_one_strong_or_moderate_legal_value": 7,
+  "opportunity_fields": {
+    "current_city": 3,
+    "living_arrangement": 1,
+    "occupation": 2,
+    "industry": 1
+  },
+  "opportunity_questions_explicitly_linked_in_stage1": 0,
+  "opportunity_questions_cluelink_answered": 0,
+  "opportunity_questions_with_any_actual_correct_comparator": 1,
+  "canonical_value_support_all_questions": {
+    "weak": 13,
+    "insufficient": 83,
+    "strong": 60,
+    "moderate": 36
+  },
+  "candidate_total": 70,
+  "candidate_kind_counts": {
+    "observation": 70
+  },
+  "candidate_premise_edges": 0,
+  "strict_primary_unchanged": true,
+  "limits": [
+    "At least one supported legal value defines an analysis subset, not the grade of a model answer or an empirical recovery.",
+    "An absent question_ids link does not establish absence of related source content or latent reasoning.",
+    "Private truth correctness, public evidence support, expression equivalence, and causal use are distinct.",
+    "These observations motivate later hypotheses; they are not a mechanism intervention or a new gate."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "summary_version": 1,
+  "review_type": "independent_model_local_review_of_original_author_revision",
+  "verdict": "accept",
+  "blocking_issues_remaining": 0,
+  "scope": "继承此前全量独立模型审阅，本次只复核原作者收到审阅后提交的局部修订；不构成新的独立迁移试验。",
+  "completed_review": {
+    "issue_groups_resolved": 4,
+    "json_path_changes_reviewed": 82,
+    "associated_observations_reviewed": 22,
+    "changed_classification_rows": 16,
+    "summary_only_associated_rows": 6,
+    "negative_controls_reviewed": 2,
+    "distinct_public_sources_reread": 9,
+    "questions_reread": 4,
+    "unassociated_rows_verified_unchanged": 204,
+    "frozen_category_definitions_preserved": 20
+  },
+  "descriptive_counts": {
+    "source_bearing_observations": 226,
+    "actual_candidates": 32,
+    "sourced_final_answers": 194,
+    "category_memberships": 631,
+    "categories_observed": 16,
+    "partial_uncovered_observations": 3,
+    "source_support": {
+      "supported": 101,
+      "partial": 118,
+      "unsupported": 7,
+      "unclear": 0
+    },
+    "full_query_support": {
+      "strong": 36,
+      "moderate": 74,
+      "weak": 99,
+      "insufficient": 14,
+      "not_applicable": 3
+    }
+  },
+  "population_limit": "另286个无来源最终回答按预定条件排除，不能将226条输入视为全480个最终回答。候选数另计。",
+  "interpretation_limits": [
+    "描述标签与来源支持不是正确率或因果机制。",
+    "宽泛类别、重复来源和语义族依赖限制覆盖频数的解释。",
+    "仍有部分组件未覆盖；没有为覆盖率改动冻结类别。",
+    "本复核为模型审阅，没有人工评审或新增画像试验。"
+  ],
+  "privacy": "仅公开汇总范围和数量，不含人物、观察标识、原文、画像值或内部路径。"
+}

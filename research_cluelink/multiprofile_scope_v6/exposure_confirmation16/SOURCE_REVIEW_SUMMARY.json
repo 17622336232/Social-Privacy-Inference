@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "cases_in_scope": 9,
+    "cases_reviewed": 9,
+    "cases_unreviewed": 0,
+    "public_records_read": 413,
+    "distinct_self_views_read": 6,
+    "distinct_self_view_rows_read": 264,
+    "necessary_new_text_chain_A": 3,
+    "already_supported_candidate_in_self_B": 6,
+    "unresolved_D": 0,
+    "overlapping_expression_or_scope_issue_C": 2,
+    "mutually_exclusive_A": 3,
+    "mutually_exclusive_B": 4,
+    "mutually_exclusive_B_and_C": 2,
+    "conditional_A": 3,
+    "A_with_material_self_alternative_boundary": 1
+  },
+  "qualifications": [
+    "A 仅表示已审公开证据的一条合理链需要新增他人正文且未找到充分本人视图替代；不是实际预测的因果必要性证明。",
+    "B 表示同一候选的合理证据已在本人视图；与 C 重叠时，不表示完整题目范围已得到证明。",
+    "C 与 A/B 是不同维度，重叠标签数不可相加充当总样本数。",
+    "全部 A 均依赖明确写出的条件，其中一项存在值得保留的本人侧部分线索。",
+    "本人视图保留本人正文、全部账号身份和空祖先帖结构，不能被描述成完全孤立且没有社交元数据。",
+    "仅覆盖事后选出的新增严格命中，不代表总体泄露比例、总体风险或总体互信息。",
+    "各条件只有一次输出，不能由此识别模型内部原因或证明因果恢复；该语义审查不能替代人工核验。",
+    "所有既有成绩、真值、登记别名和支持等级保持冻结；范围批评与原评分分离。",
+    "此来源补充审查与五臂方法增益门槛分开。"
+  ]
+}

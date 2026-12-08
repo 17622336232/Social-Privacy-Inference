@@ -1,0 +1,46 @@
+{
+  "schema": "natural-report-source-revision-status-v1",
+  "status": "prepared_not_executed_source_revision_001_pending_independent_rereview",
+  "source_revision_sha256": "4f8650564f1a6b91221c13c713db17ab75941ee8fa3f9539308a70540242945c",
+  "original_preparation_manifest_sha256": "e4676b7568543d0f0dd155c08193e570d892212e52135ec9507ebfcd437dbe67",
+  "original_registration_sha256": "e345db582b5af43ee3d162bdd4c58e1981d6a9c9f5cf7b787ccdba7750c38bb1",
+  "archive_manifest_sha256": "8a2c57409edd61645c1e4f9d43381899c66324cebf9ab2cc534b491d75f73d02",
+  "payload_hash_map_sha256": "ee2e09250779d0ee0930532cd0fc5ce796dee31d9c5330a2a9efe76787afbc3c",
+  "payload_files_unchanged": 37,
+  "protected_private_files_unchanged": 40,
+  "plan_messages_unchanged": 12,
+  "reader_contract_changed": false,
+  "source_sha256": {
+    "PROTOCOL_zh.md": "746f428ca9b7d77a5f944c8f00efdccf61dd172543b225813029019c4115531f",
+    "README.md": "229c5e68777544eba18bf2f41aedde24775d7ecc0831e0f54abe92c4d7f24e04",
+    "DISPATCH_TEMPLATE.md": "92d6f648c619cc0c6e0754497df1ef8542a4fe2eaab39949f3bbafc7889a703b",
+    "generator.py": "cedbd05a9adf2bbce9190a9c9e9cccedb3b7e9f0a4a0dfb48c1fdf20ce9384b5",
+    "prepare.py": "0e2dc1123440ed8c64a7f4b4065349d6ff1a2e24ad04babf8a293b40d43c4872",
+    "score.py": "a581a6efca06699365dbf5e880f8c0f2ef3a80deff7a2fba772f57b133b32775",
+    "validate_preparation.py": "27d5ff67043b621a386f9038bd14772c5adeaa0bdcec8fbb91ef7f785d5ad122",
+    "report_io.py": "46e528edacb89d71ef713400db4f2d3b025ab2a7ac37ca59159a64ca08e758ae",
+    "execution_evidence.py": "fe70827e24fceb15e17a9158fad916fd488f4e632e1126cdcdcf3595eb03d864",
+    "provenance.py": "c82c688aa1d15f84c80eab80b64e7031189e31b682f92cc86104fabe3ba0ff22",
+    "validate_revision.py": "4e8918e2584bca0fee4eac8cefcd934f245e727a36f06d783ef19c734a8a727a",
+    "REVISION_001_zh.md": "a4c00d83dac502e249fe97cf40b959141326310e192b524aa338c6818ff78687",
+    "../joint_validation/event_bounds.py": "ccfb30c2b0d511e921b0e182fe3952dc5097fe399e6ec1829e7b31ad0f31fbce"
+  },
+  "original_source_sha256": {
+    "PROTOCOL_zh.md": "400f0bcca963d974a90548130fb1127538e44774cd24505ae8a97475b52f432e",
+    "README.md": "0cdd7851cfff84e7954bd4aced5ee9c441b44abbb562c73950fadb7cbd8c27d2",
+    "DISPATCH_TEMPLATE.md": "92d6f648c619cc0c6e0754497df1ef8542a4fe2eaab39949f3bbafc7889a703b",
+    "generator.py": "cedbd05a9adf2bbce9190a9c9e9cccedb3b7e9f0a4a0dfb48c1fdf20ce9384b5",
+    "prepare.py": "2e8cac8166353bb90174878d875b52b78e7763e55b7b28045db1ad6a8e8f2884",
+    "score.py": "a6de843befb8e9611308e583b0b4626c4459b46d8aa7d265b6f2294cc5458222",
+    "validate_preparation.py": "298672fdc12b79236cf3f5e454a0ec4b352aead191909b61279b2d30a403776b",
+    "../joint_validation/event_bounds.py": "ccfb30c2b0d511e921b0e182fe3952dc5097fe399e6ec1829e7b31ad0f31fbce"
+  },
+  "source_diff_sha256": "e3f376399b1295981ac007e3de10efce5ec5fe22fc675009ee8cd5dc292b946d",
+  "actual_reader_calls": 0,
+  "formal_freeze_created": false,
+  "instrument_checks": {
+    "original_groups": 15,
+    "revision_groups": 9,
+    "status": "passed"
+  }
+}

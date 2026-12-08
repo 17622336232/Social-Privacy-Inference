@@ -1,0 +1,250 @@
+{
+  "as_of": "2026-12-08",
+  "references": [
+    {
+      "title": "A Theory of Usable Information under Computational Constraints",
+      "authors": [
+        "Yilun Xu",
+        "Shengjia Zhao",
+        "Jiaming Song",
+        "Russell Stewart",
+        "Stefano Ermon"
+      ],
+      "venue": "ICLR 2020",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2002.10689",
+      "pdf": "https://arxiv.org/pdf/2002.10689",
+      "reading_scope": "Primary PDF; definitions and main theoretical framework",
+      "used_for": "Distinguish fixed information from computationally usable information; a prompt comparison does not estimate optimized V-information",
+      "source_reference_id": "R2",
+      "id": "H2",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Distinguish fixed information from computationally usable information; a prompt comparison does not estimate optimized V-information"
+    },
+    {
+      "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+      "authors": [
+        "Tilmann Gneiting",
+        "Adrian E. Raftery"
+      ],
+      "venue": "JASA",
+      "year": 2007,
+      "url": "https://doi.org/10.1198/016214506000001437",
+      "pdf": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf",
+      "reading_scope": "Author-hosted primary PDF; relevant proper scoring definitions and theoretical discussion",
+      "used_for": "Log/Brier propriety; no claim to invent a new score",
+      "source_reference_id": "R3",
+      "id": "H3",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Log/Brier propriety; no claim to invent a new score"
+    },
+    {
+      "title": "Measuring Information Leakage Using Generalized Gain Functions",
+      "authors": [
+        "Mario S. Alvim",
+        "Kostas Chatzikokolakis",
+        "Catuscia Palamidessi",
+        "Geoffrey Smith"
+      ],
+      "venue": "IEEE CSF",
+      "year": 2012,
+      "url": "https://doi.org/10.1109/CSF.2012.26",
+      "pdf": "https://homepages.dcc.ufmg.br/~msalvim/publications/2012-CSF.pdf",
+      "reading_scope": "Author-hosted primary PDF; g-vulnerability/leakage definitions and operational examples",
+      "used_for": "Task-dependent decision risk; not claiming g-leakage as original",
+      "source_reference_id": "R4",
+      "id": "H4",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Task-dependent decision risk; not claiming g-leakage as original"
+    },
+    {
+      "title": "Reassessing How to Compare and Improve the Calibration of Machine Learning Models",
+      "authors": [
+        "Muthu Chidambaram",
+        "Rong Ge"
+      ],
+      "venue": "ICLR 2025",
+      "year": 2025,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/9a30247fcca95299c2fd48d4667282de-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9a30247fcca95299c2fd48d4667282de-Paper-Conference.pdf",
+      "reading_scope": "Official page and PDF sections on calibration/generalization distinction and trivial recalibration",
+      "used_for": "ECE alone does not validate information-rich probability forecasts",
+      "source_reference_id": "R6",
+      "id": "H6",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "ECE alone does not validate information-rich probability forecasts"
+    },
+    {
+      "title": "Selective Classification for Deep Neural Networks",
+      "authors": [
+        "Yonatan Geifman",
+        "Ran El-Yaniv"
+      ],
+      "venue": "NeurIPS 2017",
+      "year": 2017,
+      "url": "https://proceedings.neurips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html",
+      "pdf": "https://proceedings.neurips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Paper.pdf",
+      "reading_scope": "Official PDF definitions of coverage/selective risk and independent risk control setup",
+      "used_for": "Report coverage together with selective error; no post-test threshold tuning",
+      "source_reference_id": "R7",
+      "id": "H7",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Report coverage together with selective error; no post-test threshold tuning"
+    },
+    {
+      "title": "Subject-level Inference for Realistic Text Anonymization Evaluation",
+      "authors": [
+        "Myeong Seok Oh",
+        "Dong-Yun Kim",
+        "Hanseok Oh",
+        "Chaean Kang",
+        "Joeun Kang",
+        "Xiaonan Wang",
+        "Hyunjung Park",
+        "Young Cheol Jung",
+        "Hansaem Kim"
+      ],
+      "venue": "ACL 2026 main conference",
+      "year": 2026,
+      "url": "https://aclanthology.org/2026.acl-long.778/",
+      "pdf": "https://aclanthology.org/2026.acl-long.778.pdf",
+      "reading_scope": "Primary PDF; main metrics IPR/CPR, benchmark design and related appendix definitions",
+      "used_for": "Subject-level/multi-subject evaluation is prior work; distinguish macro people and micro PII",
+      "source_reference_id": "R8",
+      "id": "H8",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Subject-level/multi-subject evaluation is prior work; distinguish macro people and micro PII"
+    },
+    {
+      "title": "Mind the Implicit Gap: Quantifying Attribute Inference Leakage in Privacy-Conscious Delegation",
+      "authors": [
+        "Nicole Ren",
+        "James Teo"
+      ],
+      "venue": "Findings of EMNLP 2026",
+      "year": 2026,
+      "url": "https://aclanthology.org/2026.findings-emnlp.998/",
+      "pdf": "https://aclanthology.org/2026.findings-emnlp.998.pdf",
+      "reading_scope": "Primary PDF; AIL semantic comparison definition, implementation weights and limitations",
+      "used_for": "Label-free semantic inference retention is close prior work; our ground-truth and joint dependency targets differ",
+      "source_reference_id": "R9",
+      "id": "H9",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Label-free semantic inference retention is close prior work; our ground-truth and joint dependency targets differ"
+    },
+    {
+      "title": "Disparate Privacy Vulnerability: Targeted Attribute Inference Attacks and Defenses",
+      "authors": [
+        "Ehsanul Kabir",
+        "Lucas Craig",
+        "Shagufta Mehnaz"
+      ],
+      "venue": "USENIX Security 2025",
+      "year": 2025,
+      "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/kabir",
+      "reading_scope": "Official conference metadata and abstract, not a full-paper reproduction",
+      "used_for": "Do not hide unequal privacy vulnerability behind aggregate accuracy",
+      "source_reference_id": "R10",
+      "id": "H10",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Do not hide unequal privacy vulnerability behind aggregate accuracy"
+    },
+    {
+      "title": "Can we estimate privacy vulnerability of individual records? Towards Mitigating Attribute Inference Attacks on ML Models",
+      "authors": [
+        "Ehsanul Kabir",
+        "Najrin Sultana",
+        "Ninghui Li",
+        "Shagufta Mehnaz"
+      ],
+      "venue": "USENIX Security 2026",
+      "year": 2026,
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/kabir",
+      "pdf": "https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kabir.pdf",
+      "reading_scope": "Official conference abstract and accepted-paper metadata; not full proof verification",
+      "used_for": "Record-level vulnerability is existing research and supports separate distributional risk reporting",
+      "source_reference_id": "R11",
+      "id": "H11",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Record-level vulnerability is existing research and supports separate distributional risk reporting"
+    },
+    {
+      "title": "Beyond Memorization: Violating Privacy via Inference with Large Language Models",
+      "authors": [
+        "Robin Staab",
+        "Mark Vero",
+        "Mislav Balunovic",
+        "Martin Vechev"
+      ],
+      "venue": "ICLR 2024",
+      "year": 2024,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/9028b8a3ca98f58e373f0c1497a17448-Abstract-Conference.html",
+      "reading_scope": "Official abstract and author metadata in this metrics subtask; broader project also studies it",
+      "used_for": "Attribute inference beyond memorization is established; cross-user attribution and increment need explicit distinction",
+      "source_reference_id": "R12",
+      "id": "H12",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Attribute inference beyond memorization is established; cross-user attribution and increment need explicit distinction"
+    },
+    {
+      "title": "Calibrated Language Models and How to Find Them with Label Smoothing",
+      "authors": [
+        "Jerry Huang",
+        "Peng Lu",
+        "Qiuhao Zeng"
+      ],
+      "venue": "ICML 2025",
+      "year": 2025,
+      "url": "https://proceedings.mlr.press/v267/huang25w.html",
+      "reading_scope": "Official PMLR abstract and metadata; no reproduction of their training experiments",
+      "used_for": "Language-model confidence calibration requires validation, not assumption",
+      "source_reference_id": "R13",
+      "id": "H13",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Language-model confidence calibration requires validation, not assumption"
+    },
+    {
+      "title": "Axiomatic Derivation of the Principle of Maximum Entropy and the Principle of Minimum Cross-Entropy",
+      "authors": [
+        "John E. Shore",
+        "Rodney W. Johnson"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "year": 1980,
+      "url": "https://doi.org/10.1109/TIT.1980.1056144",
+      "archive": "https://zenodo.org/records/1281582",
+      "reading_scope": "Primary article archive metadata; full retrieval unavailable here. Our finite two-cell KL decomposition is independently derived in the report, not presented as a new axiomatic theorem.",
+      "used_for": "Historical provenance for minimum-relative-entropy updates; avoid attributing originality to the adapter formula",
+      "caution": "A later correction adds an axiom for the discrete case; we do not rely on the original unrestricted axiomatic claim.",
+      "correction_archive": "https://zenodo.org/records/1281600",
+      "source_reference_id": "R14",
+      "id": "H14",
+      "provenance": "Inherited metric_study_20261208/references.json; not newly read in this update",
+      "level": "H",
+      "decision": "include_inherited_theory_or_screening",
+      "reason": "Historical provenance for minimum-relative-entropy updates; avoid attributing originality to the adapter formula"
+    }
+  ]
+}

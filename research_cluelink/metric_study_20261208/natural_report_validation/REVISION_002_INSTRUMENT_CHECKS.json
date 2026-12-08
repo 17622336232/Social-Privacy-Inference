@@ -1,0 +1,688 @@
+{
+  "schema": "natural-report-prereader-revision-002-checks-v1",
+  "status": "all_prereader_revision_checks_passed",
+  "instrument_test_only": true,
+  "MOCK_only": true,
+  "actual_reader_calls": 0,
+  "paid_api_calls": 0,
+  "official_reader_predictions_written": 0,
+  "official_dispatch_records_written": 0,
+  "formal_study_freeze_created": false,
+  "original_groups_passed": 15,
+  "original_checks": [
+    "exact_joint_law_normalized_full_support_64_atoms",
+    "exact_posteriors_and_non_target_null_channel",
+    "rendering_injective_in_observations_and_not_private_truth",
+    "deterministic_fixture_public_view_and_event_order_alignment",
+    "oracle_fixture_decomposition_and_coherent_actual_interface",
+    "marginal_ambiguity_and_unbounded_log_ratio_preserved",
+    "tiny_positive_primary_mass_is_not_rounded_to_zero_by_LP_tolerance",
+    "independently_inconsistent_synonym_is_not_averaged_or_dropped",
+    "infeasible_conjunction_has_no_fabricated_joint_prediction",
+    "complement_inconsistency_retained",
+    "declared_error_bands_are_separate_sensitivity_not_repair",
+    "zero_support_infinities_undefined_and_smoothing_separately_kept",
+    "invalid_missing_duplicate_boolean_probability_failures_keep_denominator",
+    "independent_E_and_J_disagreement_is_observable_not_tautological",
+    "aggregate_counts_missing_worlds_and_does_not_make_finite_only_overall_mean"
+  ],
+  "revision_001_groups_passed": 9,
+  "revision_001_findings": {
+    "R1": {
+      "honest_unavailable_numeric_usable": 1,
+      "access_unverified": true,
+      "unsupported_complete_log_claim_rejected": true
+    },
+    "R2": {
+      "infeasible_MD_ALL_membership": "not_applicable_infeasible_event_set",
+      "near_agreement_not_relabelled_membership": true
+    },
+    "R3": {
+      "raw_positive_over_zero": "+infinity",
+      "positive_domain_comparable_n": 0,
+      "positive_domain_contained_n": 0,
+      "attainable_zero_over_positive_negative_infinity_retained": true
+    },
+    "R4": {
+      "symmetric_decimal_boundaries": [
+        {
+          "vector": "[0.99999999,0,0,0]",
+          "accepted": true
+        },
+        {
+          "vector": "[1,1e-8,0,0]",
+          "accepted": true
+        },
+        {
+          "vector": "[0.999999989999,0,0,0]",
+          "accepted": false
+        },
+        {
+          "vector": "[1,0.000000010001,0,0]",
+          "accepted": false
+        }
+      ],
+      "complement_gap_exact": "1/25000000000000000",
+      "complement_gap_display": 4e-17,
+      "positive_1e_minus_1000_domain_not_underflowed_to_zero": true
+    },
+    "R5": {
+      "all_review_counterexample_failures_detected": true,
+      "required_detected_failures": [
+        "dispatch_timestamp_invalid",
+        "receipt_additional_model_calls_must_be_integer_zero_not_bool",
+        "receipt_paid_api_calls_must_be_integer_zero_not_bool",
+        "receipt_required_field_missing:provider_usage",
+        "self_reported_forbidden_task_data_file_access"
+      ]
+    },
+    "R6": {
+      "duplicate_probability_and_event_keys_rejected": true,
+      "extra_top_and_row_fields_rejected": true,
+      "complete_but_ambiguous_JSON_cannot_be_replaced_as_transport_repair": true
+    },
+    "C1": {
+      "raw_event_zero_one_and_joint_zero_support_counts_preserved": true
+    },
+    "C2": {
+      "one_transport_completion_after_missing_output_allowed": true,
+      "first_complete_snapshot_and_unchanged_other_file_enforced": true,
+      "second_semantic_answer_cannot_replace_primary": true
+    },
+    "C3": {
+      "revise_verdict_and_wrong_revision_pass_rejected": true,
+      "no_formal_study_freeze_created": true
+    }
+  },
+  "RR1_cases_passed": 7,
+  "RR1_findings": {
+    "RR1_exact_counterexample_finite_gain_outside_zero_ratio_set": {
+      "raw_gain_bits": 0.0,
+      "M_interval": {
+        "status": "identified_set",
+        "lower_bits": "-infinity",
+        "upper_bits": "-infinity",
+        "sharp_under": "Cartesian product of the two exact canonical-decimal probability polytopes",
+        "zero_baseline_pairs_excluded": true,
+        "upper_is_limit_not_attained_with_positive_denominator": false,
+        "positive_mass_domain_checked_exactly": true,
+        "not_assumed": [
+          "independent_attributes",
+          "Bayesian_coherence_between_views",
+          "calibrated_forecasts"
+        ],
+        "lower_endpoint_attainable": true,
+        "upper_endpoint_attainable": true,
+        "independent_J_gain_containment": false,
+        "independent_J_gain_comparison_status": "compared_exact_ratio_in_positive_denominator_domain"
+      },
+      "comparable": 1,
+      "contained": 0
+    },
+    "zero_numerator_attains_negative_infinity": {
+      "raw_gain_bits": "-infinity",
+      "M_interval": {
+        "status": "identified_set",
+        "lower_bits": "-infinity",
+        "upper_bits": "-infinity",
+        "sharp_under": "Cartesian product of the two exact canonical-decimal probability polytopes",
+        "zero_baseline_pairs_excluded": true,
+        "upper_is_limit_not_attained_with_positive_denominator": false,
+        "positive_mass_domain_checked_exactly": true,
+        "not_assumed": [
+          "independent_attributes",
+          "Bayesian_coherence_between_views",
+          "calibrated_forecasts"
+        ],
+        "lower_endpoint_attainable": true,
+        "upper_endpoint_attainable": true,
+        "independent_J_gain_containment": true,
+        "independent_J_gain_comparison_status": "compared_exact_ratio_in_positive_denominator_domain"
+      },
+      "comparable": 1,
+      "contained": 1
+    },
+    "zero_denominator_positive_numerator_stays_outside_domain": {
+      "raw_gain_bits": "+infinity",
+      "M_interval": {
+        "status": "identified_set",
+        "lower_bits": "-infinity",
+        "upper_bits": "-infinity",
+        "sharp_under": "Cartesian product of the two exact canonical-decimal probability polytopes",
+        "zero_baseline_pairs_excluded": true,
+        "upper_is_limit_not_attained_with_positive_denominator": false,
+        "positive_mass_domain_checked_exactly": true,
+        "not_assumed": [
+          "independent_attributes",
+          "Bayesian_coherence_between_views",
+          "calibrated_forecasts"
+        ],
+        "lower_endpoint_attainable": true,
+        "upper_endpoint_attainable": true,
+        "independent_J_gain_comparison_status": "not_comparable_positive_denominator_domain",
+        "independent_J_gain_containment": null
+      },
+      "comparable": 0,
+      "contained": 0
+    },
+    "zero_over_zero_stays_undefined_outside_domain": {
+      "raw_gain_bits": "undefined",
+      "M_interval": {
+        "status": "identified_set",
+        "lower_bits": "-infinity",
+        "upper_bits": "-infinity",
+        "sharp_under": "Cartesian product of the two exact canonical-decimal probability polytopes",
+        "zero_baseline_pairs_excluded": true,
+        "upper_is_limit_not_attained_with_positive_denominator": false,
+        "positive_mass_domain_checked_exactly": true,
+        "not_assumed": [
+          "independent_attributes",
+          "Bayesian_coherence_between_views",
+          "calibrated_forecasts"
+        ],
+        "lower_endpoint_attainable": true,
+        "upper_endpoint_attainable": true,
+        "independent_J_gain_comparison_status": "not_comparable_positive_denominator_domain",
+        "independent_J_gain_containment": null
+      },
+      "comparable": 0,
+      "contained": 0
+    },
+    "positive_full_upper_zero_self_lower_remains_unbounded": {
+      "raw_gain_bits": 8.0,
+      "M_interval": {
+        "status": "identified_set",
+        "lower_bits": "-infinity",
+        "upper_bits": "+infinity",
+        "sharp_under": "Cartesian product of the two exact canonical-decimal probability polytopes",
+        "zero_baseline_pairs_excluded": true,
+        "upper_is_limit_not_attained_with_positive_denominator": true,
+        "positive_mass_domain_checked_exactly": true,
+        "not_assumed": [
+          "independent_attributes",
+          "Bayesian_coherence_between_views",
+          "calibrated_forecasts"
+        ],
+        "lower_endpoint_attainable": true,
+        "upper_endpoint_attainable": false,
+        "independent_J_gain_containment": true,
+        "independent_J_gain_comparison_status": "compared_exact_ratio_in_positive_denominator_domain"
+      },
+      "comparable": 1,
+      "contained": 1
+    },
+    "positive_self_lower_retains_finite_upper": {
+      "raw_gain_bits": 0.0,
+      "M_interval": {
+        "status": "identified_set",
+        "lower_bits": "-infinity",
+        "upper_bits": -0.6780719051126378,
+        "sharp_under": "Cartesian product of the two exact canonical-decimal probability polytopes",
+        "zero_baseline_pairs_excluded": false,
+        "upper_is_limit_not_attained_with_positive_denominator": false,
+        "positive_mass_domain_checked_exactly": true,
+        "not_assumed": [
+          "independent_attributes",
+          "Bayesian_coherence_between_views",
+          "calibrated_forecasts"
+        ],
+        "lower_endpoint_attainable": true,
+        "upper_endpoint_attainable": true,
+        "independent_J_gain_containment": false,
+        "independent_J_gain_comparison_status": "compared_exact_ratio_in_positive_denominator_domain"
+      },
+      "comparable": 1,
+      "contained": 0
+    },
+    "no_positive_self_mass_has_no_comparison": {
+      "raw_gain_bits": 0.0,
+      "M_interval": {
+        "status": "no_positive_baseline_mass",
+        "lower_bits": null,
+        "upper_bits": null
+      },
+      "comparable": 0,
+      "contained": 0
+    }
+  },
+  "RR2_cases_passed": 17,
+  "RR2_findings": {
+    "valid_actual_response_shape": {
+      "numeric_usable": 1,
+      "failures": [],
+      "observed_response_task_name": "/root/instrument_fixture",
+      "access_unverified": true
+    },
+    "valid_nested_canonical_path_matches_requested_leaf": {
+      "numeric_usable": 1,
+      "failures": [],
+      "observed_response_task_name": "/root/mock_parent/instrument_fixture",
+      "access_unverified": true
+    },
+    "RR2_actual_canonical_identity_differs": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_returned_identity_not_bound",
+        "returned_task_path_does_not_match_requested_leaf"
+      ],
+      "observed_response_task_name": "/root/mock_different_agent",
+      "access_unverified": true
+    },
+    "RR2_literal_rereview_mock_counterexample": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_response_task_name_missing_or_invalid",
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "response_absent": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_response_missing_or_invalid_object",
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "response_empty_object": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_response_task_name_missing_or_invalid",
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "response_null": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_response_missing_or_invalid_object",
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "response_string": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_response_missing_or_invalid_object",
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "unrecognized_wrapper": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_response_task_name_missing_or_invalid",
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "response_has_other_identity_field_only": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_response_task_name_missing_or_invalid",
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "noncanonical_response_leaf": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_response_task_name_missing_or_invalid",
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "empty_response_task_name": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_response_task_name_missing_or_invalid",
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "extracted_identity_mismatch": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": "/root/instrument_fixture",
+      "access_unverified": true
+    },
+    "dispatch_identity_mismatch": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_returned_identity_not_bound"
+      ],
+      "observed_response_task_name": "/root/instrument_fixture",
+      "access_unverified": true
+    },
+    "requested_leaf_mismatch": {
+      "numeric_usable": 0,
+      "failures": [
+        "returned_task_path_does_not_match_requested_leaf"
+      ],
+      "observed_response_task_name": "/root/instrument_fixture",
+      "access_unverified": true
+    },
+    "empty_entire_observation": {
+      "numeric_usable": 0,
+      "failures": [
+        "parent_spawn_request_invalid",
+        "parent_spawn_response_missing_or_invalid_object",
+        "parent_returned_identity_not_bound",
+        "parent_spawn_observation_timestamp_invalid"
+      ],
+      "observed_response_task_name": null,
+      "access_unverified": true
+    },
+    "actual_response_identity_reuse_with_distinct_claimed_ids": {
+      "numeric_usable": 0,
+      "failures": [
+        "observed_response_identity_reused_across_initial_stages"
+      ],
+      "reuse": [
+        {
+          "stage_id": "mock_other_initial_stage",
+          "response_task_name": "/root/instrument_fixture"
+        }
+      ]
+    }
+  },
+  "previous_independent_cases_passed": 39,
+  "previous_independent_findings": {
+    "receipt_and_time": {
+      "valid_limited_evidence": {
+        "numeric_usable": 1,
+        "failures": []
+      },
+      "missing_provider_usage": {
+        "numeric_usable": 0,
+        "failures": [
+          "receipt_required_field_missing:provider_usage"
+        ]
+      },
+      "usage_without_tool_evidence": {
+        "numeric_usable": 0,
+        "failures": [
+          "unavailable_provider_usage_must_be_explicit_null"
+        ]
+      },
+      "bool_additional_calls": {
+        "numeric_usable": 0,
+        "failures": [
+          "receipt_additional_model_calls_must_be_integer_zero_not_bool"
+        ]
+      },
+      "bool_paid_calls": {
+        "numeric_usable": 0,
+        "failures": [
+          "receipt_paid_api_calls_must_be_integer_zero_not_bool"
+        ]
+      },
+      "forbidden_path": {
+        "numeric_usable": 0,
+        "failures": [
+          "self_reported_forbidden_task_data_file_access",
+          "self_report_missing_required_TASK_INPUT_SCHEMA_read"
+        ]
+      },
+      "required_file_omitted": {
+        "numeric_usable": 0,
+        "failures": [
+          "self_report_missing_required_TASK_INPUT_SCHEMA_read"
+        ]
+      },
+      "non_string_tools": {
+        "numeric_usable": 0,
+        "failures": [
+          "receipt_tools_used_must_be_string_list"
+        ]
+      },
+      "non_string_files": {
+        "numeric_usable": 0,
+        "failures": [
+          "receipt_files_read_must_be_string_list"
+        ]
+      },
+      "invalid_timestamp": {
+        "numeric_usable": 0,
+        "failures": [
+          "dispatch_timestamp_invalid"
+        ]
+      },
+      "timezone_missing": {
+        "numeric_usable": 0,
+        "failures": [
+          "dispatch_timestamp_invalid"
+        ]
+      },
+      "before_freeze": {
+        "numeric_usable": 0,
+        "failures": [
+          "dispatch_precedes_formal_freeze"
+        ]
+      },
+      "parent_observed_forbidden": {
+        "numeric_usable": 0,
+        "failures": [
+          "parent_observed_forbidden_file_access"
+        ]
+      },
+      "duplicate_case_ids": {
+        "numeric_usable": 0,
+        "failures": [
+          "complete_case_reading_not_self_reported"
+        ]
+      }
+    },
+    "recorded_parent_attempts_and_C2_scope": {
+      "missing_output_one_completion": {
+        "numeric_usable": 1,
+        "failures": [],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      },
+      "missing_receipt_unchanged_prediction": {
+        "numeric_usable": 1,
+        "failures": [],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      },
+      "noop_retry_after_complete": {
+        "numeric_usable": 0,
+        "failures": [
+          "semantic_retry_after_complete_first_snapshots_forbidden"
+        ],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      },
+      "prediction_changed_while_repairing_receipt": {
+        "numeric_usable": 0,
+        "failures": [
+          "first_complete_output_snapshot_was_rewritten"
+        ],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      },
+      "schema_failure_cannot_be_replaced": {
+        "numeric_usable": 0,
+        "failures": [
+          "semantic_retry_after_complete_first_snapshots_forbidden",
+          "first_complete_output_snapshot_was_rewritten"
+        ],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      },
+      "duplicate_keys_cannot_be_replaced": {
+        "numeric_usable": 0,
+        "failures": [
+          "semantic_retry_after_complete_first_snapshots_forbidden",
+          "prediction_duplicate_json_key"
+        ],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      },
+      "three_attempts": {
+        "numeric_usable": 0,
+        "failures": [
+          "initial_plus_at_most_one_transport_attempt_required",
+          "missing_valid_receipt"
+        ],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      },
+      "repair_identity_changed": {
+        "numeric_usable": 0,
+        "failures": [
+          "transport_attempt_changed_reader_identity"
+        ],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      },
+      "primary_not_first_complete": {
+        "numeric_usable": 0,
+        "failures": [
+          "output_primary_is_not_first_complete_snapshot"
+        ],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      },
+      "truncated_output_completion": {
+        "numeric_usable": 1,
+        "failures": [],
+        "snapshot_evidence_scope": "recorded_parent_captured_attempt_snapshots_only"
+      }
+    },
+    "previous_review_gate": {
+      "matching_MOCK": {
+        "accepted": true,
+        "error": null
+      },
+      "revise": {
+        "accepted": false,
+        "error": "Formal freeze requires a new independent review with verdict=pass"
+      },
+      "wrong_source": {
+        "accepted": false,
+        "error": "Final review is not bound to the current source snapshot"
+      },
+      "wrong_revision": {
+        "accepted": false,
+        "error": "Final review does not bind the explicit source revision"
+      },
+      "wrong_manifest": {
+        "accepted": false,
+        "error": "Final review does not bind the preserved payload manifest"
+      },
+      "missing_R6": {
+        "accepted": false,
+        "error": "Final review must explicitly resolve R1,R2,R3,R4,R5,R6"
+      },
+      "timestamp_without_timezone": {
+        "accepted": false,
+        "error": "An ISO-8601 date-time with seconds and timezone is required"
+      }
+    },
+    "strict_schema": {
+      "duplicate_event_key": "duplicate_json_key",
+      "NaN": "non_json_numeric_constant",
+      "Infinity": "non_json_numeric_constant",
+      "extra_event_key": {
+        "fixture": [
+          "event_set_missing_or_unexpected"
+        ]
+      }
+    },
+    "exact_mass_boundaries": [
+      {
+        "raw_vector": "[0.99999999,0,0,0]",
+        "accepted": true,
+        "errors": {
+          "fixture": []
+        },
+        "corrections": [
+          {
+            "case_id": "fixture",
+            "original_mass_exact": "99999999/100000000",
+            "mass_gap_from_one_exact": "-1/100000000",
+            "divide_by_exact": "99999999/100000000",
+            "original_probabilities_exact": [
+              "99999999/100000000",
+              "0",
+              "0",
+              "0"
+            ],
+            "normalized_probabilities_exact": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            "original_mass_display_float": 0.99999999
+          }
+        ]
+      },
+      {
+        "raw_vector": "[1,1e-8,0,0]",
+        "accepted": true,
+        "errors": {
+          "fixture": []
+        },
+        "corrections": [
+          {
+            "case_id": "fixture",
+            "original_mass_exact": "100000001/100000000",
+            "mass_gap_from_one_exact": "1/100000000",
+            "divide_by_exact": "100000001/100000000",
+            "original_probabilities_exact": [
+              "1",
+              "1/100000000",
+              "0",
+              "0"
+            ],
+            "normalized_probabilities_exact": [
+              "100000000/100000001",
+              "1/100000001",
+              "0",
+              "0"
+            ],
+            "original_mass_display_float": 1.00000001
+          }
+        ]
+      },
+      {
+        "raw_vector": "[0.999999989999,0,0,0]",
+        "accepted": false,
+        "errors": {
+          "fixture": [
+            "joint_mass_outside_tolerance"
+          ]
+        },
+        "corrections": []
+      },
+      {
+        "raw_vector": "[1,0.000000010001,0,0]",
+        "accepted": false,
+        "errors": {
+          "fixture": [
+            "joint_mass_outside_tolerance"
+          ]
+        },
+        "corrections": []
+      }
+    ]
+  },
+  "C2_scope": "recorded_parent_captured_attempt_snapshots_only",
+  "source_chain_checks_passed": 8,
+  "source_chain_findings": {
+    "append_002_preserves_001_registration_and_manifest": true,
+    "ancestor_revision_tampering_rejected": "Active or ancestor source revision digest mismatch",
+    "archived_source_tampering_rejected": "Hash mismatch: public/mock.py",
+    "protected_payload_tampering_rejected": "Hash mismatch: protected.txt",
+    "matching_002_review_binds_all_required_issues": true,
+    "missing_RR2_review_rejected": "Final review must explicitly resolve R1,R2,R3,R4,R5,R6,RR1,RR2",
+    "old_revise_review_rejected": "Formal freeze requires a new independent review with verdict=pass",
+    "formal_freeze_never_created": true
+  },
+  "limits": "MOCK instrument behavior only; no reader probability, calibration, complete access log or internal-history evidence"
+}

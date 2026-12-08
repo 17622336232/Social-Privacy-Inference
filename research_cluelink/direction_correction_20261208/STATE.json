@@ -11,7 +11,6 @@
     "preparation_stages": 3,
     "historical_hash_matched_stages": 8,
     "historical_hash_matched_final_answers": 480,
-    "preserved_original_command_recovered_unsealed_stages": 2,
     "continued_original_unread_identity": 1,
     "first_dispatch_remaining_identity": 1,
     "scored": true,
@@ -36,7 +35,8 @@
       "direct_repeat_1"
     ],
     "direct_repeat_1_misbound_outputs": 18,
-    "all_arm_blinded_semantic_review_completed": false
+    "all_arm_blinded_semantic_review_completed": false,
+    "historically_unsealed_stages_recovered_from_original_commands": 2
   },
   "metrics": {
     "heterogeneous_fields": 24,
@@ -85,10 +85,17 @@
   "v6_confirmation_gate": "failed",
   "mainline1500_constructed": 0,
   "mainline1500_evaluated": 0,
-  "new_full_private_backup": "final_private_working_state_snapshot_preparing_for_handoff",
-  "new_full_code_publication": "reviewed_source_aggregates_and_handoff_in_this_revision",
-  "public_update": "restored_code_and_first_complete_diagnostic_scores",
-  "updated_at": "2026-12-08T15:32:08+08:00",
+  "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
+  "new_full_code_publication": "completed_and_remote_tree_readback_verified",
+  "public_update": "complete_handoff_safe_sources_and_aggregate_results",
+  "updated_at": "2026-12-08T15:45:03+08:00",
   "active_profile_readers": 0,
-  "formal_paper_completed": false
+  "formal_paper_completed": false,
+  "handoff": {
+    "user_requested_workspace_change": true,
+    "active_profile_readers": 0,
+    "public_source_commit": "ff06cbd030c73c1b138a96acf157a5e1bef47d2b",
+    "private_bundle_available_to_user": true,
+    "original_checkpoint_retained": true
+  }
 }

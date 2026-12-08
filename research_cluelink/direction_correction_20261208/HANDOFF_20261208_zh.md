@@ -226,7 +226,7 @@ Self/Full 确认面板的预测损失改善为 $8\rho/96$，开发为 $(-1+2\rho
 
 ## 十、文件、代码与论文的接续入口
 
-公开仓库：[17622336232/Social-Privacy-Inference](https://github.com/17622336232/Social-Privacy-Inference)。本轮准备提交的是经审源码、协议、理论说明、聚合结果和接续记录；提交成功后的精确 commit 写入私有迁移索引和交接聊天。
+公开仓库：[17622336232/Social-Privacy-Inference](https://github.com/17622336232/Social-Privacy-Inference)。本轮经审源码、协议、理论说明、聚合结果和完整交接已发布于[源码提交 ff06cbd](https://github.com/17622336232/Social-Privacy-Inference/commit/ff06cbd030c73c1b138a96acf157a5e1bef47d2b)，公开树已回读核验。最新私有工作状态包已保存并逐项验证清单；旧完整检查点仍保留。后续状态提交仅记录保存完成，不改变冻结实验或源码。
 
 | 内容 | 相对仓库入口 |
 |---|---|

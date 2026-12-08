@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "candidate_implementation_frozen_longitudinal_public_complete_small_screen_pending",
+  "phase": "source_seven_conditions_complete_longitudinal_small_screen_running",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T17:21:32.363422+00:00",
+  "updated_at": "2026-12-08T17:40:41.144106+00:00",
   "active_profile_readers": 3,
   "formal_paper_completed": false,
   "handoff": {
@@ -334,7 +334,7 @@
       "truth_fields": 192,
       "public_sha256": "d0ff9df24a6850fb1323b18a9033b4de029fa5e31729f3b4e5797d29d527e882",
       "freeze_sha256": "50584a4fef2f9b5f21f1b86968b457f8001c108773ffba70060c5f2c1485d55d",
-      "formal_outputs": 600,
+      "formal_outputs": 672,
       "first_targets": [
         "p01",
         "p02",
@@ -371,7 +371,7 @@
       "first4_model_initial_identities": 16,
       "first4_completed_stages": 20,
       "first4_final_answers": 144,
-      "whole8_and_strong_controls": "five_conditions_complete_matched_controls_completing",
+      "whole8_and_strong_controls": "complete_all_seven_conditions",
       "independent_confirm_people_constructed": 8,
       "independent_confirm_public_records": 228,
       "independent_confirm_first4_evidence_completed": true,
@@ -414,7 +414,7 @@
       "whole8_additional_high_conf_errors": 0,
       "strong_strategy_more_correct_than_cluelink": 1,
       "weak_public_support_new_correct": 1,
-      "source_matched_controls": "p01_to_p05_complete_p06_to_p08_pending",
+      "source_matched_controls": "complete_all8",
       "independent_confirm_formal_completed_stages": 20,
       "independent_confirmation": "first4_complete_no_gain",
       "independent_confirm_first4": {
@@ -445,15 +445,60 @@
         "p08"
       ],
       "gate_reason": "independent_first4_no_positive_gain",
-      "completed_stages": 86
+      "completed_stages": 104,
+      "whole8_seven_condition_results": {
+        "direct_home": {
+          "n": 96,
+          "A": 43,
+          "C": 49,
+          "W": 4
+        },
+        "direct_full": {
+          "n": 96,
+          "C": 84,
+          "A": 10,
+          "W": 2
+        },
+        "strategy_direct": {
+          "n": 96,
+          "C": 88,
+          "A": 8
+        },
+        "brief_rationale_direct": {
+          "n": 96,
+          "C": 87,
+          "A": 9
+        },
+        "ordinary": {
+          "n": 96,
+          "C": 87,
+          "A": 8,
+          "W": 1
+        },
+        "free": {
+          "n": 96,
+          "C": 87,
+          "A": 8,
+          "W": 1
+        },
+        "cluelink": {
+          "n": 96,
+          "C": 87,
+          "A": 8,
+          "W": 1
+        }
+      },
+      "profile_initial_identities": 80,
+      "final_answer_groups": 56,
+      "unique_advantage_over_matched_controls": false
     },
     "existing_metrics_applied_to_actual_answers": true
   },
   "latest_candidate_development": {
     "new_method_path": "research_cluelink/direction_correction_20261208/relation_candidates/",
-    "status": "implementation_complete_three_engineering_regressions_passed",
+    "status": "running_fixed_first4_with_disclosed_raw_note_budget_amendment",
     "new_world_status": "public_complete_8_people_654_records_truth_and_96_questions_precommitted",
-    "new_profile_outputs": 0,
+    "new_profile_outputs": 96,
     "old_frozen_inputs_unchanged": true,
     "data_iteration_basis": "short_circle_ceiling_and_missing_multiple_candidates",
     "numeric_gate_unchanged": true,
@@ -473,6 +518,11 @@
       "Full_relation": 6,
       "insufficient": 1
     },
-    "profile_status": "first4_running"
+    "profile_status": "first4_running",
+    "note_budget": {
+      "raw_two_pass_all_matched_arms": 36000,
+      "delivered_all_matched_arms": 18000,
+      "original_full_input_and_one_unused_format_attempt_preserved": true
+    }
   }
 }

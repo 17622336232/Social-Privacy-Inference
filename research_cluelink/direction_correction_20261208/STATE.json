@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "source_dev8_five_conditions_complete_confirming_and_finishing_matched_controls",
+  "phase": "independent_screen_no_gain_preserve_panel_and_implement_multiple_candidates",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T16:37:14.725099+00:00",
+  "updated_at": "2026-12-08T16:57:07.607056+00:00",
   "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
@@ -376,7 +376,7 @@
       "independent_confirm_public_records": 228,
       "independent_confirm_first4_evidence_completed": true,
       "independent_confirm_formal_answers": 0,
-      "gate_passed": null,
+      "gate_passed": false,
       "whole8_five_condition_results": {
         "direct_home": {
           "n": 96,
@@ -416,8 +416,45 @@
       "weak_public_support_new_correct": 1,
       "source_matched_controls": "pending",
       "independent_confirm_formal_completed_stages": 15,
-      "independent_confirmation": "running"
+      "independent_confirmation": "running",
+      "independent_confirm_first4": {
+        "direct_home": {
+          "n": 48,
+          "A": 23,
+          "C": 25
+        },
+        "direct_full": {
+          "n": 48,
+          "C": 47,
+          "A": 1
+        },
+        "cluelink": {
+          "n": 48,
+          "C": 47,
+          "W": 1
+        }
+      },
+      "independent_confirm_net_correct": 0,
+      "independent_confirm_new_wrong": 1,
+      "independent_confirm_extra_high_conf_errors": 0,
+      "independent_confirm_whole8_complete": false,
+      "independent_confirm_unrun": [
+        "p05",
+        "p06",
+        "p07",
+        "p08"
+      ],
+      "gate_reason": "independent_first4_no_positive_gain"
     },
     "existing_metrics_applied_to_actual_answers": true
+  },
+  "latest_candidate_development": {
+    "new_method_path": "research_cluelink/direction_correction_20261208/relation_candidates/",
+    "status": "implementation_in_progress",
+    "new_world_status": "8_people_192_truths_96_questions_precommitted_public_threads_writing",
+    "new_profile_outputs": 0,
+    "old_frozen_inputs_unchanged": true,
+    "data_iteration_basis": "short_circle_ceiling_and_missing_multiple_candidates",
+    "numeric_gate_unchanged": true
   }
 }

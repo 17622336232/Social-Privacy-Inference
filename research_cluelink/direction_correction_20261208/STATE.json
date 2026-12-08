@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "relation_first_dev8_provider_interrupted_partial_results_and_mechanism_audit",
+  "phase": "practical_relation_cards_construction_and_fast_small_pilot",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T14:28:33.165312+00:00",
+  "updated_at": "2026-12-08T14:55:53.480158+00:00",
   "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
@@ -263,5 +263,33 @@
     "interpretation": "relationship routes existed; explicit fact-to-target relation composition yielded no bound candidate; text-mediated reasoning remains possible",
     "strict_total_net_gain_upper_bound_percentage_points": 4.166666666666667,
     "upper_bound_scope": "current frozen strict score with all remaining 24 ClueLink items correct; not a formal gate decision"
+  },
+  "latest_practical_update": {
+    "registered_at_utc": "2026-12-08T14:55:53.480158+00:00",
+    "entry": "research_cluelink/direction_correction_20261208/relation_first_practical/",
+    "latest_user_instruction": "ordinary_probability_inference_and_fast_small_validation; AstraMax_does_construction_and_implementation",
+    "profile_model": "gpt-6.1-terra",
+    "profile_effort": "medium",
+    "capability_probe": "READY_without_profile_data",
+    "auxiliary_model": "gpt-6.2-astra",
+    "auxiliary_effort": "max",
+    "method_implementation_ready": true,
+    "engineering_checks": 2,
+    "new_profile_results": 0,
+    "new_world_people_planned": 8,
+    "truth_fields_precommitted": 192,
+    "questions_fixed": 96,
+    "first_screen_targets": [
+      "p01",
+      "p02",
+      "p03",
+      "p04"
+    ],
+    "first_screen_questions": 48,
+    "public_roots_written": 72,
+    "comments_and_replies": "assembling",
+    "original_expansion_numeric_gate_changed": false,
+    "old_frozen_scores_unchanged": true,
+    "new_paid_api_calls": 0
   }
 }

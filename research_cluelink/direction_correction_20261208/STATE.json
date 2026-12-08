@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "relation_first_dev8_world_planning_and_blind_review_preparation",
+  "phase": "relation_first_dev8_public_environment_written_independent_public_review_in_progress",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T18:12:45.136771+08:00",
+  "updated_at": "2026-12-08T18:42:17.868771+08:00",
   "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
@@ -122,6 +122,25 @@
       "historical_low_results_preserved": true
     },
     "pilot_registration": "relation_first_pilot/CONSTRUCTION_REGISTRATION_zh.md",
-    "public_source_files_verified": 8797
+    "public_source_files_verified": 8797,
+    "dev8_actual": {
+      "worlds_written": 1,
+      "people": 8,
+      "truth_fields": 192,
+      "primary_questions_registered": 96,
+      "root_posts": 64,
+      "first_comments": 66,
+      "followup_replies": 67,
+      "public_records": 197,
+      "author_initial_identities": 8,
+      "author_continuations": 16,
+      "public_review_initial_identities_dispatched": 2,
+      "public_reviews_completed": 0,
+      "formal_profile_initial_identities": 0,
+      "final_profile_answers": 0,
+      "quality_approved": false,
+      "method_effect_validated": false
+    },
+    "execution_code": "relation_first_pilot/"
   }
 }

@@ -148,5 +148,7 @@
     "self-reported reading receipt is not cryptographic proof"
   ],
   "prospective_field_clarification": "same 24 keys; most recent completed education episode; actual event preparatory role included; no historical scores changed or pooled",
-  "preparation_character_limit_scope": "combined first-pass notes, second-pass notes, and machine-compiled helper output; all three workflows same18000 Unicode chars"
+  "preparation_character_limit_scope": "combined first-pass notes, second-pass notes, and machine-compiled helper output; all three workflows same18000 Unicode chars",
+  "running_policy": "RUNNING_POLICY_zh.md",
+  "running_policy_registered_before_public_review_and_profile_dispatch": true
 }

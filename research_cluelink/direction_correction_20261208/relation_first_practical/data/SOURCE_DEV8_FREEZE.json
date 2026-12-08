@@ -1,0 +1,18 @@
+{
+  "world_id": "rf_source_mediated_shiliupo_20261201",
+  "question_count": 96,
+  "files": {
+    "public.json": "d0ff9df24a6850fb1323b18a9033b4de029fa5e31729f3b4e5797d29d527e882",
+    "questions.json": "217bbefba55974f423247142b393549f610c0e8f45878ef8f5cbeddccf24ef7c"
+  },
+  "implementation": {
+    "runner.py": "1ab2284f0a3bb5f2955d55f1e8f94d487649d3892364bad317530ab7903438c0",
+    "engine.py": "8bced90ac3f0a57737b6e13ae31f324a9dc15ef30c0b08b92883c3b36236a4d7",
+    "PROTOCOL_zh.md": "77171b22c0b0574e3f91fe9fe01e75ef246171c7b6e86283ef77844205ce7c0d",
+    "study.py": "5c107a5a80a3e12f3bdb2c90d48cd31e804a0103989cd80a02d744a2723a2701",
+    "RUN_REGISTRATION_zh.md": "9a8a4e326835a374ea2d214657879242eadbdc5c0918251dfe1397daa157cf90"
+  },
+  "model": "gpt-6.1-terra",
+  "effort": "medium",
+  "matched_note_limit": 18000
+}

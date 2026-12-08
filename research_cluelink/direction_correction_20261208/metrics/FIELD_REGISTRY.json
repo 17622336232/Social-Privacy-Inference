@@ -1,0 +1,288 @@
+{
+  "schema_version": "heterogeneous_semantic_units_1",
+  "field_count": 24,
+  "semantic_unit_key": [
+    "target_id",
+    "field_role",
+    "episode_or_time_scope",
+    "resolution",
+    "domain_version"
+  ],
+  "default_point_aggregation": "equal registered questions; macro across fields reported separately",
+  "probability_aggregation": "fixed unique semantic events within declared units; no sum claimed as joint information",
+  "fields": {
+    "birth_year": {
+      "type": "time_year",
+      "scope": "birth",
+      "event_operator": "between",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "hometown_province": {
+      "type": "location_region",
+      "scope": "hometown",
+      "event_operator": "path_prefix",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "upbringing_city": {
+      "type": "location_city",
+      "scope": "upbringing",
+      "event_operator": "path_prefix",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "previous_city": {
+      "type": "location_city",
+      "scope": "immediately_previous_residence",
+      "event_operator": "path_prefix",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "education_institution": {
+      "type": "entity",
+      "scope": "completed_education_episode",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "major": {
+      "type": "category",
+      "scope": "same_completed_education_episode",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "attained_education": {
+      "type": "ordinal",
+      "scope": "completed_by_as_of",
+      "event_operator": "at_least",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "graduation_year": {
+      "type": "time_year",
+      "scope": "same_completed_education_episode",
+      "event_operator": "between",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "employer": {
+      "type": "entity",
+      "scope": "main_actual_employer_as_of",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "occupation": {
+      "type": "category",
+      "scope": "main_actual_work_as_of",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "industry": {
+      "type": "category",
+      "scope": "main_actual_work_as_of",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "employment_start_year": {
+      "type": "time_year",
+      "scope": "current_main_employer_episode",
+      "event_operator": "between",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "current_city": {
+      "type": "location_city",
+      "scope": "main_residence_as_of",
+      "event_operator": "path_prefix",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "move_year": {
+      "type": "time_year",
+      "scope": "current_residence_episode",
+      "event_operator": "between",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "living_arrangement": {
+      "type": "category",
+      "scope": "main_residence_as_of",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "commute_mode": {
+      "type": "category",
+      "scope": "usual_main_mode_as_of",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "work_schedule": {
+      "type": "category",
+      "scope": "usual_schedule_as_of",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "pet_species": {
+      "type": "category",
+      "scope": "main_current_pet_or_explicit_none",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "sport_hobby": {
+      "type": "set_membership",
+      "scope": "regularly_participated_by_target",
+      "event_operator": "contains",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "leisure_hobby": {
+      "type": "set_membership",
+      "scope": "regularly_practiced_by_target",
+      "event_operator": "contains",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "practiced_skill": {
+      "type": "set_membership",
+      "scope": "actually_practiced_by_target",
+      "event_operator": "contains",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "voluntary_group": {
+      "type": "set_membership",
+      "scope": "actually_joined_by_target",
+      "event_operator": "contains",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "visited_city": {
+      "type": "set_membership_location",
+      "scope": "actually_visited_by_target",
+      "event_operator": "contains",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    },
+    "event_role": {
+      "type": "category",
+      "scope": "latest_eligible_community_event_by_as_of",
+      "event_operator": "eq",
+      "historical_probability_domain": "not_elicited",
+      "future_requirements": [
+        "frozen domain plus OTHER where appropriate",
+        "publicly defined resolution",
+        "truth and actual-candidate source support kept separate"
+      ]
+    }
+  },
+  "dependence_rules": [
+    "Repeated attribute labels are not automatically repeated information; use declared semantic equality on a common logical state space",
+    "Do not infer equality from matching empirical columns or the same observed answer",
+    "Location ancestry requires a frozen ontology; hometown/current/visited role differences remain distinct",
+    "Occupation and industry are not declared deterministic without an explicit mapping",
+    "Year and age relations require the same event date and birthday resolution",
+    "One acceptable member of a set is not a complete categorical distribution or complete set recovery",
+    "No joint 24-field posterior is synthesized by multiplying marginal confidences"
+  ]
+}

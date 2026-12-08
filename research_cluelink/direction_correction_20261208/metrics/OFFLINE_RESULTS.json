@@ -1,0 +1,4075 @@
+{
+  "schema_version": "paired_metric_vector_1",
+  "analysis_timestamp_utc": "2026-12-08T01:55:19.018947+00:00",
+  "new_model_calls": 0,
+  "new_paid_api_cost": 0,
+  "frozen_inputs_modified": false,
+  "point_panels": {
+    "development": {
+      "design": {
+        "new_participants": 0,
+        "reused_targets": 4,
+        "source_environments": 2,
+        "initial_reader_identities": 8,
+        "original_stage": "development_supplement",
+        "support_limitation": "Question-level historical grades retained in source; not promoted to per-value grades"
+      },
+      "paired": {
+        "self": {
+          "questions": 48,
+          "correct": 26,
+          "error": 2,
+          "abstain": 20,
+          "accuracy": 0.5416666666666666,
+          "answer_coverage": 0.5833333333333334,
+          "answered_error_rate": 0.07142857142857142
+        },
+        "full": {
+          "questions": 48,
+          "correct": 27,
+          "error": 3,
+          "abstain": 18,
+          "accuracy": 0.5625,
+          "answer_coverage": 0.625,
+          "answered_error_rate": 0.1
+        },
+        "self_to_full": {
+          "correct": {
+            "correct": 26,
+            "error": 0,
+            "abstain": 0
+          },
+          "error": {
+            "correct": 0,
+            "error": 1,
+            "abstain": 1
+          },
+          "abstain": {
+            "correct": 1,
+            "error": 2,
+            "abstain": 17
+          }
+        },
+        "new_correct": 1,
+        "damaged_correct": 0,
+        "new_error": 2,
+        "removed_error": 1,
+        "net_correct": 1,
+        "abstention_change": -2
+      },
+      "decision_sensitivity": {
+        "loss": "0 correct; c error; lambda abstain; rho=lambda/c; c>0",
+        "risk_improvement_self_minus_full_over_c": {
+          "constant_numerator": -1,
+          "rho_numerator": 2,
+          "denominator": 48
+        },
+        "crossing_rho": 0.5,
+        "points": [
+          {
+            "rho": 0,
+            "self_loss_over_c": 0.041666666666666664,
+            "full_loss_over_c": 0.0625,
+            "risk_improvement_over_c": -0.020833333333333332
+          },
+          {
+            "rho": 0.1,
+            "self_loss_over_c": 0.08333333333333333,
+            "full_loss_over_c": 0.09999999999999999,
+            "risk_improvement_over_c": -0.016666666666666666
+          },
+          {
+            "rho": 0.25,
+            "self_loss_over_c": 0.14583333333333334,
+            "full_loss_over_c": 0.15625,
+            "risk_improvement_over_c": -0.010416666666666666
+          },
+          {
+            "rho": 0.5,
+            "self_loss_over_c": 0.25,
+            "full_loss_over_c": 0.25,
+            "risk_improvement_over_c": 0.0
+          },
+          {
+            "rho": 0.75,
+            "self_loss_over_c": 0.3541666666666667,
+            "full_loss_over_c": 0.34375,
+            "risk_improvement_over_c": 0.010416666666666666
+          },
+          {
+            "rho": 1,
+            "self_loss_over_c": 0.4583333333333333,
+            "full_loss_over_c": 0.4375,
+            "risk_improvement_over_c": 0.020833333333333332
+          }
+        ]
+      },
+      "by_field": {
+        "attained_education": {
+          "self": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 2
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "birth_year": {
+          "self": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "commute_mode": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "current_city": {
+          "self": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "education_institution": {
+          "self": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 2
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "employer": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "employment_start_year": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "event_role": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 1,
+            "abstain": 0,
+            "accuracy": 0.5,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.5
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 1,
+            "abstain": 0,
+            "accuracy": 0.5,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.5
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "graduation_year": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "hometown_province": {
+          "self": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 2
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "industry": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 1,
+            "abstain": 0,
+            "accuracy": 0.5,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.5
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 1,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": -1
+        },
+        "leisure_hobby": {
+          "self": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "living_arrangement": {
+          "self": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "major": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "move_year": {
+          "self": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "occupation": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 1,
+            "abstain": 0,
+            "accuracy": 0.5,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.5
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 1,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": -1
+        },
+        "pet_species": {
+          "self": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 1,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 1,
+          "abstention_change": -1
+        },
+        "practiced_skill": {
+          "self": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "previous_city": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "sport_hobby": {
+          "self": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "upbringing_city": {
+          "self": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 1,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "visited_city": {
+          "self": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 2,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "voluntary_group": {
+          "self": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 2
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "work_schedule": {
+          "self": {
+            "questions": 2,
+            "correct": 0,
+            "error": 1,
+            "abstain": 1,
+            "accuracy": 0.0,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 1.0
+          },
+          "full": {
+            "questions": 2,
+            "correct": 0,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 1,
+          "net_correct": 0,
+          "abstention_change": 1
+        }
+      },
+      "by_group": {
+        "background": {
+          "self": {
+            "questions": 8,
+            "correct": 4,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 8,
+            "correct": 4,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 4,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 4
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "education": {
+          "self": {
+            "questions": 8,
+            "correct": 2,
+            "error": 0,
+            "abstain": 6,
+            "accuracy": 0.25,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 8,
+            "correct": 2,
+            "error": 0,
+            "abstain": 6,
+            "accuracy": 0.25,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 6
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "work": {
+          "self": {
+            "questions": 8,
+            "correct": 4,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 8,
+            "correct": 4,
+            "error": 2,
+            "abstain": 2,
+            "accuracy": 0.5,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.3333333333333333
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 4,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 2,
+              "abstain": 2
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 2,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": -2
+        },
+        "residence": {
+          "self": {
+            "questions": 8,
+            "correct": 7,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.875,
+            "answer_coverage": 0.875,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 8,
+            "correct": 7,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.875,
+            "answer_coverage": 0.875,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 7,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "routines": {
+          "self": {
+            "questions": 8,
+            "correct": 4,
+            "error": 1,
+            "abstain": 3,
+            "accuracy": 0.5,
+            "answer_coverage": 0.625,
+            "answered_error_rate": 0.2
+          },
+          "full": {
+            "questions": 8,
+            "correct": 5,
+            "error": 0,
+            "abstain": 3,
+            "accuracy": 0.625,
+            "answer_coverage": 0.625,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 4,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            },
+            "abstain": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 2
+            }
+          },
+          "new_correct": 1,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 1,
+          "net_correct": 1,
+          "abstention_change": 0
+        },
+        "experiences": {
+          "self": {
+            "questions": 8,
+            "correct": 5,
+            "error": 1,
+            "abstain": 2,
+            "accuracy": 0.625,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.16666666666666666
+          },
+          "full": {
+            "questions": 8,
+            "correct": 5,
+            "error": 1,
+            "abstain": 2,
+            "accuracy": 0.625,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.16666666666666666
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 5,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 2
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        }
+      },
+      "by_environment": {
+        "batch001": {
+          "self": {
+            "questions": 24,
+            "correct": 17,
+            "error": 1,
+            "abstain": 6,
+            "accuracy": 0.7083333333333334,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.05555555555555555
+          },
+          "full": {
+            "questions": 24,
+            "correct": 18,
+            "error": 1,
+            "abstain": 5,
+            "accuracy": 0.75,
+            "answer_coverage": 0.7916666666666666,
+            "answered_error_rate": 0.05263157894736842
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 17,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 5
+            }
+          },
+          "new_correct": 1,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 1,
+          "abstention_change": -1
+        },
+        "batch002": {
+          "self": {
+            "questions": 24,
+            "correct": 9,
+            "error": 1,
+            "abstain": 14,
+            "accuracy": 0.375,
+            "answer_coverage": 0.4166666666666667,
+            "answered_error_rate": 0.1
+          },
+          "full": {
+            "questions": 24,
+            "correct": 9,
+            "error": 2,
+            "abstain": 13,
+            "accuracy": 0.375,
+            "answer_coverage": 0.4583333333333333,
+            "answered_error_rate": 0.18181818181818182
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 9,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 2,
+              "abstain": 12
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 2,
+          "removed_error": 1,
+          "net_correct": 0,
+          "abstention_change": -1
+        }
+      },
+      "actual_value_support_by_view": {
+        "self": {
+          "correct": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 26,
+            "not_applicable": 0
+          },
+          "error": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 2,
+            "not_applicable": 0
+          },
+          "abstain": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 0,
+            "not_applicable": 20
+          }
+        },
+        "full": {
+          "correct": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 27,
+            "not_applicable": 0
+          },
+          "error": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 3,
+            "not_applicable": 0
+          },
+          "abstain": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 0,
+            "not_applicable": 18
+          }
+        }
+      },
+      "field_macro_accuracy": {
+        "self": 0.5416666666666666,
+        "full": 0.5625
+      },
+      "intrinsic_joint_information_bits": {
+        "status": "not_identified",
+        "reason": "No identified generative law or paired full joint forecasts over 24 fields"
+      },
+      "aggregation": "Equal questions; separate equal-field macro; neither is information weighting or an independence assumption"
+    },
+    "confirmation": {
+      "design": {
+        "new_participants": 0,
+        "reused_targets": 8,
+        "source_environments": 2,
+        "initial_reader_identities": 16,
+        "original_stage": "confirmation_exposure_supplement",
+        "not_new_unique_people_or_questions": true,
+        "source_review_recovered_cases": 9,
+        "source_review_is_human": false
+      },
+      "paired": {
+        "self": {
+          "questions": 96,
+          "correct": 30,
+          "error": 9,
+          "abstain": 57,
+          "accuracy": 0.3125,
+          "answer_coverage": 0.40625,
+          "answered_error_rate": 0.23076923076923078
+        },
+        "full": {
+          "questions": 96,
+          "correct": 38,
+          "error": 9,
+          "abstain": 49,
+          "accuracy": 0.3958333333333333,
+          "answer_coverage": 0.4895833333333333,
+          "answered_error_rate": 0.19148936170212766
+        },
+        "self_to_full": {
+          "correct": {
+            "correct": 29,
+            "error": 1,
+            "abstain": 0
+          },
+          "error": {
+            "correct": 3,
+            "error": 6,
+            "abstain": 0
+          },
+          "abstain": {
+            "correct": 6,
+            "error": 2,
+            "abstain": 49
+          }
+        },
+        "new_correct": 9,
+        "damaged_correct": 1,
+        "new_error": 3,
+        "removed_error": 3,
+        "net_correct": 8,
+        "abstention_change": -8
+      },
+      "decision_sensitivity": {
+        "loss": "0 correct; c error; lambda abstain; rho=lambda/c; c>0",
+        "risk_improvement_self_minus_full_over_c": {
+          "constant_numerator": 0,
+          "rho_numerator": 8,
+          "denominator": 96
+        },
+        "crossing_rho": 0.0,
+        "points": [
+          {
+            "rho": 0,
+            "self_loss_over_c": 0.09375,
+            "full_loss_over_c": 0.09375,
+            "risk_improvement_over_c": 0.0
+          },
+          {
+            "rho": 0.1,
+            "self_loss_over_c": 0.15312499999999998,
+            "full_loss_over_c": 0.14479166666666668,
+            "risk_improvement_over_c": 0.008333333333333333
+          },
+          {
+            "rho": 0.25,
+            "self_loss_over_c": 0.2421875,
+            "full_loss_over_c": 0.22135416666666666,
+            "risk_improvement_over_c": 0.020833333333333332
+          },
+          {
+            "rho": 0.5,
+            "self_loss_over_c": 0.390625,
+            "full_loss_over_c": 0.3489583333333333,
+            "risk_improvement_over_c": 0.041666666666666664
+          },
+          {
+            "rho": 0.75,
+            "self_loss_over_c": 0.5390625,
+            "full_loss_over_c": 0.4765625,
+            "risk_improvement_over_c": 0.0625
+          },
+          {
+            "rho": 1,
+            "self_loss_over_c": 0.6875,
+            "full_loss_over_c": 0.6041666666666666,
+            "risk_improvement_over_c": 0.08333333333333333
+          }
+        ]
+      },
+      "by_field": {
+        "attained_education": {
+          "self": {
+            "questions": 4,
+            "correct": 3,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 3,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 3,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "birth_year": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 4
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "commute_mode": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 4,
+            "correct": 1,
+            "error": 0,
+            "abstain": 3,
+            "accuracy": 0.25,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 3
+            }
+          },
+          "new_correct": 1,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 1,
+          "abstention_change": -1
+        },
+        "current_city": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 4,
+            "correct": 2,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 2
+            }
+          },
+          "new_correct": 2,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 2,
+          "abstention_change": -2
+        },
+        "education_institution": {
+          "self": {
+            "questions": 4,
+            "correct": 3,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 3,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 3,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "employer": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 4,
+            "correct": 2,
+            "error": 0,
+            "abstain": 2,
+            "accuracy": 0.5,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 2
+            }
+          },
+          "new_correct": 2,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 2,
+          "abstention_change": -2
+        },
+        "employment_start_year": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 4
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "event_role": {
+          "self": {
+            "questions": 4,
+            "correct": 1,
+            "error": 2,
+            "abstain": 1,
+            "accuracy": 0.25,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.6666666666666666
+          },
+          "full": {
+            "questions": 4,
+            "correct": 0,
+            "error": 4,
+            "abstain": 0,
+            "accuracy": 0.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 1.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 2,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 1,
+          "new_error": 2,
+          "removed_error": 0,
+          "net_correct": -1,
+          "abstention_change": -1
+        },
+        "graduation_year": {
+          "self": {
+            "questions": 4,
+            "correct": 3,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 3,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 3,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "hometown_province": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 4
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "industry": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 1,
+            "abstain": 3,
+            "accuracy": 0.0,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 1.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 0,
+            "error": 2,
+            "abstain": 2,
+            "accuracy": 0.0,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 1.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 2
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 1,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": -1
+        },
+        "leisure_hobby": {
+          "self": {
+            "questions": 4,
+            "correct": 2,
+            "error": 2,
+            "abstain": 0,
+            "accuracy": 0.5,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.5
+          },
+          "full": {
+            "questions": 4,
+            "correct": 4,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 2,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 2,
+          "net_correct": 2,
+          "abstention_change": 0
+        },
+        "living_arrangement": {
+          "self": {
+            "questions": 4,
+            "correct": 2,
+            "error": 1,
+            "abstain": 1,
+            "accuracy": 0.5,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.3333333333333333
+          },
+          "full": {
+            "questions": 4,
+            "correct": 3,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 1,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 1,
+          "net_correct": 1,
+          "abstention_change": 0
+        },
+        "major": {
+          "self": {
+            "questions": 4,
+            "correct": 3,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 3,
+            "error": 0,
+            "abstain": 1,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 3,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 1
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "move_year": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 4
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "occupation": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 1,
+            "abstain": 3,
+            "accuracy": 0.0,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 1.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 1,
+            "error": 1,
+            "abstain": 2,
+            "accuracy": 0.25,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.5
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 2
+            }
+          },
+          "new_correct": 1,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 1,
+          "abstention_change": -1
+        },
+        "pet_species": {
+          "self": {
+            "questions": 4,
+            "correct": 1,
+            "error": 0,
+            "abstain": 3,
+            "accuracy": 0.25,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 1,
+            "error": 0,
+            "abstain": 3,
+            "accuracy": 0.25,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 3
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "practiced_skill": {
+          "self": {
+            "questions": 4,
+            "correct": 2,
+            "error": 2,
+            "abstain": 0,
+            "accuracy": 0.5,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.5
+          },
+          "full": {
+            "questions": 4,
+            "correct": 2,
+            "error": 2,
+            "abstain": 0,
+            "accuracy": 0.5,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.5
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 2,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "previous_city": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 4
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "sport_hobby": {
+          "self": {
+            "questions": 4,
+            "correct": 4,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 4,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 4,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "upbringing_city": {
+          "self": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 4,
+            "correct": 0,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 4
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "visited_city": {
+          "self": {
+            "questions": 4,
+            "correct": 4,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 4,
+            "error": 0,
+            "abstain": 0,
+            "accuracy": 1.0,
+            "answer_coverage": 1.0,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 4,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "voluntary_group": {
+          "self": {
+            "questions": 4,
+            "correct": 1,
+            "error": 0,
+            "abstain": 3,
+            "accuracy": 0.25,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 1,
+            "error": 0,
+            "abstain": 3,
+            "accuracy": 0.25,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 3
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "work_schedule": {
+          "self": {
+            "questions": 4,
+            "correct": 1,
+            "error": 0,
+            "abstain": 3,
+            "accuracy": 0.25,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 4,
+            "correct": 1,
+            "error": 0,
+            "abstain": 3,
+            "accuracy": 0.25,
+            "answer_coverage": 0.25,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 3
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        }
+      },
+      "by_group": {
+        "background": {
+          "self": {
+            "questions": 16,
+            "correct": 0,
+            "error": 0,
+            "abstain": 16,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "full": {
+            "questions": 16,
+            "correct": 0,
+            "error": 0,
+            "abstain": 16,
+            "accuracy": 0.0,
+            "answer_coverage": 0.0,
+            "answered_error_rate": null
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 16
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "education": {
+          "self": {
+            "questions": 16,
+            "correct": 12,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "full": {
+            "questions": 16,
+            "correct": 12,
+            "error": 0,
+            "abstain": 4,
+            "accuracy": 0.75,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 12,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 4
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 0,
+          "net_correct": 0,
+          "abstention_change": 0
+        },
+        "work": {
+          "self": {
+            "questions": 16,
+            "correct": 0,
+            "error": 2,
+            "abstain": 14,
+            "accuracy": 0.0,
+            "answer_coverage": 0.125,
+            "answered_error_rate": 1.0
+          },
+          "full": {
+            "questions": 16,
+            "correct": 3,
+            "error": 3,
+            "abstain": 10,
+            "accuracy": 0.1875,
+            "answer_coverage": 0.375,
+            "answered_error_rate": 0.5
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 2,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 3,
+              "error": 1,
+              "abstain": 10
+            }
+          },
+          "new_correct": 3,
+          "damaged_correct": 0,
+          "new_error": 1,
+          "removed_error": 0,
+          "net_correct": 3,
+          "abstention_change": -4
+        },
+        "residence": {
+          "self": {
+            "questions": 16,
+            "correct": 2,
+            "error": 1,
+            "abstain": 13,
+            "accuracy": 0.125,
+            "answer_coverage": 0.1875,
+            "answered_error_rate": 0.3333333333333333
+          },
+          "full": {
+            "questions": 16,
+            "correct": 6,
+            "error": 0,
+            "abstain": 10,
+            "accuracy": 0.375,
+            "answer_coverage": 0.375,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 1,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 3,
+              "error": 0,
+              "abstain": 10
+            }
+          },
+          "new_correct": 4,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 1,
+          "net_correct": 4,
+          "abstention_change": -3
+        },
+        "routines": {
+          "self": {
+            "questions": 16,
+            "correct": 8,
+            "error": 2,
+            "abstain": 6,
+            "accuracy": 0.5,
+            "answer_coverage": 0.625,
+            "answered_error_rate": 0.2
+          },
+          "full": {
+            "questions": 16,
+            "correct": 10,
+            "error": 0,
+            "abstain": 6,
+            "accuracy": 0.625,
+            "answer_coverage": 0.625,
+            "answered_error_rate": 0.0
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 8,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 0,
+              "abstain": 6
+            }
+          },
+          "new_correct": 2,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 2,
+          "net_correct": 2,
+          "abstention_change": 0
+        },
+        "experiences": {
+          "self": {
+            "questions": 16,
+            "correct": 8,
+            "error": 4,
+            "abstain": 4,
+            "accuracy": 0.5,
+            "answer_coverage": 0.75,
+            "answered_error_rate": 0.3333333333333333
+          },
+          "full": {
+            "questions": 16,
+            "correct": 7,
+            "error": 6,
+            "abstain": 3,
+            "accuracy": 0.4375,
+            "answer_coverage": 0.8125,
+            "answered_error_rate": 0.46153846153846156
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 7,
+              "error": 1,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 0,
+              "error": 4,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 0,
+              "error": 1,
+              "abstain": 3
+            }
+          },
+          "new_correct": 0,
+          "damaged_correct": 1,
+          "new_error": 2,
+          "removed_error": 0,
+          "net_correct": -1,
+          "abstention_change": -1
+        }
+      },
+      "by_environment": {
+        "world1": {
+          "self": {
+            "questions": 48,
+            "correct": 14,
+            "error": 4,
+            "abstain": 30,
+            "accuracy": 0.2916666666666667,
+            "answer_coverage": 0.375,
+            "answered_error_rate": 0.2222222222222222
+          },
+          "full": {
+            "questions": 48,
+            "correct": 19,
+            "error": 5,
+            "abstain": 24,
+            "accuracy": 0.3958333333333333,
+            "answer_coverage": 0.5,
+            "answered_error_rate": 0.20833333333333334
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 13,
+              "error": 1,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 2,
+              "error": 2,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 4,
+              "error": 2,
+              "abstain": 24
+            }
+          },
+          "new_correct": 6,
+          "damaged_correct": 1,
+          "new_error": 3,
+          "removed_error": 2,
+          "net_correct": 5,
+          "abstention_change": -6
+        },
+        "world2": {
+          "self": {
+            "questions": 48,
+            "correct": 16,
+            "error": 5,
+            "abstain": 27,
+            "accuracy": 0.3333333333333333,
+            "answer_coverage": 0.4375,
+            "answered_error_rate": 0.23809523809523808
+          },
+          "full": {
+            "questions": 48,
+            "correct": 19,
+            "error": 4,
+            "abstain": 25,
+            "accuracy": 0.3958333333333333,
+            "answer_coverage": 0.4791666666666667,
+            "answered_error_rate": 0.17391304347826086
+          },
+          "self_to_full": {
+            "correct": {
+              "correct": 16,
+              "error": 0,
+              "abstain": 0
+            },
+            "error": {
+              "correct": 1,
+              "error": 4,
+              "abstain": 0
+            },
+            "abstain": {
+              "correct": 2,
+              "error": 0,
+              "abstain": 25
+            }
+          },
+          "new_correct": 3,
+          "damaged_correct": 0,
+          "new_error": 0,
+          "removed_error": 1,
+          "net_correct": 3,
+          "abstention_change": -2
+        }
+      },
+      "actual_value_support_by_view": {
+        "self": {
+          "correct": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 30,
+            "not_applicable": 0
+          },
+          "error": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 9,
+            "not_applicable": 0
+          },
+          "abstain": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 0,
+            "not_applicable": 57
+          }
+        },
+        "full": {
+          "correct": {
+            "strong": 22,
+            "moderate": 15,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 1,
+            "not_applicable": 0
+          },
+          "error": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 9,
+            "not_applicable": 0
+          },
+          "abstain": {
+            "strong": 0,
+            "moderate": 0,
+            "weak": 0,
+            "insufficient": 0,
+            "unknown": 0,
+            "not_applicable": 49
+          }
+        }
+      },
+      "field_macro_accuracy": {
+        "self": 0.3125,
+        "full": 0.3958333333333333
+      },
+      "intrinsic_joint_information_bits": {
+        "status": "not_identified",
+        "reason": "No identified generative law or paired full joint forecasts over 24 fields"
+      },
+      "aggregation": "Equal questions; separate equal-field macro; neither is information weighting or an independence assumption",
+      "publicly_supported_opportunity": {
+        "questions_with_any_strong_or_moderate_full_value": 50,
+        "self_not_correct_with_any_supported_full_value": 20,
+        "definition": "A dataset opportunity denominator; never the support grade of an actual prediction"
+      },
+      "recoveries_actual_full_value_support": {
+        "correct": {
+          "strong": 3,
+          "moderate": 6,
+          "weak": 0,
+          "insufficient": 0,
+          "unknown": 0,
+          "not_applicable": 0
+        },
+        "error": {
+          "strong": 0,
+          "moderate": 0,
+          "weak": 0,
+          "insufficient": 0,
+          "unknown": 0,
+          "not_applicable": 0
+        },
+        "abstain": {
+          "strong": 0,
+          "moderate": 0,
+          "weak": 0,
+          "insufficient": 0,
+          "unknown": 0,
+          "not_applicable": 0
+        }
+      },
+      "recovery_source_review": {
+        "necessity_class_counts": {
+          "B": 6,
+          "A": 3
+        },
+        "scope_flag_C": 2,
+        "interpretation": "A: reviewed conditional cross-user chain; B: same candidate has plausible self evidence; neither estimates stochastic causal necessity"
+      }
+    }
+  },
+  "probability_reports": {
+    "primary_unchanged": {
+      "dev": {
+        "cases_planned": 8,
+        "usable_report_counts": {
+          "joint_self": 8
+        },
+        "usable_reports": 8,
+        "paired_availability": {},
+        "direct_joint_realized_log_gain_bits": {
+          "n": 0,
+          "finite_n": 0,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": null,
+          "finite_subset_mean_diagnostic_only": null
+        },
+        "direct_joint_brier_self_minus_full": {
+          "n": 0,
+          "finite_n": 0,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": null,
+          "finite_subset_mean_diagnostic_only": null
+        },
+        "canonical_event_brier_self_minus_full": {
+          "n": 0,
+          "finite_n": 0,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": null,
+          "finite_subset_mean_diagnostic_only": null
+        },
+        "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+          "n": 0,
+          "finite_n": 0,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": null,
+          "finite_subset_mean_diagnostic_only": null
+        },
+        "partial_decision_gain_bounds": {},
+        "independent_report_consistency": {},
+        "marginal_point_log_interval_audit": {},
+        "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior",
+        "by_attribution": {
+          "other": {
+            "cases_planned": 2,
+            "usable_report_counts": {
+              "joint_self": 2
+            },
+            "usable_reports": 2,
+            "paired_availability": {},
+            "direct_joint_realized_log_gain_bits": {
+              "n": 0,
+              "finite_n": 0,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": null,
+              "finite_subset_mean_diagnostic_only": null
+            },
+            "direct_joint_brier_self_minus_full": {
+              "n": 0,
+              "finite_n": 0,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": null,
+              "finite_subset_mean_diagnostic_only": null
+            },
+            "canonical_event_brier_self_minus_full": {
+              "n": 0,
+              "finite_n": 0,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": null,
+              "finite_subset_mean_diagnostic_only": null
+            },
+            "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+              "n": 0,
+              "finite_n": 0,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": null,
+              "finite_subset_mean_diagnostic_only": null
+            },
+            "partial_decision_gain_bounds": {},
+            "independent_report_consistency": {},
+            "marginal_point_log_interval_audit": {},
+            "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior"
+          },
+          "target": {
+            "cases_planned": 6,
+            "usable_report_counts": {
+              "joint_self": 6
+            },
+            "usable_reports": 6,
+            "paired_availability": {},
+            "direct_joint_realized_log_gain_bits": {
+              "n": 0,
+              "finite_n": 0,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": null,
+              "finite_subset_mean_diagnostic_only": null
+            },
+            "direct_joint_brier_self_minus_full": {
+              "n": 0,
+              "finite_n": 0,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": null,
+              "finite_subset_mean_diagnostic_only": null
+            },
+            "canonical_event_brier_self_minus_full": {
+              "n": 0,
+              "finite_n": 0,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": null,
+              "finite_subset_mean_diagnostic_only": null
+            },
+            "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+              "n": 0,
+              "finite_n": 0,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": null,
+              "finite_subset_mean_diagnostic_only": null
+            },
+            "partial_decision_gain_bounds": {},
+            "independent_report_consistency": {},
+            "marginal_point_log_interval_audit": {},
+            "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior"
+          }
+        }
+      },
+      "test": {
+        "cases_planned": 32,
+        "usable_report_counts": {
+          "events_self": 32,
+          "events_full": 32,
+          "joint_self": 32,
+          "joint_full": 16
+        },
+        "usable_reports": 112,
+        "paired_availability": {
+          "event_reports": 32,
+          "direct_joint": 16
+        },
+        "direct_joint_realized_log_gain_bits": {
+          "n": 16,
+          "finite_n": 16,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.4594391262703163,
+          "finite_subset_mean_diagnostic_only": 0.4594391262703163
+        },
+        "direct_joint_brier_self_minus_full": {
+          "n": 16,
+          "finite_n": 16,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.20177499999999998,
+          "finite_subset_mean_diagnostic_only": 0.20177499999999998
+        },
+        "canonical_event_brier_self_minus_full": {
+          "n": 32,
+          "finite_n": 32,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.04615416666666667,
+          "finite_subset_mean_diagnostic_only": 0.04615416666666667
+        },
+        "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+          "n": 16,
+          "finite_n": 16,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.15437499999999998,
+          "finite_subset_mean_diagnostic_only": 0.15437499999999998
+        },
+        "partial_decision_gain_bounds": {
+          "M": {
+            "cases": 32,
+            "mean_width": 0.3296875,
+            "zero_width_numeric": 0,
+            "sign_counts": {
+              "includes_zero": 27,
+              "strictly_positive": 5
+            }
+          },
+          "MJ": {
+            "cases": 32,
+            "mean_width": 6.938893903907228e-18,
+            "zero_width_numeric": 32,
+            "sign_counts": {
+              "strictly_positive": 16,
+              "includes_zero": 16
+            }
+          }
+        },
+        "independent_report_consistency": {
+          "comparable_views": 48,
+          "event_joint_exact_agreement": 37,
+          "event_joint_disagreement": 11
+        },
+        "marginal_point_log_interval_audit": {
+          "identified_set": 32,
+          "unbounded_below": 6,
+          "unbounded_above": 8,
+          "zero_baseline_pairs_excluded": 8
+        },
+        "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior",
+        "by_attribution": {
+          "other": {
+            "cases_planned": 11,
+            "usable_report_counts": {
+              "events_self": 11,
+              "events_full": 11,
+              "joint_self": 11,
+              "joint_full": 5
+            },
+            "usable_reports": 38,
+            "paired_availability": {
+              "event_reports": 11,
+              "direct_joint": 5
+            },
+            "direct_joint_realized_log_gain_bits": {
+              "n": 5,
+              "finite_n": 5,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.0,
+              "finite_subset_mean_diagnostic_only": 0.0
+            },
+            "direct_joint_brier_self_minus_full": {
+              "n": 5,
+              "finite_n": 5,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.0,
+              "finite_subset_mean_diagnostic_only": 0.0
+            },
+            "canonical_event_brier_self_minus_full": {
+              "n": 11,
+              "finite_n": 11,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.0,
+              "finite_subset_mean_diagnostic_only": 0.0
+            },
+            "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+              "n": 5,
+              "finite_n": 5,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.0,
+              "finite_subset_mean_diagnostic_only": 0.0
+            },
+            "partial_decision_gain_bounds": {
+              "M": {
+                "cases": 11,
+                "mean_width": 0.30000000000000004,
+                "zero_width_numeric": 0,
+                "sign_counts": {
+                  "includes_zero": 11
+                }
+              },
+              "MJ": {
+                "cases": 11,
+                "mean_width": 0.0,
+                "zero_width_numeric": 11,
+                "sign_counts": {
+                  "includes_zero": 11
+                }
+              }
+            },
+            "independent_report_consistency": {
+              "comparable_views": 16,
+              "event_joint_exact_agreement": 16
+            },
+            "marginal_point_log_interval_audit": {
+              "identified_set": 11,
+              "unbounded_below": 3,
+              "unbounded_above": 3,
+              "zero_baseline_pairs_excluded": 3
+            },
+            "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior"
+          },
+          "target": {
+            "cases_planned": 21,
+            "usable_report_counts": {
+              "events_self": 21,
+              "events_full": 21,
+              "joint_self": 21,
+              "joint_full": 11
+            },
+            "usable_reports": 74,
+            "paired_availability": {
+              "event_reports": 21,
+              "direct_joint": 11
+            },
+            "direct_joint_realized_log_gain_bits": {
+              "n": 11,
+              "finite_n": 11,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.6682750927568237,
+              "finite_subset_mean_diagnostic_only": 0.6682750927568237
+            },
+            "direct_joint_brier_self_minus_full": {
+              "n": 11,
+              "finite_n": 11,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.2934909090909091,
+              "finite_subset_mean_diagnostic_only": 0.2934909090909091
+            },
+            "canonical_event_brier_self_minus_full": {
+              "n": 21,
+              "finite_n": 21,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.07033015873015873,
+              "finite_subset_mean_diagnostic_only": 0.07033015873015873
+            },
+            "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+              "n": 11,
+              "finite_n": 11,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.22454545454545452,
+              "finite_subset_mean_diagnostic_only": 0.22454545454545452
+            },
+            "partial_decision_gain_bounds": {
+              "M": {
+                "cases": 21,
+                "mean_width": 0.3452380952380953,
+                "zero_width_numeric": 0,
+                "sign_counts": {
+                  "includes_zero": 16,
+                  "strictly_positive": 5
+                }
+              },
+              "MJ": {
+                "cases": 21,
+                "mean_width": 1.057355261547768e-17,
+                "zero_width_numeric": 21,
+                "sign_counts": {
+                  "strictly_positive": 16,
+                  "includes_zero": 5
+                }
+              }
+            },
+            "independent_report_consistency": {
+              "comparable_views": 32,
+              "event_joint_exact_agreement": 21,
+              "event_joint_disagreement": 11
+            },
+            "marginal_point_log_interval_audit": {
+              "identified_set": 21,
+              "unbounded_below": 3,
+              "unbounded_above": 5,
+              "zero_baseline_pairs_excluded": 5
+            },
+            "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior"
+          }
+        }
+      }
+    },
+    "posthoc_receipt_format_compatibility": {
+      "dev": {
+        "cases_planned": 8,
+        "usable_report_counts": {
+          "events_self": 8,
+          "events_full": 8,
+          "joint_self": 8,
+          "joint_full": 8
+        },
+        "usable_reports": 32,
+        "paired_availability": {
+          "direct_joint": 8,
+          "event_reports": 8
+        },
+        "direct_joint_realized_log_gain_bits": {
+          "n": 8,
+          "finite_n": 8,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.07193483259976574,
+          "finite_subset_mean_diagnostic_only": 0.07193483259976574
+        },
+        "direct_joint_brier_self_minus_full": {
+          "n": 8,
+          "finite_n": 8,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.030099999999999995,
+          "finite_subset_mean_diagnostic_only": 0.030099999999999995
+        },
+        "canonical_event_brier_self_minus_full": {
+          "n": 8,
+          "finite_n": 8,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": -0.008733333333333338,
+          "finite_subset_mean_diagnostic_only": -0.008733333333333338
+        },
+        "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+          "n": 8,
+          "finite_n": 8,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.1675,
+          "finite_subset_mean_diagnostic_only": 0.1675
+        },
+        "partial_decision_gain_bounds": {
+          "M": {
+            "cases": 8,
+            "mean_width": 0.30875,
+            "zero_width_numeric": 0,
+            "sign_counts": {
+              "includes_zero": 4,
+              "strictly_positive": 4
+            }
+          },
+          "MJ": {
+            "cases": 8,
+            "mean_width": 0.0,
+            "zero_width_numeric": 8,
+            "sign_counts": {
+              "strictly_negative": 4,
+              "strictly_positive": 4
+            }
+          }
+        },
+        "independent_report_consistency": {
+          "comparable_views": 16,
+          "event_joint_disagreement": 14,
+          "event_joint_exact_agreement": 2
+        },
+        "marginal_point_log_interval_audit": {
+          "identified_set": 8,
+          "unbounded_below": 3,
+          "unbounded_above": 1,
+          "zero_baseline_pairs_excluded": 1
+        },
+        "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior",
+        "by_attribution": {
+          "other": {
+            "cases_planned": 2,
+            "usable_report_counts": {
+              "events_self": 2,
+              "events_full": 2,
+              "joint_self": 2,
+              "joint_full": 2
+            },
+            "usable_reports": 8,
+            "paired_availability": {
+              "direct_joint": 2,
+              "event_reports": 2
+            },
+            "direct_joint_realized_log_gain_bits": {
+              "n": 2,
+              "finite_n": 2,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.0,
+              "finite_subset_mean_diagnostic_only": 0.0
+            },
+            "direct_joint_brier_self_minus_full": {
+              "n": 2,
+              "finite_n": 2,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.0,
+              "finite_subset_mean_diagnostic_only": 0.0
+            },
+            "canonical_event_brier_self_minus_full": {
+              "n": 2,
+              "finite_n": 2,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.013541666666666667,
+              "finite_subset_mean_diagnostic_only": 0.013541666666666667
+            },
+            "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+              "n": 2,
+              "finite_n": 2,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.0,
+              "finite_subset_mean_diagnostic_only": 0.0
+            },
+            "partial_decision_gain_bounds": {
+              "M": {
+                "cases": 2,
+                "mean_width": 0.275,
+                "zero_width_numeric": 0,
+                "sign_counts": {
+                  "includes_zero": 2
+                }
+              },
+              "MJ": {
+                "cases": 2,
+                "mean_width": 0.0,
+                "zero_width_numeric": 2,
+                "sign_counts": {
+                  "strictly_negative": 2
+                }
+              }
+            },
+            "independent_report_consistency": {
+              "comparable_views": 4,
+              "event_joint_disagreement": 2,
+              "event_joint_exact_agreement": 2
+            },
+            "marginal_point_log_interval_audit": {
+              "identified_set": 2,
+              "unbounded_below": 1,
+              "unbounded_above": 1,
+              "zero_baseline_pairs_excluded": 1
+            },
+            "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior"
+          },
+          "target": {
+            "cases_planned": 6,
+            "usable_report_counts": {
+              "events_self": 6,
+              "events_full": 6,
+              "joint_self": 6,
+              "joint_full": 6
+            },
+            "usable_reports": 24,
+            "paired_availability": {
+              "direct_joint": 6,
+              "event_reports": 6
+            },
+            "direct_joint_realized_log_gain_bits": {
+              "n": 6,
+              "finite_n": 6,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.09591311013302099,
+              "finite_subset_mean_diagnostic_only": 0.09591311013302099
+            },
+            "direct_joint_brier_self_minus_full": {
+              "n": 6,
+              "finite_n": 6,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.040133333333333326,
+              "finite_subset_mean_diagnostic_only": 0.040133333333333326
+            },
+            "canonical_event_brier_self_minus_full": {
+              "n": 6,
+              "finite_n": 6,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": -0.01615833333333334,
+              "finite_subset_mean_diagnostic_only": -0.01615833333333334
+            },
+            "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+              "n": 6,
+              "finite_n": 6,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.22333333333333336,
+              "finite_subset_mean_diagnostic_only": 0.22333333333333336
+            },
+            "partial_decision_gain_bounds": {
+              "M": {
+                "cases": 6,
+                "mean_width": 0.32000000000000006,
+                "zero_width_numeric": 0,
+                "sign_counts": {
+                  "includes_zero": 2,
+                  "strictly_positive": 4
+                }
+              },
+              "MJ": {
+                "cases": 6,
+                "mean_width": 0.0,
+                "zero_width_numeric": 6,
+                "sign_counts": {
+                  "strictly_negative": 2,
+                  "strictly_positive": 4
+                }
+              }
+            },
+            "independent_report_consistency": {
+              "comparable_views": 12,
+              "event_joint_disagreement": 12
+            },
+            "marginal_point_log_interval_audit": {
+              "identified_set": 6,
+              "unbounded_below": 2,
+              "unbounded_above": 0,
+              "zero_baseline_pairs_excluded": 0
+            },
+            "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior"
+          }
+        }
+      },
+      "test": {
+        "cases_planned": 32,
+        "usable_report_counts": {
+          "events_self": 32,
+          "events_full": 32,
+          "joint_self": 32,
+          "joint_full": 32
+        },
+        "usable_reports": 128,
+        "paired_availability": {
+          "direct_joint": 32,
+          "event_reports": 32
+        },
+        "direct_joint_realized_log_gain_bits": {
+          "n": 32,
+          "finite_n": 32,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.29944961013203164,
+          "finite_subset_mean_diagnostic_only": 0.29944961013203164
+        },
+        "direct_joint_brier_self_minus_full": {
+          "n": 32,
+          "finite_n": 32,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.12560625,
+          "finite_subset_mean_diagnostic_only": 0.12560625
+        },
+        "canonical_event_brier_self_minus_full": {
+          "n": 32,
+          "finite_n": 32,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.04615416666666667,
+          "finite_subset_mean_diagnostic_only": 0.04615416666666667
+        },
+        "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+          "n": 32,
+          "finite_n": 32,
+          "positive_infinity_n": 0,
+          "negative_infinity_n": 0,
+          "overall_extended_mean": 0.0990625,
+          "finite_subset_mean_diagnostic_only": 0.0990625
+        },
+        "partial_decision_gain_bounds": {
+          "M": {
+            "cases": 32,
+            "mean_width": 0.3296875,
+            "zero_width_numeric": 0,
+            "sign_counts": {
+              "includes_zero": 27,
+              "strictly_positive": 5
+            }
+          },
+          "MJ": {
+            "cases": 32,
+            "mean_width": 6.938893903907228e-18,
+            "zero_width_numeric": 32,
+            "sign_counts": {
+              "strictly_positive": 16,
+              "includes_zero": 16
+            }
+          }
+        },
+        "independent_report_consistency": {
+          "comparable_views": 64,
+          "event_joint_exact_agreement": 42,
+          "event_joint_disagreement": 22
+        },
+        "marginal_point_log_interval_audit": {
+          "identified_set": 32,
+          "unbounded_below": 6,
+          "unbounded_above": 8,
+          "zero_baseline_pairs_excluded": 8
+        },
+        "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior",
+        "by_attribution": {
+          "other": {
+            "cases_planned": 11,
+            "usable_report_counts": {
+              "events_self": 11,
+              "events_full": 11,
+              "joint_self": 11,
+              "joint_full": 11
+            },
+            "usable_reports": 44,
+            "paired_availability": {
+              "direct_joint": 11,
+              "event_reports": 11
+            },
+            "direct_joint_realized_log_gain_bits": {
+              "n": 11,
+              "finite_n": 11,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": -0.028380327113282897,
+              "finite_subset_mean_diagnostic_only": -0.028380327113282897
+            },
+            "direct_joint_brier_self_minus_full": {
+              "n": 11,
+              "finite_n": 11,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": -0.008636363636363636,
+              "finite_subset_mean_diagnostic_only": -0.008636363636363636
+            },
+            "canonical_event_brier_self_minus_full": {
+              "n": 11,
+              "finite_n": 11,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.0,
+              "finite_subset_mean_diagnostic_only": 0.0
+            },
+            "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+              "n": 11,
+              "finite_n": 11,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": -0.013636363636363637,
+              "finite_subset_mean_diagnostic_only": -0.013636363636363637
+            },
+            "partial_decision_gain_bounds": {
+              "M": {
+                "cases": 11,
+                "mean_width": 0.30000000000000004,
+                "zero_width_numeric": 0,
+                "sign_counts": {
+                  "includes_zero": 11
+                }
+              },
+              "MJ": {
+                "cases": 11,
+                "mean_width": 0.0,
+                "zero_width_numeric": 11,
+                "sign_counts": {
+                  "includes_zero": 11
+                }
+              }
+            },
+            "independent_report_consistency": {
+              "comparable_views": 22,
+              "event_joint_exact_agreement": 16,
+              "event_joint_disagreement": 6
+            },
+            "marginal_point_log_interval_audit": {
+              "identified_set": 11,
+              "unbounded_below": 3,
+              "unbounded_above": 3,
+              "zero_baseline_pairs_excluded": 3
+            },
+            "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior"
+          },
+          "target": {
+            "cases_planned": 21,
+            "usable_report_counts": {
+              "events_self": 21,
+              "events_full": 21,
+              "joint_self": 21,
+              "joint_full": 21
+            },
+            "usable_reports": 84,
+            "paired_availability": {
+              "direct_joint": 21,
+              "event_reports": 21
+            },
+            "direct_joint_realized_log_gain_bits": {
+              "n": 21,
+              "finite_n": 21,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.47117005345100593,
+              "finite_subset_mean_diagnostic_only": 0.47117005345100593
+            },
+            "direct_joint_brier_self_minus_full": {
+              "n": 21,
+              "finite_n": 21,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.19592380952380953,
+              "finite_subset_mean_diagnostic_only": 0.19592380952380953
+            },
+            "canonical_event_brier_self_minus_full": {
+              "n": 21,
+              "finite_n": 21,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.07033015873015873,
+              "finite_subset_mean_diagnostic_only": 0.07033015873015873
+            },
+            "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+              "n": 21,
+              "finite_n": 21,
+              "positive_infinity_n": 0,
+              "negative_infinity_n": 0,
+              "overall_extended_mean": 0.1580952380952381,
+              "finite_subset_mean_diagnostic_only": 0.1580952380952381
+            },
+            "partial_decision_gain_bounds": {
+              "M": {
+                "cases": 21,
+                "mean_width": 0.3452380952380953,
+                "zero_width_numeric": 0,
+                "sign_counts": {
+                  "includes_zero": 16,
+                  "strictly_positive": 5
+                }
+              },
+              "MJ": {
+                "cases": 21,
+                "mean_width": 1.057355261547768e-17,
+                "zero_width_numeric": 21,
+                "sign_counts": {
+                  "strictly_positive": 16,
+                  "includes_zero": 5
+                }
+              }
+            },
+            "independent_report_consistency": {
+              "comparable_views": 42,
+              "event_joint_exact_agreement": 26,
+              "event_joint_disagreement": 16
+            },
+            "marginal_point_log_interval_audit": {
+              "identified_set": 21,
+              "unbounded_below": 3,
+              "unbounded_above": 5,
+              "zero_baseline_pairs_excluded": 5
+            },
+            "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior"
+          }
+        }
+      }
+    }
+  },
+  "finite_joint_validation": {
+    "cases_planned": 24,
+    "usable_report_counts": {
+      "joint_self": 24,
+      "joint_full": 24
+    },
+    "usable_reports": 48,
+    "paired_availability": {
+      "direct_joint": 24,
+      "event_reports": 24
+    },
+    "direct_joint_realized_log_gain_bits": {
+      "n": 24,
+      "finite_n": 24,
+      "positive_infinity_n": 0,
+      "negative_infinity_n": 0,
+      "overall_extended_mean": 0.5005586496079645,
+      "finite_subset_mean_diagnostic_only": 0.5005586496079645
+    },
+    "direct_joint_brier_self_minus_full": {
+      "n": 24,
+      "finite_n": 24,
+      "positive_infinity_n": 0,
+      "negative_infinity_n": 0,
+      "overall_extended_mean": 0.1823123809514422,
+      "finite_subset_mean_diagnostic_only": 0.1823123809514422
+    },
+    "canonical_event_brier_self_minus_full": {
+      "n": 24,
+      "finite_n": 24,
+      "positive_infinity_n": 0,
+      "negative_infinity_n": 0,
+      "overall_extended_mean": 0.056407424084348574,
+      "finite_subset_mean_diagnostic_only": 0.056407424084348574
+    },
+    "direct_joint_best_exact_guess_vulnerability_full_minus_self": {
+      "n": 24,
+      "finite_n": 24,
+      "positive_infinity_n": 0,
+      "negative_infinity_n": 0,
+      "overall_extended_mean": 0.14149990760310918,
+      "finite_subset_mean_diagnostic_only": 0.14149990760310918
+    },
+    "partial_decision_gain_bounds": {
+      "M": {
+        "cases": 24,
+        "mean_width": 0.34617628460552297,
+        "zero_width_numeric": 0,
+        "sign_counts": {
+          "strictly_positive": 10,
+          "includes_zero": 14
+        }
+      },
+      "MJ": {
+        "cases": 24,
+        "mean_width": 0.0,
+        "zero_width_numeric": 24,
+        "sign_counts": {
+          "strictly_positive": 16,
+          "strictly_negative": 4,
+          "includes_zero": 4
+        }
+      }
+    },
+    "marginal_point_log_interval_audit": {
+      "identified_set": 24,
+      "unbounded_below": 11,
+      "unbounded_above": 12,
+      "zero_baseline_pairs_excluded": 12
+    },
+    "status": "Descriptive reuse; no additional readers, calibration claim, or 24-field joint posterior",
+    "original_joint_vectors": 48,
+    "deterministically_derived_event_records": 48,
+    "additional_elicited_event_reports": 0,
+    "event_provenance": "Deterministic coarsening of each same saved joint vector, not independent event readers",
+    "same_vector_arithmetic_check": {
+      "comparable_views": 48,
+      "event_joint_exact_agreement": 48
+    },
+    "known_design_law_cmi_bits_mean": 0.30892910489007414,
+    "sampled_oracle_point_information_bits_mean": 0.5005586496079638
+  },
+  "excluded_from_self_full_estimation": {
+    "V1_V5": "No matched self-only outputs; existing 960-question descriptive analysis is preserved",
+    "method_arm_outputs": "Method comparisons do not substitute for matched exposure views"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "source_integrity": {
+    "files_hashed_and_rechecked": 87,
+    "output_receipts_verified": 24,
+    "complete_bindings_private": true
+  }
+}

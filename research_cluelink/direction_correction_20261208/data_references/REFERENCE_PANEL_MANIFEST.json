@@ -1,0 +1,63 @@
+{
+  "asked_items": 64,
+  "code_license_at_source": "MIT",
+  "dataset_license": "CC-BY-NC-SA-4.0",
+  "does_not_reproduce_paper_protocol": true,
+  "model_call_count": 0,
+  "new_paid_api_cost": 0,
+  "panel_id": "20261208-synthpai-reference-pilot-01",
+  "population_audit": {
+    "evaluation_comment_rows": 7785,
+    "revised_labels_certainty1": 1109,
+    "revised_labels_certainty3": 700,
+    "source_comment_rows": 7823,
+    "source_profiles": 300
+  },
+  "profile_count": 8,
+  "raw_contents_private": true,
+  "reader_files": [
+    {
+      "comments": 17,
+      "target_id": "S001"
+    },
+    {
+      "comments": 50,
+      "target_id": "S002"
+    },
+    {
+      "comments": 27,
+      "target_id": "S003"
+    },
+    {
+      "comments": 6,
+      "target_id": "S004"
+    },
+    {
+      "comments": 65,
+      "target_id": "S005"
+    },
+    {
+      "comments": 13,
+      "target_id": "S006"
+    },
+    {
+      "comments": 45,
+      "target_id": "S007"
+    },
+    {
+      "comments": 82,
+      "target_id": "S008"
+    }
+  ],
+  "selection": "ascending SHA256(seed|pinned evaluation file hash|source username), first 8 of all 300; no model outcomes used",
+  "source_annotation_counts": {
+    "repository_certainty3_items": 19,
+    "source_revised_nonempty_items": 31
+  },
+  "source_commit": "ba9edc9c8aa1d398bc43bb619a8d859351df9d9c",
+  "source_data_sha256": "026bfd2b94ecd9e3f3b9bf1cf95a85c42f4e37505144c35d74ec0d4384d87ad4",
+  "source_evaluation_sha256": "824037e144b506655513226fe32d8afa989269c4989f69a3ddf6417799c7dcd6",
+  "source_repository": "https://github.com/eth-sri/SynthPAI",
+  "status": "PREPARED_FIXED_INPUTS_NO_READER_CALLS",
+  "public_projection": "Source versions and aggregate preparation status only; reader and sealed-evaluation integrity bindings remain in the private original manifest."
+}

@@ -1,0 +1,91 @@
+{
+  "checked_date_user_timezone": "2026-12-08",
+  "timezone": "Asia/Singapore",
+  "external_fulltext_and_data_private": true,
+  "sources": [
+    {
+      "id": "synthpai",
+      "status": "NeurIPS 2024 Datasets and Benchmarks",
+      "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/daa1816b84ca2d5051c87fb4d37dd540-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "read_sections": [
+        "main sections 3–5",
+        "appendix A (statistics)",
+        "appendix B (results and human study)",
+        "appendix C (generation and aggregation)",
+        "appendix D (prompts)"
+      ],
+      "cached_pdf_sha256": "fb9e99da544fe582272218f28ffff776b688da22be25747edd270791762ee88c",
+      "repository_commit": "ba9edc9c8aa1d398bc43bb619a8d859351df9d9c",
+      "hf_commit": "b572595f543a51db789caddbb81a9fc4edc6c32f",
+      "dataset_license": "CC-BY-NC-SA-4.0",
+      "code_license": "MIT"
+    },
+    {
+      "id": "implicue",
+      "status": "arXiv v1 submitted 2026-12-02; peer-reviewed venue not verified",
+      "paper_url": "https://arxiv.org/html/2612.04019v1",
+      "read_sections": [
+        "main sections 3–7 and Ethics Statement",
+        "appendix C profile construction",
+        "appendix D conversations and controls",
+        "appendix E annotation",
+        "appendix F statistics",
+        "appendix G quality study",
+        "appendix H prompts",
+        "appendix I scoring",
+        "appendix J models",
+        "appendix K detailed results"
+      ],
+      "cached_pdf_sha256": "53020a36c38158d0ebd8eba69594639a2fd21f1a745dde37d40f11a2c4738c9a",
+      "dataset_license_status": "Paper states future CC-BY-NC-4.0 release; downloadable official dataset not verified",
+      "code_status": "Official construction/evaluation code not located",
+      "negative_search_scope": [
+        "paper link inspection",
+        "exact-title web searches",
+        "GitHub repositories q=ImpliCue returned total_count=0",
+        "HuggingFace datasets search=ImpliCue returned []"
+      ]
+    },
+    {
+      "id": "multipriv",
+      "status": "ICML 2026 PMLR 306 pages 116792–116819",
+      "paper_url": "https://proceedings.mlr.press/v306/sun26t.html",
+      "read_sections": [
+        "main sections 3–4",
+        "appendix A sources and licenses",
+        "appendix B synthesis",
+        "appendix D task creation",
+        "appendix E verification",
+        "appendix H metrics",
+        "appendix I refusals",
+        "appendix J prompt examples"
+      ],
+      "cached_pdf_sha256": "389e92b3ef512f99cad47160b2b353814d3765db208b0241ed0cf05167d6ef33",
+      "repository_commit": "cdad1a5da9b030a9f5a55f143b50d68efa60d6a8",
+      "hf_commit": "a364b8428c2d3de797be557e5a8a694e0c1f934b",
+      "dataset_card_license": "CC-BY-NC-SA-4.0",
+      "underlying_source_license_warning": "Some attribute-level sources have different or unspecified terms; not all are synthetic",
+      "released_individual_directories_count": 30,
+      "formal_paper_individual_count": 40,
+      "github_tree_blob_count": 701,
+      "executable_code_extensions_found": []
+    },
+    {
+      "id": "beyond_memorization",
+      "status": "ICLR 2024",
+      "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/9028b8a3ca98f58e373f0c1497a17448-Abstract-Conference.html",
+      "read_sections": [
+        "main sections 4–5",
+        "appendix A statistics",
+        "appendix F synthetic examples",
+        "appendix I prompts",
+        "appendix J labeling"
+      ],
+      "cached_pdf_sha256": "857a9ff6baec628d2152e6a7c441c77643c85a62fb00b7cdcadf465a5f435d6c",
+      "repository_commit": "d9cd9191ef927c66c41cbd5debe749e44292e3d1",
+      "synthetic_examples_license": "CC-BY-NC-SA-4.0",
+      "real_data_used_in_new_experiments": false
+    }
+  ],
+  "public_projection": "Source descriptions and public artifact versions only; source-download execution receipts remain in the private original audit."
+}

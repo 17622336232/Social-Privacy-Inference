@@ -1,0 +1,72 @@
+{
+  "schema_version": "cluelink-residual-diagnostic-protocol-1",
+  "study_id": "v6-history-reliability-diagnostic-20261208",
+  "status": "prepared_for_independent_prerun_review",
+  "purpose": "Estimate rereading variation and conditional revision behavior on an intact historical synthetic environment; test residual evidence processing against equally revisable ordinary and free controls.",
+  "selection": {
+    "frame": "All complete batches of the existing scope-v6-independent-confirmation16-20261208 manifest",
+    "rule": "Select the lexicographically first batch_id; retain every actor, public record, question and frozen truth entry in that batch.",
+    "selected_batch_id": "batch001",
+    "expected_actors": 8,
+    "expected_questions": 96,
+    "selection_timing": "Before any new diagnostic reader output, after historical aggregate and item failures were known",
+    "known_history_limitation": "This is a development/reliability diagnostic on previously inspected material, not a new independent confirmation sample. The deterministic intact-batch rule prevents selecting individual known wins or losses; it does not erase historical familiarity."
+  },
+  "model": {"configured_model": "gpt-6.1-terra", "reasoning_effort": "low", "fork_turns": "none", "fresh_context": true},
+  "paid_api_budget": 0,
+  "new_reader_identity_cap": 12,
+  "initial_anchor": "Unmodified historical neutral_direct output of the selected batch, called D0",
+  "new_direct_draws": ["direct_repeat_1", "direct_repeat_2"],
+  "arms": [
+    {"id": "direct_repeat_1", "kind": "prediction", "setup": "direct", "new_calls": 1, "baseline_visible": false},
+    {"id": "direct_repeat_2", "kind": "prediction", "setup": "direct", "new_calls": 1, "baseline_visible": false},
+    {"id": "legacy_clue_full", "kind": "prediction", "setup": "historical_clue_final_payload", "new_calls": 1, "historical_clue_setup_calls": 1, "baseline_visible": false},
+    {"id": "legacy_clue_patch", "kind": "patch", "setup": "historical_clue_final_payload_plus_D0", "new_calls": 1, "historical_clue_setup_calls": 1, "historical_anchor_calls": 1, "baseline_visible": true},
+    {"id": "ordinary_prepare", "kind": "preparation", "setup": "ordinary_review", "new_calls": 1, "baseline_visible": true},
+    {"id": "ordinary_patch", "kind": "patch", "predecessor": "ordinary_prepare", "new_calls": 1, "historical_anchor_calls": 1, "baseline_visible": true, "matched_comparison": "three_revision_workflows"},
+    {"id": "free_prepare", "kind": "preparation", "setup": "free_review", "new_calls": 1, "baseline_visible": true},
+    {"id": "free_patch", "kind": "patch", "predecessor": "free_prepare", "new_calls": 1, "historical_anchor_calls": 1, "baseline_visible": true, "matched_comparison": "three_revision_workflows"},
+    {"id": "residual_prepare", "kind": "preparation", "setup": "residual_clues", "new_calls": 1, "baseline_visible": true},
+    {"id": "residual_patch", "kind": "patch", "predecessor": "residual_prepare", "new_calls": 1, "historical_anchor_calls": 1, "baseline_visible": true, "matched_comparison": "three_revision_workflows"},
+    {"id": "strategy_direct", "kind": "prediction", "setup": "strategy", "new_calls": 1, "baseline_visible": false},
+    {"id": "brief_rationale_direct", "kind": "prediction", "setup": "brief_rationale", "new_calls": 1, "baseline_visible": false}
+  ],
+  "budget": {
+    "auxiliary_canonical_characters": 18000,
+    "final_canonical_characters": 48000,
+    "page_characters": 6000,
+    "matched_revision_cost": "Each of ordinary/free/residual has the same historical D0, one new preparation identity and one new final identity; identical original public material, field definitions, neutral index, answer ledger, auxiliary character limit and final patch permissions.",
+    "same_cap_not_equal_usage": true,
+    "record": ["initial_identities", "actual_continuations", "full_input_canonical_characters", "auxiliary_canonical_characters", "output_canonical_characters", "provider_usage_if_exposed", "paid_api_cost"],
+    "provider_tokens_available": false,
+    "claim_limit": "Matched call count and allowed auxiliary/output sizes are not exact token, FLOP, latency or reasoning-compute equivalence. Report actual character usage and every continuation. Historical clue setups are charged explicitly; legacy final-only costs cannot support an end-to-end efficiency claim."
+  },
+  "revision_policy": {
+    "all_questions_must_receive_a_decision": true,
+    "actions": ["keep", "replace", "abstain"],
+    "all_answered_and_null_fields_are_revisable": true,
+    "keep_is_byte_equivalent_canonical_prediction": true,
+    "each_decision_binds_to_original_field_hash": true,
+    "changes_require_public_evidence_or_explanation_of_insufficiency": true,
+    "program_checks": "Shape, reference existence, exact quote membership, base version and budget only. It neither evaluates semantic support nor uses hidden truth to select changes.",
+    "invalid_output": "Preserve raw output and validation failure. No silent fallback to D0 and no oracle repair. A syntactically invalid whole patch is an invalid arm; do not report it as zero damage. A reader can finish its initially assigned output within the same identity before sealing, with all actual continuations disclosed; no new identity or postscore repair."
+  },
+  "primary_evaluation": {
+    "frozen_strict": "Use the existing selected-batch truth and accepted-alias scorer unchanged, in an evaluator process only after all new reader outputs are sealed.",
+    "transitions": ["C_to_C", "C_to_W", "C_to_A", "W_to_C", "W_to_W", "W_to_A", "A_to_C", "A_to_W", "A_to_A"],
+    "new_correct": "W_to_C + A_to_C",
+    "damaged_correct": "C_to_W + C_to_A",
+    "new_error": "C_to_W + A_to_W",
+    "net_correct_gain": "new_correct - damaged_correct",
+    "report_abstention_changes": true,
+    "report_wrong_to_different_wrong": true,
+    "high_confidence_threshold": 0.8,
+    "value_specific_support": "Separate strict-correct strong/moderate/weak/insufficient/unknown support using the frozen preoutcome table. Do not transfer a question's best support grade to every answer.",
+    "paired_variation": "Report D1-D0, D2-D0 and D2-D1; do not treat three overlapping pairs as independent replications. Report per-target and per-field transitions. One environment is insufficient for environment-level generalization or an independent 96-observation significance claim.",
+    "semantic_diagnostic": "Optional predeclared all-arm blinded review of every unique question-expression pair, with original frozen truth and public sources, after sealing. Keep equivalent/coarser/different/uncertain/valid-alternative labels separate; do not replace frozen strict scores, support grades or historical gates."
+  },
+  "stopping_rule": "Exactly the registered arms and complete 96-question panel; no result-dependent new repeats, filtering, changes of truth or expansion decision.",
+  "expansion_gates": "All previous failed gates and gate definitions remain unchanged. This diagnostic alone cannot authorize 1500-person expansion.",
+  "execution_gate": "Independent protocol/code/input review must approve a hash-bound freeze before dispatch. This gate is a research prereview, not a new user-permission request.",
+  "publication": "Public files contain protocols, code, aggregate diagnostics and hashes; private actors, texts, predictions, question-level truth and execution workspaces remain excluded from public Git."
+}

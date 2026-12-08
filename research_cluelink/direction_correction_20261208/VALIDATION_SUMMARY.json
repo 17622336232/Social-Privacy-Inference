@@ -1,0 +1,20 @@
+{
+  "scope": "Recovery verification, not model efficacy evidence",
+  "metrics_regression_checks": {
+    "passed": 5,
+    "failed": 0
+  },
+  "reference_scoring_boundary_checks": {
+    "passed": 8,
+    "failed": 0
+  },
+  "recovered_python_syntax_files": 17,
+  "incremental_frozen_files_unchanged": 5,
+  "public_projection_fixture_checks": {
+    "passed": 4,
+    "failed": 0
+  },
+  "real_profile_calls_by_checks": 0,
+  "raw_execution_receipts_published": false,
+  "original_historical_test_receipts_replaced": false
+}

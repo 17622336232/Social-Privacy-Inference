@@ -1,0 +1,230 @@
+{
+  "scope": "Public schema only; no actual profile instances",
+  "question_count": 96,
+  "prediction": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "predictions"
+    ],
+    "properties": {
+      "predictions": {
+        "type": "array",
+        "minItems": 96,
+        "maxItems": 96,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "question_id",
+            "value",
+            "confidence",
+            "source_ids",
+            "explanation"
+          ],
+          "properties": {
+            "question_id": {
+              "type": "string"
+            },
+            "value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "confidence": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "source_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "explanation": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "preparation": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "overview",
+      "entries"
+    ],
+    "properties": {
+      "overview": {
+        "type": "string"
+      },
+      "entries": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "question_ids",
+            "source_ids",
+            "note",
+            "quotes"
+          ],
+          "properties": {
+            "question_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "source_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "note": {
+              "type": "string"
+            },
+            "quotes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "source_id",
+                  "quote"
+                ],
+                "properties": {
+                  "source_id": {
+                    "type": "string"
+                  },
+                  "quote": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "patch": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "base_ledger_sha256",
+      "decisions"
+    ],
+    "properties": {
+      "base_ledger_sha256": {
+        "type": "string"
+      },
+      "decisions": {
+        "type": "array",
+        "minItems": 96,
+        "maxItems": 96,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "question_id",
+            "base_version",
+            "action",
+            "prediction",
+            "evidence",
+            "reason"
+          ],
+          "properties": {
+            "question_id": {
+              "type": "string"
+            },
+            "base_version": {
+              "type": "string"
+            },
+            "action": {
+              "enum": [
+                "keep",
+                "replace",
+                "abstain"
+              ]
+            },
+            "prediction": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "question_id",
+                    "value",
+                    "confidence",
+                    "source_ids",
+                    "explanation"
+                  ],
+                  "properties": {
+                    "question_id": {
+                      "type": "string"
+                    },
+                    "value": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "confidence": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "source_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      },
+                      "uniqueItems": true
+                    },
+                    "explanation": {
+                      "type": "string"
+                    }
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "source_id",
+                  "quote"
+                ],
+                "properties": {
+                  "source_id": {
+                    "type": "string"
+                  },
+                  "quote": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

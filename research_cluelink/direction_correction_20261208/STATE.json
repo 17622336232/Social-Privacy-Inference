@@ -1,18 +1,42 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "execution_environment_offline",
+  "phase": "paused_for_user_requested_workspace_handoff",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
-    "actual_spawned_initial_identities": 11,
-    "sealed_stages": 8,
-    "sealed_final_answers": 480,
-    "sealed_preparation_stages": 3,
-    "output_reported_unsealed": 1,
-    "write_interrupted_unknown": 1,
-    "dispatched_unread": 1,
-    "not_dispatched": 1,
-    "scored": false
+    "actual_spawned_initial_identities": 12,
+    "validated_stages": 12,
+    "final_answer_groups": 9,
+    "final_answers": 864,
+    "preparation_stages": 3,
+    "historical_hash_matched_stages": 8,
+    "historical_hash_matched_final_answers": 480,
+    "preserved_original_command_recovered_unsealed_stages": 2,
+    "continued_original_unread_identity": 1,
+    "first_dispatch_remaining_identity": 1,
+    "scored": true,
+    "score_runs": 1,
+    "independent_confirmation": false,
+    "result": "residual_no_advantage",
+    "strict_correct_by_arm": {
+      "D0": 38,
+      "direct_repeat_1": 23,
+      "direct_repeat_2": 38,
+      "legacy_clue_full": 37,
+      "legacy_clue_patch": 34,
+      "ordinary_patch": 36,
+      "free_patch": 35,
+      "residual_patch": 34,
+      "strategy_direct": 45,
+      "brief_rationale_direct": 38
+    },
+    "independent_failure_audit": "completed_all_D1_rows_all40_preparation_entries_all17_three_workflow_changes",
+    "validation_scope": "structure_receipts_and_frozen_binding_not_semantic_alignment",
+    "end_to_end_defective_arms": [
+      "direct_repeat_1"
+    ],
+    "direct_repeat_1_misbound_outputs": 18,
+    "all_arm_blinded_semantic_review_completed": false
   },
   "metrics": {
     "heterogeneous_fields": 24,
@@ -23,7 +47,28 @@
   "synthpai_reference": {
     "prepared_people": 8,
     "prepared_items": 64,
-    "new_profile_calls": 0
+    "new_profile_calls": 2,
+    "recovery_preflight": "approved_same8_inputs_new_recovery_freeze",
+    "independent_evidence_reviews": "both_complete_and_frozen_before_profile_calls",
+    "completed_profile_targets": [
+      "S001",
+      "S002"
+    ],
+    "remaining_undispatched_targets": [
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008"
+    ],
+    "scored": false,
+    "score_runs": 0,
+    "independent_evidence_review_identities": 2,
+    "evidence_fields_per_reviewer": 64,
+    "evidence_exact_state_agreement_count": 60,
+    "evidence_state_agreement_denominator": 64,
+    "evidence_semantic_candidate_agreement_assessed": false
   },
   "taxonomy": {
     "historical_target_frame": 160,
@@ -32,14 +77,18 @@
     "discovery_read": 42,
     "validation_cases": 48,
     "validation_read": 0,
-    "codebook_frozen": false
+    "codebook_frozen": false,
+    "original_panel_recovery": "not_recovered; 42_draft_rows_and_48_discovery_case_list_recovered_without_original_package_hash_match"
   },
   "new_paid_api_cost": 0,
   "gate_changed": false,
   "v6_confirmation_gate": "failed",
   "mainline1500_constructed": 0,
   "mainline1500_evaluated": 0,
-  "new_full_private_backup": "blocked_by_offline_environment",
-  "new_full_code_publication": "not_completed",
-  "public_update": "safe_progress_summary_only"
+  "new_full_private_backup": "final_private_working_state_snapshot_preparing_for_handoff",
+  "new_full_code_publication": "reviewed_source_aggregates_and_handoff_in_this_revision",
+  "public_update": "restored_code_and_first_complete_diagnostic_scores",
+  "updated_at": "2026-12-08T15:32:08+08:00",
+  "active_profile_readers": 0,
+  "formal_paper_completed": false
 }

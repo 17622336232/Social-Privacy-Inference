@@ -1,0 +1,1467 @@
+{
+  "tests_run": 9,
+  "failures": 0,
+  "errors": 0,
+  "heterogeneous_interface": {
+    "fixture_kind": "analytical_engineering_check_not_social_dataset_or_model_trial",
+    "states": 256,
+    "profile_fields": 24,
+    "typed_predicates": {
+      "birth_year": {
+        "operator": "between",
+        "value": [
+          1991,
+          1992
+        ]
+      },
+      "hometown_province": {
+        "operator": "eq",
+        "value": "P"
+      },
+      "upbringing_city": {
+        "operator": "path_prefix",
+        "value": [
+          "country",
+          "P"
+        ]
+      },
+      "previous_city": {
+        "operator": "eq",
+        "value": "Prev0"
+      },
+      "education_institution": {
+        "operator": "eq",
+        "value": "U0"
+      },
+      "major": {
+        "operator": "eq",
+        "value": "M0"
+      },
+      "attained_education": {
+        "operator": "at_least",
+        "value": "bachelor"
+      },
+      "graduation_year": {
+        "operator": "between",
+        "value": [
+          2013,
+          2014
+        ]
+      },
+      "employer": {
+        "operator": "eq",
+        "value": "Org0"
+      },
+      "occupation": {
+        "operator": "eq",
+        "value": "Job0"
+      },
+      "industry": {
+        "operator": "eq",
+        "value": "Sector0"
+      },
+      "employment_start_year": {
+        "operator": "between",
+        "value": [
+          2015,
+          2016
+        ]
+      },
+      "current_city": {
+        "operator": "path_prefix",
+        "value": [
+          "country",
+          "P"
+        ]
+      },
+      "move_year": {
+        "operator": "between",
+        "value": [
+          2017,
+          2018
+        ]
+      },
+      "living_arrangement": {
+        "operator": "eq",
+        "value": "alone"
+      },
+      "commute_mode": {
+        "operator": "eq",
+        "value": "walk"
+      },
+      "work_schedule": {
+        "operator": "eq",
+        "value": "day"
+      },
+      "pet_species": {
+        "operator": "eq",
+        "value": "none"
+      },
+      "sport_hobby": {
+        "operator": "contains",
+        "value": "run"
+      },
+      "leisure_hobby": {
+        "operator": "contains",
+        "value": "run"
+      },
+      "practiced_skill": {
+        "operator": "contains",
+        "value": "run"
+      },
+      "voluntary_group": {
+        "operator": "eq",
+        "value": "Group0"
+      },
+      "visited_city": {
+        "operator": "contains",
+        "value": "Visit0"
+      },
+      "event_role": {
+        "operator": "eq",
+        "value": "Role0"
+      }
+    },
+    "self_unique_event_count": 9,
+    "event_matrix_identifiability": {
+      "state_count": 256,
+      "declared_support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "event_count": 24,
+      "augmented_rank_including_normalization": 9,
+      "interior_affine_dimension": 247,
+      "joint_identified_if_feasible": false,
+      "coordinates": [
+        {
+          "state": 0,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 1,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 2,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 3,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 4,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 5,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 6,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 7,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 8,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 9,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 10,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 11,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 12,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 13,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 14,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 15,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 16,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 17,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 18,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 19,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 20,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 21,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 22,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 23,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 24,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 25,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 26,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 27,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 28,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 29,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 30,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 31,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 32,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 33,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 34,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 35,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 36,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 37,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 38,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 39,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 40,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 41,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 42,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 43,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 44,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 45,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 46,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 47,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 48,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 49,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 50,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 51,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 52,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 53,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 54,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 55,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 56,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 57,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 58,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 59,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 60,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 61,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 62,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 63,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 64,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 65,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 66,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 67,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 68,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 69,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 70,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 71,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 72,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 73,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 74,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 75,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 76,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 77,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 78,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 79,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 80,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 81,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 82,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 83,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 84,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 85,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 86,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 87,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 88,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 89,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 90,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 91,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 92,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 93,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 94,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 95,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 96,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 97,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 98,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 99,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 100,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 101,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 102,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 103,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 104,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 105,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 106,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 107,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 108,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 109,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 110,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 111,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 112,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 113,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 114,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 115,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 116,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 117,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 118,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 119,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 120,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 121,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 122,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 123,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 124,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 125,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 126,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 127,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 128,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 129,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 130,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 131,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 132,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 133,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 134,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 135,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 136,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 137,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 138,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 139,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 140,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 141,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 142,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 143,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 144,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 145,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 146,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 147,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 148,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 149,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 150,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 151,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 152,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 153,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 154,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 155,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 156,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 157,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 158,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 159,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 160,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 161,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 162,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 163,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 164,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 165,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 166,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 167,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 168,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 169,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 170,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 171,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 172,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 173,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 174,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 175,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 176,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 177,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 178,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 179,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 180,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 181,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 182,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 183,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 184,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 185,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 186,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 187,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 188,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 189,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 190,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 191,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 192,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 193,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 194,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 195,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 196,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 197,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 198,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 199,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 200,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 201,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 202,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 203,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 204,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 205,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 206,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 207,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 208,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 209,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 210,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 211,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 212,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 213,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 214,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 215,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 216,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 217,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 218,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 219,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 220,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 221,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 222,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 223,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 224,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 225,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 226,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 227,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 228,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 229,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 230,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 231,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 232,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 233,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 234,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 235,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 236,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 237,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 238,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 239,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 240,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 241,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 242,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 243,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 244,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 245,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 246,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 247,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 248,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 249,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 250,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 251,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 252,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 253,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 254,
+          "identified_if_feasible": false
+        },
+        {
+          "state": 255,
+          "identified_if_feasible": false
+        }
+      ],
+      "coherence_of_actual_reports_checked": false,
+      "calibration_checked": false,
+      "interpretation": "Row-space membership is sufficient for point identification when reports are feasible. It is also necessary when a feasible distribution is positive on the declared support. Boundary zeros may identify additional coordinates; rank deficiency alone does not establish non-identification there."
+    },
+    "event_brier_self": {
+      "exact_fraction": "17/48",
+      "display_float": 0.3541666666666667
+    },
+    "event_brier_full": {
+      "exact_fraction": "181/576",
+      "display_float": 0.3142361111111111
+    },
+    "city_action_self_bounds": {
+      "status": "feasible",
+      "lower": 0.25,
+      "upper": 0.5,
+      "upper_action_index": 2,
+      "lower_certificate": {
+        "max_primal_residual": 0.0,
+        "primal_dual_gap": 0.0
+      },
+      "upper_certificate": {
+        "max_primal_residual": 0.0,
+        "primal_dual_gap": 0.0
+      },
+      "numeric_tolerance": 1e-08
+    },
+    "city_action_full_bounds": {
+      "status": "feasible",
+      "lower": 0.375,
+      "upper": 0.375,
+      "upper_action_index": 0,
+      "lower_certificate": {
+        "max_primal_residual": 0.0,
+        "primal_dual_gap": 0.0
+      },
+      "upper_certificate": {
+        "max_primal_residual": 0.0,
+        "primal_dual_gap": 0.0
+      },
+      "numeric_tolerance": 1e-08
+    },
+    "city_action_gain_bounds": {
+      "status": "identified_set",
+      "lower": -0.125,
+      "upper": 0.125,
+      "assumption": "Cartesian product of declared view polytopes; no cross-view Bayesian constraint"
+    },
+    "runtime_seconds": 3.594718581996858,
+    "limitation": "Four latent coordinates intentionally induce deterministic duplicate fields; no 24-field joint calibration or new participant evidence"
+  }
+}

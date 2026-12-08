@@ -1,0 +1,49 @@
+{
+  "verification_date": "2026-12-08",
+  "sources": [
+    {
+      "id": "doxing_v5",
+      "title": "Doxing via the Lens: Revealing Location-related Privacy Leakage on Multi-modal Large Reasoning Models",
+      "url": "https://arxiv.org/html/2504.19373v5",
+      "inspected": "Section 3.2 and Appendix E.2–E.6, including equations and assumptions",
+      "used_for": "Distinguish formal I(L;Z,R) from the refusal-entropy and area/error operational expression. Appendix moves from I(L;R)<=H(R) to an equality expression; this equality requires additional conditions and is not borrowed as a theorem.",
+      "not_claimed": "The paper's approximation identifies true cross-user information for arbitrary profile attributes"
+    },
+    {
+      "id": "gneiting_raftery_2007",
+      "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+      "authors": "Tilmann Gneiting and Adrian E. Raftery",
+      "doi": "10.1198/016214506000001437",
+      "url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf",
+      "inspected": "Definitions in Section 1; Section 3.1 Brier and logarithmic scores; Section 6 binary-score composition",
+      "used_for": "Proper forecast scoring, expected regret, positive weighted event scores; calibration and sharpness are separate"
+    },
+    {
+      "id": "alvim_etal_2012",
+      "title": "Measuring Information Leakage Using Generalized Gain Functions",
+      "authors": "Mário S. Alvim, Kostas Chatzikokolakis, Catuscia Palamidessi and Geoffrey Smith",
+      "doi": "10.1109/CSF.2012.26",
+      "url": "https://homepages.dcc.ufmg.br/~msalvim/publications/2012-CSF.pdf",
+      "inspected": "Definitions 3.1–3.4 and examples of different operational gains",
+      "used_for": "V_g(q)=max_a E_q g(a,Y), operationally distinct harms and scenario-dependent rankings"
+    },
+    {
+      "id": "finn_lizier_2018",
+      "title": "Pointwise Partial Information Decomposition Using the Specificity and Ambiguity Lattices",
+      "authors": "Conor Finn and Joseph T. Lizier",
+      "doi": "10.3390/e20040297",
+      "url": "https://www.mdpi.com/1099-4300/20/4/297",
+      "inspected": "Section II, pointwise information definition and its expectation relation",
+      "used_for": "A realized log probability ratio is distinct from its expectation; no partial-information decomposition is estimated here"
+    },
+    {
+      "id": "shannon_1948",
+      "title": "A Mathematical Theory of Communication",
+      "authors": "Claude E. Shannon",
+      "url": "https://web.mit.edu/6.441/spring05/reading/shannon1948.pdf",
+      "used_for": "Standard information-theoretic foundation, not a new measure attributed to this project"
+    }
+  ],
+  "mathematical_originality_claim": false,
+  "project_contribution_under_development": "An identifiable, support-aware paired measurement protocol for heterogeneous cross-user social privacy, with audit-preserving implementation and validation"
+}

@@ -1,3 +1,5 @@
+> 本文保留环境离线时的历史状态。恢复后的当前进展见 [恢复接续记录](RECOVERY_AND_RESUME_zh.md) 与 [首次统一评分](incremental_method/DIAGNOSTIC_RESULTS_zh.md)。
+
 # 研究方向纠正后进度与离线停点
 
 日期：2026-12-08，Asia/Singapore。

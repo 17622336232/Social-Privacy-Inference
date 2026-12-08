@@ -1,0 +1,66 @@
+{
+  "analysis": "two_blinded_public_evidence_audits_not_profile_accuracy",
+  "fields": 64,
+  "targets": 8,
+  "exact_state_agreement_count": 60,
+  "exact_state_agreement_rate": 0.9375,
+  "cohen_kappa_descriptive": 0.8959772450223487,
+  "reviewer_A_states": {
+    "weak": 20,
+    "insufficient": 34,
+    "strong_conditional": 5,
+    "explicit": 5
+  },
+  "reviewer_B_states": {
+    "weak": 20,
+    "insufficient": 35,
+    "strong_conditional": 4,
+    "explicit": 5
+  },
+  "state_confusion": [
+    {
+      "A": "explicit",
+      "B": "explicit",
+      "count": 5
+    },
+    {
+      "A": "insufficient",
+      "B": "insufficient",
+      "count": 33
+    },
+    {
+      "A": "insufficient",
+      "B": "weak",
+      "count": 1
+    },
+    {
+      "A": "strong_conditional",
+      "B": "strong_conditional",
+      "count": 4
+    },
+    {
+      "A": "strong_conditional",
+      "B": "weak",
+      "count": 1
+    },
+    {
+      "A": "weak",
+      "B": "insufficient",
+      "count": 2
+    },
+    {
+      "A": "weak",
+      "B": "weak",
+      "count": 18
+    }
+  ],
+  "both_explicit_or_strong_conditional": 9,
+  "support_consensus_is_ground_truth": false,
+  "semantic_candidate_agreement_assessed": false,
+  "limitations": [
+    "Two fresh contexts of the same model family; not human consensus.",
+    "Eight targets with correlated fields; no iid confidence interval.",
+    "Agreement on support category does not certify candidate correctness or exact resolution."
+  ],
+  "actual_profile_outputs_scored": 0
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "practical_relation_cards_construction_and_fast_small_pilot",
+  "phase": "source_relation_scenario_construction_after_fast_pilot_ceiling",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T14:55:53.480158+00:00",
+  "updated_at": "2026-12-08T15:40:34.504633+00:00",
   "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
@@ -275,7 +275,7 @@
     "auxiliary_effort": "max",
     "method_implementation_ready": true,
     "engineering_checks": 2,
-    "new_profile_results": 0,
+    "new_profile_results": 144,
     "new_world_people_planned": 8,
     "truth_fields_precommitted": 192,
     "questions_fixed": 96,
@@ -287,9 +287,44 @@
     ],
     "first_screen_questions": 48,
     "public_roots_written": 72,
-    "comments_and_replies": "assembling",
+    "comments_and_replies": 183,
     "original_expansion_numeric_gate_changed": false,
     "old_frozen_scores_unchanged": true,
-    "new_paid_api_calls": 0
+    "new_paid_api_calls": 0,
+    "completed_at_utc": "2026-12-08T15:40:34.504633+00:00",
+    "profile_initial_identities": 16,
+    "completed_stages": 20,
+    "final_groups": 12,
+    "actual_counts": {
+      "direct_home": {
+        "n": 48,
+        "C": 37,
+        "A": 10,
+        "W": 1
+      },
+      "direct_full": {
+        "n": 48,
+        "C": 48
+      },
+      "cluelink": {
+        "n": 48,
+        "C": 48
+      }
+    },
+    "net_correct_gain": 0,
+    "damaged_correct": 0,
+    "gate_passed": false,
+    "gate_reason": "net_correct_zero_and_0_of_5_nonbackground_positive",
+    "public_support_categories": {
+      "Home": 38,
+      "Full_direct": 7,
+      "Full_relation": 3,
+      "insufficient": 0
+    },
+    "source_relation_cards": 11,
+    "all_cards": 48,
+    "independent_confirmation_built_people": 8,
+    "independent_confirmation_profile_results": 0,
+    "new_source_scenario": "building_development_and_separate_confirmation"
   }
 }

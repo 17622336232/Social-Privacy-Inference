@@ -1,3 +1,9 @@
+# 2026-12-08 — 快速实测48题完成，来源关系场景继续建设
+
+GPT-6.1 Terra medium实际完成Home37/48、Full48/48、ClueLink48/48；0损坏、0净增。16个初始身份、20阶段、144最终答案已封存。无故清空原答已在本轮消失，关系卡有11/48非空关系绑定；Full饱和说明本批披露太直接，不能声称方法过关。按最新用户要求继续由Astra Max实际构建来源自述＋关系/共同经历连接的新开发与独立确认材料，不加多轮审核、不改旧材料。见relation_first_practical/DEV4_RESULTS_zh.md及SOURCE_SCENARIO_REGISTRATION_zh.md。1500验收仍0，旧失败全部保留。
+
+---
+
 # 2026-12-08 — 普通概率标准下的实际建设与快速小试
 
 用户要求Astra Max直接干活、放宽不必要严格、尽快小规模实测。现已实际写出关系卡编译与保留初答的对称修订流程，Direct原提示保持。新圈8人、192字段真值和96题事前封存，72主帖已写，短评论回复组装中；新画像成绩尚为0。Terra medium fresh无数据探针实际返回READY，不计画像。入口 `research_cluelink/direction_correction_20261208/relation_first_practical/`。

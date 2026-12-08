@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "relation_first_dev8_disclosure_planning_correction_after_two_public_naturalness_rejections",
+  "phase": "relation_first_dev8_chronological_dialogue_repair_after_four_public_naturalness_rejections",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-08T19:12:19.241045+08:00",
+  "updated_at": "2026-12-08T19:53:42.054689+08:00",
   "active_profile_readers": 0,
   "formal_paper_completed": false,
   "handoff": {
@@ -134,16 +134,16 @@
       "public_records": 197,
       "author_initial_identities": 8,
       "author_continuations": 16,
-      "public_review_initial_identities_dispatched": 5,
-      "public_reviews_completed": 5,
+      "public_review_initial_identities_dispatched": 13,
+      "public_reviews_completed": 12,
       "formal_profile_initial_identities": 0,
       "final_profile_answers": 0,
       "quality_approved": false,
       "method_effect_validated": false,
       "draft01_naturalness": "revise",
       "draft01_completed_evidence_reviews": 1,
-      "public_revision_author_continuations_dispatched": 6,
-      "public_revision_author_continuations_completed": 6,
+      "public_revision_author_continuations_dispatched": 19,
+      "public_revision_author_continuations_completed": 19,
       "revision_scope": {
         "root_posts": 9,
         "comments": 1,
@@ -154,7 +154,21 @@
       "pending_draft01_evidence_jobs_not_dispatched": 15,
       "draft02_naturalness": "revise",
       "draft02_completed_evidence_reviews": 2,
-      "draft02_pending_evidence_jobs_not_dispatched": 14
+      "draft02_pending_evidence_jobs_not_dispatched": 14,
+      "naturalness_dispositions_by_draft": {
+        "draft01": "revise",
+        "draft02": "revise",
+        "draft03": "revise",
+        "draft04": "revise"
+      },
+      "completed_evidence_reviews_by_draft": {
+        "draft01": 1,
+        "draft02": 2,
+        "draft03": 3,
+        "draft04": 2
+      },
+      "reused_review_rule": "earliest_complete_fresh_review_only_if_all_visible_material_task_and_questions_are_identical",
+      "public_quality_issue": "retrospective_biographical_template_and_same_thread_duplicate_handoffs; targeted_public_text_repair_pending"
     },
     "execution_code": "relation_first_pilot/"
   }

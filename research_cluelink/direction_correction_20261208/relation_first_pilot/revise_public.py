@@ -13,7 +13,7 @@ from study import read, save, textfile, sha, now, validate_world, write_public_p
 from prepare_tasks import RECEIPT_TEXT, manifest_files
 
 
-def task(author_dir, world_path, notes_path, allowed_ids, destination):
+def task(author_dir, world_path, notes_path, allowed_ids, destination, disclosure_policy='retain_all'):
     author_dir, destination = Path(author_dir), Path(destination)
     if destination.exists():
         raise ValueError('Revision task already exists')
@@ -29,13 +29,22 @@ def task(author_dir, world_path, notes_path, allowed_ids, destination):
     shutil.copyfile(notes_path, destination / 'revision_notes.json')
     save(destination / 'allowed_records.json', [records[rid] for rid in allowed_ids])
     write_public_pages(destination / 'material', world, person, 'full')
+    if disclosure_policy not in {'retain_all','motivated_only'}:
+        raise ValueError('Unknown prospective public-disclosure policy')
+    disclosure_instruction = ('保留合理已公开事实、关系、人物、共同经历、时间及粒度，不以隐藏信息增加难度。'
+        if disclosure_policy=='retain_all' else
+        '''以本人的实际交流目的为准，保留人物、关系、共同经历、角色和时间。
+本次公开审阅明确授权去掉没有交流作用的成串履历介绍或重复寻物支线；
+按 revision_notes 的具体范围修改。不要为了把履历补齐另加标签、题签、暗示或新帖。
+有实际交流作用的信息照常说清，不需要每篇都问问题，也不需要每人说齐同一组资料。
+这些变化会记录为公开披露的变化，不能当作内容仍有依据却更难推理。''')
     instruction = f'''# 虚构角色公开文字修订：{person}
 
 你继续扮演自己的角色。独立公开审阅指出跨人物重复的发帖动机；具体涉及本人的
 问题与修订边界在 revision_notes.json。本轮尚无任何画像成绩。
 只修订 allowed_records.json 中本人所写的正文，结合本人 knowledge.json 与
 material/ 已公开的真实线程，改善生活目的与接话的自然性。
-保留合理已公开事实、关系、人物、共同经历、时间及粒度，不以隐藏信息增加难度。
+{disclosure_instruction}
 可使用 revision_notes 明确登记的本次日常交流情境；这不赋予新的学历、单位、
 居住、人物关系或其他私有属性，不补造未给定的人生经历，也不替其他人写话。
 现有评论和回复会原样保留，请使它们仍能自然接续。如无法在上述范围内修复，
@@ -50,6 +59,7 @@ material/ 已公开的真实线程，改善生活目的与接话的自然性。
     files = manifest_files(destination)
     save(destination / 'JOB.json', {'kind': 'author_revision', 'person_id': person,
         'input_files': files, 'required_read_files': files, 'allowed_ids': allowed_ids,
+        'disclosure_policy': disclosure_policy,
         'source_world_sha256': sha(world_path), 'continuation_of': str(author_dir.resolve())})
     return destination
 

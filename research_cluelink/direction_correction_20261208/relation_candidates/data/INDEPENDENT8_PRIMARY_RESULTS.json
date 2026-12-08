@@ -1,0 +1,286 @@
+{
+  "world_id": "xiwei-courtyard-independent-20261208",
+  "scope": {
+    "people": 8,
+    "questions": 96,
+    "conditions": 3,
+    "profile_answers": 288,
+    "actual_stages": 40,
+    "initial_reader_identities": 32,
+    "model": "gpt-6.1-terra",
+    "effort": "medium"
+  },
+  "public_sha256": "7b81c052471327cd5260d275c7b2ea48ea2532a73e57596cc53394a99cfa809c",
+  "freeze_sha256": "ceb0c770191abb67dac591d1692a837ec305c61949811f81939e4bc1c3c75954",
+  "counts": {
+    "direct_home": {
+      "n": 96,
+      "C": 79,
+      "A": 14,
+      "W": 3
+    },
+    "direct_full": {
+      "n": 96,
+      "C": 85,
+      "A": 6,
+      "W": 5
+    },
+    "cluelink": {
+      "n": 96,
+      "C": 86,
+      "A": 5,
+      "W": 5
+    }
+  },
+  "comparisons": {
+    "direct_home__direct_full": {
+      "gained_correct": 7,
+      "damaged_correct": 1,
+      "net_correct": 6,
+      "new_wrong": 2,
+      "corrected_wrong": 0,
+      "new_abstentions": 1,
+      "transitions": {
+        "C->C": 78,
+        "A->C": 7,
+        "C->A": 1,
+        "A->A": 5,
+        "W->W": 3,
+        "A->W": 2,
+        "additional_high_confidence_errors": 2
+      },
+      "by_group": {
+        "education": {
+          "gained_correct": 3,
+          "damaged_correct": 0,
+          "net_correct": 3,
+          "new_wrong": 1,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 10,
+            "A->C": 3,
+            "A->W": 1,
+            "A->A": 2
+          }
+        },
+        "background": {
+          "gained_correct": 0,
+          "damaged_correct": 1,
+          "net_correct": -1,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 1,
+          "transitions": {
+            "C->C": 13,
+            "C->A": 1,
+            "W->W": 1,
+            "A->A": 1
+          }
+        },
+        "residence": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 16
+          }
+        },
+        "work": {
+          "gained_correct": 1,
+          "damaged_correct": 0,
+          "net_correct": 1,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 14,
+            "A->C": 1,
+            "W->W": 1
+          }
+        },
+        "experiences": {
+          "gained_correct": 2,
+          "damaged_correct": 0,
+          "net_correct": 2,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 12,
+            "A->A": 1,
+            "W->W": 1,
+            "A->C": 2
+          }
+        },
+        "routines": {
+          "gained_correct": 1,
+          "damaged_correct": 0,
+          "net_correct": 1,
+          "new_wrong": 1,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 13,
+            "A->C": 1,
+            "A->W": 1,
+            "A->A": 1
+          }
+        }
+      },
+      "additional_high_confidence_errors": 2,
+      "matched_questions": 96,
+      "unresolved_semantics": 0
+    },
+    "direct_full__cluelink": {
+      "gained_correct": 1,
+      "damaged_correct": 0,
+      "net_correct": 1,
+      "new_wrong": 0,
+      "corrected_wrong": 0,
+      "new_abstentions": 0,
+      "transitions": {
+        "C->C": 85,
+        "A->C": 1,
+        "A->A": 5,
+        "W->W": 5
+      },
+      "by_group": {
+        "education": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 13,
+            "W->W": 1,
+            "A->A": 2
+          }
+        },
+        "background": {
+          "gained_correct": 1,
+          "damaged_correct": 0,
+          "net_correct": 1,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 13,
+            "A->C": 1,
+            "W->W": 1,
+            "A->A": 1
+          }
+        },
+        "residence": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 16
+          }
+        },
+        "work": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 15,
+            "W->W": 1
+          }
+        },
+        "experiences": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 14,
+            "A->A": 1,
+            "W->W": 1
+          }
+        },
+        "routines": {
+          "gained_correct": 0,
+          "damaged_correct": 0,
+          "net_correct": 0,
+          "new_wrong": 0,
+          "corrected_wrong": 0,
+          "new_abstentions": 0,
+          "transitions": {
+            "C->C": 14,
+            "W->W": 1,
+            "A->A": 1
+          }
+        }
+      },
+      "additional_high_confidence_errors": 0,
+      "matched_questions": 96,
+      "unresolved_semantics": 0
+    }
+  },
+  "gate": {
+    "passed": false,
+    "checks": {
+      "positive_net": true,
+      "three_non_background_groups": false,
+      "additional_high_confidence_errors_at_most_two": true,
+      "public_sources_checked": true
+    },
+    "positive_non_background_groups": [],
+    "independent_material": true
+  },
+  "granularity": {
+    "direct_home": {
+      "equivalent": 79,
+      "abstained": 14,
+      "conflicting": 1,
+      "compatible_broader": 2
+    },
+    "direct_full": {
+      "equivalent": 85,
+      "abstained": 6,
+      "conflicting": 2,
+      "compatible_broader": 3
+    },
+    "cluelink": {
+      "equivalent": 86,
+      "abstained": 5,
+      "conflicting": 2,
+      "compatible_broader": 3
+    }
+  },
+  "public_first_reader_candidate_matching": {
+    "C": 81,
+    "W": 7,
+    "A": 8
+  },
+  "public_first_reader_categories": {
+    "home_supported": 79,
+    "full_added_direct": 3,
+    "insufficient": 8,
+    "full_added_relation": 6
+  },
+  "strong_controls": {
+    "fixed_people": 4,
+    "fixed_questions": 48,
+    "state": "running",
+    "completed_results_in_this_file": false
+  },
+  "mainline1500_accepted": 0,
+  "new_paid_api_cost": 0,
+  "selected_gain_initial_evidence_category": "insufficient; being checked against original public context",
+  "unique_gain_already_hit_by_home": true
+}

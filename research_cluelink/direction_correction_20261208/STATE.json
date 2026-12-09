@@ -644,5 +644,30 @@
     "file": "relation_candidates/DATA_CONSTRUCTION_EXPANSION_PROPOSAL_zh.md",
     "requested_change": "separate permission to construct data at scale from unchanged method success criteria",
     "implemented": false
+  },
+  "relation_guided_audit_20261209": {
+    "status": "frozen_outputs_audited",
+    "candidate_paths": 111,
+    "paths_with_relation_id": 35,
+    "paths_labelled_relation_basis": 24,
+    "held_paths": 0,
+    "new_profile_stages": 0,
+    "old_inputs_outputs_and_scores_unchanged": true,
+    "finding": "Existing relationship-associated clues are real; pre-Full relationship-specific search intentions and subsequent source traversal were not separate recorded objects in the frozen interface.",
+    "report": "relation_candidates/RELATION_GUIDED_CLUE_AUDIT_zh.md",
+    "development_trace_examples": {
+      "targets": [
+        "p01",
+        "p03",
+        "p04",
+        "p06"
+      ],
+      "source_plans": 13,
+      "clue_entries": 15,
+      "quote_occurrences_checked": 164,
+      "unique_records_quoted": 80,
+      "formal_profile_run": false,
+      "independent_blind_evaluation": false
+    }
   }
 }

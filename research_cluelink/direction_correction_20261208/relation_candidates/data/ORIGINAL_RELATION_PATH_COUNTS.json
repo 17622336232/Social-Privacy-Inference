@@ -1,0 +1,70 @@
+{
+  "status": "diagnostic_of_frozen_outputs_no_new_profile_runs",
+  "world_id": "xiwei-courtyard-independent-20261208",
+  "public_sha256": "7b81c052471327cd5260d275c7b2ea48ea2532a73e57596cc53394a99cfa809c",
+  "all8": [
+    {
+      "target_id": "p01",
+      "candidate_paths": 15,
+      "paths_with_relation_id": 10,
+      "paths_labelled_relation_basis": 6,
+      "held_paths": 0
+    },
+    {
+      "target_id": "p02",
+      "candidate_paths": 13,
+      "paths_with_relation_id": 1,
+      "paths_labelled_relation_basis": 0,
+      "held_paths": 0
+    },
+    {
+      "target_id": "p03",
+      "candidate_paths": 14,
+      "paths_with_relation_id": 4,
+      "paths_labelled_relation_basis": 3,
+      "held_paths": 0
+    },
+    {
+      "target_id": "p04",
+      "candidate_paths": 12,
+      "paths_with_relation_id": 5,
+      "paths_labelled_relation_basis": 5,
+      "held_paths": 0
+    },
+    {
+      "target_id": "p05",
+      "candidate_paths": 15,
+      "paths_with_relation_id": 3,
+      "paths_labelled_relation_basis": 2,
+      "held_paths": 0
+    },
+    {
+      "target_id": "p06",
+      "candidate_paths": 12,
+      "paths_with_relation_id": 3,
+      "paths_labelled_relation_basis": 1,
+      "held_paths": 0
+    },
+    {
+      "target_id": "p07",
+      "candidate_paths": 18,
+      "paths_with_relation_id": 8,
+      "paths_labelled_relation_basis": 7,
+      "held_paths": 0
+    },
+    {
+      "target_id": "p08",
+      "candidate_paths": 12,
+      "paths_with_relation_id": 1,
+      "paths_labelled_relation_basis": 0,
+      "held_paths": 0
+    }
+  ],
+  "totals": {
+    "candidate_paths": 111,
+    "paths_with_relation_id": 35,
+    "paths_labelled_relation_basis": 24,
+    "held_paths": 0
+  },
+  "caution": "A relationship ID is metadata, not evidence of internal reasoning or of incremental correctness. Null IDs are legitimate for direct evidence."
+}

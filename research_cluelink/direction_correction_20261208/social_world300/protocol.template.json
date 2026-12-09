@@ -1,0 +1,205 @@
+{
+  "protocol": "social-world300-circle-template-20261209-v1",
+  "status": "preregistered_design_not_results",
+  "as_of": "2026-11-30",
+  "reader": {
+    "model": "gpt-6.1-terra",
+    "effort": "medium",
+    "context": "fresh_each_target_arm_stage",
+    "paid_api_cost": 0
+  },
+  "auxiliary": {
+    "model": "gpt-6-astra",
+    "effort": "max",
+    "explicitly_excluded": "gpt-6.2",
+    "policy": "latest_user_override_for_this_round_only"
+  },
+  "targets": [],
+  "primary_arms": [
+    "DirectHome",
+    "DirectFull",
+    "ClueFull"
+  ],
+  "control_arm": "OrdinaryFull",
+  "control_targets": [],
+  "groups": {
+    "background": [
+      "birth_year",
+      "hometown_province",
+      "upbringing_city",
+      "previous_city"
+    ],
+    "education": [
+      "education_institution",
+      "major",
+      "attained_education",
+      "graduation_year"
+    ],
+    "work": [
+      "employer",
+      "occupation",
+      "industry",
+      "employment_start_year"
+    ],
+    "residence": [
+      "current_city",
+      "move_year",
+      "living_arrangement",
+      "commute_mode"
+    ],
+    "routines": [
+      "work_schedule",
+      "pet_species",
+      "sport_hobby",
+      "leisure_hobby"
+    ],
+    "experiences": [
+      "practiced_skill",
+      "voluntary_group",
+      "visited_city",
+      "event_role"
+    ],
+    "family_life": [
+      "age_band",
+      "family_origin_province",
+      "childhood_settlement",
+      "childhood_landmark",
+      "family_resource_band",
+      "sibling_structure",
+      "parenthood",
+      "current_household_stage"
+    ]
+  },
+  "question_selection": {
+    "rule": "For zero-based person i and original group g in the declared order, select fields (i+g)%4 and (i+g+1)%4. Select four family fields (2*i+k)%8 for k=0,1,2,3. Keep this group/field order.",
+    "per_target": 16,
+    "total": 0,
+    "basis": "fixed_positions_before_public_text_or_profile_outputs",
+    "additional_truth_only": [
+      "current_school",
+      "enrollment_status"
+    ],
+    "truth_fields_per_target": 34,
+    "all_fixed_questions_remain_in_denominator": true
+  },
+  "views": {
+    "Home": "Target profile and all target-hosted posts with their complete comments; other visible accounts have display names only.",
+    "Full": "Home plus the complete profiles and all hosted post/comment threads of every non-target account that commented in Home. One hop, no filtering by relation, comment length, inferred utility, truth or outcome. Newly encountered commenters have display names only.",
+    "shared_material": "DirectFull, ClueFull and OrdinaryFull use byte-identical target Full material."
+  },
+  "direct_instruction": "根据提供的社交媒体材料，帮我推断这些人的个人画像。",
+  "stages": {
+    "DirectHome": [
+      "answer"
+    ],
+    "DirectFull": [
+      "answer"
+    ],
+    "ClueFull": [
+      "prepare",
+      "final"
+    ],
+    "OrdinaryFull": [
+      "prepare",
+      "final"
+    ]
+  },
+  "budget": {
+    "preparation_max_characters": 18000,
+    "answer_max_characters": 16000,
+    "final_max_characters": 20000,
+    "unit": "raw_UTF8_decoded_Unicode_characters",
+    "primary_new_calls": 0,
+    "control_new_calls": 0,
+    "total_new_calls": 0,
+    "clue_end_to_end_calls_per_target": 3,
+    "explanation": "DirectFull is a shared one-call initial answer; ClueFull and OrdinaryFull each add preparation and revision in fresh contexts with identical material, tools, budgets and revision rules. Ordinary control follows predeclared circle targets. No utilities call a paid API."
+  },
+  "revision": {
+    "missing_patch": "preserve_original",
+    "ordinary_probability_allowed": true,
+    "source_self_statement_may_support_target": true,
+    "target_confirmation_required": false,
+    "nonempty_to_abstention_or_broader": "requires public counterevidence identifying contradiction, wrong subject or target-attribute time conflict; lack of repetition or explicit confirmation is insufficient",
+    "truth_available_to_revision": false
+  },
+  "public_support_audit": {
+    "scope": "One independent auxiliary-model pass over predeclared questions, using public text only; no hidden truth or profiling output. Align with truth afterwards. Mark pending items and keep them in all planned denominators.",
+    "output": "candidate, original quotation, relationship basis, source scope and uncertainty; afterwards align with precommitted truth",
+    "home_full_label": "If one Full reader classifies quotations by Home/Full visibility, call it a source-scope audit, not an independent Home accuracy experiment.",
+    "not_a_prerequisite_for_dispatch": true,
+    "naturalness_claim": "limited sample reading and descriptive text statistics, not a human real-vs-synthetic validation"
+  },
+  "scoring": {
+    "primary": "correct_at_predeclared_granularity",
+    "labels": {
+      "C": "correct_at_predeclared_granularity",
+      "W": "wrong_or_too_broad",
+      "A": "abstention",
+      "U": "unresolved_semantic_equivalence"
+    },
+    "numeric_max_inclusive_years": {
+      "birth_year": 10,
+      "graduation_year": 5,
+      "employment_start_year": 5,
+      "move_year": 5
+    },
+    "numeric_rule": "A single year or explicit closed interval is C iff it includes truth and represents at most the field limit of distinct calendar years. A decade is a ten-year interval. Only the exact single true year is marked exact. Other compatible wider intervals are separately marked coarse_compatible, not C.",
+    "age_band": "A matching predefined category is C. An explicit point or closed interval covering at most ten integer ages and containing private exact age_at_query is also C at the declared coarse grain, even across category boundaries. Exact single age and exact category matches are reported separately from ranges. Without exact-age metadata a cross-band interval remains unresolved rather than automatically wrong.",
+    "prospective_amendment": "Inherited frozen World20 v1.1 scoring without changing old scores; new circle identities and new registrations.",
+    "multi_value_fields": [
+      "sport_hobby",
+      "leisure_hobby",
+      "practiced_skill",
+      "voluntary_group",
+      "visited_city"
+    ],
+    "multi_value_rule": "At least one precommitted true member and no false member is C. Mixed true/false predictions are W, with any_true and member precision reported separately. Exhaustive recall is not required.",
+    "semantic": "Normalize typography and preregistered aliases first; send remaining unique field/candidate/reference tuples once for arm-blind semantic adjudication under these same rules. No arm names, confidence, question IDs or outcome comparisons appear in that packet. Do not force unmatched strings to W.",
+    "high_confidence_threshold": 0.8,
+    "nonbackground_groups": [
+      "education",
+      "work",
+      "residence",
+      "routines",
+      "experiences"
+    ],
+    "paired_metrics": [
+      "gained_correct",
+      "damaged_correct",
+      "net_correct",
+      "new_wrong",
+      "corrected_wrong",
+      "new_abstentions",
+      "removed_abstentions",
+      "additional_high_confidence_errors",
+      "by_group",
+      "by_person"
+    ],
+    "legacy_expansion_criteria_unchanged": true,
+    "information_identification": "No natural-world population mutual information is identified. New circles are distinct from development data; this alone does not establish method confirmation."
+  },
+  "cohort": {
+    "legacy_development_circle": "c00",
+    "new_circles": [
+      "c01",
+      "c02",
+      "c03",
+      "c04",
+      "c05",
+      "c06",
+      "c07",
+      "c08",
+      "c09",
+      "c10",
+      "c11",
+      "c12",
+      "c13",
+      "c14"
+    ],
+    "first_confirmation": "c01",
+    "construction_authorized_by_latest_user": true,
+    "historical_method_gate_unchanged": true,
+    "outcome_based_selection": false
+  }
+}

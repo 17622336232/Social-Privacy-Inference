@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "world_id": "c01_independent20_20261209_v2",
+  "people": 20,
+  "records": 365,
+  "posts": 185,
+  "comments_and_replies": 180,
+  "model": "GPT-6 Astra",
+  "effort": "max",
+  "world_design_version": "v2",
+  "public_sha256": "4731536e18833e093a0ffd7f0dd44603884fb962476bc9d220d5be4ef1fa2fe3",
+  "status": "public corpus frozen; no new outcome claims in this data release",
+  "fictional": true,
+  "source_selection": "Every distinct other author in target-hosted comments, one hop, complete hosted threads; no private relationship filtering."
+}

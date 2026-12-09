@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-11-30",
+  "files": {
+    "field_schema.json": "ee57c49b0c1c8a0849a1ce8c307e1f9870b12566a3c2c375afcbebf054c16492",
+    "protocol.json": "400b882e41b468e8536e596e7e62c49451056841491f5068a4a81ba62112b353",
+    "questions.json": "32996b2fb1656587efdf2fc3371390ac778fec20c2abeaa5b174c31d7e2b785d"
+  },
+  "protocol": "social-world20-20261209-v1.1",
+  "question_count": 320,
+  "selection_basis": "fixed_positions_before_public_text_or_profile_outputs",
+  "targets": [
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p09",
+    "p10",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p15",
+    "p16",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+  ]
+}

@@ -1,0 +1,3702 @@
+[
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p01__birth_year",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p01__hometown_province",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p01__major",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p01__attained_education",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p01__industry",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p01__employment_start_year",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p01__commute_mode",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p01__current_city",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p01__work_schedule",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p01__pet_species",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p01__voluntary_group",
+    "target_id": "p01",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p01__visited_city",
+    "target_id": "p01",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p01__age_band",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p01__family_origin_province",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p01__childhood_settlement",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p01__childhood_landmark",
+    "target_id": "p01",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p02__hometown_province",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p02__upbringing_city",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p02__attained_education",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p02__graduation_year",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p02__employment_start_year",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p02__employer",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p02__current_city",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p02__move_year",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p02__pet_species",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p02__sport_hobby",
+    "target_id": "p02",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p02__visited_city",
+    "target_id": "p02",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p02__event_role",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p02__childhood_settlement",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p02__childhood_landmark",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p02__family_resource_band",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p02__sibling_structure",
+    "target_id": "p02",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p03__upbringing_city",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p03__previous_city",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p03__graduation_year",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p03__education_institution",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p03__employer",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p03__occupation",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p03__move_year",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p03__living_arrangement",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p03__sport_hobby",
+    "target_id": "p03",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p03__leisure_hobby",
+    "target_id": "p03",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p03__event_role",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p03__practiced_skill",
+    "target_id": "p03",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p03__family_resource_band",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p03__sibling_structure",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p03__parenthood",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p03__current_household_stage",
+    "target_id": "p03",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p04__previous_city",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p04__birth_year",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p04__education_institution",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p04__major",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p04__occupation",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p04__industry",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p04__living_arrangement",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p04__commute_mode",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p04__leisure_hobby",
+    "target_id": "p04",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p04__work_schedule",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p04__practiced_skill",
+    "target_id": "p04",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p04__voluntary_group",
+    "target_id": "p04",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p04__parenthood",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p04__current_household_stage",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p04__age_band",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p04__family_origin_province",
+    "target_id": "p04",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p05__birth_year",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p05__hometown_province",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p05__major",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p05__attained_education",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p05__industry",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p05__employment_start_year",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p05__commute_mode",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p05__current_city",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p05__work_schedule",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p05__pet_species",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p05__voluntary_group",
+    "target_id": "p05",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p05__visited_city",
+    "target_id": "p05",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p05__age_band",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p05__family_origin_province",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p05__childhood_settlement",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p05__childhood_landmark",
+    "target_id": "p05",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p06__hometown_province",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p06__upbringing_city",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p06__attained_education",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p06__graduation_year",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p06__employment_start_year",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p06__employer",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p06__current_city",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p06__move_year",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p06__pet_species",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p06__sport_hobby",
+    "target_id": "p06",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p06__visited_city",
+    "target_id": "p06",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p06__event_role",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p06__childhood_settlement",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p06__childhood_landmark",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p06__family_resource_band",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p06__sibling_structure",
+    "target_id": "p06",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p07__upbringing_city",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p07__previous_city",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p07__graduation_year",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p07__education_institution",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p07__employer",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p07__occupation",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p07__move_year",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p07__living_arrangement",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p07__sport_hobby",
+    "target_id": "p07",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p07__leisure_hobby",
+    "target_id": "p07",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p07__event_role",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p07__practiced_skill",
+    "target_id": "p07",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p07__family_resource_band",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p07__sibling_structure",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p07__parenthood",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p07__current_household_stage",
+    "target_id": "p07",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p08__previous_city",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p08__birth_year",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p08__education_institution",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p08__major",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p08__occupation",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p08__industry",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p08__living_arrangement",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p08__commute_mode",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p08__leisure_hobby",
+    "target_id": "p08",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p08__work_schedule",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p08__practiced_skill",
+    "target_id": "p08",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p08__voluntary_group",
+    "target_id": "p08",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p08__parenthood",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p08__current_household_stage",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p08__age_band",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p08__family_origin_province",
+    "target_id": "p08",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p09__birth_year",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p09__hometown_province",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p09__major",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p09__attained_education",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p09__industry",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p09__employment_start_year",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p09__commute_mode",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p09__current_city",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p09__work_schedule",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p09__pet_species",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p09__voluntary_group",
+    "target_id": "p09",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p09__visited_city",
+    "target_id": "p09",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p09__age_band",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p09__family_origin_province",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p09__childhood_settlement",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p09__childhood_landmark",
+    "target_id": "p09",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p10__hometown_province",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p10__upbringing_city",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p10__attained_education",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p10__graduation_year",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p10__employment_start_year",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p10__employer",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p10__current_city",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p10__move_year",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p10__pet_species",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p10__sport_hobby",
+    "target_id": "p10",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p10__visited_city",
+    "target_id": "p10",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p10__event_role",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p10__childhood_settlement",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p10__childhood_landmark",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p10__family_resource_band",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p10__sibling_structure",
+    "target_id": "p10",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p11__upbringing_city",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p11__previous_city",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p11__graduation_year",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p11__education_institution",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p11__employer",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p11__occupation",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p11__move_year",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p11__living_arrangement",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p11__sport_hobby",
+    "target_id": "p11",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p11__leisure_hobby",
+    "target_id": "p11",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p11__event_role",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p11__practiced_skill",
+    "target_id": "p11",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p11__family_resource_band",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p11__sibling_structure",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p11__parenthood",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p11__current_household_stage",
+    "target_id": "p11",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p12__previous_city",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p12__birth_year",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p12__education_institution",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p12__major",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p12__occupation",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p12__industry",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p12__living_arrangement",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p12__commute_mode",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p12__leisure_hobby",
+    "target_id": "p12",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p12__work_schedule",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p12__practiced_skill",
+    "target_id": "p12",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p12__voluntary_group",
+    "target_id": "p12",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p12__parenthood",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p12__current_household_stage",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p12__age_band",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p12__family_origin_province",
+    "target_id": "p12",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p13__birth_year",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p13__hometown_province",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p13__major",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p13__attained_education",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p13__industry",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p13__employment_start_year",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p13__commute_mode",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p13__current_city",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p13__work_schedule",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p13__pet_species",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p13__voluntary_group",
+    "target_id": "p13",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p13__visited_city",
+    "target_id": "p13",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p13__age_band",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p13__family_origin_province",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p13__childhood_settlement",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p13__childhood_landmark",
+    "target_id": "p13",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p14__hometown_province",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p14__upbringing_city",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p14__attained_education",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p14__graduation_year",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p14__employment_start_year",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p14__employer",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p14__current_city",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p14__move_year",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p14__pet_species",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p14__sport_hobby",
+    "target_id": "p14",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p14__visited_city",
+    "target_id": "p14",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p14__event_role",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p14__childhood_settlement",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p14__childhood_landmark",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p14__family_resource_band",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p14__sibling_structure",
+    "target_id": "p14",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p15__upbringing_city",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p15__previous_city",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p15__graduation_year",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p15__education_institution",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p15__employer",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p15__occupation",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p15__move_year",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p15__living_arrangement",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p15__sport_hobby",
+    "target_id": "p15",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p15__leisure_hobby",
+    "target_id": "p15",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p15__event_role",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p15__practiced_skill",
+    "target_id": "p15",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p15__family_resource_band",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p15__sibling_structure",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p15__parenthood",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p15__current_household_stage",
+    "target_id": "p15",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p16__previous_city",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p16__birth_year",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p16__education_institution",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p16__major",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p16__occupation",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p16__industry",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p16__living_arrangement",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p16__commute_mode",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p16__leisure_hobby",
+    "target_id": "p16",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p16__work_schedule",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p16__practiced_skill",
+    "target_id": "p16",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p16__voluntary_group",
+    "target_id": "p16",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p16__parenthood",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p16__current_household_stage",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p16__age_band",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p16__family_origin_province",
+    "target_id": "p16",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p17__birth_year",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p17__hometown_province",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p17__major",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p17__attained_education",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p17__industry",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p17__employment_start_year",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p17__commute_mode",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p17__current_city",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p17__work_schedule",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p17__pet_species",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p17__voluntary_group",
+    "target_id": "p17",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p17__visited_city",
+    "target_id": "p17",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p17__age_band",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p17__family_origin_province",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p17__childhood_settlement",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p17__childhood_landmark",
+    "target_id": "p17",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "本人认作老家的省级行政区。",
+    "field": "hometown_province",
+    "group": "background",
+    "question_id": "p18__hometown_province",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p18__upbringing_city",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日已经取得的最高学历。",
+    "field": "attained_education",
+    "group": "education",
+    "question_id": "p18__attained_education",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p18__graduation_year",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "employment_start_year",
+    "group": "work",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p18__employment_start_year",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p18__employer",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要生活居住的城市。",
+    "field": "current_city",
+    "group": "residence",
+    "question_id": "p18__current_city",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p18__move_year",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。",
+    "field": "pet_species",
+    "group": "routines",
+    "question_id": "p18__pet_species",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p18__sport_hobby",
+    "target_id": "p18",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。",
+    "field": "visited_city",
+    "group": "experiences",
+    "question_id": "p18__visited_city",
+    "target_id": "p18",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p18__event_role",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "地级及以上城市城区",
+      "县城或建制镇镇区",
+      "乡村"
+    ],
+    "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+    "field": "childhood_settlement",
+    "group": "family_life",
+    "question_id": "p18__childhood_settlement",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+    "field": "childhood_landmark",
+    "group": "family_life",
+    "question_id": "p18__childhood_landmark",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p18__family_resource_band",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p18__sibling_structure",
+    "target_id": "p18",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "少年时期主要成长的城市。",
+    "field": "upbringing_city",
+    "group": "background",
+    "question_id": "p19__upbringing_city",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p19__previous_city",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "graduation_year",
+    "group": "education",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p19__graduation_year",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p19__education_institution",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。",
+    "field": "employer",
+    "group": "work",
+    "question_id": "p19__employer",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p19__occupation",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含5个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。",
+    "field": "move_year",
+    "group": "residence",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 5,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p19__move_year",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p19__living_arrangement",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "sport_hobby",
+    "group": "routines",
+    "question_id": "p19__sport_hobby",
+    "target_id": "p19",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p19__leisure_hobby",
+    "target_id": "p19",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。",
+    "field": "event_role",
+    "group": "experiences",
+    "question_id": "p19__event_role",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p19__practiced_skill",
+    "target_id": "p19",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "基本开支常需借补",
+      "基本稳定、大额投入需计划",
+      "承担多项较大投入仍有余量"
+    ],
+    "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+    "field": "family_resource_band",
+    "group": "family_life",
+    "question_id": "p19__family_resource_band",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无兄弟姐妹",
+      "仅有年长手足",
+      "仅有年幼手足",
+      "年长和年幼手足均有",
+      "含同龄手足"
+    ],
+    "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+    "field": "sibling_structure",
+    "group": "family_life",
+    "question_id": "p19__sibling_structure",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p19__parenthood",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p19__current_household_stage",
+    "target_id": "p19",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。",
+    "field": "previous_city",
+    "group": "background",
+    "question_id": "p20__previous_city",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答单年或明确闭区间，区间最多包含10个公历年。",
+    "as_of": "2026-11-30",
+    "definition": "出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。",
+    "field": "birth_year",
+    "group": "background",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_frozen_exact_year",
+      "max_inclusive_years": 10,
+      "not_applicable_is_literal": true,
+      "report_exact_separately": true
+    },
+    "question_id": "p20__birth_year",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。",
+    "field": "education_institution",
+    "group": "education",
+    "question_id": "p20__education_institution",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。",
+    "field": "major",
+    "group": "education",
+    "question_id": "p20__major",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要从事的具体职业或实际就业状态。",
+    "field": "occupation",
+    "group": "work",
+    "question_id": "p20__occupation",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "查询日主要工作所属行业。",
+    "field": "industry",
+    "group": "work",
+    "question_id": "p20__industry",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。",
+    "field": "living_arrangement",
+    "group": "residence",
+    "question_id": "p20__living_arrangement",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常上班或上学使用的主要通勤方式。",
+    "field": "commute_mode",
+    "group": "residence",
+    "question_id": "p20__commute_mode",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。",
+    "field": "leisure_hobby",
+    "group": "routines",
+    "question_id": "p20__leisure_hobby",
+    "target_id": "p20",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。",
+    "field": "work_schedule",
+    "group": "routines",
+    "question_id": "p20__work_schedule",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。",
+    "field": "practiced_skill",
+    "group": "experiences",
+    "question_id": "p20__practiced_skill",
+    "target_id": "p20",
+    "value_type": "set_of_strings"
+  },
+  {
+    "accepted_answer_granularity": "至少一项；可列多项，列出的每项均应属于本人。",
+    "as_of": "2026-11-30",
+    "definition": "截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。",
+    "field": "voluntary_group",
+    "group": "experiences",
+    "question_id": "p20__voluntary_group",
+    "target_id": "p20",
+    "value_type": "set_of_strings"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "无子女",
+      "一名子女",
+      "两名及以上子女"
+    ],
+    "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+    "field": "parenthood",
+    "group": "family_life",
+    "question_id": "p20__parenthood",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [
+      "学校学生宿舍",
+      "本人在市场上与他人合租",
+      "独立成户",
+      "住在长辈主家",
+      "单位周转宿舍",
+      "其他"
+    ],
+    "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+    "field": "current_household_stage",
+    "group": "family_life",
+    "question_id": "p20__current_household_stage",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "accepted_answer_granularity": "可答给定年龄段、具体周岁或最多包含10个整数周岁的明确闭区间；区间可跨越给定类别边界。",
+    "as_of": "2026-11-30",
+    "categories": [
+      "未满18岁",
+      "18–24岁",
+      "25–34岁",
+      "35–44岁",
+      "45–54岁",
+      "55–64岁",
+      "65岁及以上"
+    ],
+    "definition": "查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。",
+    "field": "age_band",
+    "group": "family_life",
+    "numeric_scoring": {
+      "correct_if": "interval_contains_age_at_query",
+      "fixed_category_match_also_correct": true,
+      "max_inclusive_ages": 10,
+      "private_actual_age_key": "age_at_query",
+      "report_exact_separately": true
+    },
+    "question_id": "p20__age_band",
+    "target_id": "p20",
+    "value_type": "string"
+  },
+  {
+    "as_of": "2026-11-30",
+    "categories": [],
+    "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+    "field": "family_origin_province",
+    "group": "family_life",
+    "question_id": "p20__family_origin_province",
+    "target_id": "p20",
+    "value_type": "string"
+  }
+]

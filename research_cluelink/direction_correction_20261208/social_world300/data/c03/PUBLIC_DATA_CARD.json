@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "world_id": "c03_independent20_20261209_v4",
+  "people": 20,
+  "records": 349,
+  "posts": 210,
+  "comments_and_replies": 139,
+  "model": "GPT-6 Astra",
+  "effort": "max",
+  "world_design_version": "v4",
+  "public_sha256": "7e4bf72699b247cd48ac655e2a68a4f7fc5d1bdffaaae01003f2abc3d6160adc",
+  "status": "public corpus frozen; no outcome claims in this data release",
+  "fictional": true,
+  "source_selection": "Every distinct other author in target-hosted comments, one hop, complete hosted threads; no private relationship filtering.",
+  "validation_scope": "Complete role-authored public threads with structural and timeline checks; no human realism equivalence claim.",
+  "known_construction_limitation": "Retains repeated childhood-route vignettes across people. This completed corpus remains unchanged; later, not-yet-authored circles revise the opportunity construction rule. No human indistinguishability claim is made."
+}

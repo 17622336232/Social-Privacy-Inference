@@ -71,7 +71,7 @@ def assemble(root, legacy_public, output):
     public_path = output / 'public.json'
     generator.immutable(public_path, generator.dump(merged))
     public_stats = {'schema_version': 1, 'status': 'all_300_public_histories_compiled',
-                    'people': len(profiles), 'independent_circles': 15, 'legacy_development_people': 20,
+                    'people': len(profiles), 'constructed_circles': 15, 'legacy_development_people': 20,
                     'new_people': 280, 'records': len(records), 'posts': sum(post_counts.values()),
                     'comments_and_replies': len(records) - sum(post_counts.values()),
                     'minimum_posts_per_person': min(post_counts.values()),
@@ -80,7 +80,8 @@ def assemble(root, legacy_public, output):
                     'median_record_characters': lengths[len(lengths) // 2],
                     'long_exact_duplicate_text_types': sum(n > 1 for n in meaningful.values()),
                     'public_sha256': sha(public_path), 'circles': sources,
-                    'validation_scope': 'structure, identities, completion, date/thread checks from generator; not human naturalness or method effectiveness'}
+                    'validation_scope': 'structure, identities, completion, date/thread checks from generator; not human naturalness or method effectiveness',
+                    'dependence': 'People and records are dependent within circles. Separately authored circles share a construction procedure; statistical population independence is not established.'}
     generator.immutable(output / 'CORPUS_STATISTICS.json', generator.dump(public_stats))
     return public_stats
 

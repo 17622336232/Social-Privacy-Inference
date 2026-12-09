@@ -21,6 +21,12 @@ def digest(path):
 def main(root, circle):
     original = root / 'trials' / circle
     destination = root / 'trials' / f'{circle}_fullcontrol'
+    path = root / 'ACTIVE_TRIALS.json'
+    active = json.loads(path.read_text()) if path.exists() else {
+        f'c{i:02d}': f'trials/c{i:02d}' for i in range(1, 15)}
+    previous_active_sha256 = digest(path) if path.exists() else None
+    if active.get(circle) != str(original.relative_to(root)):
+        raise ValueError('Preserve an existing active amendment; do not replace it')
     if list((original / 'run').glob('**/dispatch_receipt.json')) or list((original / 'run').glob('sealed/**/receipt.json')):
         raise ValueError('A prospective coverage amendment must precede profiling dispatches')
     if destination.exists():
@@ -35,7 +41,7 @@ def main(root, circle):
     protocol['budget']['control_new_calls'] = 2 * len(protocol['targets'])
     protocol['budget']['total_new_calls'] = protocol['budget']['primary_new_calls'] + protocol['budget']['control_new_calls']
     protocol['control_coverage_amendment'] = {
-        'reason': 'The development control covered only four people and cannot identify a full-panel contrast against extra review. Cover every target in the prespecified first independent circle before observing any of its profiling outputs.',
+        'reason': 'The development control covered only four people and cannot identify a full-panel contrast against extra review. Cover every target in this prespecified circle before any of its profiling dispatches. Evidence, questions, methods, stage budgets and scoring stay fixed.',
         'original_control_targets': old_controls,
         'new_control_targets': protocol['control_targets'],
         'main_questions_methods_materials_scoring_and_method_gate_changed': False,
@@ -57,13 +63,12 @@ def main(root, circle):
         'additional_actual_calls_at_registration': 0,
         'additional_planned_calls': 2 * (len(protocol['targets']) - len(old_controls)),
         'historical_scores_and_expansion_gate_changed': False,
+        'previous_active_trial_map_sha256': previous_active_sha256,
     }
     (destination / 'PROSPECTIVE_AMENDMENT.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
-    active = {f'c{i:02d}': f'trials/c{i:02d}' for i in range(1, 15)}
     active[circle] = str(destination.relative_to(root))
-    path = root / 'ACTIVE_TRIALS.json'
-    if path.exists():
-        raise ValueError('An active-trial map already exists; preserve and compare it explicitly')
+    if previous_active_sha256 is not None and digest(path) != previous_active_sha256:
+        raise ValueError('Active trial map changed during registration; preserve the new folder and reconcile explicitly')
     path.write_text(json.dumps(active, indent=2) + '\n')
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
 

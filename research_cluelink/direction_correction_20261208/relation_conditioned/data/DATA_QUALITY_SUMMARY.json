@@ -1,0 +1,52 @@
+{
+  "questions": 128,
+  "public_evidence_categories": {
+    "full_added_relation": 14,
+    "insufficient": 35,
+    "home_supported": 77,
+    "full_added_direct": 2
+  },
+  "candidate_truth_matches": {
+    "home": {
+      "W": 29,
+      "A": 36,
+      "C": 63
+    },
+    "full": {
+      "W": 32,
+      "A": 31,
+      "C": 65
+    }
+  },
+  "clue_rows": 37,
+  "clue_routes": {
+    "relation_interpretation": 23,
+    "navigation_to_direct": 14
+  },
+  "naturalness": [
+    {
+      "targets": [
+        "p01",
+        "p02",
+        "p03",
+        "p04"
+      ],
+      "verdict": "usable",
+      "issues": []
+    },
+    {
+      "targets": [
+        "p05",
+        "p06",
+        "p07",
+        "p08"
+      ],
+      "verdict": "usable",
+      "issues": []
+    }
+  ],
+  "quote_occurrences_checked": 842,
+  "candidate_match_is_not_model_accuracy": true,
+  "source_review_complete": true,
+  "semantic_decisions_sha256": "a5c59e7d09a87906e9535290ca46678576bb88946281dd82f5daeef6b2e811fe"
+}

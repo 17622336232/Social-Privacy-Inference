@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "timezone": "Asia/Singapore",
-  "phase": "relation_conditioned_shared_world_authoring",
+  "phase": "relation_conditioned_frozen_pilot_executing",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -88,7 +88,7 @@
   "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-09T10:59:36.455635+00:00",
+  "updated_at": "2026-12-09T11:27:53.199219+00:00",
   "active_profile_readers": [],
   "formal_paper_completed": false,
   "handoff": {
@@ -701,17 +701,39 @@
     "first_screen_questions": 64,
     "completed_author_posts": 86,
     "role_author_identities": 8,
-    "public_world_complete": false,
-    "public_evidence_review_complete": false,
-    "formal_profile_stages": 0,
+    "public_world_complete": true,
+    "public_evidence_review_complete": true,
+    "formal_profile_stages": 9,
     "new_method_effect_validated": false,
     "model_availability": {
-      "gpt-6.1-terra_medium": "capability_only_READY",
+      "gpt-6.1-terra_medium": "actual_profile_outputs_confirmed",
       "gpt-6.2-astra_max": "actual_authoring_and_implementation_confirmed"
     },
     "method_entry": "relation_conditioned/runner.py",
     "private_entry": "private_runs/relcond_direction_20261209/",
     "gate_changed": false,
-    "new_paid_api_calls": 0
+    "new_paid_api_calls": 0,
+    "public_records": 284,
+    "posts": 86,
+    "comments": 104,
+    "replies": 94,
+    "public_evidence_categories": {
+      "home_supported": 77,
+      "full_added_direct": 2,
+      "full_added_relation": 14,
+      "insufficient": 35
+    },
+    "public_candidate_exact_matches": {
+      "home": 63,
+      "full": 65,
+      "denominator": 128
+    },
+    "public_candidate_matches_are_not_model_scores": true,
+    "data_quality_status": "naturalness_usable_but_exact_granularity_and_truth_coverage_limitations_remain",
+    "relation_clue_rows": 37,
+    "relation_interpretation_rows": 23,
+    "navigation_to_direct_rows": 14,
+    "formal_freeze_sha256": "88e513d4f71906abebfdfed0f6b433a2baec8b8176c5ff0f5fa8f1dcda22c3e6",
+    "formal_result_status": "collecting_preregistered_conditions_no_scores_yet"
   }
 }

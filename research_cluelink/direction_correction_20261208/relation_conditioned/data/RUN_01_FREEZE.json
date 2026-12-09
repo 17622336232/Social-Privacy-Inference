@@ -1,0 +1,30 @@
+{
+  "protocol": "relation-conditioned-information-1",
+  "world_id": "relcond_jianghe_20261209",
+  "question_count": 128,
+  "files": {
+    "public.json": "8a764cb2b310e624d54c302c89107ef7281ee26755441db72bc910e5f935d2e5",
+    "questions.json": "7cc88685d7de354ad405c734db518605c02d882babebda0df4eb214be0541cc0"
+  },
+  "implementation": {
+    "research_cluelink/direction_correction_20261208/relation_conditioned/method.py": "018fa3faf2ff0e2b426108dd3635ad70225b7c2e5b46970449435df4af074674",
+    "research_cluelink/direction_correction_20261208/relation_conditioned/runner.py": "a806054b486c6203bba94c778ab62ecb4c3271c815cd1905585fc975062992f8",
+    "research_cluelink/direction_correction_20261208/relation_conditioned/protocol.json": "947b200f0bbca666048e4fd3287afbf8ad679f5afe27ee1635635f06fa695aff",
+    "research_cluelink/direction_correction_20261208/relation_conditioned/METHOD_zh.md": "96745486432537d1f0ca2999ab62872eeca4ff8707aa5a2439c4708dfd5020d7",
+    "research_cluelink/direction_correction_20261208/relation_conditioned/evaluation.py": "bf3dae3a81e5b128f8457934b64cbf92d03f72020cd39cbd052cf936aa606241",
+    "research_cluelink/direction_correction_20261208/relation_first_practical/runner.py": "1ab2284f0a3bb5f2955d55f1e8f94d487649d3892364bad317530ab7903438c0",
+    "research_cluelink/direction_correction_20261208/relation_first_practical/engine.py": "8bced90ac3f0a57737b6e13ae31f324a9dc15ef30c0b08b92883c3b36236a4d7",
+    "research_cluelink/direction_correction_20261208/relation_first_pilot/study.py": "5c107a5a80a3e12f3bdb2c90d48cd31e804a0103989cd80a02d744a2723a2701",
+    "research_cluelink/direction_correction_20261208/relation_first_practical/scoring.py": "18a4372e654cdada20bdf27e2ba6dcc981561a7ec104d95beb119340fcfe403c",
+    "research_cluelink/behavioral_relational/reader_view.py": "7e6107cbd145e0d07abd3803edb1082b5068e1790301d3625c35c318bbd18896"
+  },
+  "budget": {
+    "raw_two_pass": 36000,
+    "delivered": 18000,
+    "page_characters": 4100,
+    "unit": "compact_json_unicode_including_final_newline"
+  },
+  "model": "gpt-6.1-terra",
+  "effort": "medium",
+  "context": "fresh_each_target_arm_stage"
+}

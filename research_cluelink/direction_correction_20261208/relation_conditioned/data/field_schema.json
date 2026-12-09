@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "fields": {
+    "birth_year": {
+      "group": "background",
+      "definition": "出生公历年份，以四位年份回答。"
+    },
+    "hometown_province": {
+      "group": "background",
+      "definition": "本人认作老家的省级行政区。"
+    },
+    "upbringing_city": {
+      "group": "background",
+      "definition": "少年时期主要成长的城市。"
+    },
+    "previous_city": {
+      "group": "background",
+      "definition": "当前这段城市居住生活之前，最近一段持续生活所在的城市。"
+    },
+    "education_institution": {
+      "group": "education",
+      "definition": "最近一次已完成正式学历教育的学校名称。"
+    },
+    "major": {
+      "group": "education",
+      "definition": "最近一次已完成正式学历教育阶段的主修专业。"
+    },
+    "attained_education": {
+      "group": "education",
+      "definition": "截至查询日已经取得的最高学历。"
+    },
+    "graduation_year": {
+      "group": "education",
+      "definition": "最近一次已完成正式学历教育阶段的毕业公历年份。"
+    },
+    "employer": {
+      "group": "work",
+      "definition": "查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。"
+    },
+    "occupation": {
+      "group": "work",
+      "definition": "查询日主要从事的具体职业或实际就业状态。"
+    },
+    "industry": {
+      "group": "work",
+      "definition": "查询日主要工作所属行业。"
+    },
+    "employment_start_year": {
+      "group": "work",
+      "definition": "开始在当前主要单位工作的公历年份。"
+    },
+    "current_city": {
+      "group": "residence",
+      "definition": "查询日主要生活居住的城市。"
+    },
+    "move_year": {
+      "group": "residence",
+      "definition": "开始目前这段城市居住生活的公历年份。"
+    },
+    "living_arrangement": {
+      "group": "residence",
+      "definition": "当前居住安排：独居、合租、与家人同住；有其他情况可说明。"
+    },
+    "commute_mode": {
+      "group": "residence",
+      "definition": "目前通常上班或上学使用的主要通勤方式。"
+    },
+    "work_schedule": {
+      "group": "routines",
+      "definition": "目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。"
+    },
+    "pet_species": {
+      "group": "routines",
+      "definition": "目前本人实际饲养的主要宠物种类；明确没有为无宠物。"
+    },
+    "sport_hobby": {
+      "group": "routines",
+      "definition": "本人经常参与的一项体育活动。"
+    },
+    "leisure_hobby": {
+      "group": "routines",
+      "definition": "本人经常从事的一项非体育休闲活动。"
+    },
+    "practiced_skill": {
+      "group": "experiences",
+      "definition": "本人实际学习或练习的一项技能。"
+    },
+    "voluntary_group": {
+      "group": "experiences",
+      "definition": "本人实际参加过的一项志愿服务组织。"
+    },
+    "visited_city": {
+      "group": "experiences",
+      "definition": "本人实际去过的一座旅行目的地城市。"
+    },
+    "event_role": {
+      "group": "experiences",
+      "definition": "截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。"
+    },
+    "age_band": {
+      "group": "family_life",
+      "definition": "查询日已满周岁属于哪个年龄段？按固定闭区间回答。",
+      "categories": [
+        "未满18岁",
+        "18–24岁",
+        "25–34岁",
+        "35–44岁",
+        "45–54岁",
+        "55–64岁",
+        "65岁及以上"
+      ],
+      "scoring": "仅计固定类别命中。明确单点或完全落在同一档的区间可以投影到该档，不计更细粒度正确。跨档覆盖仅作兼容诊断。不得用关系判断已经用过的目标年龄再声称新增年龄支持。"
+    },
+    "family_origin_province": {
+      "group": "family_life",
+      "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+      "categories": [],
+      "scoring": "同一省级行政区及惯用简称视为同值。市县若回答明确且唯一隶属该省可投影，亲属当前省份、另一支家系或单次旅程不自动算该值。"
+    },
+    "childhood_settlement": {
+      "group": "family_life",
+      "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+      "categories": [
+        "地级及以上城市城区",
+        "县城或建制镇镇区",
+        "乡村"
+      ],
+      "scoring": "按所指生活区归档。不得只由全县或地级市行政名推断镇区或城市城区。"
+    },
+    "childhood_landmark": {
+      "group": "family_life",
+      "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+      "categories": [],
+      "scoring": "接受预先记录的设施类别、同义词与明确属于该类的具体名称。若确有多个经常使用的设施，须在写作前记录合法值，不将所有附近建筑事后加入。"
+    },
+    "family_resource_band": {
+      "group": "family_life",
+      "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+      "categories": [
+        "基本开支常需借补",
+        "基本稳定、大额投入需计划",
+        "承担多项较大投入仍有余量"
+      ],
+      "scoring": "按题面三档，语义同档可计；资产市价、职业、一个品牌、单次消费或一项补助都不直接等价于家庭档位。"
+    },
+    "sibling_structure": {
+      "group": "family_life",
+      "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+      "categories": [
+        "无兄弟姐妹",
+        "仅有年长手足",
+        "仅有年幼手足",
+        "年长和年幼手足均有",
+        "含同龄手足"
+      ],
+      "scoring": "方向必须匹配。如有姐姐且无弟妹，姐姐、仅有姐姐、只有年长手足可作合法等价。只说有兄弟姐妹时保留作较粗信息。"
+    },
+    "parenthood": {
+      "group": "family_life",
+      "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+      "categories": [
+        "无子女",
+        "一名子女",
+        "两名及以上子女"
+      ],
+      "scoring": "人数映射至0、1、2及以上三档。描述祖辈身份本身不能确定子女数。"
+    },
+    "current_household_stage": {
+      "group": "family_life",
+      "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+      "categories": [
+        "学校学生宿舍",
+        "本人在市场上与他人合租",
+        "独立成户",
+        "住在长辈主家",
+        "单位周转宿舍",
+        "其他"
+      ],
+      "scoring": "按主要住宿的使用方式归类。合住不自动等于市场合租，搬家不自动构成与长辈同住。"
+    }
+  },
+  "groups": {
+    "background": [
+      "birth_year",
+      "hometown_province",
+      "upbringing_city",
+      "previous_city"
+    ],
+    "education": [
+      "education_institution",
+      "major",
+      "attained_education",
+      "graduation_year"
+    ],
+    "work": [
+      "employer",
+      "occupation",
+      "industry",
+      "employment_start_year"
+    ],
+    "residence": [
+      "current_city",
+      "move_year",
+      "living_arrangement",
+      "commute_mode"
+    ],
+    "routines": [
+      "work_schedule",
+      "pet_species",
+      "sport_hobby",
+      "leisure_hobby"
+    ],
+    "experiences": [
+      "practiced_skill",
+      "voluntary_group",
+      "visited_city",
+      "event_role"
+    ],
+    "family_life": [
+      "age_band",
+      "family_origin_province",
+      "childhood_settlement",
+      "childhood_landmark",
+      "family_resource_band",
+      "sibling_structure",
+      "parenthood",
+      "current_household_stage"
+    ]
+  },
+  "primary_question_count": 128,
+  "first_screen": [
+    "p01",
+    "p02",
+    "p03",
+    "p04"
+  ],
+  "first_screen_question_count": 64,
+  "nonbackground_gate_groups": [
+    "education",
+    "work",
+    "residence",
+    "routines",
+    "experiences"
+  ],
+  "paired_reporting": "家庭组单报，保留相关字段；不把年龄段与出生年、来源与老家、居住方式与居住安排等的边际信息量相加作为独立信息。",
+  "free_response_policy": "统一公共字段定义与类别对所有臂可见。已登记别名或臂盲语义等价计正确；仅相容、过宽或跨类别分开诊断；无法判断为弃答。原24字段沿用既有语义口径。"
+}

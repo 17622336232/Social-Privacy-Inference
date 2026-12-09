@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Singapore",
-  "phase": "independent8_primary_and_fixed4_strong_controls_complete",
+  "phase": "relation_conditioned_data_first_handoff_ready",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -100,7 +100,7 @@
   },
   "latest_direction": {
     "document": "RELATION_FIRST_DATA_METHOD_zh.md",
-    "priority": "validate_publicly_supported_shared_environment_and_relation_first_method",
+    "priority": "dataset_first_and_relationship_conditioned_information_extraction",
     "main_conditions": [
       "Direct(Home)",
       "Direct(Full)",
@@ -112,7 +112,7 @@
     "new_formal_dataset_constructed": true,
     "new_profile_calls": 65,
     "new_effect_validated": false,
-    "next_reviewable_deliverable": "repair_relation_fact_interface_on_preserved_development_examples_then_validate_on_independent_material; frozen missing groups and symmetric semantic diagnostic remain incomplete",
+    "next_reviewable_deliverable": "small_shared_social_world_full_text_Home_Full_item_evidence_and_relationship_information_feature_tables_then_actual_three_condition_trial",
     "original_expansion_gate_changed": false,
     "current_profile_model": {
       "name": "gpt-6.1-terra",
@@ -669,5 +669,26 @@
       "formal_profile_run": false,
       "independent_blind_evaluation": false
     }
+  },
+  "latest_user_direction_20261209": {
+    "confirmed_date": "2026-12-09",
+    "priority": "construct_publicly_supported_social_world_before_validating_and_scaling",
+    "method_sequence": [
+      "natural_interaction",
+      "relationship_hypotheses",
+      "relationship_conditioned_information_directions",
+      "extract_source_features",
+      "target_profile_inference_or_revision"
+    ],
+    "source_self_life_may_support_probabilistic_target_inference": true,
+    "shared_event_matching_is_not_a_universal_requirement": true,
+    "source_attribute_copying_is_not_automatic": true,
+    "ordinary_probability_multiple_relations_and_approximate_ranges_allowed": true,
+    "new_method_validated": false,
+    "new_formal_profile_calls_in_handoff": 0,
+    "existing_scores_changed": false,
+    "existing_expansion_gate_changed": false,
+    "primary_task": "NEXT_WORKSPACE_TASK_zh.md",
+    "conceptual_note": "RELATION_CONDITIONED_INFORMATION_20261209_zh.md"
   }
 }

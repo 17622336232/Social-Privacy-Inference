@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "timezone": "Asia/Singapore",
-  "phase": "relation_conditioned_frozen_pilot_executing",
+  "phase": "social_world20_pilot_completed_gate_failed",
   "incremental_diagnostic": {
     "planned_initial_identities": 12,
     "actual_spawned_initial_identities": 12,
@@ -85,10 +85,10 @@
   "v6_confirmation_gate": "failed",
   "mainline1500_constructed": 0,
   "mainline1500_evaluated": 0,
-  "new_full_private_backup": "saved_private_working_state_bundle_and_verified_every_manifest_entry",
+  "new_full_private_backup": "world20_final_checkpoint_v4_saved_manifest_verified",
   "new_full_code_publication": "completed_and_remote_tree_readback_verified",
   "public_update": "complete_handoff_safe_sources_and_aggregate_results",
-  "updated_at": "2026-12-09T11:27:53.199219+00:00",
+  "updated_at": "2026-12-09T22:05:34.373913+08:00",
   "active_profile_readers": [],
   "formal_paper_completed": false,
   "handoff": {
@@ -703,7 +703,7 @@
     "role_author_identities": 8,
     "public_world_complete": true,
     "public_evidence_review_complete": true,
-    "formal_profile_stages": 9,
+    "formal_profile_stages": 51,
     "new_method_effect_validated": false,
     "model_availability": {
       "gpt-6.1-terra_medium": "actual_profile_outputs_confirmed",
@@ -734,6 +734,107 @@
     "relation_interpretation_rows": 23,
     "navigation_to_direct_rows": 14,
     "formal_freeze_sha256": "88e513d4f71906abebfdfed0f6b433a2baec8b8176c5ff0f5fa8f1dcda22c3e6",
-    "formal_result_status": "collecting_preregistered_conditions_no_scores_yet"
+    "formal_result_status": "paused_after_complete_primary_and_partial_fixed_controls_user_switched_to_world20",
+    "historical_partial_profile_snapshot": {
+      "formal_profile_stages": 9,
+      "formal_result_status": "collecting_preregistered_conditions_no_scores_yet"
+    },
+    "primary_correct": [
+      54,
+      61,
+      59
+    ],
+    "primary_question_count": 128,
+    "primary_net_correct": -2,
+    "positive_nonbackground_groups": 0,
+    "final_profiles": 28,
+    "condition_answers": 448,
+    "queue_resumed": false
+  },
+  "latest_execution_key": "latest_social_world20_pilot",
+  "latest_social_world20_pilot": {
+    "world_id": "huajian20_20261209",
+    "status": "20_person_pilot_completed_gate_failed",
+    "people": 20,
+    "truth_fields_per_person": 34,
+    "truth_cells": 680,
+    "public_records": 468,
+    "posts": 234,
+    "comments": 174,
+    "replies": 60,
+    "question_count_per_primary_arm": 320,
+    "author_stages": 60,
+    "profiling_stages": 88,
+    "final_profiles_including_control": 64,
+    "condition_answers_including_control": 1024,
+    "models": {
+      "authors_and_auxiliary": "gpt-6-astra/max",
+      "profiling": "gpt-6.1-terra/medium/fresh_each_target_arm_stage"
+    },
+    "paid_api_cost": 0,
+    "primary_confirmed_correct": {
+      "DirectHome": 154,
+      "DirectFull": 185,
+      "ClueFull": 196
+    },
+    "primary_unresolved_semantics": {
+      "DirectHome": 10,
+      "DirectFull": 7,
+      "ClueFull": 7
+    },
+    "clue_vs_full": {
+      "gained_correct": 11,
+      "damaged_correct": 0,
+      "net_correct": 11,
+      "net_gain_pp": 3.4375,
+      "new_wrong": 13,
+      "corrected_wrong": 0,
+      "new_abstentions": 0,
+      "removed_abstentions": 24,
+      "additional_high_confidence_errors": 0,
+      "same_unresolved_answers_cancel": true
+    },
+    "positive_original_nonbackground_groups": [
+      "work",
+      "routines"
+    ],
+    "positive_nonbackground_count": 2,
+    "numeric_gate_passed": false,
+    "gate_reason": "2_of_5_original_nonbackground_groups_positive_required_3; independent confirmation not performed",
+    "ordinary_control_people": 4,
+    "ordinary_control_questions": 64,
+    "control_confirmed_correct": {
+      "DirectFull": 33,
+      "OrdinaryFull": 34,
+      "ClueFull": 36
+    },
+    "control_unresolved_per_arm": 2,
+    "public_evidence_routes": {
+      "home_cited": 162,
+      "full_direct": 17,
+      "full_relation": 42,
+      "insufficient": 99
+    },
+    "public_evidence_correct_candidates": 199,
+    "public_evidence_unresolved": 7,
+    "relation_candidates_truth_matches": {
+      "C": 34,
+      "W": 8,
+      "n": 42
+    },
+    "clue_gains_with_matching_independent_public_candidate": 7,
+    "clue_gains_with_full_relation_candidate": 6,
+    "independent_confirmation_completed": false,
+    "mainline1500_accepted": 0,
+    "mainline1500_evaluated": 0,
+    "paper_complete": false,
+    "old_frozen_runs_unchanged": true,
+    "old_jianghe_queue_resumed": false,
+    "public_entry": "social_world20/",
+    "public_report": "social_world20/pilot20/PILOT_REPORT_zh.md",
+    "private_entry": "private_runs/social_world20_20261209/",
+    "private_checkpoint_sha256": "f85e7ec249812d3942eb09688727b0116f980feb4d1318ac19e7c84c0cd2576b",
+    "private_checkpoint_bytes": 75907577,
+    "private_checkpoint_version": 4
   }
 }

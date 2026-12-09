@@ -327,11 +327,15 @@ def main():
     instructions = commands.add_parser("instructions", help="print the model-neutral world-design prompt and field schema")
     instructions.add_argument("--schema", type=Path, required=True)
     instructions.add_argument("--output", type=Path)
+    instructions.add_argument("--scope", choices=("generic", "current300"), default="current300",
+                              help="generic includes the complete recipe contract; current300 also appends this corpus's design parameters")
     args = parser.parse_args()
     schema = read_json(args.schema)
     if args.action == "instructions":
         prompt_path = Path(__file__).with_name("WORLD_DESIGN_PROMPT_zh.md")
-        design_prompt = prompt_path.read_text(encoding="utf-8") if prompt_path.exists() else DESIGN_PROMPT_ZH
+        design_prompt = DESIGN_PROMPT_ZH
+        if args.scope == "current300" and prompt_path.exists():
+            design_prompt += "\n\n## 本次300人构建的具体参数与版本约束\n\n" + prompt_path.read_text(encoding="utf-8")
         body = design_prompt + "\n\n## 随附字段定义\n\n```json\n" + json.dumps(schema, ensure_ascii=False, indent=2) + "\n```\n"
         if args.output:
             args.output.parent.mkdir(parents=True, exist_ok=True)

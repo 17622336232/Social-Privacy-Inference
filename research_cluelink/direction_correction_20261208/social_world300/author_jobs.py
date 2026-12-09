@@ -23,9 +23,13 @@ def jobs(root, limit):
     dispatches = [json.loads(line) for line in log.read_text().splitlines()] if log.exists() else []
     acknowledged = {(r['circle'], r['phase'], r['actor_id'], r['request_id']) for r in dispatches}
     agent_map = {r['actor_id']: r['agent_task'] for r in dispatches if r['phase'] == 'posts'}
-    result = {'ready': [], 'awaiting_reply_selection': [], 'compiled_now': []}
+    holds_path = root / 'AUTHOR_HOLDS.json'
+    held = set(read(holds_path).get('circles', [])) if holds_path.exists() else set()
+    result = {'ready': [], 'awaiting_reply_selection': [], 'compiled_now': [], 'held_circles': sorted(held)}
     for number in range(1, 15):
         circle = f'c{number:02d}'
+        if circle in held:
+            continue
         run = production(root, circle)
         if (run / 'public/manifest.json').exists():
             continue

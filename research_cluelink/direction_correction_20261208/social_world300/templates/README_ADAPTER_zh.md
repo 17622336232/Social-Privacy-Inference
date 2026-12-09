@@ -7,9 +7,9 @@
 从仓库根目录运行。`world_builder.py` 负责私有世界，`generator.py` 接收它产出的 `design/world.json`。
 
 ```bash
-python research_cluelink/direction_correction_20261208/social_world20/generator.py prepare \
-  --world private_runs/social_world20_20261209/design/world.json \
-  --run private_runs/social_world20_20261209/production
+python research_cluelink/direction_correction_20261208/social_world300/generator.py prepare \
+  --world private_runs/my_world/design/world.json \
+  --run private_runs/my_world/production
 ```
 
 `prepare` 不调用模型，直接产生二十份首轮 packet。每位作者新建一个隔离会话，仅阅读该人的自包含文件：
@@ -21,9 +21,9 @@ production/private/packets/posts/p01/prompt.md
 文件已经写明角色可知内容、时间范围、JSON 外壳和返回路径。作者只需按该路径写 `p01.response.json`；也可返回同一 JSON 文本由协调者保存。角色间不能共享作者上下文。后续轮可以沿用同一角色会话，也可以开启该角色的新隔离会话。
 
 ```bash
-python research_cluelink/direction_correction_20261208/social_world20/generator.py ingest \
-  --run private_runs/social_world20_20261209/production --phase posts --actor p01 \
-  --response private_runs/social_world20_20261209/production/private/inbox/posts/p01.response.json
+python research_cluelink/direction_correction_20261208/social_world300/generator.py ingest \
+  --run private_runs/my_world/production --phase posts --actor p01 \
+  --response private_runs/my_world/production/private/inbox/posts/p01.response.json
 ```
 
 返回中的 `writer` 据实记录身份、模型、推理配置和 `fresh_role` / `continued_same_role`。协调者也可通过 `--writer-id`、`--model`、`--effort`、`--context` 填入实际调度信息。程序禁止同一个作者身份跨角色复用。该回执是调用方提供的记录，不是服务商证明或进程沙箱证明。
@@ -31,18 +31,18 @@ python research_cluelink/direction_correction_20261208/social_world20/generator.
 全部首轮导入后准备第二轮；每位作者仍只读自己的 `reactions/ID/prompt.md`，用同一 `ingest` 命令把 `--phase` 换成 `reactions`：
 
 ```bash
-python research_cluelink/direction_correction_20261208/social_world20/generator.py next \
-  --run private_runs/social_world20_20261209/production
+python research_cluelink/direction_correction_20261208/social_world300/generator.py next \
+  --run private_runs/my_world/production
 ```
 
 主帖和第二轮全部收齐即可编译。第二轮允许某人返回空 `records`；每个账号至少一条主帖，没有统一主帖/评论数量。只有尚有真实交流需要回应时，给相关主帖作者发可选 `replies` packet：
 
 ```bash
-python research_cluelink/direction_correction_20261208/social_world20/generator.py packet \
-  --run private_runs/social_world20_20261209/production --phase replies --actor p01
+python research_cluelink/direction_correction_20261208/social_world300/generator.py packet \
+  --run private_runs/my_world/production --phase replies --actor p01
 
-python research_cluelink/direction_correction_20261208/social_world20/generator.py compile \
-  --run private_runs/social_world20_20261209/production
+python research_cluelink/direction_correction_20261208/social_world300/generator.py compile \
+  --run private_runs/my_world/production
 ```
 
 已发出的可选 packet 要导入返回后再编译，空数组也算已答。不发第三轮则不需占位。
@@ -52,8 +52,8 @@ python research_cluelink/direction_correction_20261208/social_world20/generator.
 `run-adapter` 将该人的完整 `request.json` 写到自有命令的标准输入，收集标准输出为作者原始返回，再执行相同导入流程。命令由调用者选择，程序不会自行安装、联网或选择收费服务。命令用 argv 启动，不经 shell。
 
 ```bash
-python research_cluelink/direction_correction_20261208/social_world20/generator.py run-adapter \
-  --run private_runs/social_world20_20261209/production --phase posts --actor p01 \
+python research_cluelink/direction_correction_20261208/social_world300/generator.py run-adapter \
+  --run private_runs/my_world/production --phase posts --actor p01 \
   --command 'python /absolute/path/my_adapter.py'
 ```
 
@@ -103,7 +103,7 @@ python research_cluelink/direction_correction_20261208/social_world20/generator.
 
 ```bash
 python research_cluelink/direction_correction_20261208/social_world20/data_report.py \
-  --public private_runs/social_world20_20261209/production/public/public.json
+  --public private_runs/my_world/production/public/public.json
 ```
 
 默认读取同目录 `views/`，输出 `DATA_SUMMARY.json` 和 `DATA_SUMMARY_zh.md`。统计包含实际人数、主帖/一级评论/回复、逐人来源数与 Home/Full 字符量、长度分布、短评/表情及逐字重复；核对视图和哈希，不读取真值，不把机械统计说成人类自然性通过。

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "world_id": "c02_independent20_20261209_v3",
+  "people": 20,
+  "records": 328,
+  "posts": 195,
+  "comments_and_replies": 133,
+  "model": "GPT-6 Astra",
+  "effort": "max",
+  "world_design_version": "v3",
+  "public_sha256": "b7e580df8ae0d369680daa4f1066e0f2e1ef54c4903acb4fed4a27e73678c291",
+  "status": "public corpus frozen; no outcome claims in this data release",
+  "fictional": true,
+  "source_selection": "Every distinct other author in target-hosted comments, one hop, complete hosted threads; no private relationship filtering.",
+  "known_construction_limitation": "Different households sometimes share a repeated scene/date template. This completed corpus is retained unchanged; prospective later circles revise that design rule."
+}

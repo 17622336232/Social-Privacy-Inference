@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b4b">
+  <meta name="description" content="20个人的合成社交日常。独立浏览人物主页、全部动态与一跳扩展阅读，查看完整公开帖子、评论和回复。">
+  <title>花间 · 20个人的公开日常</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <a class="brand" href="#/overview" aria-label="花间，返回人物总览">
+      <span class="brand-mark" aria-hidden="true">花</span>
+      <span class="brand-text"><strong>花间</strong><span>公开日常 · 20人</span></span>
+    </a>
+    <div class="header-actions">
+      <span class="observation-label"><span class="status-dot"></span>观察截至 <strong>2026.11.30</strong></span>
+      <button class="button button-quiet" id="guide-button" type="button">阅读说明</button>
+    </div>
+  </header>
+  <div class="app-shell">
+    <aside class="people-panel" id="people-panel" aria-label="人物导航">
+      <div class="panel-heading"><h2>人物目录 <span class="tiny-count">20</span></h2><button class="icon-button mobile-close" id="close-people" type="button" aria-label="关闭人物目录">×</button></div>
+      <div class="people-search-wrap"><label class="sr-only" for="people-search">搜索人物昵称或编号</label><input id="people-search" type="search" placeholder="搜索昵称 / ID" autocomplete="off" spellcheck="false"><span aria-hidden="true" class="search-glyph">⌕</span></div>
+      <nav class="primary-nav" id="primary-nav" aria-label="阅读入口"></nav>
+      <div class="people-list-label"><span>全部人物</span><span id="people-count">20 / 20</span></div>
+      <nav id="people-list" class="people-list" aria-label="全部20个人物"></nav>
+      <p class="people-note">所有人物与内容均为合成语料。<br>每个人，都有自己的公开主页。</p>
+    </aside>
+    <div class="menu-backdrop" id="menu-backdrop" hidden></div>
+    <main id="main" tabindex="-1">
+      <button class="button mobile-directory" id="open-people" type="button" aria-controls="people-panel" aria-expanded="false">☰ <span>人物目录 · 20人</span></button>
+      <div id="view"></div>
+      <noscript><div class="empty-state"><h1>开启 JavaScript 后即可阅读</h1><p>这个静态阅读器在本机整理公开数据。你也可以直接查看 <a href="public.json">完整公开数据</a>。</p></div></noscript>
+    </main>
+    <aside class="context-panel" id="context-panel" aria-label="当前资料说明"></aside>
+  </div>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="返回页面顶部" hidden><span>顶部</span></button>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-title">
+    <div class="dialog-top"><span class="eyebrow">阅读指南</span><button class="icon-button" id="close-guide" type="button" aria-label="关闭阅读说明">×</button></div>
+    <h2 id="guide-title">从一位人物的主页出发</h2>
+    <p class="dialog-intro">这是一个包含20个人物的合成社交环境。公开语料中共有234条动态、174条一级评论和60条回复；内容保留原文，观察截止日为2026年11月30日。</p>
+    <dl class="guide-definitions">
+      <div><dt>人物主页 <span>Home</span></dt><dd>阅读发布在当前人物主页上的全部动态，以及每条动态下完整的评论和回复。</dd></div>
+      <div><dt>扩展阅读 <span>Full</span></dt><dd>从当前人物主页出发，找出所有在这里留言的其他账号，再加入这些账号的主页和完整评论。只扩展一跳，不继续沿新增账号扩散。</dd></div>
+      <div><dt>全部动态</dt><dd>一次阅读所有20个主页的234条动态及完整评论。全文搜索会匹配昵称、人物编号、记录编号和正文；即使只命中一条评论，也会保留它所在的完整线程。</dd></div>
+    </dl>
+    <div class="guide-tips"><p>点击任何作者昵称可进入其主页。点击时间、记录编号或链接图标，可复制定位到该条内容的分享链接。</p><p>日期按语料原始的北京时间（UTC+08:00）显示。人物编号和记录编号仅用于资料引用。页面只呈现公开文字与公开标签。</p></div>
+    <div class="dialog-footer"><button class="button button-primary" id="guide-done" type="button">开始阅读</button><button class="button button-outline" id="guide-download" type="button">下载公开数据 JSON</button><a class="button button-outline" href="offline.html" download="huajian20_offline.html">下载离线阅读器</a></div>
+  </dialog>
+  <script src="data.js" defer></script>
+  <script src="reader-core.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

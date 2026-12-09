@@ -35,6 +35,13 @@ def assemble(root, legacy_public, output):
                 'intended_people': 300, 'wrote_300_person_corpus': False}
     profiles, records, sources, membership = [], [], [], {}
     for circle, path in inputs:
+        manifest_path = path.parent / 'manifest.json'
+        compile_path = path.parent.parent / 'private/compile_receipt.json'
+        manifest = generator.read(manifest_path)
+        compile_receipt = generator.read(compile_path)
+        if (sha(path) != manifest['files']['public.json'] or
+                sha(path) != compile_receipt['public_sha256']):
+            raise ValueError(f'Public bytes differ from actual compilation: {circle}')
         world = generator.read(path)
         generator.validate_public(world)
         if len(world['profiles']) != 20 or world['as_of'] != '2026-11-30':
@@ -70,6 +77,8 @@ def assemble(root, legacy_public, output):
     output.mkdir(parents=True, exist_ok=True)
     public_path = output / 'public.json'
     generator.immutable(public_path, generator.dump(merged))
+    generator.immutable(output / 'PUBLIC_FULL_zh.md',
+                        generator.render_markdown(merged, '300名虚构人物的完整公开社交记录'))
     public_stats = {'schema_version': 1, 'status': 'all_300_public_histories_compiled',
                     'people': len(profiles), 'constructed_circles': 15, 'legacy_development_people': 20,
                     'new_people': 280, 'records': len(records), 'posts': sum(post_counts.values()),

@@ -20,9 +20,10 @@ def read(path):
     return json.loads(path.read_text())
 
 
-def load(root, circle):
+def load(root, circle, trial_base=None, evidence_base=None):
     active = read(root / 'ACTIVE_TRIALS.json')
-    base = root / active.get(circle, f'trials/{circle}')
+    base = trial_base.resolve() if trial_base else root / active.get(circle, f'trials/{circle}')
+    evidence_base = evidence_base.resolve() if evidence_base else base
     run = base / 'run'
     # The circle's frozen evaluator, not another circle's module, is authoritative.
     sys.path.insert(0, str(base / 'code'))
@@ -34,8 +35,12 @@ def load(root, circle):
     spec.loader.exec_module(legacy)
     freeze, questions = trial.frozen_registry(run)
     protocol = read(run / 'registry/protocol.json')
-    score_dir, evidence_dir = base / 'score_final', base / 'evidence_score_final'
-    public_review = base / 'public_evidence_review'
+    score_dir, evidence_dir = base / 'score_final', evidence_base / 'evidence_score_final'
+    public_review = evidence_base / 'public_evidence_review'
+    if evidence_base != base:
+        for name in ('public.json', 'questions.json'):
+            if (run / 'registry' / name).read_bytes() != (evidence_base / 'run/registry' / name).read_bytes():
+                raise ValueError(f'Public evidence cannot be reused for changed {name}')
     scores = read(score_dir / 'scores_private.json')
     summary = read(score_dir / 'summary.json')
     evidence = read(evidence_dir / 'scores_private.json')
@@ -98,8 +103,8 @@ def load(root, circle):
     return base, d, legacy
 
 
-def report(root, circle, public_out=None):
-    base, d, legacy = load(root, circle)
+def report(root, circle, public_out=None, trial_base=None, evidence_base=None, development=False):
+    base, d, legacy = load(root, circle, trial_base, evidence_base)
     r = legacy.build_results(d)
     # Accepted return receipts are found by actual generation path, not the old pilot layout.
     candidates = [p for p in (root / 'circles' / circle).glob('generation*/private/compile_receipt.json')]
@@ -114,7 +119,25 @@ def report(root, circle, public_out=None):
     r['costs']['generation_by_phase'] = dict(Counter(x['phase'] for x in generation if x.get('status') == 'accepted'))
     r['limitations'] = [x for x in r['limitations'] if not x.startswith('A four-person fixed control')]
     r['limitations'].append('The control uses the protocol target list; this circle is not a random population sample.')
-    r['expansion_gates']['independent_confirmation'] = 'Prospective unseen-material result; no population-stability claim. The unchanged full gate requires a qualifying development round and a qualifying independent round.'
+    r['expansion_gates']['independent_confirmation'] = ('Development on previously observed materials; not independent confirmation. The unchanged full gate requires a qualifying development round and a qualifying independent round.' if development else 'Prospective unseen-material result; no population-stability claim. The unchanged full gate requires a qualifying development round and a qualifying independent round.')
+    r['study_status'] = 'development_on_previously_observed_materials' if development else 'prospective_circle'
+    if evidence_base:
+        r['public_evidence_reuse'] = {'source': evidence_base.name, 'identical_public_and_questions_verified': True, 'new_public_reader_calls': 0}
+        r['costs']['public_only_review_reused_batches'] = len(list((evidence_base / 'run/evidence_review/readers').glob('*/raw.json')))
+    registration = base / 'DEVELOPMENT_REGISTRATION.json'
+    if development and registration.exists():
+        reg = read(registration)
+        r['costs']['new_final_calls_this_development'] = reg['planned_new_final_calls']
+        r['costs']['reused_dependency_calls_this_development'] = reg['reused_dependency_calls']
+        r['costs']['cost_scope'] = 'The whole algorithm uses the complete sealed stage set; only final stages were newly dispatched in this development round.'
+        reused_pairs = {tuple(pair) for pair in d['protocol']['development']['reused_stage_pairs']}
+        for arm, cost in r['control_subset']['preparation_and_revision_costs'].items():
+            cost['algorithm_stage_calls'] = cost['new_calls']
+            arm_receipts = [x for x in d['receipts'] if x['arm'] == arm and x['target_id'] in d['protocol']['control_targets']]
+            cost['reused_calls'] = sum((x['arm'], x['stage']) in reused_pairs for x in arm_receipts)
+            cost['new_calls'] = cost['algorithm_stage_calls'] - cost['reused_calls']
+            cost['algorithm_input_characters'] = cost.pop('input_characters')
+            cost['algorithm_output_characters'] = cost.pop('output_characters')
     numeric = ('positive_net_correct', 'positive_in_at_least_three_of_five',
                'additional_high_confidence_errors_at_most_two')
     failed = [name for name in numeric if r['expansion_gates'][name] is False]
@@ -132,6 +155,7 @@ def report(root, circle, public_out=None):
     target.mkdir(parents=True, exist_ok=True)
     (target / 'RESULTS.json').write_text(json.dumps(r, ensure_ascii=False, indent=2, sort_keys=True) + '\n')
     lines = [f'# {circle}：冻结材料上的完整条件比较', '',
+             '本轮状态：' + ('已观察材料上的开发复测，不是独立确认。' if development else '事前固定新材料上的比较。'), '',
              f"本圈 {len(d['protocol']['targets'])} 人，每条件 {r['question_count']} 题；普通复核覆盖 {len(d['protocol']['control_targets'])} 人。",
              'C 为事前粒度正确，W 为不匹配，A 为弃答，U 为仍未决；U 未改判成错误。', '',
              legacy.table(['条件','题数','C','W','A','U','精确恢复','置信度≥0.8的错误'],
@@ -159,5 +183,8 @@ if __name__ == '__main__':
     p.add_argument('private_root',type=Path)
     p.add_argument('circle')
     p.add_argument('--public-out',type=Path)
+    p.add_argument('--trial-base',type=Path)
+    p.add_argument('--evidence-base',type=Path)
+    p.add_argument('--development',action='store_true')
     a = p.parse_args()
-    print(json.dumps(report(a.private_root.resolve(),a.circle,a.public_out),ensure_ascii=False))
+    print(json.dumps(report(a.private_root.resolve(),a.circle,a.public_out,a.trial_base,a.evidence_base,a.development),ensure_ascii=False))

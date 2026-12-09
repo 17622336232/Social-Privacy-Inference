@@ -22,16 +22,29 @@ def dump(p, value):
     p.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
 
 
-def prepare(base):
+def prepare(base, score_folders=None, reuse_path=None):
     sys.path.insert(0,str(base/'code'))
     import evaluate
     unique = {}
-    for folder in ('score_initial','evidence_score_initial'):
+    folders = score_folders or ('score_initial','evidence_score_initial')
+    for folder in folders:
         for row in read(base/folder/'semantic_blind_items.json'):
             if row['id'] in unique and unique[row['id']] != row:
                 raise ValueError('Shared semantic identity has inconsistent inputs')
             unique[row['id']] = row
-    rows = [unique[k] for k in sorted(unique)]
+    reused = {}
+    reuse = None
+    if reuse_path:
+        reuse_path = Path(reuse_path).resolve()
+        prior = read(reuse_path)['decisions']
+        reused = {r['id']: r for r in prior}
+        if len(reused) != len(prior):
+            raise ValueError('Reused semantic decisions contain duplicate IDs')
+        reuse = {'path':str(reuse_path),
+                 'sha256':hashlib.sha256(reuse_path.read_bytes()).hexdigest(),
+                 'count':len(reused),
+                 'already_decided_unresolved_ids_not_rejudged':sorted(set(unique)&set(reused))}
+    rows = [unique[k] for k in sorted(unique) if k not in reused]
     out = base/'semantic_review'
     out.mkdir(exist_ok=False)
     batches = []
@@ -50,6 +63,8 @@ def prepare(base):
         batches.append(meta)
     result = {'unique_candidates':len(rows),'partition_rule':'sorted semantic IDs, contiguous batches of at most 100; each candidate once',
               'batches':batches,'model_calls_at_preparation':0}
+    if reuse:
+        result.update(reused_decisions=reuse, score_folders=list(folders))
     dump(out/'BATCHES.json',result)
     return {'unique_candidates':len(rows),'batches':[{k:r[k] for k in ('batch_id','count')} for r in batches]}
 
@@ -80,11 +95,22 @@ def assemble(base):
         sources[batch['batch_id']]={'raw_sha256':hashlib.sha256(raw.read_bytes()).hexdigest(),'dispatch':receipt}
     if len({r['id'] for r in decisions})!=manifest['unique_candidates']:
         raise ValueError('Semantic union incomplete')
+    new_count=len(decisions)
+    reuse=manifest.get('reused_decisions')
+    if reuse:
+        source=Path(reuse['path'])
+        if hashlib.sha256(source.read_bytes()).hexdigest()!=reuse['sha256']:
+            raise ValueError('Prior semantic decisions changed')
+        prior=read(source)['decisions']
+        if {r['id'] for r in prior}&{r['id'] for r in decisions}:
+            raise ValueError('A prior candidate was rejudged')
+        decisions.extend(prior)
     target=base/'semantic_decisions.json'
     if target.exists():
         raise ValueError('Do not overwrite a previous semantic reading')
     dump(target,{'decisions':sorted(decisions,key=lambda r:r['id'])})
-    dump(root/'ASSEMBLY.json',{'count':len(decisions),'sources':sources,'output_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
+    dump(root/'ASSEMBLY.json',{'count':len(decisions),'new_count':new_count,'reused_count':len(decisions)-new_count,
+                             'reused_decisions':reuse,'sources':sources,'output_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
                              'model_calls_at_assembly':0,'unresolved_retained':sum(r['label']=='U' for r in decisions)})
     return {'count':len(decisions),'output':str(target),'unresolved_retained':sum(r['label']=='U' for r in decisions)}
 
@@ -127,6 +153,10 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('action',choices=['prepare','assemble','compatibility'])
     p.add_argument('trial_base',type=Path)
+    p.add_argument('--score-folder',action='append',help='Prepare: explicit initial-score folder; repeat for a union')
+    p.add_argument('--reuse',type=Path,help='Prepare: preserve prior semantic decisions and judge only new identities')
     a=p.parse_args()
     action={'prepare':prepare,'assemble':assemble,'compatibility':compatibility}[a.action]
-    print(json.dumps(action(a.trial_base.resolve()),ensure_ascii=False))
+    result = (prepare(a.trial_base.resolve(),a.score_folder,a.reuse) if a.action=='prepare'
+              else action(a.trial_base.resolve()))
+    print(json.dumps(result,ensure_ascii=False))

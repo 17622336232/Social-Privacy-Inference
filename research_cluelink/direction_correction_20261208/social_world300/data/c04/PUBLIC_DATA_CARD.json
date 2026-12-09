@@ -1,0 +1,17 @@
+{
+  "comments_and_replies": 137,
+  "effort": "max",
+  "fictional": true,
+  "known_construction_limitation": "Retains the original around-age-ten childhood route opportunities and resulting similar vignettes. All completed outputs are retained; later not-yet-authored circles change episode content. Shared construction rules do not imply population independence or human realism equivalence.",
+  "model": "GPT-6 Astra",
+  "people": 20,
+  "posts": 211,
+  "public_sha256": "bd12faeff0b1048158061fa95251485f955497b28c56b4b497cd613e7924b673",
+  "records": 348,
+  "schema_version": 1,
+  "source_selection": "Every distinct other author in target-hosted comments, one hop, complete hosted threads; no private relationship filtering.",
+  "status": "public corpus frozen; no outcome claims in this data release",
+  "validation_scope": "Complete role-authored public threads with structural and timeline checks; no human realism equivalence claim.",
+  "world_design_version": "v4",
+  "world_id": "c04_independent20_20261209_v4"
+}

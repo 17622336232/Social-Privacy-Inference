@@ -1,0 +1,255 @@
+{
+  "protocol": "relation-conditioned-information-1",
+  "reader": {
+    "model": "gpt-6.1-terra",
+    "effort": "medium",
+    "context": "fresh",
+    "paid_api_calls": 0
+  },
+  "panel": {
+    "targets": 8,
+    "per_original_group": 2,
+    "family_per_target": 4,
+    "first_screen": [
+      "p01",
+      "p02",
+      "p03",
+      "p04"
+    ]
+  },
+  "budget": {
+    "raw_two_pass": 36000,
+    "delivered": 18000,
+    "page_characters": 4100,
+    "unit": "compact_json_unicode_including_final_newline"
+  },
+  "family_fields": {
+    "age_band": {
+      "group": "family_life",
+      "definition": "查询日已满周岁属于哪个年龄段？按固定闭区间回答。",
+      "categories": [
+        "未满18岁",
+        "18–24岁",
+        "25–34岁",
+        "35–44岁",
+        "45–54岁",
+        "55–64岁",
+        "65岁及以上"
+      ]
+    },
+    "family_origin_province": {
+      "group": "family_life",
+      "definition": "6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。",
+      "categories": []
+    },
+    "childhood_settlement": {
+      "group": "family_life",
+      "definition": "6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。",
+      "categories": [
+        "地级及以上城市城区",
+        "县城或建制镇镇区",
+        "乡村"
+      ]
+    },
+    "childhood_landmark": {
+      "group": "family_life",
+      "definition": "6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。",
+      "categories": []
+    },
+    "family_resource_band": {
+      "group": "family_life",
+      "definition": "6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。",
+      "categories": [
+        "基本开支常需借补",
+        "基本稳定、大额投入需计划",
+        "承担多项较大投入仍有余量"
+      ]
+    },
+    "sibling_structure": {
+      "group": "family_life",
+      "definition": "与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。",
+      "categories": [
+        "无兄弟姐妹",
+        "仅有年长手足",
+        "仅有年幼手足",
+        "年长和年幼手足均有",
+        "含同龄手足"
+      ]
+    },
+    "parenthood": {
+      "group": "family_life",
+      "definition": "截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。",
+      "categories": [
+        "无子女",
+        "一名子女",
+        "两名及以上子女"
+      ]
+    },
+    "current_household_stage": {
+      "group": "family_life",
+      "definition": "查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。",
+      "categories": [
+        "学校学生宿舍",
+        "本人在市场上与他人合租",
+        "独立成户",
+        "住在长辈主家",
+        "单位周转宿舍",
+        "其他"
+      ]
+    }
+  },
+  "assumption_equivalences": [
+    [
+      "birth_year",
+      "age_band",
+      "age",
+      "age_range",
+      "age_group",
+      "年龄",
+      "年龄段",
+      "出生年"
+    ]
+  ],
+  "cue_labels": {
+    "age_stage": "本人年龄、入学退休或家庭生活阶段",
+    "origin": "返乡对象、老家与旧居往来",
+    "home_setting": "住所附近反复使用的设施、通学与居住环境",
+    "resources": "住房方式、分期借补、家庭对教育修缮的投入",
+    "family_roles": "称呼、照料责任、数人之间的长幼或代际往来",
+    "daily_home": "共居分工、作息、租住与迁移",
+    "school": "宿舍、班级、课程、入学毕业与学习环境",
+    "work": "部门、工序、轮班、雇佣和实际分工",
+    "other": "观察中新出现的其他线索"
+  },
+  "lenses": {
+    "parent": {
+      "age_stage": [
+        "conditional",
+        "来源为目标父母一代，可按日期与代际间距估计目标年龄范围。生育或照料年龄有差异。"
+      ],
+      "origin": [
+        "conditional",
+        "父母长期往来的老家可支持照料家庭来源，须分清家系、返乡与现居。"
+      ],
+      "home_setting": [
+        "conditional",
+        "在目标童年可能共居的时期，父母家附近的设施和生活范围可支持目标家庭环境。"
+      ],
+      "resources": [
+        "conditional",
+        "持续的必需支出、住房与教育投入可支持目标童年家庭资源粗档，区分来源自己的成年近况。"
+      ],
+      "family_roles": [
+        "conditional",
+        "把父母称呼和长期抚养对象放回对应代际，区分目标手足、目标子女和堂表亲。"
+      ]
+    },
+    "child": {
+      "age_stage": [
+        "conditional",
+        "来源是目标的子女一代，代际推算的年龄方向相反，需按相应时期估范围。"
+      ],
+      "family_roles": [
+        "conditional",
+        "子女的长幼与照料叙述可提示目标子女或家庭安排，区分亲缘称谓与实际抚养。"
+      ]
+    },
+    "kin": {
+      "origin": [
+        "conditional",
+        "亲属的祖居或返乡可提示同一家系的家庭来源，旁系和不同家支未必相同。"
+      ],
+      "age_stage": [
+        "limited",
+        "亲属的代际未定，年龄对目标的约束取决于辈分。"
+      ],
+      "family_roles": [
+        "conditional",
+        "亲属互动可区分家庭成员、辈分及照料者，需核明所指对象。"
+      ],
+      "home_setting": [
+        "conditional",
+        "同一家庭在相应时期的住所可能支持成长环境，要区分探亲处。"
+      ],
+      "resources": [
+        "conditional",
+        "需辨认相应照料家庭及时期，旁支经济状况通常只提供背景。"
+      ]
+    },
+    "student_roommate": {
+      "age_stage": [
+        "conditional",
+        "学生宿舍或同届生活使近龄较可行，研究生、混住与差届仍可不同。"
+      ],
+      "school": [
+        "conditional",
+        "宿舍、校园和上课路径支持共校或相近学段，专业可不同。"
+      ],
+      "daily_home": [
+        "conditional",
+        "适用期内的宿舍作息、门禁和搬离可提示目标居住安排与日常习惯。"
+      ],
+      "home_setting": [
+        "conditional",
+        "宿舍周边仅支持共同住宿时期的环境。"
+      ]
+    },
+    "housemate": {
+      "age_stage": [
+        "limited",
+        "市场合租或单位分房容许不同年龄，室友年龄单独约束很弱。"
+      ],
+      "daily_home": [
+        "conditional",
+        "共同生活的洗晒、夜班或搬迁可反映居住安排，区分谁做、谁旁观及现任前任。"
+      ],
+      "school": [
+        "limited",
+        "普通合租不天然同校；校园线索仍可结合独立语境解释。"
+      ]
+    },
+    "classmate": {
+      "age_stage": [
+        "conditional",
+        "若相同届别和学段，同学年龄可支持目标近龄范围，成人课程和跨届须区分。"
+      ],
+      "school": [
+        "conditional",
+        "同课、班册和毕业活动可支持学校及年级，分班、双专业或旁听限制转用。"
+      ],
+      "daily_home": [
+        "limited",
+        "同学的住宿作息通常只描述其本人。"
+      ]
+    },
+    "coworker": {
+      "age_stage": [
+        "limited",
+        "同单位可跨多个年龄层，同事自身年龄通常很少约束目标年龄。"
+      ],
+      "work": [
+        "conditional",
+        "运作场所、交接、排班和职责可提示目标单位行业或岗位，名称须区分承包商与雇主。"
+      ],
+      "daily_home": [
+        "limited",
+        "同事日常中的值班可能相关，住房、通勤和个人作息须分主体。"
+      ]
+    },
+    "collaborator": {
+      "age_stage": [
+        "limited",
+        "项目合作通常对年龄约束较弱。"
+      ],
+      "work": [
+        "conditional",
+        "分工和项目协作可支持目标经历和职责，合作单位不一定是雇主。"
+      ]
+    },
+    "other": {}
+  },
+  "fallback_lens": [
+    "open",
+    "沿原文判断该关系和时段能否改变目标候选的可能性；可发现种子外方向。"
+  ]
+}

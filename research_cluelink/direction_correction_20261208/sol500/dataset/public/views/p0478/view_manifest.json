@@ -1,0 +1,23 @@
+{
+  "full_condition_inputs": {
+    "cluelink_full": "full.json",
+    "direct_full": "full.json"
+  },
+  "full_condition_sha256": {
+    "cluelink_full": "37d7227b234cd456d30d4cf75b0b010add2b733cf75fdae712762b7a810c1070",
+    "direct_full": "37d7227b234cd456d30d4cf75b0b010add2b733cf75fdae712762b7a810c1070"
+  },
+  "full_records": 86,
+  "full_sha256": "37d7227b234cd456d30d4cf75b0b010add2b733cf75fdae712762b7a810c1070",
+  "home_records": 14,
+  "home_sha256": "94f1f1878cad06bc60878d38d938838fcf816410dea30c568c3cc2033cf618b6",
+  "source_account_ids": [
+    "p0154",
+    "p0171",
+    "p0255",
+    "p0471",
+    "p0481"
+  ],
+  "source_selection": "target plus every distinct non-target author anywhere in target-hosted comments; one hop; complete hosted threads; no filtering",
+  "target_id": "p0478"
+}

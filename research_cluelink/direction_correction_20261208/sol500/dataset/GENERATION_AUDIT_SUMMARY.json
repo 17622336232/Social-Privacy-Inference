@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "people": 500,
+  "private_truth_values": 17000,
+  "legacy_people": 20,
+  "fresh_people": 480,
+  "legacy_records_preserved": 396,
+  "actual_new_author_stages": {
+    "posts": 480,
+    "reactions": 480,
+    "replies": 277
+  },
+  "contexts": {
+    "posts:fresh_role": 480,
+    "reactions:continued_same_role": 480,
+    "replies:fresh_role": 10,
+    "replies:continued_same_role": 267
+  },
+  "unique_new_writer_contexts": 490,
+  "no_cross_person_writer_reuse": true,
+  "public": {
+    "profiles": 500,
+    "records": 6772,
+    "posts": 3654
+  },
+  "view_targets_checked": 500,
+  "views_checked": 1000,
+  "new_inference_evaluations": 0,
+  "archived_response_hashes_checked": 1237,
+  "inbox_drift_count": 3,
+  "accepted_source_policy": "Verify and replay immutable archived responses; preserve and report later inbox differences without adopting them.",
+  "source_identity_scope": "actual requested collaboration model/effort and recorded task IDs; not independent provider signatures or physical filesystem sandboxes",
+  "not_performed": [
+    "exhaustive human realism evaluation",
+    "per-attribute public inferability annotation",
+    "500-person method comparison"
+  ],
+  "scope": "Aggregate completion audit; author task IDs, private inputs, raw outputs and per-stage hashes withheld.",
+  "structure_counts": {
+    "people": 500,
+    "relations": 900,
+    "events": 2042,
+    "opportunities": 4087,
+    "cross_batch_relations": 125
+  }
+}

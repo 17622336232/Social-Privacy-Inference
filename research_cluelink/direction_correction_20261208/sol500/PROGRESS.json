@@ -1,31 +1,31 @@
 {
-  "at": "2026-12-10T15:01:23.347661+00:00",
+  "at": "2026-12-10T17:37:43.686491+00:00",
+  "status": "construction_complete_public_release",
   "target_people": 500,
   "seed_people": 20,
+  "new_people": 480,
   "design_batches_complete": 15,
   "world_frozen": true,
-  "no_evaluation_run": true,
-  "stages": {
-    "posts": {
-      "accepted": 480,
-      "released": 480,
-      "records": 3434
-    },
-    "reactions": {
-      "accepted": 275,
-      "released": 480,
-      "records": 1470
-    },
-    "replies": {
-      "accepted": 0,
-      "released": 0,
-      "records": 0
-    }
+  "accepted_new_author_stages": {
+    "posts": 480,
+    "reactions": 480,
+    "replies": 277
   },
-  "public_compiled": false,
-  "errors_count": 0,
-  "snapshot_scope": "accepted new-author stage outputs only; excludes historical seed public records",
-  "new_people": 480,
-  "construction_complete": false,
-  "profile_inference_evaluations_on_extension": 0
+  "archived_response_hashes_checked": 1237,
+  "public_compiled": true,
+  "construction_complete": true,
+  "records_including_legacy": {
+    "total": 6772,
+    "posts": 3654,
+    "comments": 2521,
+    "owner_replies": 597
+  },
+  "home_views": 500,
+  "full_views": 500,
+  "new_inference_evaluations": 0,
+  "no_evaluation_run": true,
+  "dataset_path": "dataset",
+  "public_archive": "release/SocialPrivacy_Sol500_public_dataset.zip",
+  "public_archive_sha256": "a781e63cc393005f4c5bbf50addfd32a773f6313dde99369f44cf029a1b91231",
+  "publication_scope": "all public inputs, schema, aggregate construction and verification; private evaluation materials excluded"
 }

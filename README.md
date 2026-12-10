@@ -2,9 +2,13 @@
 
 在一组虚构账号中浏览作品、评论和回复，追踪人物特征和经历判断来自哪一句原文。首页提供 20 个账号、200 条作品和 1,222 条评论。原项目研究章程、冻结协议、论文及正负结果仍可查阅。这里的账号、内容和结果均用于隔离合成实验。
 
-## 当前研究进度：Sol500 数据构建
+## 当前研究进度：Sol500 数据构建完成
 
-2026-12-10 的 [Sol500 构建快照](research_cluelink/direction_correction_20261208/sol500/README_zh.md) 已公开流程代码、字段定义和通用模板。500 人私有设定已冻结；新增 480 人主帖全部验收，评论 275/480 阶段验收，回复尚未开始（快照时间 `2026-12-10T15:01:23.347661+00:00`）。数据仍在构建，未执行扩建后的画像方法实验。原有应用样例和历史实验入口如下。
+2026-12-11 已完成 [500 人公开数据集](research_cluelink/direction_correction_20261208/sol500/dataset/README_zh.md)：6,772 条记录（3,654 主帖、2,521 评论、597 主人回复），500 份 Home 与 500 份 Full。人数为 20 名历史 Sol 开发样本加 480 名新增虚构成年人，34 字段中 32 可评测。**500 人方法比较尚未执行，旧分数不代表本版成绩。**
+
+[下载公开数据 ZIP](research_cluelink/direction_correction_20261208/sol500/release/SocialPrivacy_Sol500_public_dataset.zip) · [构建代码与报告](research_cluelink/direction_correction_20261208/sol500/README_zh.md) · [论文更新审查](research_cluelink/paper_zh_v7/SOL500_UPDATE_AUDIT_20261211_zh.md)
+
+原有应用样例和历史实验入口如下。
 
 ## 1. 下载安装 Android 版
 

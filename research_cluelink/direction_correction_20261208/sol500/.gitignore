@@ -19,3 +19,8 @@ PIPELINE_RESUME_CHECK.json
 __pycache__/
 *.py[cod]
 
+
+# Reviewed public release files; private export remains excluded.
+!dataset/DATASET_STATISTICS.json
+!release/SocialPrivacy_Sol500_public_dataset.zip
+dataset/evaluation_only/

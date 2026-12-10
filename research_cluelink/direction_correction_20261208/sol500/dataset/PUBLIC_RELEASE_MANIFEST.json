@@ -1,0 +1,20 @@
+{
+  "release_date_local": "2026-12-11",
+  "timezone": "Asia/Singapore",
+  "prepared_at_utc": "2026-12-10T17:37:43.686491+00:00",
+  "world_id": "sol500_unified_20261210",
+  "public_input_files": 2503,
+  "public_input_bytes_preserved": true,
+  "people": 500,
+  "records": 6772,
+  "home_views": 500,
+  "full_views": 500,
+  "hidden_truth_released": false,
+  "private_relationship_labels_released": false,
+  "raw_model_outputs_released": false,
+  "new_inference_evaluations": 0,
+  "schema_source": "field definitions only, relocated to schema/",
+  "source_public_manifest_sha256": "a99ac1fbf4e453f1fb84abde53d02ada41bd79a157f4bc1478647302974934ea",
+  "source_public_json_sha256": "6a33f78a3242e5f0fa8657c416274c8ab73654c7c70b8f0e19233fc68c90809d",
+  "publication_rule": "Entire public/ plus definitions and aggregate metadata; no private evaluation or author-level source records."
+}

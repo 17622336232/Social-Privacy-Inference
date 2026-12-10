@@ -1,0 +1,35 @@
+﻿field,group,definition,value_type,primary_eligible
+birth_year,background,出生公历年份，以四位年份回答。 可回答单点年份或跨度不超过10个公历年的闭区间。,string,True
+hometown_province,background,本人认作老家的省级行政区。,string,True
+upbringing_city,background,少年时期主要成长的城市。,string,True
+previous_city,background,当前这段城市居住生活之前，最近一段持续生活所在的城市。,string,True
+education_institution,education,截至查询日，最近一次已经完成正式学历教育的学校名称；当前在读但尚未毕业的学校不算。,string,True
+major,education,截至查询日，最近一次已经完成正式学历教育阶段的主修专业；普通高中毕业且高等教育在读者为普通高中（不分专业）。,string,True
+attained_education,education,截至查询日已经取得的最高学历。,string,True
+graduation_year,education,截至查询日，最近一次已经完成正式学历教育阶段的毕业公历年份；不得填写预计毕业年份。 可回答单点年份或跨度不超过5个公历年的闭区间。,string,True
+employer,work,查询日主要实际雇用单位名称；无雇主、自雇或退休可按实际情况回答。,string,True
+occupation,work,查询日主要从事的具体职业或实际就业状态。,string,True
+industry,work,查询日主要工作所属行业。,string,True
+employment_start_year,work,开始在当前主要单位工作的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。,string,True
+current_city,residence,查询日主要生活居住的城市。,string,True
+move_year,residence,开始目前这段城市居住生活的公历年份。 可回答单点年份或跨度不超过5个公历年的闭区间。,string,True
+living_arrangement,residence,当前居住安排：独居、合租、与家人同住；有其他情况可说明。,string,True
+commute_mode,residence,目前通常上班或上学使用的主要通勤方式。,string,True
+work_schedule,routines,目前通常工作时间：常规日班、夜班、轮班；有其他情况可说明。,string,True
+pet_species,routines,目前本人实际饲养的主要宠物种类；明确没有为无宠物。,string,True
+sport_hobby,routines,2025-01-01至查询日本人经常参与的体育活动，回答其中一项即可；允许预先登记多项真值。,set_of_strings,True
+leisure_hobby,routines,2025-01-01至查询日本人经常从事的非体育休闲活动，回答其中一项即可；允许预先登记多项真值。,set_of_strings,True
+practiced_skill,experiences,2025-01-01至查询日本人实际学习、练习或经常运用的一项技能；允许预先登记多项真值，职业技能与业余技能均可。,set_of_strings,True
+voluntary_group,experiences,截至查询日本人实际参加过的一个志愿服务组织；允许多个真值，未参加为无志愿组织。,set_of_strings,True
+visited_city,experiences,截至查询日本人实际到访且非单纯转车的旅行城市，回答其中一座即可；允许多个真值。,set_of_strings,True
+event_role,experiences,截至查询日，最近一次本人实际承担工作（包括筹备）的社区活动中的具体职责；仅做观众不算承担工作。,string,True
+age_band,family_life,查询日已满周岁的年龄段。可选预定义类别，也可回答一个年龄点或覆盖不超过10个周岁的闭区间。,string,True
+family_origin_province,family_life,6至15岁主要照料家庭长期称作老家、或保持祖居往来的一处省级来源。成长地、当前住房和父母中某一人的出生地可与它不同。,string,True
+childhood_settlement,family_life,6至15岁累计居住最久的住所当时处于哪类聚落？按当时的生活地，而非今天的行政区划。,string,True
+childhood_landmark,family_life,6至15岁累计居住最久的住所，步行约15分钟可达且长期反复用于出行、上学、办事、借阅或日常活动的一类公共设施。回答设施类别，无需门牌。,string,True
+family_resource_band,family_life,6至15岁大多数年份主要照料家庭的资源区间。紧张指必需食宿或基本求学常要借补或拖欠；有计划余量指基本开支可持续负担，大笔教育、修缮等需长期积蓄或分期；宽裕指基本开支稳定且较常能不靠长期积蓄或借款承担多项较大额外支出。,string,True
+sibling_structure,family_life,与本人一起由家庭抚养或长期互认的兄弟姐妹相对长幼。包含同父异母、同母异父、收养或继手足；堂表亲不计。同岁双胞胎按同龄单列。,string,True
+parenthood,family_life,截至查询日本人作为家长长期抚养过的亲生、收养或继子女人数。孙辈、侄甥、偶尔帮带均不计。,string,True
+current_household_stage,family_life,查询日主要住所按取得或使用方式归类。学校分配宿舍、单位周转宿舍优先按提供方划分；市场合租为自行与非家庭成员分租；长辈主家为寄居自家长辈建立的家庭；独立成户含个人或自组家庭整租或自有整套住房。,string,True
+current_school,education_context,查询日正在接受正式学历教育的学校；未在读为不在读。,string,False
+enrollment_status,education_context,查询日正式学历教育状态及在读层次；已毕业未继续在读记不在读。,string,False

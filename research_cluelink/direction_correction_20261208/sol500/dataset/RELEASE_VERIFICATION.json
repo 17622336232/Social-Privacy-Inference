@@ -1,0 +1,57 @@
+{
+  "verification_type": "read_only_integrity_and_public_projection",
+  "checksums": {
+    "entries_checked": 2519,
+    "failures": 0
+  },
+  "public": {
+    "files": 2503,
+    "profiles": 500,
+    "unique_profile_ids": 500,
+    "records": 6772,
+    "unique_record_ids": 6772,
+    "posts": 3654,
+    "comments": 2521,
+    "owner_replies": 597,
+    "text_characters": 341860
+  },
+  "views": {
+    "checked": 1000,
+    "home": 500,
+    "full": 500,
+    "projection_failure_count": 0,
+    "projection_failure_categories": {},
+    "rule": "All first-hop commenters; complete hosted threads; public labels only for visited homepages."
+  },
+  "public_schema": {
+    "unexpected_schema_count": 0,
+    "top_level_keys": [
+      "as_of",
+      "profiles",
+      "records",
+      "world_id"
+    ],
+    "profile_keys": [
+      "display_name",
+      "person_id",
+      "public_labels"
+    ],
+    "record_keys": [
+      "author_id",
+      "date",
+      "host_id",
+      "id",
+      "reply_to",
+      "text"
+    ]
+  },
+  "public_pattern_scans": {
+    "files_scanned": 2503,
+    "non_utf8_files": 0,
+    "credential_pattern_file_hits": 0,
+    "private_provenance_pattern_file_hits": 0
+  },
+  "caveat": "Checks establish byte integrity, public schema consistency and exact view projection. Pattern scanning is not exhaustive secret detection. No new inference calls or method evaluation were performed. These checks do not establish human realism, per-attribute public inferability, population representativeness, or method gains.",
+  "passed": true,
+  "checked_material": "Original completed dataset before public filtering; checksum count includes private source files. Public release has its own SHA256SUMS.json."
+}

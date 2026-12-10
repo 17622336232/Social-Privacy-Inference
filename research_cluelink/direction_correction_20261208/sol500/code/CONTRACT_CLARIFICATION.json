@@ -1,0 +1,6 @@
+{
+  "change": "Clarify current versus attained school semantic distinction, not forced different institution values; recognize explicitly dated academic pauses in builder.",
+  "reason": "Preserve valid life histories instead of changing synthetic facts to satisfy overly narrow tooling.",
+  "before_public_generation": true,
+  "affected_design_tasks": "b01-b06 initially read original contract; b02,b04,b06 coherent histories restored with logs. b07 onward read clarified contract."
+}

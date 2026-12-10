@@ -2,6 +2,10 @@
 
 在一组虚构账号中浏览作品、评论和回复，追踪人物特征和经历判断来自哪一句原文。首页提供 20 个账号、200 条作品和 1,222 条评论。原项目研究章程、冻结协议、论文及正负结果仍可查阅。这里的账号、内容和结果均用于隔离合成实验。
 
+## 当前研究进度：Sol500 数据构建
+
+2026-12-10 的 [Sol500 构建快照](research_cluelink/direction_correction_20261208/sol500/README_zh.md) 已公开流程代码、字段定义和通用模板。500 人私有设定已冻结；新增 480 人主帖全部验收，评论 275/480 阶段验收，回复尚未开始（快照时间 `2026-12-10T15:01:23.347661+00:00`）。数据仍在构建，未执行扩建后的画像方法实验。原有应用样例和历史实验入口如下。
+
 ## 1. 下载安装 Android 版
 
 下载 [实验室 APK v0.1.0](https://raw.githubusercontent.com/17622336232/Social-Privacy-Inference/main/artifacts/profile_lab/android/social-privacy-profile-lab-0.1.0.apk) 和 [SHA-256](artifacts/profile_lab/android/social-privacy-profile-lab-0.1.0.apk.sha256)。系统需 Android 8.0 或更新版本。用系统文件管理器打开 APK 安装。也可以用 Android 工具安装。
@@ -110,3 +114,4 @@ python -m profile_lab.cli --public datasets/profile_terra_dev_v3/public.json ser
 有已核验的订阅配置时，按安装章节的方式连接后端，启动参数使用 `serve --model gpt-6.1-terra --effort max`。在本地研究工作区运行 `python -m profile_lab.cli study status` 查看 Terra 开发轨。齐备私有回执及独立参考的工作区可运行 `python -m profile_lab.cli study advance` 离线复算，或加 `--live` 续跑已登记的开发比较。历史 Sol Medium 队列使用 `--track sol-medium-history`。
 
 [Terra 开发说明](docs/profile_terra_dev.md) · [聚合结果和矢量表图](artifacts/profile_lab/terra_dev/) · [独立虚构浏览样例](datasets/profile_terra_dev_v3/public.json)
+

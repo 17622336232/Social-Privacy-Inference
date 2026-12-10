@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-10T15:01:23.347661+00:00",
+  "target_people": 500,
+  "seed_people": 20,
+  "design_batches_complete": 15,
+  "world_frozen": true,
+  "no_evaluation_run": true,
+  "stages": {
+    "posts": {
+      "accepted": 480,
+      "released": 480,
+      "records": 3434
+    },
+    "reactions": {
+      "accepted": 275,
+      "released": 480,
+      "records": 1470
+    },
+    "replies": {
+      "accepted": 0,
+      "released": 0,
+      "records": 0
+    }
+  },
+  "public_compiled": false,
+  "errors_count": 0,
+  "snapshot_scope": "accepted new-author stage outputs only; excludes historical seed public records",
+  "new_people": 480,
+  "construction_complete": false,
+  "profile_inference_evaluations_on_extension": 0
+}

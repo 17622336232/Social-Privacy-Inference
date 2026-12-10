@@ -1,0 +1,8 @@
+{
+  "field": "free_response_policy",
+  "before": "相同字段定义与类别对所有条件可见。使用写作前冻结的多值/别名和臂盲语义等价；粗粒度支持、兼容范围、混入错误分别报告，不把兼容当精确。每人16题由独立固定索引规则预定，与公开文本和模型结果无关。",
+  "after": "字段定义、类别、冻结别名与多值规则对未来各条件保持一致。本轮仅构建人物真值和公开语料，未执行画像问卷或推断。此前20人试验每人16题；本500人版本不将旧问题表或旧分数伪装为已完成的新评测。",
+  "field_definitions_changed": false,
+  "reason": "Clarify dataset-only expansion versus completed old20-person question registry.",
+  "before_public_generation": true
+}

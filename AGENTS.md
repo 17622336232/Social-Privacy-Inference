@@ -1,3 +1,15 @@
+## 2026-12-10 当前继续任务：Sol500 数据构建与公开同步
+
+最新公开快照时间：`2026-12-10T15:01:23.347661+00:00`。用户已单独授权以 GPT-6.1 Sol / high 继续构建 500 人数据，并同步公开代码和进度。本轮只做数据生成与质量检查，没有启动画像推断或方法比较。
+
+500 名虚构成年人的私有设定已冻结，组成是原 Sol 开发样本 20 人与新增 480 人；新增设计的 15 个技术批次全部完成。新增主帖阶段 480/480 已接受，共 3,434 条主帖；评论阶段 275/480 已接受，共 1,470 条新增评论；回复阶段尚未释放。这里的条数只计新增作者输出，不包含历史 20 人原有公开记录。完整 500 人公开语料和 Home/Full 导出尚未编译完成。
+
+公开入口：[Sol500 构建代码与使用说明](research_cluelink/direction_correction_20261208/sol500/README_zh.md)、[构建协议](research_cluelink/direction_correction_20261208/sol500/PROTOCOL_zh.md)、[机器可读进度](research_cluelink/direction_correction_20261208/sol500/PROGRESS.json)。本次同步包含可移植管线、34 字段定义、通用作者模板和进度；人物配方、隐藏真值、角色输入、原答、回执和恢复检查点保持私有。构建进度不构成方法有效性、公开可推断性或现实人口代表性证据；旧 20 人成绩不能用于 500 人扩建结果。
+
+以下历史版本与正负结果原样保留，不按旧“进行中”快照重跑。
+
+---
+
 ## 2026-12-09 最新完成：20人构建与88阶段小试，扩量门槛未通过
 
 20人新世界 `huajian20_20261209` 已完整生成：468条公开记录（234主帖、174评论、60回复），每人34字段、共680真值；320题/主条件。20人Direct(Home)、Direct(Full)、ClueLink及固定首4人普通复核共88阶段、64最终画像、1024条件答案全部封存，不得按下方旧进行中重跑。作者/辅助GPT-6 Astra max；正式画像GPT-6.1 Terra medium，各目标条件阶段fresh；新增付费API为0。
@@ -406,3 +418,4 @@ Historical continuation instructions are retained below. The 2026-12-07 protocol
 - Work with fictional data and separately authorized static real validation. Public GitHub commits may contain code, protocols, synthetic public records, generic prompts, aggregate results and paper drafts. Keep private truth, private seeds, author packets exposing hidden truth, held-out answers, credentials and unauthorized real-person records out of public commits.
 - The user explicitly requests timely synchronization to this repository. Commit concrete progress and truthful status at milestones without asking again for routine authorized updates.
 - Multiple worlds mean independent social circles for preventing overlap and for group-level evaluation, not a requirement for a complex agent simulator.
+

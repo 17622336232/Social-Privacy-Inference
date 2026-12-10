@@ -1,0 +1,21 @@
+# Runtime and research state stay outside public Git commits.
+private_run/
+private_runs/
+seed/
+design/
+design_batches/
+production/
+dispatches/
+deliverables/
+*.zip
+*.response.json
+*.error.json
+LIBRARY*
+GITHUB_SYNC_RECEIPT.json
+reply_selection.json
+DATASET_STATISTICS.json
+COMPLETED_GENERATION_AUDIT.json
+PIPELINE_RESUME_CHECK.json
+__pycache__/
+*.py[cod]
+

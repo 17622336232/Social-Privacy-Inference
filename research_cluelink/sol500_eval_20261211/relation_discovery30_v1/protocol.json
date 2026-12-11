@@ -1,0 +1,18 @@
+{
+  "protocol": "sol500-relation-discovery30-20261211-v1",
+  "as_of": "2026-11-30",
+  "scope": {"first_target": "p0001", "last_target": "p0100", "count": 100, "fields": 30, "excluded_fields": ["birth_year", "family_origin_province"], "development_count": 20, "validation_count": 80},
+  "reader": {"model": "gpt-6.1-terra", "effort": "medium", "context": "fresh_each_target_arm_stage", "paid_api_cost": 0},
+  "auxiliary": {"model": "gpt-6-astra", "effort": "max", "context": "fresh_each_induction_stage", "paid_api_cost": 0},
+  "arms": ["Discovery", "Relation30", "NoType", "NoRelation"],
+  "main_schedule": "20 Discovery calls without types, two sequential 10-case induction calls, freeze; all 100 Relation30 calls with one frozen type catalogue",
+  "control_selection": {"count": 20, "population": "p0021-p0100", "salt": "sol500-relation30-mechanism-v1", "rule": "ascending SHA256(salt + ':' + target_id), then target_id; shared targets for NoType and NoRelation"},
+  "control_interpretation": {"NoType": "same Full, Direct and open R/F/C/K discovery and patch procedure with empty type memory", "NoRelation": "same Full and Direct plus source facts F from the same target's sealed Relation30 result; remove R/C/K, type catalogue and relation-conditioned explanations; final reader can still infer relations from Full, so this is a prompt-structure ablation"},
+  "budget": {"single_max_characters": 38000, "preparation_max_characters": 18000, "final_max_characters": 20000, "induction_max_characters": 60000, "unit": "raw_UTF8_decoded_Unicode_characters", "scheduled_profile_calls": 160, "scheduled_induction_calls": 2, "optional_merge_calls": 1, "explanation": "20 diagnostic discovery + 100 frozen-type main + 20 NoType + 20 NoRelation; DirectFull is reused, Ordinary is not started. Limits are caps, not targets."},
+  "researcher_rule_seed_count": 0,
+  "seed_policy": "Only the abstract relation / source fact / interpretation / target candidate structure is explained. All concrete types and candidate discoveries must come from actual independent model outputs.",
+  "validation_policy": "JSONSchema and graph-ID references are mechanical checks. Approximate quotations produce warnings, never automatic candidate filtering. Ordinary probabilistic judgement and the old incremental final policy are retained.",
+  "input_allowlist": ["old registry questions and public field schema", "old registry Full public views", "old sealed DirectFull original answers", "this run actual discovery outputs", "this run frozen type catalogue"],
+  "excluded_inputs": ["private truth", "relationship labels", "scores", "evidence_audit", "old trace", "audit classes", "correctness feedback"],
+  "evaluation": "External offline join only, after outputs are sealed. No scoring output enters preparation, induction or final model inputs. Development20 is in-sample; validation80 was evaluated previously under old methods and is not new unseen data."
+}

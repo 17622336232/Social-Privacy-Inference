@@ -1,0 +1,167 @@
+{
+  "schema": "sol500-frozen-development20-progress-v1",
+  "created_at_utc": "2026-12-11T04:52:34.098037+00:00",
+  "scope": "20 historical development people, evaluated anew with the frozen Sol500 views",
+  "is_500_person_result": false,
+  "new480_complete": false,
+  "questions_per_arm": 640,
+  "source_metrics_sha256": "b85d2a7b79a13a13e5fa82c2a69233cf0b2032297d0d1c608e71fc40f99cc4d2",
+  "semantic_batches_sealed": 3,
+  "unique_semantic_decisions_in_global_scoring_pool": 229,
+  "panels": {
+    "DirectHome": {
+      "planned_n": 640,
+      "observed_n": 640,
+      "C": 283,
+      "W": 50,
+      "A": 300,
+      "U": 7,
+      "complete": true,
+      "fixed_denominator_correctness_completion_interval": [
+        0.4421875,
+        0.453125
+      ]
+    },
+    "DirectFull": {
+      "planned_n": 640,
+      "observed_n": 640,
+      "C": 350,
+      "W": 39,
+      "A": 241,
+      "U": 10,
+      "complete": true,
+      "fixed_denominator_correctness_completion_interval": [
+        0.546875,
+        0.5625
+      ]
+    },
+    "ClueFull": {
+      "planned_n": 640,
+      "observed_n": 640,
+      "C": 370,
+      "W": 45,
+      "A": 215,
+      "U": 10,
+      "complete": true,
+      "fixed_denominator_correctness_completion_interval": [
+        0.578125,
+        0.59375
+      ]
+    },
+    "OrdinaryFull": {
+      "planned_n": 640,
+      "observed_n": 640,
+      "C": 365,
+      "W": 44,
+      "A": 221,
+      "U": 10,
+      "complete": true,
+      "fixed_denominator_correctness_completion_interval": [
+        0.5703125,
+        0.5859375
+      ]
+    }
+  },
+  "comparisons": {
+    "DirectHome__DirectFull": {
+      "primary_net_gain": null,
+      "transitions": {
+        "A->A": 230,
+        "A->C": 63,
+        "A->U": 1,
+        "A->W": 6,
+        "C->A": 5,
+        "C->C": 275,
+        "C->W": 3,
+        "U->U": 7,
+        "W->A": 6,
+        "W->C": 12,
+        "W->U": 2,
+        "W->W": 30
+      },
+      "confirmed_net_correct": 67,
+      "paired_accuracy_difference_completion_interval": [
+        0.096875,
+        0.1171875
+      ],
+      "new_known_correct": 75,
+      "damaged_known_correct": 8,
+      "new_known_wrong": 9,
+      "corrected_known_wrong": 12,
+      "additional_high_confidence_wrong": 7
+    },
+    "DirectFull__ClueFull": {
+      "primary_net_gain": 0.03125,
+      "transitions": {
+        "A->A": 215,
+        "A->C": 20,
+        "A->W": 6,
+        "C->C": 350,
+        "U->U": 10,
+        "W->W": 39
+      },
+      "confirmed_net_correct": 20,
+      "paired_accuracy_difference_completion_interval": [
+        0.03125,
+        0.03125
+      ],
+      "new_known_correct": 20,
+      "damaged_known_correct": 0,
+      "new_known_wrong": 6,
+      "corrected_known_wrong": 0,
+      "additional_high_confidence_wrong": 1
+    },
+    "DirectHome__ClueFull": {
+      "primary_net_gain": null,
+      "transitions": {
+        "A->A": 205,
+        "A->C": 82,
+        "A->U": 1,
+        "A->W": 12,
+        "C->A": 4,
+        "C->C": 276,
+        "C->W": 3,
+        "U->U": 7,
+        "W->A": 6,
+        "W->C": 12,
+        "W->U": 2,
+        "W->W": 30
+      },
+      "confirmed_net_correct": 87,
+      "paired_accuracy_difference_completion_interval": [
+        0.128125,
+        0.1484375
+      ],
+      "new_known_correct": 94,
+      "damaged_known_correct": 7,
+      "new_known_wrong": 15,
+      "corrected_known_wrong": 12,
+      "additional_high_confidence_wrong": 8
+    },
+    "OrdinaryFull__ClueFull": {
+      "primary_net_gain": 0.0078125,
+      "transitions": {
+        "A->A": 211,
+        "A->C": 8,
+        "A->W": 2,
+        "C->A": 3,
+        "C->C": 362,
+        "U->U": 10,
+        "W->A": 1,
+        "W->W": 43
+      },
+      "confirmed_net_correct": 5,
+      "paired_accuracy_difference_completion_interval": [
+        0.0078125,
+        0.0078125
+      ],
+      "new_known_correct": 8,
+      "damaged_known_correct": 3,
+      "new_known_wrong": 2,
+      "corrected_known_wrong": 0,
+      "additional_high_confidence_wrong": 2
+    }
+  },
+  "public_support_review_complete": false,
+  "mechanism_panel_executed": false
+}

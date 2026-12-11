@@ -1,21 +1,21 @@
 {
-  "completed_stages": 50,
+  "completed_stages": 138,
   "planned_stages": 2200,
   "by_arm": {
     "DirectHome": {
-      "completed": 9,
+      "completed": 25,
       "planned": 500
     },
     "DirectFull": {
-      "completed": 9,
+      "completed": 25,
       "planned": 500
     },
     "ClueFull": {
-      "completed": 16,
+      "completed": 46,
       "planned": 1000
     },
     "OrdinaryFull": {
-      "completed": 16,
+      "completed": 42,
       "planned": 200
     }
   },
@@ -27,7 +27,9 @@
     "paid_api_cost": 0
   },
   "failed_attempts": [],
-  "completed_targets_main": 8,
-  "snapshot_at": "2026-12-11T04:12:32.194064+00:00",
-  "is_final": false
+  "completed_targets_main": 23,
+  "snapshot_at": "2026-12-11T04:52:34.180510+00:00",
+  "is_final": false,
+  "development_results": "DEVELOPMENT20_RESULTS_zh.md",
+  "semantic_reviews_completed": 229
 }

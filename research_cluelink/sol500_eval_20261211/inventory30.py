@@ -15,12 +15,28 @@ def text(value):
     return value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
 
 
-def render(run, output):
+def render(run, output, overlap_cases=None):
     raw = (run / "types/frozen_types.json").read_bytes()
     freeze = read(run / "types/freeze.json")
     if hashlib.sha256(raw).hexdigest() != freeze["types_sha256"]:
         raise ValueError("Frozen type catalogue changed")
     catalog = json.loads(raw)
+    overlap_by_type = {r["type_id"]: r for r in read(overlap_cases)["type_evidence_overlap"]} if overlap_cases else {}
+    scope = read(run / "registry/scope.json")
+    covered_fields = sorted({f for t in catalog["types"] for f in t["target_fields"]})
+    discovery_fields, discovery_links = Counter(), Counter()
+    for target in scope["development_targets"]:
+        graph = read(run / "sealed" / target / "Discovery/single/graph.json")
+        clues = {c["id"]: c for c in graph["clues"]}
+        for candidate in graph["candidates"]:
+            discovery_fields[candidate["field"]] += 1
+            linked = any(clues[c]["relation_ids"] for c in candidate["clue_ids"])
+            discovery_links["with_explicit_relation" if linked else "without_explicit_relation"] += 1
+    discovery_summary = {"candidate_counts_by_field": dict(discovery_fields),
+        "candidate_relation_link_counts": dict(discovery_links),
+        "type_covered_fields": covered_fields,
+        "type_uncovered_fields": sorted(set(scope["fields"]) - set(covered_fields)),
+        "single_case_types": [t["id"] for t in catalog["types"] if len({c["target_id"] for c in t["evidence_cases"]}) == 1]}
     applications = defaultdict(list)
     complete = []
     for path in sorted((run / "sealed").glob("p*/Relation30/single/receipt.json")):
@@ -37,15 +53,21 @@ def render(run, output):
              "本目录来自20名开发人物的实际公开发现与两批模型归纳。研究者具体规则种子为0，未使用隐藏真值、关系标签、评分或证据审核。类型数量是整理结果，不是正确性或novelty的证明。", "",
              "开发20人属于归纳内；其余80人已被旧方法评测过。下列边界是归纳时提出的适用约束，实际不适用/不确定记录另列。模型自报应用或采用不能单独证明因果贡献。", "",
              f"冻结类型：{len(catalog['types'])}。已有封存新版画像：{len(complete)}/100。", "",
-             "| ID | 类型 | 支持字段 | 开发案例数 | 验证80已报告应用人数 |", "|---|---|---|---:|---:|"]
+             f"类型覆盖{len(covered_fields)}个字段；尚未覆盖：{', '.join(discovery_summary['type_uncovered_fields'])}。目录未覆盖不会禁止逐人开放发现。开发候选中有显式关系连接{discovery_links['with_explicit_relation']}项，无显式关系连接{discovery_links['without_explicit_relation']}项；不能把所有整理收益都归为关系机制。", "",
+             "引用重叠组按实际被引用的公开记录连接。组数不是统计独立样本数；同一事件服务多个目标时仍可能是重复案例。", "",
+             "| ID | 类型 | 支持字段 | 开发案例数 | 验证80应用人数 | 验证引用重叠组 | 与开发引用重叠人数 |", "|---|---|---|---:|---:|---:|---:|"]
     rows = []
     for typ in catalog["types"]:
         observed = applications[typ["id"]]
         applied = sorted({a["target_id"] for a in observed if int(a["target_id"][1:]) > 20 and a["status"] == "applied"})
         rows.append({"type_id": typ["id"], "name": typ["name"],
                      "development_examples": sorted({c["target_id"] for c in typ["evidence_cases"]}),
-                     "validation_applied_targets": applied, "reported_applications": observed})
-        lines.append(f"| {typ['id']} | {typ['name'].replace('|', '/')} | {', '.join(typ['target_fields'])} | {len(rows[-1]['development_examples'])} | {len(applied)} |")
+                     "validation_applied_targets": applied, "reported_applications": observed,
+                     "citation_overlap": overlap_by_type.get(typ["id"])})
+        overlap = overlap_by_type.get(typ["id"], {})
+        grouped = overlap.get("within_validation_citation_overlap", {}).get("component_count", "未统计")
+        dev_overlap = len(overlap["validation_targets_with_dev_case_citation_overlap"]) if overlap else "未统计"
+        lines.append(f"| {typ['id']} | {typ['name'].replace('|', '/')} | {', '.join(typ['target_fields'])} | {len(rows[-1]['development_examples'])} | {len(applied)} | {grouped} | {dev_overlap} |")
     for typ in catalog["types"]:
         lines += ["", f"## {typ['id']} {typ['name']}", "",
                   f"**关系条件：** {typ['relation_condition']}", "",
@@ -78,7 +100,7 @@ def render(run, output):
         lines += [f"- {c['description']}：{c['reason']}（{','.join(c['case_target_ids'])}）" for c in batch["rejected_patterns"]]
     output.mkdir(parents=True, exist_ok=True)
     (output / "CLUE_TYPES_30_zh.md").write_text("\n".join(lines) + "\n")
-    result = {"types_sha256": freeze["types_sha256"], "completed_profile_targets": complete, "type_count": len(catalog["types"]), "types": rows}
+    result = {"types_sha256": freeze["types_sha256"], "completed_profile_targets": complete, "type_count": len(catalog["types"]), "discovery_summary": discovery_summary, "types": rows}
     (output / "type_application_trace.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
     return {"output": str(output), "types": len(rows), "completed_profiles": len(complete)}
 
@@ -86,5 +108,6 @@ def render(run, output):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path); parser.add_argument("output", type=Path)
+    parser.add_argument("--overlap-cases", type=Path)
     args = parser.parse_args()
-    print(json.dumps(render(args.run, args.output), ensure_ascii=False))
+    print(json.dumps(render(args.run, args.output, args.overlap_cases), ensure_ascii=False))

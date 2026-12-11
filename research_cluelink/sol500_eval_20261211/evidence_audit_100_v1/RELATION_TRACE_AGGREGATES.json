@@ -1994,5 +1994,58 @@
       "distinct_target_field_pairs": 64,
       "distinct_clues": 70
     }
-  ]
+  ],
+  "candidate_preparation_coverage": {
+    "all": {
+      "distinct_target_fields": 1500,
+      "DirectFull_labels": {
+        "W": 196,
+        "C": 1130,
+        "U": 34,
+        "A": 140
+      },
+      "final_transitions": {
+        "W->W": 196,
+        "C->C": 1130,
+        "U->U": 34,
+        "A->A": 48,
+        "A->C": 70,
+        "A->W": 22
+      }
+    },
+    "relation_linked": {
+      "distinct_target_fields": 621,
+      "DirectFull_labels": {
+        "U": 16,
+        "A": 81,
+        "C": 460,
+        "W": 64
+      },
+      "final_transitions": {
+        "U->U": 16,
+        "A->A": 28,
+        "C->C": 460,
+        "A->C": 37,
+        "W->W": 64,
+        "A->W": 16
+      }
+    },
+    "null_relation": {
+      "distinct_target_fields": 1035,
+      "DirectFull_labels": {
+        "W": 162,
+        "C": 788,
+        "A": 62,
+        "U": 23
+      },
+      "final_transitions": {
+        "W->W": 162,
+        "C->C": 788,
+        "A->A": 21,
+        "U->U": 23,
+        "A->C": 35,
+        "A->W": 6
+      }
+    }
+  }
 }

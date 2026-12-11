@@ -197,7 +197,14 @@ def markdown(result):
     comp=f['comparisons']['DirectFull__ClueFull'];d=comp['paired_recovery_difference_completion_interval']
     ds='未定义' if d[0] is None else f'{100*d[0]:.2f}' if abs(d[0]-d[1])<1e-12 else f'{100*d[0]:.2f}—{100*d[1]:.2f}'
     lines += ['',f"同Full材料下，ClueLink相对DirectFull肯定新增正确 {comp['confirmed_new_correct']} 题、损失正确 {comp['confirmed_lost_correct']} 题、新增错误 {comp['confirmed_new_wrong']} 题；条件恢复率配对差为 {ds} 个百分点。",'',
-        '分母由独立公开证据审核决定，分子沿用原真值评分。不会以审核者候选是否碰巧等于真值来筛选分母；因此这是“审核支持集合中的恢复率”，不是已证明完备的可推断真值上限。字段具备某条合理证据路径，也不等于某个方法的具体答案或引用就被该路径支持。','',
+        '分子与分母同时限定在支持集合内，不能把原3200题上的全部正确数直接除以更小的支持分母。', '',
+        '| 方法 | 原3200题中的C | 支持集合内C | 支持集合外C |', '|---|---:|---:|---:|']
+    for arm,row in f['methods'].items():
+        total=all100['fixed_all_questions']['methods'][arm]['C']
+        lines.append(f"| {arm} | {total} | {row['C']} | {total-row['C']} |")
+    lines += ['',
+        '集合外命中仍保留在原结果里，不计入本次条件恢复率。它们可能来自先验猜测，也可能对应本次审核遗漏或判断未决的路径，不能全部强称为已证明的无据猜测。', '',
+        '分母由独立公开证据审核决定，分子沿用原真值评分。不会以审核者候选是否碰巧等于真值来筛选分母；因此这是“审核支持集合中的恢复率”，不是已证明完备的可推断真值上限。字段具备某条合理证据路径，也不等于某个方法的具体答案或引用就被该路径支持。范围仅处理原答案的语义未决U，证据审核本身的未决项另外列出。','',
         '## 三、53.69%的弃答是什么','',
         '| ClueLink原弃答的Full证据状态 | 题数 | 占原1718个弃答 |', '|---|---:|---:|']
     abst=all100['clue_abstention_by_full_evidence_status'];total=sum(abst.values())

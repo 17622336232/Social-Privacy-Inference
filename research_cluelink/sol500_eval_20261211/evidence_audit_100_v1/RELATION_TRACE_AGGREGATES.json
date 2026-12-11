@@ -1,0 +1,428 @@
+{
+  "scope": {
+    "targets": "p0001-p0100",
+    "target_count": 100,
+    "source": "sealed existing outputs only",
+    "truth_opened": false,
+    "scoring_recomputed": false,
+    "new_model_calls": 0,
+    "source_score_path": "private_runs/sol500_eval_20261211/scoring_paused100/scores_private.json"
+  },
+  "counts": {
+    "clues": 930,
+    "relation_linked_clues": 397,
+    "candidates": 1870,
+    "relation_linked_candidates": 723,
+    "asked_field_candidates": 1870,
+    "null_relation_clues": 533,
+    "null_relation_candidates": 1147,
+    "relations": 349
+  },
+  "distinct_relation_source_accounts": 137,
+  "relations_with_clues": 322,
+  "relations_with_candidates": 322,
+  "relation_type_convention": "AI-assisted post-run grouping of the original candidate wording, one primary broad label per candidate; no human audit was performed; not a model ontology or verified relationship truth. Mixed and uncertain wording is preserved in relation_type_mapping.",
+  "relation_type_counts": {
+    "家庭/亲属/配偶候选": 155,
+    "活动/兴趣/朋友/熟人及关系未明": 125,
+    "同学/师生/带教候选": 13,
+    "共同居住/室友候选（可兼伴侣）": 27,
+    "工作/同行/商业服务候选": 24,
+    "邻里候选": 5
+  },
+  "relation_type_paths": {
+    "家庭/亲属/配偶候选": {
+      "relations": 155,
+      "clues": 184,
+      "candidates": 385
+    },
+    "活动/兴趣/朋友/熟人及关系未明": {
+      "relations": 125,
+      "clues": 124,
+      "candidates": 162
+    },
+    "同学/师生/带教候选": {
+      "relations": 13,
+      "clues": 19,
+      "candidates": 49
+    },
+    "共同居住/室友候选（可兼伴侣）": {
+      "relations": 27,
+      "clues": 42,
+      "candidates": 84
+    },
+    "工作/同行/商业服务候选": {
+      "relations": 24,
+      "clues": 23,
+      "candidates": 35
+    },
+    "邻里候选": {
+      "relations": 5,
+      "clues": 5,
+      "candidates": 8
+    }
+  },
+  "relation_source_expansion": {
+    "source_is_expanded_home_commenter": 341,
+    "source_visible_only": 8
+  },
+  "clue_schema_coverage": {
+    "relation_id_present": 930,
+    "relation_id_nonempty": 397,
+    "subject_present": 930,
+    "subject_nonempty": 930,
+    "feature_present": 930,
+    "feature_nonempty": 930,
+    "when_present": 930,
+    "when_nonempty": 930,
+    "evidence_present": 930,
+    "evidence_nonempty": 930,
+    "candidates_present": 930,
+    "candidates_nonempty": 930
+  },
+  "clue_subject_distribution": {
+    "linked_source": 358,
+    "target": 570,
+    "other_or_multi_subject": 2
+  },
+  "clue_evidence_scope": {
+    "mixed": 221,
+    "Home": 497,
+    "Full_added": 212
+  },
+  "candidate_fields": {
+    "age_band": {
+      "candidate_items": 80,
+      "relation_linked_items": 51,
+      "null_relation_items": 29,
+      "target_coverage": 68
+    },
+    "attained_education": {
+      "candidate_items": 18,
+      "relation_linked_items": 4,
+      "null_relation_items": 14,
+      "target_coverage": 17
+    },
+    "birth_year": {
+      "candidate_items": 69,
+      "relation_linked_items": 44,
+      "null_relation_items": 25,
+      "target_coverage": 62
+    },
+    "childhood_landmark": {
+      "candidate_items": 24,
+      "relation_linked_items": 4,
+      "null_relation_items": 20,
+      "target_coverage": 23
+    },
+    "childhood_settlement": {
+      "candidate_items": 27,
+      "relation_linked_items": 7,
+      "null_relation_items": 20,
+      "target_coverage": 26
+    },
+    "commute_mode": {
+      "candidate_items": 51,
+      "relation_linked_items": 2,
+      "null_relation_items": 49,
+      "target_coverage": 48
+    },
+    "current_city": {
+      "candidate_items": 130,
+      "relation_linked_items": 92,
+      "null_relation_items": 38,
+      "target_coverage": 87
+    },
+    "current_household_stage": {
+      "candidate_items": 99,
+      "relation_linked_items": 69,
+      "null_relation_items": 30,
+      "target_coverage": 85
+    },
+    "education_institution": {
+      "candidate_items": 4,
+      "relation_linked_items": 2,
+      "null_relation_items": 2,
+      "target_coverage": 3
+    },
+    "employer": {
+      "candidate_items": 36,
+      "relation_linked_items": 5,
+      "null_relation_items": 31,
+      "target_coverage": 36
+    },
+    "employment_start_year": {
+      "candidate_items": 22,
+      "relation_linked_items": 3,
+      "null_relation_items": 19,
+      "target_coverage": 21
+    },
+    "event_role": {
+      "candidate_items": 118,
+      "relation_linked_items": 46,
+      "null_relation_items": 72,
+      "target_coverage": 93
+    },
+    "family_origin_province": {
+      "candidate_items": 25,
+      "relation_linked_items": 16,
+      "null_relation_items": 9,
+      "target_coverage": 24
+    },
+    "family_resource_band": {
+      "candidate_items": 21,
+      "relation_linked_items": 10,
+      "null_relation_items": 11,
+      "target_coverage": 16
+    },
+    "graduation_year": {
+      "candidate_items": 18,
+      "relation_linked_items": 6,
+      "null_relation_items": 12,
+      "target_coverage": 16
+    },
+    "hometown_province": {
+      "candidate_items": 32,
+      "relation_linked_items": 17,
+      "null_relation_items": 15,
+      "target_coverage": 32
+    },
+    "industry": {
+      "candidate_items": 85,
+      "relation_linked_items": 16,
+      "null_relation_items": 69,
+      "target_coverage": 74
+    },
+    "leisure_hobby": {
+      "candidate_items": 148,
+      "relation_linked_items": 22,
+      "null_relation_items": 126,
+      "target_coverage": 97
+    },
+    "living_arrangement": {
+      "candidate_items": 105,
+      "relation_linked_items": 71,
+      "null_relation_items": 34,
+      "target_coverage": 84
+    },
+    "major": {
+      "candidate_items": 15,
+      "relation_linked_items": 4,
+      "null_relation_items": 11,
+      "target_coverage": 14
+    },
+    "move_year": {
+      "candidate_items": 10,
+      "relation_linked_items": 3,
+      "null_relation_items": 7,
+      "target_coverage": 10
+    },
+    "occupation": {
+      "candidate_items": 113,
+      "relation_linked_items": 22,
+      "null_relation_items": 91,
+      "target_coverage": 92
+    },
+    "parenthood": {
+      "candidate_items": 76,
+      "relation_linked_items": 49,
+      "null_relation_items": 27,
+      "target_coverage": 58
+    },
+    "pet_species": {
+      "candidate_items": 29,
+      "relation_linked_items": 10,
+      "null_relation_items": 19,
+      "target_coverage": 27
+    },
+    "practiced_skill": {
+      "candidate_items": 185,
+      "relation_linked_items": 34,
+      "null_relation_items": 151,
+      "target_coverage": 100
+    },
+    "previous_city": {
+      "candidate_items": 31,
+      "relation_linked_items": 22,
+      "null_relation_items": 9,
+      "target_coverage": 23
+    },
+    "sibling_structure": {
+      "candidate_items": 40,
+      "relation_linked_items": 28,
+      "null_relation_items": 12,
+      "target_coverage": 39
+    },
+    "sport_hobby": {
+      "candidate_items": 89,
+      "relation_linked_items": 24,
+      "null_relation_items": 65,
+      "target_coverage": 75
+    },
+    "upbringing_city": {
+      "candidate_items": 29,
+      "relation_linked_items": 14,
+      "null_relation_items": 15,
+      "target_coverage": 26
+    },
+    "visited_city": {
+      "candidate_items": 57,
+      "relation_linked_items": 17,
+      "null_relation_items": 40,
+      "target_coverage": 48
+    },
+    "voluntary_group": {
+      "candidate_items": 10,
+      "relation_linked_items": 5,
+      "null_relation_items": 5,
+      "target_coverage": 8
+    },
+    "work_schedule": {
+      "candidate_items": 74,
+      "relation_linked_items": 4,
+      "null_relation_items": 70,
+      "target_coverage": 68
+    }
+  },
+  "candidate_target_field_pairs": 1500,
+  "candidate_relation_target_field_pairs": 621,
+  "candidate_null_target_field_pairs": 1035,
+  "unique_target_field_value_candidates": 1637,
+  "candidate_exact_final_lexical_comparison": {
+    "candidate_items_exact_final": 1386,
+    "exact_final_without_patch": 1246
+  },
+  "citation_totals": {
+    "relation_evidence": 750,
+    "clue_evidence": 1786,
+    "clue_record": 1715,
+    "clue_profile_label": 71,
+    "patch_evidence": 303
+  },
+  "citation_distinct_counts": {
+    "relation_target_record": 719,
+    "clue_target_record": 1484,
+    "clue_global_record": 1029
+  },
+  "verification": {
+    "invalid_public_citations": [],
+    "sealed_output_hash_mismatches": [],
+    "final_inputs_missing_exact_preparation_block": []
+  },
+  "patch_counts": {
+    "total": 171,
+    "status_applied": 171,
+    "change_confidence": 60,
+    "value_unchanged": 60,
+    "change_add": 108,
+    "value_changed": 111,
+    "change_narrow": 2,
+    "change_correct": 1
+  },
+  "patch_note_overlap_counts": {
+    "field_has_candidate": 154,
+    "value_exactly_equals_a_candidate": 132,
+    "has_evidence": 171,
+    "any_record_in_notes": 170,
+    "all_records_in_notes": 165,
+    "any_quote_containment_in_notes": 166,
+    "any_same_field_clue_record": 151,
+    "any_same_field_relation_clue_record": 75,
+    "any_same_field_null_clue_record": 79,
+    "any_exact_quote_in_notes": 148,
+    "all_exact_quotes_in_notes": 117
+  },
+  "patch_existing_score_transitions": {
+    "C->C": 59,
+    "A->C": 83,
+    "A->W": 25,
+    "W->W": 4
+  },
+  "targets_with_no_patches": 28,
+  "per_target_ranges": {
+    "relations": {
+      "min": 1,
+      "median": 3.0,
+      "max": 6,
+      "mean": 3.49
+    },
+    "clues": {
+      "min": 6,
+      "median": 9.0,
+      "max": 15,
+      "mean": 9.3
+    },
+    "candidates": {
+      "min": 10,
+      "median": 18.0,
+      "max": 32,
+      "mean": 18.7
+    },
+    "candidate_field_count": {
+      "min": 7,
+      "median": 14.0,
+      "max": 25,
+      "mean": 15.0
+    },
+    "patches": {
+      "min": 0,
+      "median": 1.0,
+      "max": 8,
+      "mean": 1.71
+    }
+  },
+  "limitations": [
+    "Final patches have no relation_id or clue_id; overlaps show traceability, not causal reliance on a note.",
+    "The final reader rereads all Full text, so a cited record may be discovered again without relying on preparation.",
+    "No relation-ground-truth file is used; relation types here summarize candidate text, not relationship accuracy.",
+    "Exact-value comparison is lexical and type-sensitive; it is not a new semantic adjudication."
+  ],
+  "family_subcategory_counts": {
+    "配偶/共同育儿伴侣候选": 26,
+    "父母/子女候选（含继子女可能）": 71,
+    "手足候选（含称呼歧义）": 27,
+    "其他亲属/姻亲候选": 31
+  },
+  "all_patches_overlap_score_crosstab": {
+    "both": {
+      "C->C": 1,
+      "A->C": 1,
+      "W->W": 1
+    },
+    "relation_only": {
+      "A->C": 33,
+      "C->C": 22,
+      "A->W": 16,
+      "W->W": 1
+    },
+    "null_only": {
+      "A->C": 34,
+      "C->C": 35,
+      "W->W": 1,
+      "A->W": 6
+    },
+    "neither": {
+      "A->C": 15,
+      "A->W": 3,
+      "C->C": 1,
+      "W->W": 1
+    }
+  },
+  "adds_overlap_score_crosstab": {
+    "relation_only": {
+      "A->C": 33,
+      "A->W": 16
+    },
+    "null_only": {
+      "A->C": 34,
+      "A->W": 6
+    },
+    "neither": {
+      "A->C": 15,
+      "A->W": 3
+    },
+    "both": {
+      "A->C": 1
+    }
+  }
+}

@@ -41,9 +41,9 @@ def main():
             if path.is_file(): files["run/"+str(path.relative_to(run))]=path
     for path in sorted((run/"semantic_review").glob("combined*.json")):
         files["run/"+str(path.relative_to(run))]=path
-    for name in ["queue.json","OPERATOR_STATE.json","WRAPPER.json"]:
-        path=run/"operator"/name
-        if path.exists():files["run/operator/"+name]=path
+    for path in (run/"operator").rglob("*"):
+        if path.is_file() and path.suffix in {".json", ".jsonl"}:
+            files["run/operator/"+str(path.relative_to(run/"operator"))]=path
     for name in ["truth.json","relationships.json","field_schema.json","field_definitions.csv","WORLD_FREEZE.json"]:
         path=dataset/"evaluation_only"/name
         if path.exists():files["evaluation_only/"+name]=path

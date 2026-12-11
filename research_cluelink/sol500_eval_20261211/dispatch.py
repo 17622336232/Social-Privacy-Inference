@@ -36,6 +36,16 @@ def read_jobs(run):
     return json.loads(p.read_text()) if p.exists() else {"schema": "sol500-actual-dispatch-v1", "jobs": []}
 
 
+def max_target(run):
+    path = run / "operator/SCHEDULING_LIMITS.json"
+    if not path.exists():
+        return None
+    limit = json.loads(path.read_text()).get("max_target")
+    if type(limit) is not int or not 1 <= limit <= len(runner.PROTOCOL["targets"]):
+        raise ValueError("invalid operator max_target boundary")
+    return limit
+
+
 def ready(run, target, arm, stage):
     def done(a, s):
         return (run / "sealed" / target / a / s / "receipt.json").exists()
@@ -46,8 +56,9 @@ def ready(run, target, arm, stage):
 
 def reserve(run, count):
     if not 1 <= count <= 3: raise ValueError("reserve between 1 and 3; respect live agent capacity")
-    state = read_jobs(run); selected = []
+    state = read_jobs(run); selected = []; limit = max_target(run)
     for target in runner.PROTOCOL["targets"]:
+        if limit is not None and int(target[1:]) > limit: continue
         for arm, stages in runner.PROTOCOL["stages"].items():
             if arm == "OrdinaryFull" and target not in runner.PROTOCOL["control_targets"]: continue
             for stage in stages:
@@ -115,6 +126,15 @@ def summary(run):
     result["active_jobs"]=[{k:j[k] for k in ("job_id","status","agent_id") if k in j} for j in state["jobs"] if j["status"] in ("reserved","dispatched","blocked")]
     result["failed_attempts"]=[{k:j[k] for k in ("job_id","status","failure") if k in j} for j in state["jobs"] if j["status"].startswith("failed")]
     result["completed_targets_main"] = sum(all((run/"sealed"/t/a/s/"receipt.json").exists() for a,s in [("DirectHome","answer"),("DirectFull","answer"),("ClueFull","prepare"),("ClueFull","final")]) for t in runner.PROTOCOL["targets"])
+    limit = max_target(run)
+    if limit is not None:
+        scope = [(t, a, s) for t in runner.PROTOCOL["targets"] if int(t[1:]) <= limit
+                 for a, stages in runner.PROTOCOL["stages"].items()
+                 if a != "OrdinaryFull" or t in runner.PROTOCOL["control_targets"]
+                 for s in stages]
+        completed = sum((run / "sealed" / t / a / s / "receipt.json").exists() for t, a, s in scope)
+        result.update(max_target=limit, scope_planned_stages=len(scope),
+                      scope_completed_stages=completed, scope_complete=completed == len(scope))
     return result
 
 

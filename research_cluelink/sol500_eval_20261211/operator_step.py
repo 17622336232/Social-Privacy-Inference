@@ -37,7 +37,8 @@ def main():
         elif args.action == "mark":
             marked = dispatch.mark(run, *args.arguments)
         state = dispatch.summary(run)
-        state.update(operator=args.operator, status="running",
+        state.update(operator=args.operator,
+                     status="paused_by_user" if state.get("scope_complete") else "running",
                      last_update_utc=dispatch.now(), authoritative_queue="operator/queue.json",
                      source="Derived from actual queue and sealed receipts; no inferred completion")
         dispatch.dump(run / "operator/OPERATOR_STATE.json", state)

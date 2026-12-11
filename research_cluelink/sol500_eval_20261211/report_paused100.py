@@ -26,10 +26,10 @@ def counts(rows):
 def comparison(before, after, groups):
     raw = m.legacy.compare(before, after)
     keep = ("n", "before", "after", "transitions", "confirmed_net_correct",
-            "paired_accuracy_difference_completion_interval", "new_known_correct",
-            "damaged_known_correct", "new_known_wrong", "corrected_known_wrong",
+            "paired_accuracy_difference_completion_interval", "corrected_known_wrong",
             "additional_high_confidence_wrong")
     out = {k: raw[k] for k in keep}
+    out["confirmed_C_count_change"] = out.pop("confirmed_net_correct")
     t = Counter(raw["transitions"])
     out.update(confirmed_new_correct=t["A->C"] + t["W->C"],
                confirmed_lost_correct=t["C->A"] + t["C->W"],
@@ -44,9 +44,13 @@ def comparison(before, after, groups):
             new = {k:r for k,r in after.items() if r[kind] == name}
             result = m.legacy.compare(old, new)
             out["by_"+kind][name] = {k:result[k] for k in ("n", "before", "after", "transitions", "confirmed_net_correct", "paired_accuracy_difference_completion_interval")}
+            out["by_"+kind][name]["confirmed_C_count_change"] = out["by_"+kind][name].pop("confirmed_net_correct")
     out["group_macro_paired_difference_interval"] = [
         sum(v["paired_accuracy_difference_completion_interval"][i] for v in out["by_group"].values()) / len(groups)
         for i in (0,1)]
+    out["person_macro_paired_difference_interval"] = list(out["paired_accuracy_difference_completion_interval"])
+    out["field_macro_paired_difference_interval"] = list(out["paired_accuracy_difference_completion_interval"])
+    out["equal_macro_reason"] = "Complete32-field matrices have equal target and field denominators; person and field macro equal the question-weighted contrast."
     return out
 
 
@@ -65,6 +69,11 @@ def cohort(scores, targets, protocol):
         panel = counts(rows)
         panel["per_group"] = {name:counts({k:r for k,r in rows.items() if r["group"]==name}) for name in groups}
         panel["per_field"] = {name:counts({k:r for k,r in rows.items() if r["field"]==name}) for name in fields}
+        people = control if arm == "OrdinaryFull" else targets
+        person_counts = [counts({k:r for k,r in rows.items() if r["target_id"]==target}) for target in people]
+        panel["person_macro_accuracy_interval"] = [sum(v["accuracy_completion_interval"][i] for v in person_counts)/len(person_counts) for i in (0,1)]
+        panel["field_macro_accuracy_interval"] = [sum(v["accuracy_completion_interval"][i] for v in panel["per_field"].values())/len(fields) for i in (0,1)]
+        panel["per_person_details"] = "Retained in the private scored data and frozen metrics output; individual target rows are not listed in this public aggregate."
         panel["group_macro_accuracy_interval"] = [sum(v["accuracy_completion_interval"][i] for v in panel["per_group"].values())/len(groups) for i in (0,1)]
         result["panels"][arm] = panel
     pairs = [("DirectHome","DirectFull"), ("DirectFull","ClueFull"), ("DirectHome","ClueFull"),
@@ -113,7 +122,7 @@ def markdown(result):
     for group,v in result["cohorts"]["first100"]["comparisons"]["DirectFull__ClueFull"]["by_group"].items():
         lines.append(f"| {GROUPS_ZH[group]} | {v['n']} | {interval(v['before']['accuracy_completion_interval'])}% | {interval(v['after']['accuracy_completion_interval'])}% | {interval(v['paired_accuracy_difference_completion_interval'],signed=True)} |")
     v=result["cohorts"]["first100"]["comparisons"]["DirectFull__ClueFull"]
-    lines += ["", "七组宏平均的配对增益为 "+interval(v["group_macro_paired_difference_interval"],signed=True)+" 个百分点。家庭组含8字段，其他组各4字段；主表按固定目标—字段任务等权，七组宏平均另列，不按结果挑口径。", "",
+    lines += ["", "七组宏平均的配对增益为 "+interval(v["group_macro_paired_difference_interval"],signed=True)+" 个百分点。家庭组含8字段，其他组各4字段；主表按固定目标—字段任务等权，七组宏平均另列，不按结果挑口径。每人均完成同样32字段，因此人物宏平均、字段宏平均与题目均值一致，JSON另列这些值；逐人明细保存在私有评分和冻结指标输出中，本公开汇总不逐人展开。", "",
         "## 四、完成范围与结论边界", "",
         "- 指标、输入、输出、模型回执、一次匿名语义审核及未决项全部保留；没有为了报告而修改答案、真值或字段粒度。",
         "- 后400人未执行；原2200阶段计划已执行456阶段，剩余1744阶段暂停。停止由用户要求触发，未宣称全500人完成。",
@@ -143,6 +152,8 @@ def main():
                 "scored_predictions":a.scores,"protocol":HERE/"protocol.json","metric_registration":HERE/"METRIC_REGISTRATION.json",
                 "metrics_code":HERE/"metrics.py","legacy_outcomes":m.LEGACY_PATH,"report_code":Path(__file__)}.items()},
             "independent_population_samples_claimed":False, "completion_bounds_are_not_sampling_CIs":True,
+            "count_definitions":{"confirmed_C_count_change":"Difference in confirmed C labels; use the paired completion interval for actual net recovery when U transitions remain.",
+                                 "confirmed_new_correct":"A/W to C only", "confirmed_lost_correct":"C to A/W only", "confirmed_new_wrong":"A/C to W only"},
             "public_support_review_complete":False,"mechanism_panel_executed":False,"cohorts":{}}
     for name,start,end in (("first100",1,100),("legacy20",1,20),("new80",21,100)):
         result["cohorts"][name]=cohort(scores,{f"p{i:04d}" for i in range(start,end+1)},protocol)

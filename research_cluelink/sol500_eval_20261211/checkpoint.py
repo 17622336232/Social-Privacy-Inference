@@ -29,6 +29,18 @@ def main():
             if path.is_file():files["run/"+str(path.relative_to(run))]=path
     for path in (run/"readers").glob("*/*/*/model_input.md"):
         files["run/"+str(path.relative_to(run))]=path
+    semantic_sealed = []
+    for folder in sorted((run/"semantic_review").glob("batch*")):
+        completed = (folder/"receipt.json").is_file()
+        if completed: semantic_sealed.append(folder.name)
+        for path in folder.iterdir():
+            if path.is_file() and (completed or path.name in {"registry.json","items.json","model_input.md","dispatch.json"}):
+                files["run/"+str(path.relative_to(run))]=path
+    for folder in sorted(run.glob("scoring_*")):
+        for path in folder.rglob("*"):
+            if path.is_file(): files["run/"+str(path.relative_to(run))]=path
+    for path in sorted((run/"semantic_review").glob("combined*.json")):
+        files["run/"+str(path.relative_to(run))]=path
     for name in ["queue.json","OPERATOR_STATE.json","WRAPPER.json"]:
         path=run/"operator"/name
         if path.exists():files["run/operator/"+name]=path
@@ -40,6 +52,8 @@ def main():
     complete=sum(all((run/"sealed"/f"p{i:04d}"/arm/stage) in sealed for arm,stage in [("DirectHome","answer"),("DirectFull","answer"),("ClueFull","prepare"),("ClueFull","final")]) for i in range(1,501))
     commit=subprocess.check_output(["git","rev-parse","origin/main"],cwd=a.repository,text=True).strip()
     metadata={"at_utc":now,"scope":"private Sol500 evaluation checkpoint", "public_repository":"https://github.com/17622336232/Social-Privacy-Inference", "published_code_commit":commit,"sealed_stages_captured":len(receipts),"main_targets_captured":complete,"by_arm":by_arm,"planned_stages":2200,"planned_targets":500,"in_progress_reader_outputs_included":False,"queue_is_historical_snapshot_not_live_process_status":True,"model":"gpt-6.1-terra","effort":"medium","additional_paid_api_cost":0,"dataset_library_file_id":"libfile_fde3_f-295e82a182188191b919f4656ff4d8c3_070128f190508191a096cf8b167a0727"}
+    metadata["sealed_semantic_batches_captured"] = semantic_sealed
+    metadata["semantic_reviewer"] = {"model":"gpt-6-astra","effort":"max","arm_blind":True}
     resume="""# Sol500 evaluation recovery
 
 This archive contains immutable sealed predictions, input hashes, original public

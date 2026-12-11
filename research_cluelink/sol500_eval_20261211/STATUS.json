@@ -1,21 +1,21 @@
 {
-  "completed_stages": 33,
+  "completed_stages": 50,
   "planned_stages": 2200,
   "by_arm": {
     "DirectHome": {
-      "completed": 7,
+      "completed": 9,
       "planned": 500
     },
     "DirectFull": {
-      "completed": 6,
+      "completed": 9,
       "planned": 500
     },
     "ClueFull": {
-      "completed": 10,
+      "completed": 16,
       "planned": 1000
     },
     "OrdinaryFull": {
-      "completed": 10,
+      "completed": 16,
       "planned": 200
     }
   },
@@ -27,12 +27,7 @@
     "paid_api_cost": 0
   },
   "failed_attempts": [],
-  "completed_targets_main": 5,
-  "snapshot_at": "2026-12-11T04:04:41.823257+00:00",
-  "is_final": false,
-  "metric_implementation": {
-    "path": "research_cluelink/sol500_eval_20261211/metrics.py",
-    "sha256": "82674f605ccbb34bc6add53d626fe6c1a176587e1e245d2f7f909e853099c0d3",
-    "score_access_before_implementation_check": false
-  }
+  "completed_targets_main": 8,
+  "snapshot_at": "2026-12-11T04:12:32.194064+00:00",
+  "is_final": false
 }

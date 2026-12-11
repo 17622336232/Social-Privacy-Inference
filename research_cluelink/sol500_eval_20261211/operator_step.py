@@ -21,6 +21,7 @@ def main():
     parser.add_argument("action", choices=("finish-reserve", "reserve", "mark", "status"))
     parser.add_argument("run", type=Path)
     parser.add_argument("arguments", nargs="*")
+    parser.add_argument("--operator", default="/root")
     args = parser.parse_args()
     run = args.run.resolve()
     with (run / "operator/queue.lock").open("a") as lock:
@@ -36,7 +37,7 @@ def main():
         elif args.action == "mark":
             marked = dispatch.mark(run, *args.arguments)
         state = dispatch.summary(run)
-        state.update(operator="/root/runner_audit", status="running",
+        state.update(operator=args.operator, status="running",
                      last_update_utc=dispatch.now(), authoritative_queue="operator/queue.json",
                      source="Derived from actual queue and sealed receipts; no inferred completion")
         dispatch.dump(run / "operator/OPERATOR_STATE.json", state)

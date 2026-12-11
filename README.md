@@ -2,9 +2,13 @@
 
 在一组虚构账号中浏览作品、评论和回复，追踪人物特征和经历判断来自哪一句原文。首页提供 20 个账号、200 条作品和 1,222 条评论。原项目研究章程、冻结协议、论文及正负结果仍可查阅。这里的账号、内容和结果均用于隔离合成实验。
 
-## 当前研究进度：Sol500 数据构建完成
+## 当前研究进度：500人数据完成，前100人画像与证据审核已封存
 
-2026-12-11 已完成 [500 人公开数据集](research_cluelink/direction_correction_20261208/sol500/dataset/README_zh.md)：6,772 条记录（3,654 主帖、2,521 评论、597 主人回复），500 份 Home 与 500 份 Full。人数为 20 名历史 Sol 开发样本加 480 名新增虚构成年人，34 字段中 32 可评测。**500 人方法比较尚未执行，旧分数不代表本版成绩。**
+2026-12-11 已完成 [500 人公开数据集](research_cluelink/direction_correction_20261208/sol500/dataset/README_zh.md)：6,772 条记录（3,654 主帖、2,521 评论、597 主人回复），500 份 Home 与 500 份 Full。人数为 20 名历史 Sol 开发样本加 480 名新增虚构成年人，34 字段中 32 可评测。**按用户要求，画像比较停在前100人；后400人未执行。**
+
+前100人的方法输出与原评分已经封存；补充的独立Home/Full证据审核也已完成全部6400个视图—字段判断。审核先判断公开材料是否支持各字段，全部锁定后再连接原评分，使用相同支持集合比较三种方法。完整统计、32字段明细和图随私有检查点交付；此处同步完成状态、通用代码及使用说明。
+
+[证据审核完成与交付说明](research_cluelink/sol500_eval_20261211/evidence_audit_100_v1/results/SUMMARY_100_zh.md) · [关系线索如何发现和使用](research_cluelink/sol500_eval_20261211/evidence_audit_100_v1/RELATION_CLUES_100_zh.md) · [原3200题结果](research_cluelink/sol500_eval_20261211/results_100/RESULTS_100_zh.md)
 
 [下载公开数据 ZIP](research_cluelink/direction_correction_20261208/sol500/release/SocialPrivacy_Sol500_public_dataset.zip) · [构建代码与报告](research_cluelink/direction_correction_20261208/sol500/README_zh.md) · [论文更新审查](research_cluelink/paper_zh_v7/SOL500_UPDATE_AUDIT_20261211_zh.md)
 

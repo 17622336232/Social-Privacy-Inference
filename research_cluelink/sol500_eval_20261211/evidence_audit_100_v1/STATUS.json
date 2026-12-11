@@ -1,15 +1,18 @@
 {
-  "at_utc": "2026-12-11T12:18:44.922570+00:00",
-  "status": "independent_evidence_audit_in_progress",
-  "completed_people": 90,
+  "at_utc": "2026-12-11T12:36:53.498982+00:00",
+  "status": "independent_evidence_audit_complete_locked",
+  "completed_people": 100,
   "planned_people": 100,
-  "completed_view_assessments": 5760,
+  "completed_view_assessments": 6400,
   "planned_view_assessments": 6400,
   "profile_queue_resumed": false,
   "profile_people_completed": 100,
   "profile_stages_completed": 456,
   "ordinary_review_added": false,
-  "conditional_recovery_not_yet_computed": true,
+  "conditional_recovery_not_yet_computed": false,
   "relation_trace_completed": true,
-  "interrupted_attempts_preserved": 1
+  "interrupted_attempts_preserved": 1,
+  "conditional_recovery_computed": true,
+  "audit_locked": true,
+  "detailed_results_delivery": "private_checkpoint"
 }

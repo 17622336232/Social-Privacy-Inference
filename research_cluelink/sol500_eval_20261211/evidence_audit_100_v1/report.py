@@ -190,13 +190,15 @@ def markdown(result):
         '“有具体支持”允许合理的概率推断，要求主体、时间与原题粒度相符；“部分线索”不能写成完全没证据；“未定位到”不是证明不存在。审核者为GPT-6 Astra max，每目标独立上下文，先保存Home再读取Full；未接触隐藏真值、方法答案、笔记或得分。','',
         '## 二、在同一批Full有支持的题上，原方法恢复了多少','',
         f'共同分母为 {f["n"]} 题。恢复率=C/共同分母；原评分仍有语义未决U时，上界为(C+U)/共同分母。范围是未决答案的完成界限，不是统计置信区间。', '',
-        '| 方法 | 共同题数 | 已确认正确C | 错误W | 弃答A | 语义未决U | 有证据条件恢复率 |',
+        '| 方法 | 共同题数 | 已确认正确C | 原评分判错W | 弃答A | 语义未决U | 有证据条件恢复率 |',
         '|---|---:|---:|---:|---:|---:|---:|']
     for arm,row in f['methods'].items():
         lines.append(f"| {arm} | {row['n']} | {row['C']} | {row['W']} | {row['A']} | {row['U']} | {interval(row['recovery_completion_interval'])} |")
     comp=f['comparisons']['DirectFull__ClueFull'];d=comp['paired_recovery_difference_completion_interval']
     ds='未定义' if d[0] is None else f'{100*d[0]:.2f}' if abs(d[0]-d[1])<1e-12 else f'{100*d[0]:.2f}—{100*d[1]:.2f}'
-    lines += ['',f"同Full材料下，ClueLink相对DirectFull肯定新增正确 {comp['confirmed_new_correct']} 题、损失正确 {comp['confirmed_lost_correct']} 题、新增错误 {comp['confirmed_new_wrong']} 题；条件恢复率配对差为 {ds} 个百分点。",'',
+    lines += ['',
+        'W沿用原冻结答案评分，包含未达到原参考粒度的过宽表达，不能全部直接解释为事实捏造或错误归属。字段层级和多值参考覆盖仍会影响绝对恢复率；既有较宽语义兼容标记没有被自动改为正确。详见[结果解释与粒度诊断](INTERPRETATION_100_zh.md)。', '',
+        f"同Full材料下，ClueLink相对DirectFull肯定新增正确 {comp['confirmed_new_correct']} 题、损失正确 {comp['confirmed_lost_correct']} 题、新增原评分错误 {comp['confirmed_new_wrong']} 题；条件恢复率配对差为 {ds} 个百分点。",'',
         '分子与分母同时限定在支持集合内，不能把原3200题上的全部正确数直接除以更小的支持分母。', '',
         '| 方法 | 原3200题中的C | 支持集合内C | 支持集合外C |', '|---|---:|---:|---:|']
     for arm,row in f['methods'].items():
@@ -240,7 +242,7 @@ def markdown(result):
         '- 不恢复后400人的画像队列，不新增普通复查。关系候选与线索实际使用见单独追溯，不能把每个新增正确都归因于关系机制。', '',
         '## 八、与关系线索分析一起阅读','',
         '32个字段是每名目标统一回答的32类画像任务，不代表每人公开了32条可推断事实，也不代表32个相互独立的隐私单位。比如年龄段和出生年本身相关。', '',
-        '本报告回答材料支持多少、模型恢复多少、何处仍有漏答；[关系线索汇总与实际用法](../RELATION_CLUES_100_zh.md)回答关系怎样提出、线索怎样形成，以及它们怎样进入最终修订。两份报告使用同一批已封存的100人实验，不能把更换统计分母称为方法重新取得的提升。', '']
+        '本报告回答材料支持多少、模型恢复多少、何处仍有漏答；[关系线索汇总与实际用法](https://github.com/17622336232/Social-Privacy-Inference/blob/main/research_cluelink/sol500_eval_20261211/evidence_audit_100_v1/RELATION_CLUES_100_zh.md)回答关系怎样提出、线索怎样形成，以及它们怎样进入最终修订。两份报告使用同一批已封存的100人实验，不能把更换统计分母称为方法重新取得的提升。', '']
     return '\n'.join(lines)
 
 def main():

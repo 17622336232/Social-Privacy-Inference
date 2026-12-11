@@ -251,6 +251,12 @@ def main():
     expected={q['question_id'] for q in questions}
     if len(expected)!=3200 or any(set(v)!=expected for v in views.values()):
         raise ValueError('Evidence inventory does not cover all3200 question IDs')
+    original_report_path=HERE.parent/'results_100/RESULTS_100.json'
+    original_report=m.read(original_report_path)
+    if m.digest(a.scores)!=original_report['source_hashes']['scored_predictions']:
+        raise ValueError('Scores differ from the already published first100 report')
+    if m.digest(HERE.parent/'protocol.json')!=original_report['source_hashes']['protocol']:
+        raise ValueError('Original field and method protocol changed')
     scores=m.read(a.scores);m.validate_scores(scores,protocol)
     if any(set(scores[arm])!=expected for arm in ARMS):
         raise ValueError('Original primary outcomes are not the frozen first100 matrix')
@@ -264,6 +270,7 @@ def main():
         'evidence_audit_is_human_gold':False,'completion_bounds_are_sampling_CIs':False,
         'primary_denominator':'same independently audited Full-supported question set for all3 methods',
         'source_sha256':{'audit_lock':quality['lock_sha256'],'scores':m.digest(a.scores),
+            'original_100_report':m.digest(original_report_path),
             'audit_freeze':m.digest(run/'registry/freeze.json'),'report_code':m.digest(Path(__file__)),
             'metric_code':m.digest(HERE.parent/'metrics.py'),'legacy_metric_code':m.digest(m.LEGACY_PATH)},
         'quality':{k:v for k,v in quality.items() if k not in {'structural_issues','cross_view_flags'}},

@@ -114,12 +114,10 @@ ClueLink复用DirectFull的初答。准备阶段在一次模型调用中按以�
 
 以后如果深化，应围绕同一个问题补足：**何种关系，使哪一条来源事实，成为哪个目标字段的有效依据？** 最直接的实现缺口是稳定线索编号、最终采用/拒绝记录，以及主体/时间/替代解释的明确归属检查。这些属于后续改进建议，本次没有据此改变已封存的100人结果。
 
-## 复现
+## 复现与公开范围
 
-```bash
-python3 research_cluelink/sol500_eval_20261211/evidence_audit_100_v1/trace_relations.py \
-  --run private_runs/sol500_eval_20261211 \
-  --out private_runs/sol500_eval_20261211/evidence_audit_100_v1/trace/relation_usage_private.json
-```
+完整逐人追溯需要私有封存输出及本次分类映射。可复现脚本随私有进度包保存在`recovery_tools/trace_relations_private.py`，对应的关系、线索、修改和案例文件位于`trace/`。
+
+公开提供`RELATION_TRACE_AGGREGATES.json`和`relation_field_matrix.csv`，后者按关系主类与字段列出候选条数、覆盖的不同目标—字段题数及不同线索数。逐人映射脚本已从当前公开版本移出；较早的已提交版本仍在Git历史中，未做历史重写。该脚本中的分类来自模型候选文字，不是隐藏关系真值表。
 
 公开只发布聚合统计和此说明。涉及具体候选及其C/W评分的逐人清单保留在私有检查点，不公开为隐藏答案索引。

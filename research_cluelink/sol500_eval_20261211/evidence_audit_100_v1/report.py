@@ -80,6 +80,7 @@ def load_locked(run):
         raise ValueError('An all100, all6400 lock is required')
     views={'Home':{},'Full':{}};issues=[];flags=[];actors=set()
     for target in sorted(expected):
+        audit.info(run,target)  # Check both frozen input and public-view hashes.
         folder=run/'jobs'/target;receipt=folder/'receipt.json'
         if m.digest(receipt)!=lock['receipt_hashes'][target]:
             raise ValueError('Locked receipt changed: '+target)
@@ -97,7 +98,10 @@ def load_locked(run):
         issues.extend(r['structural_issues']);flags.extend(r['cross_view_flags'])
     if len(actors)!=100:
         raise ValueError('Auditor identities are not distinct across100 targets')
-    return views, {'distinct_actual_reader_ids':len(actors), 'structural_issues':issues,
+    interrupted=list((run/'interrupted_attempts').glob('*/*/INTERRUPTION.json'))
+    return views, {'distinct_actual_reader_ids':len(actors),
+                   'interrupted_attempts_preserved':len(interrupted),
+                   'structural_issues':issues,
                    'cross_view_flags':flags, 'lock_sha256':m.digest(run/'AUDIT_LOCK.json')}
 
 def classify_origin(views, source_run):
@@ -130,6 +134,7 @@ def cohort(ids, views, origins, scores, fields, groups):
          'home_supported_separate_denominator':panel(h,scores),
          'full_supported_origin':{},'fixed_all_questions':panel(ids,scores),
          'by_full_evidence_status':{}, 'by_field':{}, 'by_group':{},
+         'recorded_support_routes':{},
          'home_supported_but_full_not_supported_count':len(h-f),
          'clue_abstention_by_full_evidence_status':{}}
     for origin in ('home_already_supported','additional_social_support','possible_home_omission','home_audit_uncertain'):
@@ -138,6 +143,14 @@ def cohort(ids, views, origins, scores, fields, groups):
         subset={q for q,r in v['Full'].items() if r['status']==state}
         out['by_full_evidence_status'][state]=panel(subset,scores)
         out['clue_abstention_by_full_evidence_status'][state]=sum(scores['ClueFull'][q]['label']=='A' for q in subset)
+    for route in ('direct','self_inference','relational'):
+        selected={q for q in f if any(p['route']==route for p in v['Full'][q]['paths'])}
+        out['recorded_support_routes']['any_'+route]=panel(selected,scores)
+    relation_only={q for q in f if {p['route'] for p in v['Full'][q]['paths']}=={'relational'}}
+    out['recorded_support_routes']['recorded_paths_relational_only']=panel(relation_only,scores)
+    out['recorded_support_routes']['additional_social_and_recorded_relational_only']=panel(
+        {q for q in relation_only if origins[q]=='additional_social_support'},scores)
+    out['recorded_support_routes']['interpretation']='Descriptive audited paths; route sets can overlap. Relational-only means only such paths were recorded, not proof that every possible direct path is absent.'
     for kind,names in (('field',fields),('group',groups)):
         for name in names:
             subset={q for q,r in v['Full'].items() if r[kind]==name}
@@ -194,11 +207,11 @@ def markdown(result):
         '| 来源状态 | 题数 |', '|---|---:|']
     for key,title in (
         ('home_already_supported','Home已支持，Full也支持'),
-        ('additional_social_support','Home仅局部/未找到，Full完整路径确实需新增材料'),
+        ('additional_social_support','Home仅局部/未找到，Full记录的完整路径使用新增材料'),
         ('possible_home_omission','Full有完整支持路径，但该路径Home已可见'),
         ('home_audit_uncertain','Full支持，但Home审核未决')):
         lines.append(f"| {title} | {all100['full_supported_origin'][key]['n']} |")
-    lines += ['',f"另有 {all100['home_supported_but_full_not_supported_count']} 题Home判支持、Full未判支持，单列为跨视图判断变化，不强行令支持集合单调。Home本身已有他人评论，Full新增必须按具体记录和公开标签判断，不能简单按发言者区分。",'',
+    lines += ['',f"另有 {all100['home_supported_but_full_not_supported_count']} 题Home判支持、Full未判支持，单列为跨视图判断变化，不强行令支持集合单调。Home本身已有他人评论，Full新增必须按具体记录和公开标签判断，不能简单按发言者区分。该来源划分依赖本次记录的证据路径，不证明Home绝无其他未发现的合理路径。",'',
         '## 五、全部32字段的分母和恢复','',
         '| 字段 | Full支持 | 部分 | 未定位 | 未决 | DirectHome C | DirectFull C | ClueLink C | ClueLink条件恢复率 |',
         '|---|---:|---:|---:|---:|---:|---:|---:|---:|']
@@ -275,6 +288,20 @@ def main():
     private=run/'report';private.mkdir(exist_ok=True)
     (private/'evidence_inventory_private.json').write_text(json.dumps({'views':views,'origins':origins,
         'quality':quality},ensure_ascii=False,indent=2,allow_nan=False)+'\n')
+    with (private/'evidence_inventory_private.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        columns=['question_id','target_id','field','group','Home_status','Home_reason','Home_paths',
+                 'Full_status','Full_reason','Full_paths','Full_supported_origin']+list(ARMS)
+        w=csv.DictWriter(f,fieldnames=columns);w.writeheader()
+        for q in sorted(expected):
+            full=views['Full'][q]
+            row={k:full[k] for k in ['question_id','target_id','field','group']}
+            for view in ('Home','Full'):
+                ev=views[view][q]
+                row[view+'_status']=ev['status'];row[view+'_reason']=ev['reason']
+                row[view+'_paths']=json.dumps(ev['paths'],ensure_ascii=False)
+            row['Full_supported_origin']=origins.get(q,'not_Full_supported')
+            row.update({arm:scores[arm][q]['label'] for arm in ARMS})
+            w.writerow(row)
     print(json.dumps({'out':str(a.out.resolve()),'availability':result['cohorts']['first100']['availability'],
         'primary':result['cohorts']['first100']['common_full_supported'],
         'clue_abstention_by_support':result['cohorts']['first100']['clue_abstention_by_full_evidence_status']},ensure_ascii=False))

@@ -424,5 +424,1575 @@
     "both": {
       "A->C": 1
     }
-  }
+  },
+  "relation_field_matrix": [
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "age_band",
+      "candidate_entries": 39,
+      "distinct_target_field_pairs": 36,
+      "distinct_clues": 39
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "attained_education",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "birth_year",
+      "candidate_entries": 36,
+      "distinct_target_field_pairs": 33,
+      "distinct_clues": 36
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "childhood_landmark",
+      "candidate_entries": 4,
+      "distinct_target_field_pairs": 3,
+      "distinct_clues": 4
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "childhood_settlement",
+      "candidate_entries": 7,
+      "distinct_target_field_pairs": 7,
+      "distinct_clues": 7
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "commute_mode",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "current_city",
+      "candidate_entries": 44,
+      "distinct_target_field_pairs": 36,
+      "distinct_clues": 44
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "current_household_stage",
+      "candidate_entries": 42,
+      "distinct_target_field_pairs": 36,
+      "distinct_clues": 42
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "education_institution",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "employer",
+      "candidate_entries": 3,
+      "distinct_target_field_pairs": 3,
+      "distinct_clues": 3
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "employment_start_year",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "event_role",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "family_origin_province",
+      "candidate_entries": 16,
+      "distinct_target_field_pairs": 15,
+      "distinct_clues": 16
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "family_resource_band",
+      "candidate_entries": 10,
+      "distinct_target_field_pairs": 9,
+      "distinct_clues": 10
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "graduation_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "hometown_province",
+      "candidate_entries": 16,
+      "distinct_target_field_pairs": 16,
+      "distinct_clues": 16
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "industry",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "leisure_hobby",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "living_arrangement",
+      "candidate_entries": 44,
+      "distinct_target_field_pairs": 35,
+      "distinct_clues": 44
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "major",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "move_year",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "occupation",
+      "candidate_entries": 6,
+      "distinct_target_field_pairs": 6,
+      "distinct_clues": 6
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "parenthood",
+      "candidate_entries": 47,
+      "distinct_target_field_pairs": 36,
+      "distinct_clues": 47
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "pet_species",
+      "candidate_entries": 5,
+      "distinct_target_field_pairs": 5,
+      "distinct_clues": 5
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "practiced_skill",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "previous_city",
+      "candidate_entries": 11,
+      "distinct_target_field_pairs": 9,
+      "distinct_clues": 11
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "sibling_structure",
+      "candidate_entries": 28,
+      "distinct_target_field_pairs": 28,
+      "distinct_clues": 28
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "sport_hobby",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "upbringing_city",
+      "candidate_entries": 13,
+      "distinct_target_field_pairs": 11,
+      "distinct_clues": 13
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "visited_city",
+      "candidate_entries": 6,
+      "distinct_target_field_pairs": 5,
+      "distinct_clues": 6
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "voluntary_group",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "家庭/亲属/配偶候选",
+      "field": "work_schedule",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "age_band",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "attained_education",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "birth_year",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "childhood_landmark",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "childhood_settlement",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "commute_mode",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "current_city",
+      "candidate_entries": 11,
+      "distinct_target_field_pairs": 10,
+      "distinct_clues": 11
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "current_household_stage",
+      "candidate_entries": 26,
+      "distinct_target_field_pairs": 25,
+      "distinct_clues": 26
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "education_institution",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "employer",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "employment_start_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "event_role",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "family_origin_province",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "family_resource_band",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "graduation_year",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "hometown_province",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "industry",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "leisure_hobby",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "living_arrangement",
+      "candidate_entries": 26,
+      "distinct_target_field_pairs": 25,
+      "distinct_clues": 26
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "major",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "move_year",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "occupation",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "parenthood",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "pet_species",
+      "candidate_entries": 5,
+      "distinct_target_field_pairs": 5,
+      "distinct_clues": 5
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "practiced_skill",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "previous_city",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "sibling_structure",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "sport_hobby",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "upbringing_city",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "visited_city",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "voluntary_group",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "共同居住/室友候选（可兼伴侣）",
+      "field": "work_schedule",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "age_band",
+      "candidate_entries": 5,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 5
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "attained_education",
+      "candidate_entries": 4,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 4
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "birth_year",
+      "candidate_entries": 5,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 5
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "childhood_landmark",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "childhood_settlement",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "commute_mode",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "current_city",
+      "candidate_entries": 4,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 4
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "current_household_stage",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "education_institution",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "employer",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "employment_start_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "event_role",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "family_origin_province",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "family_resource_band",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "graduation_year",
+      "candidate_entries": 5,
+      "distinct_target_field_pairs": 5,
+      "distinct_clues": 5
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "hometown_province",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "industry",
+      "candidate_entries": 4,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 4
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "leisure_hobby",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "living_arrangement",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "major",
+      "candidate_entries": 4,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 4
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "move_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "occupation",
+      "candidate_entries": 4,
+      "distinct_target_field_pairs": 3,
+      "distinct_clues": 4
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "parenthood",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "pet_species",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "practiced_skill",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "previous_city",
+      "candidate_entries": 3,
+      "distinct_target_field_pairs": 3,
+      "distinct_clues": 3
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "sibling_structure",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "sport_hobby",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "upbringing_city",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "visited_city",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "voluntary_group",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "同学/师生/带教候选",
+      "field": "work_schedule",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "age_band",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "attained_education",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "birth_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "childhood_landmark",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "childhood_settlement",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "commute_mode",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "current_city",
+      "candidate_entries": 7,
+      "distinct_target_field_pairs": 7,
+      "distinct_clues": 7
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "current_household_stage",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "education_institution",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "employer",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "employment_start_year",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "event_role",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "family_origin_province",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "family_resource_band",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "graduation_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "hometown_province",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "industry",
+      "candidate_entries": 8,
+      "distinct_target_field_pairs": 8,
+      "distinct_clues": 8
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "leisure_hobby",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "living_arrangement",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "major",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "move_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "occupation",
+      "candidate_entries": 7,
+      "distinct_target_field_pairs": 6,
+      "distinct_clues": 7
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "parenthood",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "pet_species",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "practiced_skill",
+      "candidate_entries": 5,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 5
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "previous_city",
+      "candidate_entries": 3,
+      "distinct_target_field_pairs": 3,
+      "distinct_clues": 3
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "sibling_structure",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "sport_hobby",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "upbringing_city",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "visited_city",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "voluntary_group",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "工作/同行/商业服务候选",
+      "field": "work_schedule",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "age_band",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "attained_education",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "birth_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "childhood_landmark",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "childhood_settlement",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "commute_mode",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "current_city",
+      "candidate_entries": 4,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 4
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "current_household_stage",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "education_institution",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "employer",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "employment_start_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "event_role",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "family_origin_province",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "family_resource_band",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "graduation_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "hometown_province",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "industry",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "leisure_hobby",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "living_arrangement",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "major",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "move_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "occupation",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "parenthood",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "pet_species",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "practiced_skill",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "previous_city",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "sibling_structure",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "sport_hobby",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "upbringing_city",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "visited_city",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "voluntary_group",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "邻里候选",
+      "field": "work_schedule",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "age_band",
+      "candidate_entries": 5,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 5
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "attained_education",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "birth_year",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "childhood_landmark",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "childhood_settlement",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "commute_mode",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "current_city",
+      "candidate_entries": 22,
+      "distinct_target_field_pairs": 21,
+      "distinct_clues": 22
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "current_household_stage",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "education_institution",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "employer",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "employment_start_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "event_role",
+      "candidate_entries": 43,
+      "distinct_target_field_pairs": 37,
+      "distinct_clues": 43
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "family_origin_province",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "family_resource_band",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "graduation_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "hometown_province",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "industry",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "leisure_hobby",
+      "candidate_entries": 18,
+      "distinct_target_field_pairs": 17,
+      "distinct_clues": 18
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "living_arrangement",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "major",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "move_year",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "occupation",
+      "candidate_entries": 4,
+      "distinct_target_field_pairs": 4,
+      "distinct_clues": 4
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "parenthood",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "pet_species",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "practiced_skill",
+      "candidate_entries": 26,
+      "distinct_target_field_pairs": 24,
+      "distinct_clues": 26
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "previous_city",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "sibling_structure",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "sport_hobby",
+      "candidate_entries": 23,
+      "distinct_target_field_pairs": 20,
+      "distinct_clues": 23
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "upbringing_city",
+      "candidate_entries": 0,
+      "distinct_target_field_pairs": 0,
+      "distinct_clues": 0
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "visited_city",
+      "candidate_entries": 10,
+      "distinct_target_field_pairs": 8,
+      "distinct_clues": 10
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "voluntary_group",
+      "candidate_entries": 3,
+      "distinct_target_field_pairs": 3,
+      "distinct_clues": 3
+    },
+    {
+      "relation_type": "活动/兴趣/朋友/熟人及关系未明",
+      "field": "work_schedule",
+      "candidate_entries": 1,
+      "distinct_target_field_pairs": 1,
+      "distinct_clues": 1
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "age_band",
+      "candidate_entries": 29,
+      "distinct_target_field_pairs": 29,
+      "distinct_clues": 29
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "attained_education",
+      "candidate_entries": 14,
+      "distinct_target_field_pairs": 14,
+      "distinct_clues": 14
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "birth_year",
+      "candidate_entries": 25,
+      "distinct_target_field_pairs": 25,
+      "distinct_clues": 25
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "childhood_landmark",
+      "candidate_entries": 20,
+      "distinct_target_field_pairs": 20,
+      "distinct_clues": 20
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "childhood_settlement",
+      "candidate_entries": 20,
+      "distinct_target_field_pairs": 20,
+      "distinct_clues": 20
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "commute_mode",
+      "candidate_entries": 49,
+      "distinct_target_field_pairs": 46,
+      "distinct_clues": 49
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "current_city",
+      "candidate_entries": 38,
+      "distinct_target_field_pairs": 37,
+      "distinct_clues": 38
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "current_household_stage",
+      "candidate_entries": 30,
+      "distinct_target_field_pairs": 30,
+      "distinct_clues": 30
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "education_institution",
+      "candidate_entries": 2,
+      "distinct_target_field_pairs": 2,
+      "distinct_clues": 2
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "employer",
+      "candidate_entries": 31,
+      "distinct_target_field_pairs": 31,
+      "distinct_clues": 31
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "employment_start_year",
+      "candidate_entries": 19,
+      "distinct_target_field_pairs": 18,
+      "distinct_clues": 19
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "event_role",
+      "candidate_entries": 72,
+      "distinct_target_field_pairs": 72,
+      "distinct_clues": 72
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "family_origin_province",
+      "candidate_entries": 9,
+      "distinct_target_field_pairs": 9,
+      "distinct_clues": 9
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "family_resource_band",
+      "candidate_entries": 11,
+      "distinct_target_field_pairs": 10,
+      "distinct_clues": 11
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "graduation_year",
+      "candidate_entries": 12,
+      "distinct_target_field_pairs": 12,
+      "distinct_clues": 12
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "hometown_province",
+      "candidate_entries": 15,
+      "distinct_target_field_pairs": 15,
+      "distinct_clues": 15
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "industry",
+      "candidate_entries": 69,
+      "distinct_target_field_pairs": 69,
+      "distinct_clues": 69
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "leisure_hobby",
+      "candidate_entries": 126,
+      "distinct_target_field_pairs": 92,
+      "distinct_clues": 124
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "living_arrangement",
+      "candidate_entries": 34,
+      "distinct_target_field_pairs": 32,
+      "distinct_clues": 34
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "major",
+      "candidate_entries": 11,
+      "distinct_target_field_pairs": 11,
+      "distinct_clues": 11
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "move_year",
+      "candidate_entries": 7,
+      "distinct_target_field_pairs": 7,
+      "distinct_clues": 7
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "occupation",
+      "candidate_entries": 91,
+      "distinct_target_field_pairs": 87,
+      "distinct_clues": 91
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "parenthood",
+      "candidate_entries": 27,
+      "distinct_target_field_pairs": 26,
+      "distinct_clues": 27
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "pet_species",
+      "candidate_entries": 19,
+      "distinct_target_field_pairs": 18,
+      "distinct_clues": 19
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "practiced_skill",
+      "candidate_entries": 151,
+      "distinct_target_field_pairs": 98,
+      "distinct_clues": 150
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "previous_city",
+      "candidate_entries": 9,
+      "distinct_target_field_pairs": 8,
+      "distinct_clues": 9
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "sibling_structure",
+      "candidate_entries": 12,
+      "distinct_target_field_pairs": 12,
+      "distinct_clues": 12
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "sport_hobby",
+      "candidate_entries": 65,
+      "distinct_target_field_pairs": 62,
+      "distinct_clues": 64
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "upbringing_city",
+      "candidate_entries": 15,
+      "distinct_target_field_pairs": 15,
+      "distinct_clues": 15
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "visited_city",
+      "candidate_entries": 40,
+      "distinct_target_field_pairs": 39,
+      "distinct_clues": 40
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "voluntary_group",
+      "candidate_entries": 5,
+      "distinct_target_field_pairs": 5,
+      "distinct_clues": 5
+    },
+    {
+      "relation_type": "未连接关系候选（null）",
+      "field": "work_schedule",
+      "candidate_entries": 70,
+      "distinct_target_field_pairs": 64,
+      "distinct_clues": 70
+    }
+  ]
 }

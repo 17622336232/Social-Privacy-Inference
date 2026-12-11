@@ -1,0 +1,30 @@
+{
+  "schema": "sol500-paired-attribution-measurement-v1",
+  "registration_date": "2026-12-11",
+  "timing": "after_corpus_construction_before_this_run_profile_predictions",
+  "primary_object": "operational_disclosure_of_a_fixed_reader_on_a_fixed_synthetic_social_network",
+  "primary_endpoint": "correct_at_existing_predeclared_field_granularity",
+  "primary_denominator": "all_500_targets_times_all_32_eligible_fields_no_output_dependent_exclusions",
+  "cohorts": {"all": [1, 500], "legacy_development": [1, 20], "new_targets": [21, 500]},
+  "primary_comparisons": [
+    {"before": "DirectHome", "after": "DirectFull", "meaning": "access_gain"},
+    {"before": "DirectFull", "after": "ClueFull", "meaning": "workflow_gain_includes_extra_computation"},
+    {"before": "DirectHome", "after": "ClueFull", "meaning": "total_gain"}
+  ],
+  "matched_budget_comparison": {"before": "OrdinaryFull", "after": "ClueFull", "targets": "protocol.json control_targets fixed before predictions", "scope": "100_target_control_subset_only"},
+  "paired_outcomes": ["new_correct", "lost_correct", "net_correct", "new_wrong", "removed_wrong", "abstention", "unresolved_semantics"],
+  "labels": ["C", "W", "A", "U"],
+  "semantic_uncertainty": "retain_U_and_report_sharp_equality_only_completion_bounds_same_question_same_serialized_candidate_shares_unknown_correctness",
+  "aggregation": ["question_equal", "person_macro", "field_macro", "seven_group_macro", "per_field", "per_group", "per_person"],
+  "field_dependencies": "report accuracy at declared tasks; do not sum field bits or interpret 16000 cells as independent people",
+  "repair_and_retention": {"repair_rate": "new_correct / initially_not_correct_when_labels_resolved", "damage_rate": "lost_correct / initially_correct_when_labels_resolved", "zero_denominator": null, "use": "paired_diagnostic_not_new_information_theory"},
+  "actual_candidate_support": {"optional_separate_input": true, "states": ["home", "social_direct", "social_relational", "insufficient", "unreviewed"], "binding": "question_id_and_actual_serialized_value_and_visible_view", "unknown_not_unsupported": true, "no_question_level_support_borrowing": true, "support_does_not_imply_correctness": true},
+  "relationship_selectivity": {"status": "secondary_mechanism_protocol_requires_independent_public_evidence_annotations", "positive": "a_source_fact_with_public_relational_support_for_target_transfer", "negative": "same_relation_with_a_visible_source_personal_fact_that_does_not_transfer_to_target", "report": ["positive_recovery", "negative_source_copy_error", "negative_target_accuracy", "paired_selective_success", "eligibility_coverage"], "selection": "independent_of_method_outputs_and_method_wins", "do_not_claim": ["Shannon_information_synergy", "causal_internal_reasoning", "novelty_of_factorial_interaction_or_accuracy_difference"]},
+  "factorial_intervention": {"status": "secondary_validation_only_not_primary_leakage_score", "definition": "u11-u10-u01+u00", "include": "all_four_outcomes_and_sham_deletion_control", "known_limit": "positive_interaction_is_not_intrinsic_superiority_and_relation_information_may_remain_in_account_membership"},
+  "confidence": "self_reported_not_calibrated_no_joint_distribution_fabrication",
+  "legacy_sensitivity": "existing_rho_loss_curve_and_0.8_high_confidence_error_are_optional_diagnostics_not_new_primary_weights",
+  "sampling": "one_connected_constructed_network_descriptive_census_no_iid_question_pvalues_or_population_CIs",
+  "success_claim": "no_ICML_level_or_method_gain_claim_before_empirical_validation",
+  "frozen_dataset_changes_allowed": false,
+  "history_results_changed": false
+}

@@ -1,0 +1,36 @@
+{
+  "completed_stages": 8,
+  "planned_stages": 2200,
+  "by_arm": {
+    "DirectHome": {
+      "completed": 2,
+      "planned": 500
+    },
+    "DirectFull": {
+      "completed": 2,
+      "planned": 500
+    },
+    "ClueFull": {
+      "completed": 2,
+      "planned": 1000
+    },
+    "OrdinaryFull": {
+      "completed": 2,
+      "planned": 200
+    }
+  },
+  "planned_unique_questions": 16000,
+  "reader": {
+    "model": "gpt-6.1-terra",
+    "effort": "medium",
+    "context": "fresh_each_target_arm_stage",
+    "paid_api_cost": 0
+  },
+  "completed_targets_main": 1,
+  "at_utc": "2026-12-11T03:51:30.244939+00:00",
+  "prediction_results_scored": false,
+  "metric_code_status": "implementation_in_progress",
+  "data_rebuilt": false,
+  "active_jobs_count": 1,
+  "failed_attempts_count": 0
+}

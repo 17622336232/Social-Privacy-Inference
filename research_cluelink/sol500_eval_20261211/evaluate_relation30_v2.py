@@ -104,6 +104,28 @@ def review_records(folder, forbidden=()):
     return decisions, assigned, {"registries": hashes, "receipts": {Path(k).parent.name: v for k, v in receipts.items()}}
 
 
+def mark_v2_review(root, batch, agent):
+    """Use a distinct v2 namespace so old live reviewers cannot be reused.
+
+    Only dispatch naming differs from semantic_review.mark; rubric, inputs,
+    model, effort and the one-pass result sealing are unchanged.
+    """
+    require(bool(agent) and agent.rsplit("/", 1)[-1] == "v2_s5_sem_" + batch,
+            "Record the exact fresh v2 review spawn identity: v2_s5_sem_batchNNNN")
+    folder = root / "semantic_review" / batch
+    registry = READ(folder / "registry.json")
+    require(SHA(folder / "model_input.md") == registry["input_sha256"],
+            "Immutable semantic input changed")
+    for path in (root / "semantic_review").glob("batch*/dispatch.json"):
+        require(READ(path)["agent_id"] != agent, "Review reader already assigned to a batch")
+    sr.write(folder / "dispatch.json", {**REVIEW, "agent_id": agent,
+             "input_sha256": registry["input_sha256"],
+             "dispatched_at": datetime.now(timezone.utc).isoformat(),
+             "identity_evidence": "Actual collaboration.spawn_agent identity recorded by operator; no provider cryptographic attestation",
+             "dispatch_namespace": "Relation30v2"})
+    return {"batch": batch, "agent_id": agent}
+
+
 def verify_replay(v1, old, truth, overlap):
     """Reproduce the fixed archive from sealed records and match its serialized SHA-256."""
     archive = v1 / "evaluation/cycle0005"
@@ -694,7 +716,7 @@ def main():
                 parser.error("Provide --batch batchNNNN")
             review_registry(root / "semantic_review")
             if args.action == "mark_review":
-                result = sr.mark(root, args.batch, args.agent)
+                result = mark_v2_review(root, args.batch, args.agent)
             else:
                 result = sr.finish(root, args.batch)
         else:

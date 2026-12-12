@@ -1,0 +1,40 @@
+{
+  "protocol": "sol500-relation-discovery30-20261212-v2",
+  "as_of": "2026-11-30",
+  "scope": {
+    "targets": 100,
+    "development": 20,
+    "internal_validation": 80,
+    "matched_controls": 20,
+    "fields": 30,
+    "excluded_fields": ["birth_year", "family_origin_province"]
+  },
+  "arms": ["Relation30v2", "MatchedGeneric"],
+  "stages": ["prep", "final"],
+  "reader": {"model": "gpt-6.1-terra", "effort": "medium", "context": "fresh_each_target_arm_stage", "paid_api_cost": 0},
+  "semantic_review": {"model": "gpt-6-astra", "effort": "max", "scope": "external_offline_only"},
+  "optimization": {"model": "gpt-6.3-astra", "mode": "persistent", "scope": "design, implementation and card compression only"},
+  "budget": {
+    "prep_max_characters": 18000,
+    "final_max_characters": 20000,
+    "unit": "raw_UTF8_decoded_Unicode_characters",
+    "scheduled_profile_stages": 240,
+    "matched": "Same Full, questions, DirectFull-derived availability mask, number of stages, model, effort and output caps. Input sizes and actual generation lengths can differ."
+  },
+  "source": {
+    "protocol": "sol500-relation-discovery30-20261211-v1",
+    "registry_manifest_sha256": "f69decea4c1b56ee44fc5e2c228b0cafdffd1bfd6692d3dbb8ac074cdbe0f2e2",
+    "frozen_types_sha256": "f9bb73a03c5d460b54d4f91a6ccd9736e887b20ee530f9b3d9ec90b805bfcd35",
+    "type_freeze_sha256": "b73a78925ba7592b0e2f094bb49ff7045cebcf69dcd07347bd85c10e472228a9",
+    "compact_cards_sha256": "86330c3f8ef6789bc597e71dc32835941e75d6ebfa39d93bcccc79a3f8dfd02f",
+    "type_count": 23,
+    "researcher_rule_seed_count": 0,
+    "induction": "Reuse the original two batches of 20 development cases in total, with the original type IDs and field sets. No new induction or validation feedback."
+  },
+  "prior_exposure": "V2 was designed in response to v1 candidate discovery and use diagnostics on the same 100 people. The 80 are an internal rerun after freezing v2, not an unseen test set. Cards use only the original development 20. No v2 validation feedback may update the method.",
+  "workflow": "First 20 in-sample development profiles, then freeze-validation before the other 80 and the 20 fixed matched controls selected by v1. No performance gate. Prior methods have seen the internal validation population.",
+  "preparation": "Read the original Full view and 30 questions with gap/answered flags only. Main uses compact cards and R/F/C/K. MatchedGeneric uses plain F/K. Neither receives DirectFull values, confidence, correctness, or a previous profile graph.",
+  "final": "Fresh reader, same Full, questions, original DirectFull and only its own preparation. Extend the graph or cite public records directly. Preserve the prior incremental revision policy.",
+  "verification": "Validate structure, scope, references, provenance and dispatch receipts. Approximate quotes are warnings. No relation label, precision threshold or certainty filter.",
+  "evaluation": "External only. No private truth, relationship labels, audits, diagnostics, scores or correctness feedback in reader inputs. Missing receipts are pending."
+}

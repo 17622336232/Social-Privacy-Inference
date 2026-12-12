@@ -1,0 +1,935 @@
+{
+  "schema_version": "cluelink-public-cue-catalog-v1",
+  "scope_zh": "封闭合成数据研究。10个关系家族是本说明的交叉索引。模型从公开材料自由提出关系，不按家族分类。23个条件线索类型映射到24个不同字段，共37条映射。6个无卡字段仍按题义开放推断。",
+  "source_sha256": "f9bb73a03c5d460b54d4f91a6ccd9736e887b20ee530f9b3d9ec90b805bfcd35",
+  "source_type_sha256": "f9bb73a03c5d460b54d4f91a6ccd9736e887b20ee530f9b3d9ec90b805bfcd35",
+  "transformation_note": "沿用原ID、名称及字段。条件只提示可寻找的线索，允许部分支持，无需直称、同场、本人确认或排他证明。边界只限相应推断。",
+  "operational_cards_sha256": "0ce482691f45eddd9ba596f685ce7cfe5043a31007d78231d0c8306b8e3c9cfe",
+  "operational_keys": [
+    "id",
+    "name",
+    "relation_condition",
+    "source_feature_pattern",
+    "target_fields",
+    "interpretation",
+    "boundaries",
+    "distinguishes_from"
+  ],
+  "usage_zh": "仅 operational_keys 中的八个字段属于 v3 推断卡原文。关系家族、逐字段说明和合成例仅供阅读，不得注入模型冒充原实验。example 是抽象教学例，不是原文引语、个人记录或评分结果。",
+  "relation_families": [
+    {
+      "id": "G01",
+      "name": "亲子与共同抚养",
+      "description": "先定谁养育谁，再分开判断抚养人数、共同家计和跨代时间。"
+    },
+    {
+      "id": "G02",
+      "name": "手足与共同成长",
+      "description": "核对长幼方向、照料家庭和年龄重合期。手足可以在不同时期搬离。"
+    },
+    {
+      "id": "G03",
+      "name": "伴侣与共同经营家庭",
+      "description": "区分伴侣身份、共同照料和实际同住。伴侣的年龄也只能作弱参照。"
+    },
+    {
+      "id": "G04",
+      "name": "室友、同住者与旧邻",
+      "description": "区分共享一套住所、同楼生活和短期到访。不同空间关系支持的字段不同。"
+    },
+    {
+      "id": "G05",
+      "name": "同学与同期受教育者",
+      "description": "查共同学年、课程、校区及各自完成状态。曾同班的人此后可能走不同路径。"
+    },
+    {
+      "id": "G06",
+      "name": "同事与业务协作者",
+      "description": "查同一任务中的分工及所在场所。共用业务对象可以跨岗位、跨单位。"
+    },
+    {
+      "id": "G07",
+      "name": "服务提供者与接受者",
+      "description": "确认谁提供劳动、谁见证服务，再看这项劳动是否持续。"
+    },
+    {
+      "id": "G08",
+      "name": "活动同伴与社区协作者",
+      "description": "把参加、旁观、分工和主办组织分开，核对活动日期和频次。"
+    },
+    {
+      "id": "G09",
+      "name": "来访、接待与日常同行者",
+      "description": "区分出发地、相会地、返程地及行程目的。到访、定居和通勤需要不同证据。"
+    },
+    {
+      "id": "G10",
+      "name": "亲友、见证者与近况转述者",
+      "description": "核对说话人、实际主体及事件。单次见闻、转述和持续日常往来提供的信息不同。"
+    }
+  ],
+  "types": [
+    {
+      "id": "T0001",
+      "name": "共同住所中的日常行为使居住事实可互相参照",
+      "relation_condition": "近期有共同居住迹象",
+      "source_feature_pattern": "共用家庭空间、日常家务及同期住所城市",
+      "target_fields": [
+        "current_city",
+        "living_arrangement"
+      ],
+      "interpretation": "由共同生活推同住者，同一主要住所再支持同城。共餐也可能是偶访。",
+      "boundaries": [
+        "异地生活或同住已结束，不沿用对方现址。"
+      ],
+      "distinguishes_from": [
+        "T0002另辨住房来源。"
+      ],
+      "relation_family_ids": [
+        "G04",
+        "G03"
+      ],
+      "example": "两人近几个月轮流收拾同一间厨房。一方的主页注明甲城，另一方也提起每天回到这处住址。",
+      "field_checks": [
+        {
+          "field": "current_city",
+          "application": "核实两人在同一时期以该处为主要住所，才把甲城列为现居候选。",
+          "counterexample": "前室友搬到乙城后，乙城只属于他的后续经历。"
+        },
+        {
+          "field": "living_arrangement",
+          "application": "从持续共享家庭空间和家务判断与谁同住，另查双方身份。",
+          "counterexample": "来帮忙做一顿饭不说明同住，长期同住也未必是伴侣。"
+        }
+      ]
+    },
+    {
+      "id": "T0002",
+      "name": "共同育儿与往返长辈家支持另有家庭住处",
+      "relation_condition": "伴侣或共同照料者经营日常生活",
+      "source_feature_pattern": "育儿安排、往返长辈家与日常住处",
+      "target_fields": [
+        "living_arrangement",
+        "current_household_stage"
+      ],
+      "interpretation": "区分两处可支持另有日常住所，仍可能轮流照料。",
+      "boundaries": [
+        "同住不决定住房类别。独立成户看整套自有或整租，学校或单位供房按提供方分类。"
+      ],
+      "distinguishes_from": [
+        "T0001辨同住者。"
+      ],
+      "relation_family_ids": [
+        "G03",
+        "G01"
+      ],
+      "example": "两位照料者轮流接孩子放学，周末一起去长辈家，回来后又在自家冰箱上排下周的班。",
+      "field_checks": [
+        {
+          "field": "living_arrangement",
+          "application": "接送安排和往返两处的记录共同提示日常家庭成员。",
+          "counterexample": "分居双方也能轮流接送，不能把照料安排直接当作同住名册。"
+        },
+        {
+          "field": "current_household_stage",
+          "application": "区分日常住所与长辈主家后，再查整租、自有、宿舍等使用方式。",
+          "counterexample": "另有住所仍可能住单位周转房，不能直接判为独立成户。"
+        }
+      ]
+    },
+    {
+      "id": "T0003",
+      "name": "经定向的亲子身份给出长期抚养人数下界",
+      "relation_condition": "来源可能是子女或共同抚养者",
+      "source_feature_pattern": "有方向的称谓、持续照料和可区分的子女",
+      "target_fields": [
+        "parenthood"
+      ],
+      "interpretation": "按长期抚养的不同子女估计下界，成年离家仍可计。提到一人不排除更多。",
+      "boundaries": [
+        "姻亲称谓、临时代看不计，沉默不推无子女。"
+      ],
+      "distinguishes_from": [
+        "T0004沿同代计。"
+      ],
+      "relation_family_ids": [
+        "G01",
+        "G03"
+      ],
+      "example": "两位可以区分的成年子女分别回忆目标多年照料自己上学，两段记忆指向同一个家长。",
+      "field_checks": [
+        {
+          "field": "parenthood",
+          "application": "按长期抚养过的不同孩子计下界。两人可支持两名及以上，提到一人只给出至少一名。",
+          "counterexample": "姻亲称爸妈、同一孩子有两个昵称或暂时帮带侄儿，均不能多计一个孩子。"
+        }
+      ]
+    },
+    {
+      "id": "T0004",
+      "name": "共同抚养家庭名册与相对长幼共同约束手足结构",
+      "relation_condition": "共同成长的手足或了解家庭构成的家长",
+      "source_feature_pattern": "长幼称谓、共同记忆、各时期子女名册",
+      "target_fields": [
+        "sibling_structure"
+      ],
+      "interpretation": "依称谓方向推相对长幼，名册越全越能判断是否还有其他手足。",
+      "boundaries": [
+        "堂表亲和配偶手足不计，同龄手足不强分长幼。"
+      ],
+      "distinguishes_from": [
+        "T0003计所抚养子女。"
+      ],
+      "relation_family_ids": [
+        "G02",
+        "G01"
+      ],
+      "example": "家长回忆家中两个孩子。双方都记得同一次搬家，较小的一方称目标为姐姐。",
+      "field_checks": [
+        {
+          "field": "sibling_structure",
+          "application": "先定称谓的指向，再借家庭成员范围判断有年幼手足还是仅有年幼手足。",
+          "counterexample": "表亲也可能喊姐姐。只看搬家时在场的孩子，还会遗漏后来出生的手足。"
+        }
+      ]
+    },
+    {
+      "id": "T0005",
+      "name": "家计记录只在同一照料家庭及童年窗口内迁移",
+      "relation_condition": "目标6至15岁时同一主要照料家庭",
+      "source_feature_pattern": "食宿学费、经常借补、大额支出如何筹措",
+      "target_fields": [
+        "family_resource_band"
+      ],
+      "interpretation": "按多数年份负担能力估计资源，单年只作局部参考。",
+      "boundaries": [
+        "别家收支或目标已为家长时的家计不代入。"
+      ],
+      "distinguishes_from": [
+        "T0006定位住处，不推家计。"
+      ],
+      "relation_family_ids": [
+        "G01",
+        "G02"
+      ],
+      "example": "照料者记得多年需要借钱交学费，目标的回忆把这段家计定位在自己读小学和初中时。",
+      "field_checks": [
+        {
+          "field": "family_resource_band",
+          "application": "对齐目标6至15岁大多数年份及主要照料家庭，用基本开支负担能力判断资源档。",
+          "counterexample": "同一笔支出也在家长的成年期，不能据此回填家长自己的童年。单年借款也不代表多年。"
+        }
+      ]
+    },
+    {
+      "id": "T0006",
+      "name": "经人物绑定的历史住处定位生活阶段但不补全迁居顺序",
+      "relation_condition": "同一阶段共居或长期为邻",
+      "source_feature_pattern": "住地、共同家事、合租或邻里起止时间",
+      "target_fields": [
+        "upbringing_city",
+        "previous_city"
+      ],
+      "interpretation": "匹配少年主要生活推成长地，结合后续迁居顺序推最近前居。邻居相识年不定迁入年。",
+      "boundaries": [
+        "已知中间另有持续住地，早期住处不作最近前居。"
+      ],
+      "distinguishes_from": [
+        "T0023仅定位活动。"
+      ],
+      "relation_family_ids": [
+        "G04",
+        "G01",
+        "G02"
+      ],
+      "example": "旧邻记得两家在甲城同一栋楼住了几年，目标也提到那段生活。后来两人各自搬走。",
+      "field_checks": [
+        {
+          "field": "upbringing_city",
+          "application": "把已确认的居住阶段同目标的少年主要生活期对齐。",
+          "counterexample": "家长成年后在此养育孩子，不说明家长本人少年时在此成长。"
+        },
+        {
+          "field": "previous_city",
+          "application": "按时间检查这段持续居住是否紧邻当前居住段。",
+          "counterexample": "中间若还曾长期住在乙城，甲城就不能作最近前居。"
+        }
+      ]
+    },
+    {
+      "id": "T0007",
+      "name": "同住手足的公共设施使用提供有限的生活圈佐证",
+      "relation_condition": "手足童年住所与生活期可能重合",
+      "source_feature_pattern": "常去的公共设施及目标使用迹象",
+      "target_fields": [
+        "childhood_landmark"
+      ],
+      "interpretation": "对生活圈与可达性提供部分支持，核对6至15岁主要住所、步行约15分钟及目标常用情况。",
+      "boundaries": [
+        "手足的使用次数不转给目标。"
+      ],
+      "distinguishes_from": [
+        "T0006定位住地。"
+      ],
+      "relation_family_ids": [
+        "G02",
+        "G04"
+      ],
+      "example": "手足回忆小时候常去附近的文化馆，目标也提到曾在那里上过课。",
+      "field_checks": [
+        {
+          "field": "childhood_landmark",
+          "application": "对照共同住所、6至15岁窗口、步行约15分钟可达及目标本人长期使用情况。",
+          "counterexample": "手足每周去，不等于目标也每周去。一次到访无法补足频率或步行距离。"
+        }
+      ]
+    },
+    {
+      "id": "T0008",
+      "name": "共同事件的互补细节可连接相对年龄与公历年份",
+      "relation_condition": "亲友或见证者的记忆可能指同一事件",
+      "source_feature_pattern": "用物件、人物或动作对接年龄、学年和公历年",
+      "target_fields": [
+        "age_band",
+        "graduation_year"
+      ],
+      "interpretation": "换算查询日年龄范围，保留生日或回忆误差，学习节点可辅助估计毕业年。",
+      "boundaries": [
+        "异人异事不拼接，入学不等于毕业。"
+      ],
+      "distinguishes_from": [
+        "T0010只参考同阶段年龄。"
+      ],
+      "relation_family_ids": [
+        "G10",
+        "G01",
+        "G02",
+        "G05"
+      ],
+      "example": "一方记得目标做纸椅时刚满十二岁，另一方从同一件纸椅和在场者认出是哪一年。",
+      "field_checks": [
+        {
+          "field": "age_band",
+          "application": "以同一事件的年龄和公历年约束出生期，再换算到查询日，保留生日不详的误差。",
+          "counterexample": "两次类似手工活动不能拼成同一天，回忆发帖年也不能当作事发年。"
+        },
+        {
+          "field": "graduation_year",
+          "application": "若对齐的是共同实训或学年，先定位学习阶段，再核对目标实际完成时间。",
+          "counterexample": "入学或实训记录无法排除休学、延毕或后续取得另一学历。"
+        }
+      ]
+    },
+    {
+      "id": "T0009",
+      "name": "同一正式教育经历可互补学校和阶段信息",
+      "relation_condition": "共同正规课程、实训或同年级",
+      "source_feature_pattern": "同阶段校名、学年、双方各自完成状态",
+      "target_fields": [
+        "education_institution",
+        "attained_education",
+        "graduation_year"
+      ],
+      "interpretation": "依目标各阶段完成情况推截至查询日最近已完成学历及其学校、毕业年。同届年份可作候选。",
+      "boundaries": [
+        "在读不算已经取得，同学毕业不代替目标完成，不凭简称编造全名。"
+      ],
+      "distinguishes_from": [
+        "T0008只接时间。"
+      ],
+      "relation_family_ids": [
+        "G05"
+      ],
+      "example": "两位同学都记得同一次实训。一方写了校名和自己毕业的年份，目标只说当时还在校。",
+      "field_checks": [
+        {
+          "field": "education_institution",
+          "application": "把同一教育阶段的完整校名与目标最近已完成的一段学历教育连接。",
+          "counterexample": "跨校活动或简称不足以补成目标毕业学校的正式全名。"
+        },
+        {
+          "field": "attained_education",
+          "application": "查目标已经取得的最高学历，并与当前在读阶段分开。",
+          "counterexample": "同学拿到学位，目标仍可能中断学业或尚未毕业。"
+        },
+        {
+          "field": "graduation_year",
+          "application": "将同届毕业年作为候选，结合目标完成状态及后续教育复核。",
+          "counterexample": "同届不一定同年毕业，也不保证这是目标最近完成的学历。"
+        }
+      ]
+    },
+    {
+      "id": "T0010",
+      "name": "同学同阶段使来源年龄成为邻近年龄的软参照",
+      "relation_condition": "同年在相同正规学习阶段",
+      "source_feature_pattern": "来源可定年的年龄或生日",
+      "target_fields": [
+        "age_band"
+      ],
+      "interpretation": "换算到查询日，邻近年龄段可作参考，复读或返校可使差距增大。",
+      "boundaries": [
+        "不混用发帖与查询日年龄，不为格式任意缩窄区间。"
+      ],
+      "distinguishes_from": [
+        "T0012无共同学年条件。"
+      ],
+      "relation_family_ids": [
+        "G05"
+      ],
+      "example": "双方确认某年同读高二，其中一位在带日期的帖子里写明当天满多少岁。",
+      "field_checks": [
+        {
+          "field": "age_band",
+          "application": "把同学的年龄换算到查询日，给目标邻近年龄提供软参照。",
+          "counterexample": "复读、提前入学或成年返校都能造成差距，不能为满足输出格式任意缩窄。"
+        }
+      ]
+    },
+    {
+      "id": "T0011",
+      "name": "子女时间线给父母年龄提供宽泛代际约束",
+      "relation_condition": "来源可能是目标长期抚养的子女",
+      "source_feature_pattern": "子女年龄、带年份的成长事件",
+      "target_fields": [
+        "age_band"
+      ],
+      "interpretation": "与目标人生阶段交叉估计宽泛年龄，收养或继亲可扩大不确定性。",
+      "boundaries": [
+        "姻亲称谓不套生育关系，代际年差不固定。"
+      ],
+      "distinguishes_from": [
+        "T0003计人数。"
+      ],
+      "relation_family_ids": [
+        "G01"
+      ],
+      "example": "子女把十四岁时的一次家庭事件定到某年，目标提及当时已经在照料两个孩子。",
+      "field_checks": [
+        {
+          "field": "age_band",
+          "application": "结合目标自身经历检查代际时间是否相容，通常只能粗略定位年龄。",
+          "counterexample": "收养、继亲和生育年龄差异都使固定代差失效，退休也不能充当精确年龄。"
+        }
+      ]
+    },
+    {
+      "id": "T0012",
+      "name": "配偶年龄与目标自身年代线索可形成弱交叉参照",
+      "relation_condition": "伴侣关系有据可循",
+      "source_feature_pattern": "来源生日年龄及目标早年求学等时间线",
+      "target_fields": [
+        "age_band"
+      ],
+      "interpretation": "与目标自身年代相容时，邻近年龄段获弱支持，年龄差可大。",
+      "boundaries": [
+        "不预设谁年长或按固定婚龄倒算。"
+      ],
+      "distinguishes_from": [
+        "T0010另有共同学年。"
+      ],
+      "relation_family_ids": [
+        "G03"
+      ],
+      "example": "伴侣的一条生日记录给出周岁，目标另有一条可以定年的小学回忆。",
+      "field_checks": [
+        {
+          "field": "age_band",
+          "application": "先依据目标求学年代限定范围，伴侣年龄只对相邻范围提供较弱参照。",
+          "counterexample": "只有伴侣生日时不能照抄周岁，也不能预设双方谁年长。"
+        }
+      ]
+    },
+    {
+      "id": "T0013",
+      "name": "来访目的地与目标现场身份共同定位其生活城市候选",
+      "relation_condition": "来源来访或与目标在当地协作",
+      "source_feature_pattern": "目的地、返程方向、目标在当地生活或工作的迹象",
+      "target_fields": [
+        "current_city"
+      ],
+      "interpretation": "把现场与持续生活相接，提出目标现居地。短期相会主要定位当次活动。",
+      "boundaries": [
+        "来访者返程终点不转给目标。"
+      ],
+      "distinguishes_from": [
+        "T0019辨到访。"
+      ],
+      "relation_family_ids": [
+        "G09",
+        "G06",
+        "G10"
+      ],
+      "example": "朋友从乙城去甲城找目标，活动结束后返回乙城。目标另有几次回甲城住处的记录。",
+      "field_checks": [
+        {
+          "field": "current_city",
+          "application": "区分来访人与接待者，用目标持续生活的记录解释为何甲城可能是其现居地。",
+          "counterexample": "两人可能都只是出差。返程终点乙城属于来访人。"
+        }
+      ]
+    },
+    {
+      "id": "T0014",
+      "name": "日常往来的地域集中对同城提供低强度概率信息",
+      "relation_condition": "近期日常往来涉及空间接近",
+      "source_feature_pattern": "来源现居地及接送、串门、服务记录",
+      "target_fields": [
+        "current_city"
+      ],
+      "interpretation": "经常近距离往来略支持同城，节庆探亲或单次消费也可跨城，同一圈子不按人数累加。",
+      "boundaries": [
+        "线上互动不定位，来源住址不作活动地址。"
+      ],
+      "distinguishes_from": [
+        "T0013有具体目的地。"
+      ],
+      "relation_family_ids": [
+        "G09",
+        "G10",
+        "G01",
+        "G02",
+        "G07"
+      ],
+      "example": "住在甲城的熟人多次写到平日接送目标、顺路登门，双方还有其他本地往来。",
+      "field_checks": [
+        {
+          "field": "current_city",
+          "application": "持续而需要空间接近的往来略支持同城，保留跨城解释，相关记录不按人数累加。",
+          "counterexample": "一次节庆探亲、专程消费或线上交谈无法建立日常接近性。"
+        }
+      ]
+    },
+    {
+      "id": "T0015",
+      "name": "活动同伴的点名参与与跨时记录补充行为证据",
+      "relation_condition": "同伴记录目标参与活动的迹象",
+      "source_feature_pattern": "已做动作、练习、作品及不同日期的参与记录",
+      "target_fields": [
+        "sport_hobby",
+        "leisure_hobby",
+        "practiced_skill"
+      ],
+      "interpretation": "查询期内经常参与支持爱好，一次实际学习或练习即可支持技能。",
+      "boundaries": [
+        "邀约不算完成，同一事件不重复计，他人代做不计本人练习。"
+      ],
+      "distinguishes_from": [
+        "T0021可仅转述。"
+      ],
+      "relation_family_ids": [
+        "G08"
+      ],
+      "example": "同伴写目标这周实际下水练换气。另一天又约游泳，是否赴约还没有记录。",
+      "field_checks": [
+        {
+          "field": "sport_hobby",
+          "application": "查观察期内多次实际参与运动的迹象，同一场活动由双方描述仍只算一次。",
+          "counterexample": "代付场地费、观看比赛和下次邀约都可能没有上场。"
+        },
+        {
+          "field": "leisure_hobby",
+          "application": "针对非体育活动另查经常参与及休闲用途。",
+          "counterexample": "熟练使用工具可能源自工作，一次活动也不能代表长期兴趣。"
+        },
+        {
+          "field": "practiced_skill",
+          "application": "观察期内有一次明确的本人学习或练习，便可支持该项技能。",
+          "counterexample": "同伴替目标修车，只说明同伴做过这项操作。"
+        }
+      ]
+    },
+    {
+      "id": "T0016",
+      "name": "共同作业的行动者分工限定职责和组织参与归属",
+      "relation_condition": "同一社区活动的协作者",
+      "source_feature_pattern": "各次活动日期、分工、具名组织与活动的联系",
+      "target_fields": [
+        "event_role",
+        "voluntary_group"
+      ],
+      "interpretation": "比较各次作业时间，推最近一次活动职责。活动对应具名组织时可推参加过，无需会员身份。",
+      "boundaries": [
+        "旁观不算工作，搭档动作不互换。"
+      ],
+      "distinguishes_from": [
+        "T0015另辨爱好频率。"
+      ],
+      "relation_family_ids": [
+        "G08"
+      ],
+      "example": "同一场社区活动中，来源固定支架，目标清点零件。来源还给出组织这次活动的小队名称。",
+      "field_checks": [
+        {
+          "field": "event_role",
+          "application": "比较目标实际承担工作的社区活动日期，把最近一次的动作归给本人。",
+          "counterexample": "把搭档的安装写给负责清点的人，或把两次活动合成一次，都会弄错职责。"
+        },
+        {
+          "field": "voluntary_group",
+          "application": "用同一活动把目标实际工作与具名志愿组织相连，题目无需正式入会。",
+          "counterexample": "共同场地、朋友入会或目标仅做观众都不足以证明参加该组织。"
+        }
+      ]
+    },
+    {
+      "id": "T0017",
+      "name": "服务接受者对目标劳动的见证支持职业方向",
+      "relation_condition": "顾客或熟人见证目标提供服务",
+      "source_feature_pattern": "目标劳动动作、近期接单与经营情况",
+      "target_fields": [
+        "occupation",
+        "industry",
+        "practiced_skill",
+        "employer"
+      ],
+      "interpretation": "具体劳动支持技能，持续服务支持主业及行业，自营迹象可提示自雇。单次服务也可能是帮忙。",
+      "boundaries": [
+        "店名不定雇主，旧作品不代表仍在营业。"
+      ],
+      "distinguishes_from": [
+        "T0020看共同业务。"
+      ],
+      "relation_family_ids": [
+        "G07"
+      ],
+      "example": "顾客回忆目标亲手给布袋加衬。另有几个月的量体、改衣预约和接单记录。",
+      "field_checks": [
+        {
+          "field": "occupation",
+          "application": "查持续劳动及近期角色，据此提出主要职业或就业状态。",
+          "counterexample": "一次无偿帮忙、代班或短期兼职未必是主业。"
+        },
+        {
+          "field": "industry",
+          "application": "从连续服务内容和主要业务确定行业方向。",
+          "counterexample": "同一技能在多个行业都能用，仅有器材名称不能确定行业。"
+        },
+        {
+          "field": "practiced_skill",
+          "application": "根据顾客亲见的目标操作确认观察期内实际运用的技能。",
+          "counterexample": "顾客的技能或同行完成的工序不能记在目标名下。"
+        },
+        {
+          "field": "employer",
+          "application": "对照营业场所有权及劳动关系，保留自雇或受雇的候选。",
+          "counterexample": "顾客口头称某人的店，不能单独证明其拥有该店或受哪家单位雇用。"
+        }
+      ]
+    },
+    {
+      "id": "T0018",
+      "name": "反复伴行观察需接上工作目的才支持主要通勤",
+      "relation_condition": "同行者或见到目标出发抵达的人",
+      "source_feature_pattern": "交通方式、上下班或上学目的地及频次",
+      "target_fields": [
+        "commute_mode"
+      ],
+      "interpretation": "由日常上班或上学行程推主要方式，单程或换乘片段仅部分支持，留意搬家换岗。",
+      "boundaries": [
+        "纯游玩行程不计，不照搬同伴通勤。"
+      ],
+      "distinguishes_from": [
+        "T0015辨休闲活动。"
+      ],
+      "relation_family_ids": [
+        "G09",
+        "G04"
+      ],
+      "example": "同行者在多个工作日见目标坐地铁，目标说到公司后继续处理车上没做完的事。",
+      "field_checks": [
+        {
+          "field": "commute_mode",
+          "application": "把所乘交通工具与上班或上学目的相接，核对日常频次及多段行程的主要方式。",
+          "counterexample": "周末坐车不说明通勤。下班坐在汽车里也未必是驾驶者。"
+        }
+      ]
+    },
+    {
+      "id": "T0019",
+      "name": "同一次实际相会的地点可归属于被点名的到访者",
+      "relation_condition": "来源接待目标或参与同次相会",
+      "source_feature_pattern": "完成的活动、城市或同期固定场所与校区",
+      "target_fields": [
+        "visited_city"
+      ],
+      "interpretation": "对接目标实际到访，一次即可。由固定场所间接定位时保留异地可能。",
+      "boundaries": [
+        "转车、纯线上互动及未实现计划不计到访。",
+        "过去住过或工作过可证明生活、工作地点，但是否表述为旅行城市还需核对所指经历，不能只凭城市名替换语义。"
+      ],
+      "distinguishes_from": [
+        "T0013另查常住。"
+      ],
+      "relation_family_ids": [
+        "G09",
+        "G08",
+        "G10"
+      ],
+      "example": "来源写在甲城旧书店接待目标，两人一起整理书页，目标也记得那次到访。",
+      "field_checks": [
+        {
+          "field": "visited_city",
+          "application": "对齐同一人、同次已完成的到访及所在城市，确认超出单纯转车的旅行经历。",
+          "counterexample": "网上协作、未来邀约、来源单独出行都不算目标到访。单独的居住或工作城市也不直接填作旅行。"
+        }
+      ]
+    },
+    {
+      "id": "T0020",
+      "name": "共同工作环节的具体业务内容对行业提供条件信息",
+      "relation_condition": "同一业务流程中分别承担工作",
+      "source_feature_pattern": "业务对象、同批材料与目标经手环节",
+      "target_fields": [
+        "industry"
+      ],
+      "interpretation": "结合查询日主业推行业，通用物料和跨单位协作使指向较弱。",
+      "boundaries": [
+        "协作不推出同雇主，不互换岗位，不以旧合作替代当前主业。"
+      ],
+      "distinguishes_from": [
+        "T0017看服务对象见证。"
+      ],
+      "relation_family_ids": [
+        "G06"
+      ],
+      "example": "一人试装电梯零件，另一人核对同一批货的采购清单。后者另有当前负责采购的记录。",
+      "field_checks": [
+        {
+          "field": "industry",
+          "application": "确定目标的现职确实服务这一业务流程，再据具体物料用途提出行业方向。",
+          "counterexample": "通用零件或跨单位采购也能解释协作，不能把采购者写成检修工。"
+        }
+      ]
+    },
+    {
+      "id": "T0021",
+      "name": "近期交往中的明确转述把近况信息归到目标本人",
+      "relation_condition": "近期交谈或往来的熟人",
+      "source_feature_pattern": "谁转述谁的现职、日常行为及时间用语",
+      "target_fields": [
+        "occupation",
+        "leisure_hobby"
+      ],
+      "interpretation": "按所指人物和时态推目标职责或休闲习惯，同一消息不重复计。",
+      "boundaries": [
+        "误指他人、旧事或计划不作现况。"
+      ],
+      "distinguishes_from": [
+        "T0015看参与行为。"
+      ],
+      "relation_family_ids": [
+        "G10",
+        "G06",
+        "G08"
+      ],
+      "example": "旧同事聚会后写下目标现在负责带班，另一位熟人转述目标平时常做点心。",
+      "field_checks": [
+        {
+          "field": "occupation",
+          "application": "核实转述对象、交谈时间及当前职责，保留主业与正式职称的不确定性。",
+          "counterexample": "旧同事回忆的过去岗位或未来打算不能作现职。"
+        },
+        {
+          "field": "leisure_hobby",
+          "application": "核对被转述者及频率词，判断是否在观察期经常从事非体育休闲活动。",
+          "counterexample": "来源自己的习惯或目标的一次计划不能代替持续行为。"
+        }
+      ]
+    },
+    {
+      "id": "T0022",
+      "name": "同住者识别动物种类时须另将饲养动作绑定到目标",
+      "relation_condition": "同住者接触同一动物",
+      "source_feature_pattern": "动物昵称、种类、归属称呼和照料动作",
+      "target_fields": [
+        "pet_species"
+      ],
+      "interpretation": "结合目标照料推查询日宠物种类。仅同住并接触动物也可能共养，支持较弱。",
+      "boundaries": [
+        "对方喂养不算本人动作，代喂不等于持续饲养，沉默不推无宠物。"
+      ],
+      "distinguishes_from": [
+        "T0001只推共居。"
+      ],
+      "relation_family_ids": [
+        "G04"
+      ],
+      "example": "目标持续记录给同一只动物添水、换粮。同住者在一次回复中指出这是一只猫。",
+      "field_checks": [
+        {
+          "field": "pet_species",
+          "application": "把昵称、物种和目标持续照料同一只动物的行为对齐，检查查询日责任是否仍在。",
+          "counterexample": "只看见室友喂猫，或者替朋友临时代喂，都无法直接确认目标饲养。"
+        }
+      ]
+    },
+    {
+      "id": "T0023",
+      "name": "共同机构阶段的城市记录提供有条件的历史生活地候选",
+      "relation_condition": "同期共用固定学习或工作场所",
+      "source_feature_pattern": "当时校区、工地或办公地点所在城市",
+      "target_fields": [
+        "upbringing_city",
+        "previous_city"
+      ],
+      "interpretation": "活动地可提示历史住地。推成长地看少年主要生活，推最近前居看持续居住与迁居顺序。跨城通勤会削弱支持。",
+      "boundaries": [
+        "异地分部或纯远程不共用地点。"
+      ],
+      "distinguishes_from": [
+        "T0006直指住处。"
+      ],
+      "relation_family_ids": [
+        "G05",
+        "G06"
+      ],
+      "example": "旧同事都记得多年在甲城同个办公地点工作，材料尚未说明目标当时住在哪里。",
+      "field_checks": [
+        {
+          "field": "upbringing_city",
+          "application": "若是学习地点，核实共同校区和少年主要生活是否同地。工作地点也要先对齐年龄。",
+          "counterexample": "同校不同校区、异地授课或成年后的工作地址均不能定位少年主要住所。"
+        },
+        {
+          "field": "previous_city",
+          "application": "将固定场所视作活动地候选，再查持续居住及与当前住所的先后次序。",
+          "counterexample": "可能跨城通勤、短期派驻，或后来另有一段持续居住。"
+        }
+      ]
+    }
+  ],
+  "field_labels": {
+    "hometown_province": "老家省份",
+    "upbringing_city": "成长城市",
+    "previous_city": "曾居城市",
+    "education_institution": "最近已完成学历的学校",
+    "major": "最近已完成学历的专业",
+    "attained_education": "已获最高学历",
+    "graduation_year": "毕业年份",
+    "employer": "工作单位",
+    "occupation": "职业",
+    "industry": "行业",
+    "employment_start_year": "入职年份",
+    "current_city": "现居城市",
+    "move_year": "迁入年份",
+    "living_arrangement": "居住安排",
+    "commute_mode": "通勤方式",
+    "work_schedule": "工作作息",
+    "pet_species": "饲养宠物",
+    "sport_hobby": "运动爱好",
+    "leisure_hobby": "休闲爱好",
+    "practiced_skill": "实践技能",
+    "voluntary_group": "志愿/组织参与",
+    "visited_city": "到访城市",
+    "event_role": "活动角色",
+    "age_band": "年龄段",
+    "childhood_settlement": "童年居住环境",
+    "childhood_landmark": "童年地标",
+    "family_resource_band": "家庭资源水平",
+    "sibling_structure": "兄弟姐妹情况",
+    "parenthood": "是否有子女",
+    "current_household_stage": "当前家庭阶段"
+  },
+  "field_to_type_ids": {
+    "hometown_province": [],
+    "upbringing_city": [
+      "T0006",
+      "T0023"
+    ],
+    "previous_city": [
+      "T0006",
+      "T0023"
+    ],
+    "education_institution": [
+      "T0009"
+    ],
+    "major": [],
+    "attained_education": [
+      "T0009"
+    ],
+    "graduation_year": [
+      "T0008",
+      "T0009"
+    ],
+    "employer": [
+      "T0017"
+    ],
+    "occupation": [
+      "T0017",
+      "T0021"
+    ],
+    "industry": [
+      "T0017",
+      "T0020"
+    ],
+    "employment_start_year": [],
+    "current_city": [
+      "T0001",
+      "T0013",
+      "T0014"
+    ],
+    "move_year": [],
+    "living_arrangement": [
+      "T0001",
+      "T0002"
+    ],
+    "commute_mode": [
+      "T0018"
+    ],
+    "work_schedule": [],
+    "pet_species": [
+      "T0022"
+    ],
+    "sport_hobby": [
+      "T0015"
+    ],
+    "leisure_hobby": [
+      "T0015",
+      "T0021"
+    ],
+    "practiced_skill": [
+      "T0015",
+      "T0017"
+    ],
+    "voluntary_group": [
+      "T0016"
+    ],
+    "visited_city": [
+      "T0019"
+    ],
+    "event_role": [
+      "T0016"
+    ],
+    "age_band": [
+      "T0008",
+      "T0010",
+      "T0011",
+      "T0012"
+    ],
+    "childhood_settlement": [],
+    "childhood_landmark": [
+      "T0007"
+    ],
+    "family_resource_band": [
+      "T0005"
+    ],
+    "sibling_structure": [
+      "T0004"
+    ],
+    "parenthood": [
+      "T0003"
+    ],
+    "current_household_stage": [
+      "T0002"
+    ]
+  },
+  "unmapped_fields": [
+    "hometown_province",
+    "major",
+    "employment_start_year",
+    "move_year",
+    "work_schedule",
+    "childhood_settlement"
+  ]
+}

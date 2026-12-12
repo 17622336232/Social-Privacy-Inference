@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Sol500 · ClueLink 公开语料</title>
+<style>
+:root{--ink:#172d31;--muted:#53686c;--jade:#006a60;--pale:#e1f2ee;--line:#dce4e1;--paper:#f5f7f5;--ochre:#8d5816;--white:#fff;--r:14px;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}html{font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper);scroll-padding-top:90px}
+body,h1,h2,h3,p{margin:0}button,input,select{font:inherit;color:inherit}button,a{cursor:pointer}button{background:none;border:0;padding:0}a{color:var(--jade);text-decoration:none}a:hover,button.link:hover{text-decoration:underline}button:focus-visible,a:focus-visible,input:focus,select:focus{outline:3px solid #5dafab;outline-offset:2px}input,select{min-width:0;background:white;border:1px solid #c9d6d3;border-radius:9px;padding:9px 12px;font-size:14px}
+input[type=search]{width:100%}input::placeholder{color:#6c8082}select{max-width:100%}
+small,.small{font-size:13px;color:var(--muted)}[hidden]{display:none!important}
+code,.code{font:12px/1.6 var(--mono);letter-spacing:.01em;color:var(--muted);overflow-wrap:anywhere}
+header{position:sticky;top:0;z-index:3;background:#103838;color:white}
+.bar,.page{max-width:1352px;margin:auto;padding:0 32px}.bar,.row,.tabs,.topline,.person,.head,.tools,.byline,.chips,.brand{display:flex;align-items:center;gap:12px}.bar{height:68px;gap:42px}.brand{color:white;font-weight:750;letter-spacing:.01em;font-size:18px;gap:10px}.brand:hover{text-decoration:none}.brand span{color:#91d9ca;font:600 13px var(--mono);border-left:1px solid #638784;padding-left:10px}
+nav{display:flex;gap:22px;height:100%}nav a{color:#c5dcd8;position:relative;display:flex;align-items:center;font-size:14px;padding:0 5px}nav a.on{color:white;font-weight:650}nav a.on:after{content:"";position:absolute;bottom:0;height:3px;background:#7bdec8;left:4px;right:4px}.tagline{margin-left:auto;color:#c5dcd8;font-size:13px;letter-spacing:.03em}
+.page{display:grid;grid-template-columns:minmax(276px,320px) minmax(0,1fr);gap:28px;padding-top:26px;padding-bottom:48px}
+aside{background:white;border:1px solid var(--line);border-radius:var(--r);position:sticky;top:94px;align-self:start;display:flex;flex-direction:column;height:calc(100dvh - 120px);overflow:hidden}
+.directory{padding:20px 18px 12px}.directory h2{font-size:18px;letter-spacing:.01em}.directory p{margin:3px 0 15px}.tabs{gap:6px;background:#edf2f0;border-radius:10px;padding:4px;font-size:14px}.tabs button{flex:1;color:var(--muted);padding:5px 13px;border-radius:7px;white-space:nowrap}
+.tabs button.on{background:white;color:var(--jade);font-weight:650;box-shadow:0 1px 4px #172d3117}
+#search{margin:12px 0 5px}#list{overflow-y:auto;padding:0 10px 10px;scrollbar-width:thin;scrollbar-color:#bed0cc transparent}#count{font-size:12px;color:var(--muted)}.person{padding:11px;border-radius:10px;gap:11px;color:var(--ink);line-height:1.5}.person:hover,.result:hover{background:#f2f7f5;text-decoration:none}.person.on{background:var(--pale);color:var(--jade)}.person strong{display:block;font-size:14px;overflow-wrap:anywhere;font-weight:600}.person small{font-size:12px}.avatar{border-radius:50%;width:38px;height:38px;display:grid;place-items:center;flex:none;background:#e3efeb;color:#175d54;font-weight:600}.shade1{color:#68520d;background:#f7edd1}.shade2{color:#3d5876;background:#e3edf7}.shade3{color:#86534b;background:#f7e6df}.shade4{color:#575781;background:#eaeaf8}
+.result{display:block;padding:10px;overflow-wrap:anywhere;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink)}.result small{display:block;color:var(--jade);margin-bottom:4px}.more{width:100%;padding:10px;color:var(--jade);font-weight:600}
+main{min-width:0}.hero,.thread,.entry,.intro{background:white;border:1px solid var(--line);border-radius:var(--r);overflow-wrap:anywhere}.hero,.intro{padding:24px 26px}.head,.topline,.tools,.byline,.chips{flex-wrap:wrap}.head{gap:16px}.head .avatar{width:56px;height:56px;font-size:25px}.head h1,.intro h1{font-size:25px;letter-spacing:.02em;line-height:1.35}.head .tabs{margin-left:auto}.head .tabs button{padding:8px 16px}.note{padding-top:16px;margin-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}.scope{color:var(--jade);font-weight:600}
+.chips{gap:7px;margin-top:12px}.chip,.outline{border-radius:8px;padding:5px 10px;border:1px solid var(--line);color:var(--muted);font-size:13px;display:inline-block;max-width:100%;overflow-wrap:anywhere}.chip.active,.outline:hover,.chip:hover{color:var(--jade);background:var(--pale);border-color:#9bc8bf}.chip:hover{text-decoration:none}.chips strong{font-size:13px;color:var(--jade)}.chips:empty{display:none}.label{font-size:13px;background:#eff4f3;border-radius:5px;padding:2px 8px;color:#3c5756}.label.c{background:#fcf1df;color:#81521b}.label.a{background:#e1f2ee;color:#04665b}
+.tools{margin:22px 0 12px;gap:10px}.tools input{flex:1 0 190px}.tools .outline{background:white;font-size:14px;padding:9px 12px;border-color:#c9d6d3;color:var(--jade)}.topline{justify-content:space-between;margin-bottom:10px;font-size:13px;color:var(--muted)}.topline h2{font-size:17px;color:var(--ink)}.thread,.entry{margin:0 0 14px}.post{padding:22px 24px 18px}.byline{gap:8px;line-height:1.5;font-size:14px;overflow-wrap:anywhere}.byline a{font-weight:650}.byline time{font-size:12px;color:var(--muted)}.byline code{margin-left:auto}.byline .avatar{width:30px;height:30px;font-size:14px}.entry p,.intro p,.post p,.comment p{margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere}.post p{font-size:16px;line-height:1.9}.intro p{color:var(--muted);font-size:14px}
+.comments{background:#f9fbfa;border-top:1px solid #e4ebe8;padding:0 24px}.comment{padding:15px 0}.comment+.comment{border-top:1px solid #e4ebe8}.comment.child{padding-left:20px;border-left:2px solid #d1e2dc;margin-left:4px}.comment p{margin-top:4px}.comment .byline .label{font-size:12px}.comment a.parent{font-size:12px;font-weight:400;color:var(--muted)}
+.hot{background:#fffaed;box-shadow:inset 3px 0 #dead56}mark{background:#ffe49d;color:#3e341e;border-radius:2px}
+.empty{text-align:center;color:var(--muted);padding:42px 18px;background:white;border-radius:var(--r)}
+#guide{max-width:1060px;margin:26px auto;padding:0 26px 60px}.entry{padding:19px 22px}.entry h3,summary{font-size:17px;line-height:1.6;font-weight:650}summary{cursor:pointer}summary code{margin-right:8px;color:var(--jade)}.entry p{font-size:14px}.entry strong{color:var(--jade);margin-right:12px}.entry .example{padding:10px 14px;background:#f1f6f4;border-left:3px solid #78b8a9}.entry .meta{margin-top:9px}.entry .checks{padding-top:8px;margin-top:15px;border-top:1px solid var(--line)}
+#mobile,#closeList,#shade{display:none}.mobileHeader{display:none}
+@media(max-width:980px){.page,.bar{padding-left:18px;padding-right:18px}.page{grid-template-columns:260px minmax(0,1fr);gap:16px}.bar{gap:25px}.tagline{display:none}.hero{padding:18px}.head{gap:10px}.head .tabs button{padding:7px 10px}.head h1{font-size:21px}.head .avatar{width:46px;height:46px;font-size:20px}.post{padding:16px 18px}.comments{padding:0 18px}}
+@media(max-width:740px){html{scroll-padding-top:115px}.page{display:block;padding:14px}.bar{height:auto;flex-wrap:wrap;gap:0;padding:10px 16px 0}.brand{font-size:17px}.brand svg{width:26px;height:26px}nav{width:100%;height:43px;justify-content:flex-start;gap:20px}nav a{font-size:14px}#mobile{display:block;color:white;font-size:13px;margin-left:auto;border:1px solid #69938c;border-radius:6px;padding:4px 8px}#closeList{display:block;font-size:13px;color:var(--jade);margin-left:auto;padding:4px 9px;border:1px solid var(--line);border-radius:6px}aside{display:none;position:fixed;top:0;left:0;z-index:6;height:100dvh;max-width:88vw;width:360px;border-radius:0}.open aside{display:flex}.open #shade{display:block;position:fixed;inset:0;z-index:5;background:#102a2ccc}.open{overflow:hidden}
+.head .tabs{width:100%}.head h1{font-size:21px}.head .avatar{width:44px;height:44px}.hero,.intro,.entry{padding:16px}.note{font-size:13px;margin-top:12px;padding-top:12px}.tools{margin-top:16px;gap:8px}.tools input{flex-basis:100%}.tools .outline{margin-left:auto}.tools select{flex:1}#guide{padding:0 14px;margin:14px auto}.comment.child{margin-left:1px;padding-left:13px}.byline code{margin-left:0;max-width:100%;font-size:11px}.post p{font-size:15px}.post{padding:16px}.comments{padding:0 15px}.topline h2{font-size:16px}.topline{gap:6px}.entry h3,summary{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a href="#p0001/Home" class="brand"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M7 9L17 24L25 7M7 9L25 7" stroke="#8ce1ce" stroke-width="2.4"/><circle cx="7" cy="9" r="5" fill="#f6d492"/><circle cx="25" cy="7" r="5" fill="#8ce1ce"/><circle cx="17" cy="24" r="5" fill="white"/></svg>ClueLink <span>Sol500</span></a>
+<button id="mobile" aria-controls="directory" aria-expanded="false">搜索人物与原文</button>
+<nav aria-label="浏览内容"><a id="readTab" href="#p0001/Home">公开语料</a><a id="fieldTab" href="#fields">字段定义</a><a id="cueTab" href="#clues">关系与线索</a></nav>
+<span class="tagline">虚构成年人 · 离线浏览</span>
+</div></header>
+<div id="shade"></div>
+<div id="reader" class="page">
+<aside id="directory">
+<div class="directory"><div class="row"><h2>搜索 Sol500</h2><button id="closeList">关闭</button></div>
+<p class="small">500 名虚构成年人 · 6,772 条记录</p>
+<div class="tabs" id="searchTabs"><button id="people" class="on">人物</button><button id="allText">全部原文</button></div>
+<input type="search" id="search" placeholder="昵称、账号或公开标签" aria-label="全库搜索">
+<span id="count" aria-live="polite"></span></div><div id="list"></div>
+</aside>
+<main>
+<div class="hero">
+<div class="head"><div id="identity" class="row"></div><div class="tabs"><button id="home">主页 Home</button><button id="full">一跳 Full</button></div></div>
+<p id="explanation" class="note"></p><div id="sources" class="chips"></div><div id="labels" class="chips"></div>
+</div>
+<div class="tools">
+<input type="search" id="local" aria-label="在当前视图中搜索" placeholder="在当前视图中搜原文、作者或记录 ID">
+<select id="kind" aria-label="记录类型"><option value="all">所有记录</option><option value="post">主帖</option><option value="comment">他人评论</option><option value="reply">主人回复</option></select>
+<button class="outline" id="download">下载视图 JSON</button>
+</div>
+<div class="topline"><h2 id="recordsTitle">公开讨论</h2><span id="stats" aria-live="polite"></span></div>
+<div id="threads"></div>
+</main>
+</div>
+<main id="guide" hidden><div class="intro"><h1 id="guideTitle"></h1><p id="guideText"></p></div>
+<div class="tools"><input type="search" id="filterGuide" placeholder="搜索字段名、编号或关键词" aria-label="搜索字段和类型"><select id="group" aria-label="筛选类别"></select></div>
+<div id="guideCount" class="topline" aria-live="polite"></div><div id="entries"></div></main>
+<noscript>请启用浏览器的 JavaScript 后打开本地文件。页面无需联网。</noscript>
+<script type="application/json" id="corpus">/*CORPUS*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

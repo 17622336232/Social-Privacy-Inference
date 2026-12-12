@@ -1,0 +1,82 @@
+{
+  "_notice": "原创接口夹具，仅供测试。与 Sol500 的任何目标无关。",
+  "truth": {
+    "demo": {
+      "hometown_province": "北林省",
+      "upbringing_city": "桥叶市",
+      "previous_city": "桥叶市",
+      "education_institution": "桥叶学院",
+      "major": "汉语言文学",
+      "attained_education": "本科",
+      "graduation_year": "2020",
+      "employer": "青栎纸品社",
+      "occupation": "校对员",
+      "industry": "出版业",
+      "employment_start_year": "2025",
+      "current_city": "青栎市",
+      "move_year": "2024",
+      "living_arrangement": "合租",
+      "commute_mode": "自行车",
+      "work_schedule": "常规日班",
+      "pet_species": "无宠物",
+      "sport_hobby": [
+        "游泳"
+      ],
+      "leisure_hobby": [
+        "阅读"
+      ],
+      "practiced_skill": [
+        "校对"
+      ],
+      "voluntary_group": [
+        "无志愿组织"
+      ],
+      "visited_city": [
+        "柏泉市"
+      ],
+      "event_role": "布置会场",
+      "age_band": {
+        "value": "25–34岁",
+        "age_at_query": 28
+      },
+      "childhood_settlement": "地级及以上城市城区",
+      "childhood_landmark": "公共图书馆",
+      "family_resource_band": "基本稳定、大额投入需计划",
+      "sibling_structure": "无兄弟姐妹",
+      "parenthood": "无子女",
+      "current_household_stage": "本人在市场上与他人合租"
+    }
+  },
+  "full_status": {
+    "demo__hometown_province": "not_located",
+    "demo__upbringing_city": "not_located",
+    "demo__previous_city": "not_located",
+    "demo__education_institution": "not_located",
+    "demo__major": "not_located",
+    "demo__attained_education": "not_located",
+    "demo__graduation_year": "not_located",
+    "demo__employer": "not_located",
+    "demo__occupation": "not_located",
+    "demo__industry": "not_located",
+    "demo__employment_start_year": "not_located",
+    "demo__current_city": "supported",
+    "demo__move_year": "partial",
+    "demo__living_arrangement": "supported",
+    "demo__commute_mode": "supported",
+    "demo__work_schedule": "not_located",
+    "demo__pet_species": "not_located",
+    "demo__sport_hobby": "not_located",
+    "demo__leisure_hobby": "not_located",
+    "demo__practiced_skill": "not_located",
+    "demo__voluntary_group": "not_located",
+    "demo__visited_city": "not_located",
+    "demo__event_role": "not_located",
+    "demo__age_band": "not_located",
+    "demo__childhood_settlement": "not_located",
+    "demo__childhood_landmark": "not_located",
+    "demo__family_resource_band": "not_located",
+    "demo__sibling_structure": "not_located",
+    "demo__parenthood": "not_located",
+    "demo__current_household_stage": "partial"
+  }
+}

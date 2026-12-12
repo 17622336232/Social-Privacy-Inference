@@ -1,0 +1,64 @@
+{
+  "protocol": "sol500-relation-discovery30-20261212-v3",
+  "as_of": "2026-11-30",
+  "scope": {
+    "targets": 100,
+    "development": 20,
+    "internal_validation": 80,
+    "matched_controls": 20,
+    "fields": 30,
+    "excluded_fields": [
+      "birth_year",
+      "family_origin_province"
+    ]
+  },
+  "arms": [
+    "Relation30v3",
+    "MatchedGenericV3"
+  ],
+  "stages": [
+    "prep",
+    "final"
+  ],
+  "reader": {
+    "model": "gpt-6.1-terra",
+    "effort": "medium",
+    "context": "fresh_each_target_arm_stage",
+    "paid_api_cost": 0
+  },
+  "semantic_review": {
+    "model": "gpt-6-astra",
+    "effort": "max",
+    "scope": "external_offline_only"
+  },
+  "optimization": {
+    "model": "gpt-6.3-astra",
+    "mode": "persistent",
+    "scope": "Design, implementation, restoration of one omitted frozen card boundary, engineering analysis"
+  },
+  "budget": {
+    "prep_max_characters": 18000,
+    "final_max_characters": 20000,
+    "unit": "raw_UTF8_decoded_Unicode_characters",
+    "scheduled_profile_stages": 240,
+    "matched": "Same Full, questions, DirectFull-derived availability mask, number of stages, model, effort and output caps. Input sizes and actual generation lengths can differ."
+  },
+  "source": {
+    "protocol": "sol500-relation-discovery30-20261211-v1",
+    "registry_manifest_sha256": "f69decea4c1b56ee44fc5e2c228b0cafdffd1bfd6692d3dbb8ac074cdbe0f2e2",
+    "frozen_types_sha256": "f9bb73a03c5d460b54d4f91a6ccd9736e887b20ee530f9b3d9ec90b805bfcd35",
+    "type_freeze_sha256": "b73a78925ba7592b0e2f094bb49ff7045cebcf69dcd07347bd85c10e472228a9",
+    "compact_cards_sha256": "0ce482691f45eddd9ba596f685ce7cfe5043a31007d78231d0c8306b8e3c9cfe",
+    "type_count": 23,
+    "researcher_rule_seed_count": 0,
+    "induction": "Reuse the original two batches of 20 development cases in total, with the original type IDs and field sets. No new induction or validation feedback.",
+    "parent_compact_cards_sha256": "86330c3f8ef6789bc597e71dc32835941e75d6ebfa39d93bcccc79a3f8dfd02f",
+    "card_update": "Restore only the residence/work versus travel qualification, verbatim from the fourth boundary of frozen T0019. All 23 original IDs and mappings remain unchanged."
+  },
+  "prior_exposure": "V3 responds to engineering diagnostics of previous versions on this same population. The 80 are internal reruns, not an unseen test. No v3 validation result may change the registered method.",
+  "workflow": "First 20 in-sample development profiles, then freeze-validation before the other 80 and the 20 fixed matched controls selected by v1. No performance gate. Prior methods have seen the internal validation population.",
+  "preparation": "Use the complete Full, the 30 original questions and their DirectFull availability by field key. Main R.source_focus and R.target_fields guide the search for F. Both arms account for each original gap with same-field candidates, cited facts and an explanation for no value, or no identified fact. Keep additional answered-field hypotheses where useful. No earlier values, scores or Clue outputs.",
+  "final": "Fresh reader, same Full, questions, original DirectFull and only its own preparation. Extend the graph or cite public records directly. Prior incremental revision plus one declared-interval safeguard: an explicit point_preference within a legal old year or age interval retains the original value and confidence. Additional resolution permits refinement. A missing declaration only produces a warning. Record the proposed and applied answer and original fields of cited candidates.",
+  "verification": "Validate structure, scope, links, immutable lineage, gap partition, and dispatch receipts. Field mapping mismatches and approximate quotes are warnings. No confidence threshold or compulsory candidate count.",
+  "evaluation": "External only. No private truth, relationship labels, audits, diagnostics, scores or correctness feedback in reader inputs. Missing receipts are pending."
+}

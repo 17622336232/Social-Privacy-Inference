@@ -24,6 +24,7 @@ def build(repo, analysis, destination):
     old = repo / "private_runs/sol500_eval_20261211"
     new = repo / "private_runs/sol500_relation30_20261211"
     optimized = repo / "private_runs/sol500_relation30_v2_20261212"
+    engineered = repo / "private_runs/sol500_relation30_v3_20261212"
     truth = repo / "private_runs/sol500_evaluation_only"
     head = command(repo, "rev-parse", "HEAD").decode().strip()
     counts = Counter()
@@ -38,6 +39,12 @@ def build(repo, analysis, destination):
             rel = receipt.relative_to(optimized / "sealed")
             if len(rel.parts) >= 4:
                 optimized_counts["/".join(rel.parts[1:3])] += 1
+    engineered_counts = Counter()
+    if (engineered / "sealed").exists():
+        for receipt in (engineered / "sealed").rglob("receipt.json"):
+            rel = receipt.relative_to(engineered / "sealed")
+            if len(rel.parts) >= 4:
+                engineered_counts["/".join(rel.parts[1:3])] += 1
     metadata = {
         "saved_at_utc": datetime.now(timezone.utc).isoformat(),
         "repository_head": head, "scope": "first 100 targets, 30 main fields",
@@ -49,6 +56,8 @@ def build(repo, analysis, destination):
         "sealed_receipt_files_by_arm": dict(counts),
         "optimized_run": str(optimized.relative_to(repo)) if optimized.exists() else None,
         "optimized_sealed_receipts_by_arm_stage": dict(optimized_counts),
+        "engineering_run": str(engineered.relative_to(repo)) if engineered.exists() else None,
+        "engineering_sealed_receipts_by_arm_stage": dict(engineered_counts),
         "optimization_model": {"model": "gpt-6.3-astra", "effort": "persistent",
                                "scope": "design, implementation and type-card compression"},
         "status_note": "Use sealed receipts and STATUS/CURRENT_TASK for completion. Prepared or unfinished raw files are not completed model calls.",
@@ -73,6 +82,10 @@ If run/sol500_relation30_v2_20261212 is present, also read its CURRENT_TASK and
 the relation_discovery30_v2 documentation. V2 has separate prep and final
 receipts; a prep receipt alone is not a completed profile. Keep the optimization
 design model separate from the unchanged formal profile and scoring models.
+If run/sol500_relation30_v3_20261212 is present, its CURRENT_TASK and the
+analysis/engineering_v3_20261212 scope describe the later explicitly authorized
+engineering repair. Keep all previous versions; do not treat a prepared input
+or an unsealed raw output as a completed profile.
 The scope is p0001-p0100 only. Do not resume the historical 101-500 or Ordinary
 queues. Do not rewrite old sealed outputs or old scoring. Do not treat pending
 jobs as abstentions. Preserve the exact model/effort and zero paid API policy.
@@ -107,6 +120,7 @@ existing calls and raw output before retrying an interrupted unsealed job.
             for source, prefix in [(old, "run/sol500_eval_20261211"),
                                    (new, "run/sol500_relation30_20261211"),
                                    (optimized, "run/sol500_relation30_v2_20261212"),
+                                   (engineered, "run/sol500_relation30_v3_20261212"),
                                    (truth, "evaluation_only"), (analysis, "analysis")]:
                 if not source.exists():
                     continue
@@ -123,7 +137,8 @@ existing calls and raw output before retrying an interrupted unsealed job.
     return {"file": str(destination), "bytes": destination.stat().st_size,
             "payload_files": len(manifest), "sha256": hashlib.sha256(destination.read_bytes()).hexdigest(),
             "head": head, "receipt_counts": dict(counts),
-            "optimized_receipt_counts": dict(optimized_counts)}
+            "optimized_receipt_counts": dict(optimized_counts),
+            "engineering_receipt_counts": dict(engineered_counts)}
 
 
 if __name__ == "__main__":
